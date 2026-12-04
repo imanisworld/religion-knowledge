@@ -25,3 +25,31 @@ test('the translation evidence ledger retains both dated ESV wordings',()=>{
   assert.match(current,/2016 used “contrary to your husband”/);
   assert.match(current,/2025 revision restored “for your husband\.?”/);
 });
+
+
+test('Study Notes carries forward the Jeremiah and Micah corrections without erasing the original notes',()=>{
+  const text=read('Bible_Deep_Dive_Master_Notes.md');
+  const section=(start,end)=>text.slice(text.indexOf(start),text.indexOf(end,text.indexOf(start)+start.length));
+  const jer=section('### 3.2 Jeremiah','### 3.3 Ezekiel'),mic=section('### 3.6 Micah','### 3.7 The Minor Prophets Formula');
+  const current=s=>s.slice(0,s.indexOf('#### ⚑ AUDIT'));
+  assert.match(current(jer),/offers survival to those who surrender/);
+  assert.match(current(jer),/First-century|first-century/);
+  assert.doesNotMatch(current(jer),/vs\. everyone will die/);
+  assert.match(jer.slice(jer.indexOf('**AS RECORDED:**')),/everyone will die/);
+  assert.match(current(mic),/does not establish that all Torah ritual requirements are abolished/);
+  assert.match(mic.slice(mic.indexOf('**AS RECORDED:**')),/directly contradicts/);
+});
+
+
+test('Study Notes corrected search snippets exclude archived audit wording',()=>{
+  const rows=JSON.parse(read('search-index.json'));
+  for(const id of ['s3-2','s3-6']){
+    const matches=rows.filter(x=>x.url==='master-notes.html#'+id);
+    assert.equal(matches.length,1);
+    const row=matches[0];
+    assert.equal(row.flag,true);
+    assert.equal(row.correctionStatus,'current-corrected');
+    assert.match(row.text,/^Current reading/);
+    assert.doesNotMatch(row.text,/AS RECORDED|directly contradicts|vs\. everyone will die/);
+  }
+});
