@@ -91,7 +91,11 @@ test('laptop reading workspace keeps controls and a scrollable passage in one vi
 });
 
 test('reader dark theme is legible and light remains the saved-preference default', () => {
-  const dark = stylesheet.match(/:root\[data-theme=dark\] body\.rk-reader-page \{([\s\S]*?)\}/);
+  const shared = readFileSync('site-shell.css', 'utf8');
+  const dark = shared.match(/:root\[data-theme=dark\] \.rk-with-sitebar\{([\s\S]*?)\}/);
+  const overrides = stylesheet.match(/:root\[data-theme=dark\] body\.rk-reader-page \{([\s\S]*?)\}/);
+  assert.ok(overrides, 'Missing reader-specific surface tokens');
+  assert.doesNotMatch(overrides[1], /--(?:ground|paper|ink|ink2|ink3|rule|accent|accent-soft):/);
   assert.ok(dark, 'Missing dark-mode reading palette');
   const colors = Object.fromEntries([...dark[1].matchAll(/--([\w-]+):\s*(#[0-9a-f]{6})/gi)]
     .map(([, key, color]) => [key, color]));
