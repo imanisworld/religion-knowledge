@@ -62,6 +62,7 @@ const MISC_FILES = [
   'highlight-referral.js',
   'correction-form.js',
   'site-shell.css',
+  'reading-preferences.js',
   'reader-chapters.js',
   'reader-chapters.css',
   'research-page-nav.js',
@@ -487,6 +488,9 @@ for (const file of fs.readdirSync(output).filter(name => name.endsWith('.html'))
       !/<body\b[^>]*class=["'][^"']*\brk-with-sitebar\b/i.test(html)) {
     throw new Error('Public page missing shared library UI: ' + file);
   }
+  // A single built-site enhancement is inherited by old and new pages alike.
+  if (!/<\/body>/i.test(html)) throw new Error('Public page missing body terminator: ' + file);
+  fs.writeFileSync(path.join(output, file), html.replace(/<\/body>/i, '<script src="reading-preferences.js"></script>\n</body>'), 'utf8');
 }
 
 // Build search index from the reader HTML files already copied to dist

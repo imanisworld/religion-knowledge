@@ -574,3 +574,27 @@
     letter-spacing:0;
   }
 }
+
+
+/* Only one sticky reading bar on mobile. Reserve actual measured dock space
+   for anchors and focus, including wrapped controls and safe-area insets. */
+@media(max-width:899px), (max-height:639px) {
+  html.reader-paginated {
+    scroll-padding-top:calc(var(--rk-nav-h,56px) + var(--rk-pager-height,80px) + .5rem);
+    scroll-padding-bottom:calc(var(--rk-footer-height,64px) + .5rem);
+  }
+  html.reader-paginated body.rk-reader-page main {
+    padding-bottom:calc(var(--rk-footer-height,64px) + 1.5rem);
+  }
+  .reader-paginated main > #tools {position:static}
+  .reader-paginated main > section:not([hidden]),
+  .reader-paginated main > section [id] {scroll-margin-top:.5rem;scroll-margin-bottom:.5rem}
+  .reader-paginated #top {bottom:calc(var(--rk-footer-height,64px) + .75rem)}
+  .reader-paginated #cf-btn {bottom:calc(var(--rk-footer-height,64px) + .75rem)}
+  .reader-paginated .reader-section-nav {scroll-margin-top:0}
+}
+@media(max-height:420px) {
+  /* Landscape/zoom: avoid trapping text between two oversized sticky bars. */
+  .reader-paginated .reader-section-nav {position:static}
+  html.reader-paginated {scroll-padding-top:calc(var(--rk-nav-h,56px) + .5rem)}
+}

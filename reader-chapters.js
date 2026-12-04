@@ -168,6 +168,17 @@
   sections[sections.length - 1].after(footer);
 
   const controls = [wrapper, footer];
+  const root = document.documentElement;
+  function measurePagers() {
+    root.style.setProperty('--rk-pager-height', Math.ceil(wrapper.getBoundingClientRect().height) + 'px');
+    root.style.setProperty('--rk-footer-height', Math.ceil(footer.getBoundingClientRect().height) + 'px');
+  }
+  if (typeof ResizeObserver === 'function') {
+    const observer = new ResizeObserver(measurePagers);
+    observer.observe(wrapper);
+    observer.observe(footer);
+  }
+  window.addEventListener('resize', measurePagers, {passive:true});
   const options = Array.from(select.options);
 
   function matching(index) {
@@ -265,7 +276,7 @@
     if (scroll) {
       // Return to the reader controls, rather than the document masthead.
       if (!window.matchMedia('(min-width:900px) and (min-height:640px)').matches) {
-        wrapper.scrollIntoView({ block: 'start', behavior: 'auto' });
+        sections[index].scrollIntoView({ block: 'start', behavior: 'instant' });
       }
     }
   }
@@ -388,6 +399,7 @@
   }, { passive: true }));
 
   document.documentElement.classList.add('reader-paginated');
+  measurePagers();
   if (!openHashTarget({ scroll: false })) {
     const previous = previousTopicIndex();
     show(previous >= 0 ? previous : 0);
