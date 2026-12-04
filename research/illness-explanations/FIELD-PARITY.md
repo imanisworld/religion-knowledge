@@ -22,3 +22,10 @@ Baseline dev `a588c05c362bd50f7dde5093535ae6c00033ae8f`. Scope #245: source Mark
 ## Prevention
 
 Extend the existing illness reader suite: card field and URL parity, mapped registry wording, link-set parity with documented legacy citation omissions, access limits and Search title/anchor checks. CI and integration required. Do not repeat unchanged bounded parity review. Original-source, visual and publication gates remain open.
+
+
+## Follow-up — 4 December 2026
+
+**Illness citation follow-up — #245 (4 Dec 2026):** #304 merged dev `6a0338c7` (all three exact-head checks green; validated tree matched). Retrieved all four previously omitted sources: Poirier 2006 pp.113,115, Zapff 2011 pp.356,367, Olanisebe 2014 relevant section and USCCB introduction (now accessible; completion c.175 BCE), plus NRSVue 38:15 footnote. Added all four registry URLs and three exact supporting links to Markdown and reader, local John/Sirach source limits, narrow Olanisebe scope and corrected raw Markdown emphasis. All 24 registry URLs now present, 27 distinct shared links; removed legacy exception guard, require every registry URL. No registry status/confidence changes; original-language/tablet/other source limits and review gates remain. Search illness-explanations.html#illness-3 updated using existing extraction logic; fresh CI/integration pending. Do not repeat completed link retrieval.
+
+The original four omissions above are historical dispositions. Direct source retrieval is bounded to the cited article portions and translation footnote; no full critical-edition comparison or specialist sign-off. The source-specific text and links are in index.md. The 2014 article is not used as current medical guidance.
