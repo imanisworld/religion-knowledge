@@ -5,6 +5,7 @@ on:
     branches: [main, dev]
   pull_request:
     branches: [main, dev]
+    types: [opened, synchronize, reopened, edited, ready_for_review]
 
 permissions:
   contents: read
@@ -33,6 +34,13 @@ jobs:
 
       - name: Validate incremental evidence metadata and locations
         run: node scripts/validate-evidence-delta.mjs
+
+      - name: Check changed research review coverage
+        if: ${{ github.event_name == 'pull_request' && github.base_ref == 'dev' }}
+        run: node scripts/check-research-review.mjs
+
+      - name: Check known correction regressions
+        run: node --test tests/research-corrections.test.mjs tests/research-review.test.mjs
 
       - name: Verify registry is not empty
         run: |
