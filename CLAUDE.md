@@ -38,6 +38,11 @@ Current priority: AUD-013/014, corrected-first reader presentation and correctio
 
 Follow the existing plain-language rule; remove formulaic contrasts and AI commentary without altering quotations or substantive scholarly distinctions. Coordinate accuracy/bias review for claims requiring new evidence. Preserve #210/#230/#235/#248; #251 is QA-only, and #257 already carries an internal tradition-teachings/comparison batch. Retain consolidation freeze and publication gates. No automatic Timeline publication, data promotion, or second redesign.
 
+
+## Continuous research execution — all agents
+
+Use [AGENTS.md](AGENTS.md) as the single reusable execution entry point for all research agents. It references this file's evidence and integration rules, the live queue, coordination and release gates. Continue only within the current owner-approved scope; an explicit pause or completion boundary takes precedence over autonomous continuation. Do not duplicate the operating instructions here.
+
 ## Repo structure
 
 ```
