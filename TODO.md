@@ -35,7 +35,8 @@ Owner requested completion of existing research before new expansion. Continue [
 - [x] Initial five-tradition text comparison and dated survey evidence added; prior 6ce79ea all CI passed. See COMPARATIVE_SYNTHESIS.md.
 - [x] Jain, Sikh, Confucian and Daoist bounded passage comparison; SN 22.59 contrast and dated China surveys added. Nine-tradition textual sample complete; prior d87805d all CI passed.
 - [x] Assess #220/#196/#198 completion contract: 27 records, 76 scoped facts, 73 new registry claims, 3 legacy provenance exceptions; nine-tradition text sample committed. See [completion review](research/traditions/COMPLETION_REVIEW.md).
-- [ ] Resolve three legacy fact provenance exceptions after exact source recheck; review geographic specificity, historical change/continuity and community/source exceptions using the finite review checklist. Do not restart broad research or claim whole-profile completion.
+- [x] Resolve all three legacy fact provenance exceptions at their narrow source scope; all 76 linked findings now match 76 registry claims (240 candidate entries). See COMPLETION_REVIEW.md.
+- [ ] Review geographic specificity, historical change/continuity and community/source exceptions using the finite review checklist. Do not restart broad research or claim whole-profile completion.
 - [ ] Recheck integrated CI after nine main commits reconciled; verify desktop/mobile, catalog backlinks/search, independent/community review and owner release gate. No public comparison expansion without approval.
 - [ ] Coordinate Field Guide Lev 19:33–34 resident-stranger scope with accuracy/Pauline queue.
 - [ ] After every batch, update the module status, relevant root status/TODO and issue/PR handoff. Report checked vs discovered sources, precise gaps, commit/PR and integration state; do not erase earlier decisions or duplicate work in another branch. Check live main and existing PRs before edits.

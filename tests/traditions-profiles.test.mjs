@@ -170,3 +170,16 @@ test('reconciled profiles keep catalog backlinks and evidence disclosures togeth
   assert.match(html,/Provisional research labels/);
   assert.match(html,/Independent historical and community review remains outstanding/);
 });
+
+
+test('each displayed tradition finding has exactly one matching registered claim', () => {
+  const registry=JSON.parse(fs.readFileSync('docs/research/claim-registry.json','utf8'));
+  const claims=registry.filter(c=>c.claim_id.startsWith('TRAD-'));
+  for(const row of profiles) {
+    for(const fact of row.public_profile_facts) {
+      const matches=claims.filter(c=>c.claim_text===fact.statement && c.public_locations.some(l=>l.file==='traditions.html' && l.anchor==='#'+row.id));
+      assert.equal(matches.length,1,'Missing or duplicate registry claim: '+row.id+' '+fact.statement);
+    }
+  }
+  assert.equal(claims.length,profiles.reduce((n,row)=>n+row.public_profile_facts.length,0));
+});

@@ -64,13 +64,18 @@
       "label": "Platvoet, Nyame ne Aberewa (2012; author revision 2016)",
       "url": "https://jangplatvoet.nl/content/uploads/2016/10/NyameNeAberewa.2016.pdf#page=16",
       "supports": "Platvoet’s page image checked. Opoku’s position is cited through Platvoet; his original book was not independently read. The origin of the creator conception remains disputed."
+    },
+    {
+      "label": "Owusu-Gyamfi — accessible article copy (ResearchGate)",
+      "url": "https://www.researchgate.net/publication/362920376_What_Did_Captain_Robert_Sutherland_Rattray_Say_about_the_Akan_Concept_of_Sunsum",
+      "supports": "Abstract and bibliographic metadata checked; journal endpoint was inaccessible. The study examines Rattray’s ethnographic treatment, not a dated pre-contact religious system."
     }
   ],
   "public_profile_facts": [
     {
       "statement": "A 2022 scholarly article describes sunsum as a central Akan spiritual concept and critically examines how R. S. Rattray, a colonial official and ethnographer, represented it.",
-      "source_url": "https://www.ajol.info/index.php/gjrt/article/view/230066",
-      "evidence_scope": "Verified against the scholarly abstract, not a primary Akan ritual text. It does not verify the full Nyame/abosom/asamanfo system or its origin date."
+      "source_url": "https://www.researchgate.net/publication/362920376_What_Did_Captain_Robert_Sutherland_Rattray_Say_about_the_Akan_Concept_of_Sunsum",
+      "evidence_scope": "Owusu-Gyamfi’s scholarly abstract and bibliographic metadata checked in the accessible article copy (volume 11, issue dated 2021; published August 2022). Journal endpoints were inaccessible. This is not a primary Akan ritual text and does not verify the complete Nyame/abosom/asamanfo system or its origin date."
     },
     {
       "statement": "Van Dantzig identifies a 1703 Dutch edition of Bosman’s account behind the English translation of 1705; surviving Dutch copies are also catalogued under 1704.",
