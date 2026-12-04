@@ -1,6 +1,6 @@
 # Repository To-Do — verified working queue
 
-**Checkpoint:** 4 December 2026 (US Eastern; prior baseline preserved) · [Status](STATUS.md) · Canonical branch: `main`
+**Checkpoint:** 20 October 2026 (US Eastern) · [Status](STATUS.md) · Canonical branch: `main`
 
 This lists **work still open**, not a request to reopen deployed fixes. Review the current `main` before each branch; respect the general research consolidation freeze and the narrow, separately authorized releases. GitHub workflow success does **not** substitute for manual visual review or historical source verification.
 
@@ -38,11 +38,14 @@ Completed audit passes (do not restart the same review):
 
 Remaining work (not yet corrected or certified):
 
-- [x] Batch 01 candidate (#268): canonical source/registry, four readers, Search index, four normalized chunks and manifest prepared; full corpus and governance CI passed on `affd04f4`. Final review corrected incomplete Nicaea coauthor attribution and registry locators. Candidate reconciled with current main `b54044c1`, preserving all seven concurrent Search changes. Latest-head integrated CI required before merge.
-- [ ] Finish [draft #268](https://github.com/imanisworld/religion-knowledge/pull/268): verify latest-head regeneration and full integrated CI, then merge only after gates; record release/deployment separately. Do not restart completed source or generation work.
+- [x] Batch 01 [#268](https://github.com/imanisworld/religion-knowledge/pull/268): five correction groups synchronized, both exact-head CI workflows passed, merged at `83b9769`. Registry 150. Do not restart. Deployment/live verification remains separate.
+- [ ] Confirm production deployment and live content for #268; do not infer from merge alone.
+- [x] Batch 02 [#272](https://github.com/imanisworld/religion-knowledge/pull/272): twelve correction groups synchronized across source/registry, readers, Search and app records. Exact-head full corpus and governance CI passed; merged at `506b34f`. Registry 154; 2,028 records, 108 review-required, zero generator warnings. Do not restart.
+- [ ] Confirm production deployment/live content for #272 (and #268); merge and CI are verified, deployment/live review is not.
+- [ ] Batch 03: carry forward remaining #260, #263, #266 findings on Josephus, Quran/Ibn Ishaq, imperial church restrictions, Origen/Maximus, slavery, Crusades, science, Hypatia, Alexandria, Christmas, martyrdom, pagan parallels and gender inference. Verify each claim, preserve competing interpretations and source-access limits, and use the existing deterministic build/CI path. No duplicate batch 01/02 corrections.
 
 - [ ] Implement bounded corrections from #258–#260, #263 and #266, reconciling overlapping claims across source Markdown and registry; preserve existing attribution and source uncertainty. Verify sources at the level required by research governance before changing claim status. Rebuild affected reader/search/app artifacts as applicable and pass CI through a PR. Track implementation separately from audit completion; do not close issues on issue creation or search-only evidence.
-- [ ] Finish remaining specific source gates listed in #260, #263 and #266; prioritize implementing already supported fixes, including the direct Lev 19:18–19 error, before expanding the audit backlog. Coordinate with website audit AUD-013/014/016; preserve concurrent work. Continue remaining chronology and targeted Method & Reference checks. Do not repeat the five completed targeted passes or the completed Cited Persons triage of 171 unresolved entries.
+- [ ] Finish remaining specific source gates listed in #260, #263 and #266; carry forward the already merged Lev 19:18–19 correction and complete the remaining source-supported fixes before expanding the audit backlog. Coordinate with website audit AUD-013/014/016; preserve concurrent work. Continue remaining chronology and targeted Method & Reference checks. Do not repeat the five completed targeted passes or the completed Cited Persons triage of 171 unresolved entries.
 - [ ] Audit Sources_and_Primary_Texts.md, then Translations.md, Study Notes, Observations (including legacy attribution ambiguity), The Strongest Case and remaining specialist modules. Apply symmetric standards to religious and skeptical claims; preserve personal reflections as personal, not facts.
 - [ ] For each subsequent audit or implementation batch update STATUS.md and this queue together, link evidence/issue/PR, record remaining gates and merge/CI/deployment state separately. Check current main before edits and preserve unrelated completed work, including #248 UI and existing consolidation freeze. Do not treat audit as permission to publish new research.
 
