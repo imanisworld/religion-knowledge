@@ -107,22 +107,17 @@ test('illness citation coverage, evidence limits and discovery cannot silently r
   const mdLinks = new Set([...source.matchAll(/\]\((https?:\/\/[^)]+)\)/g)].map(m => m[1]));
   const htmlLinks = new Set([...html.matchAll(/href="(https?:\/\/[^"]+)"/g)].map(m => m[1].replace(/&amp;/g, '&')));
   assert.deepEqual([...htmlLinks].sort(), [...mdLinks].sort());
-  // Existing omissions documented in FIELD-PARITY.md. Adding them is allowed;
-  // any newly missing citation requires review.
-  const documentedOmissions = new Set([
-    'https://www.bsw.org/filologia-neotestamentaria/vol-19-2006/day-and-night-and-the-sabbath-controversy-of-john-9/381/',
-    'https://bible.usccb.org/bible/sirach/0',
-    'https://www.bsw.org/biblica/vol-92-2011/sir-38-1-15-als-beispiel-der-verknuepfung-von-tradition-und-innovation-bei-jesus-sirach/473/article-p367.html',
-    'https://www.jewishbible.org/articles/laws-of-tzaraat-in-leviticus-13-14-and-medical-leprosy/'
-  ]);
   for (const claim of claims.filter(x => x.claim_id.startsWith('IL-'))) {
     for (const item of [...claim.primary_sources, ...claim.secondary_sources]) {
       for (const [url] of item.locator.matchAll(/https?:\/\/[^\s<>"')\]]+/g)) {
-        assert.ok(htmlLinks.has(url) || documentedOmissions.has(url), claim.claim_id + ' citation ' + url);
+        assert.ok(htmlLinks.has(url), claim.claim_id + ' citation ' + url);
       }
     }
   }
+  assert.doesNotMatch(html, /\*\*Hippocratic treatise|\*De morbo sacro\*|\*On the Sacred Disease\*|\*Journal of the Ancient Near Eastern Society\*/);
+  for (const url of ["https://www.bsw.org/filologia-neotestamentaria/vol-19-2006/day-and-night-and-the-sabbath-controversy-of-john-9/381/","https://www.bsw.org/filologia-neotestamentaria/vol-19-2006/day-and-night-and-the-sabbath-controversy-of-john-9/381/article-p115.html","https://www.bsw.org/biblica/vol-92-2011/sir-38-1-15-als-beispiel-der-verknuepfung-von-tradition-und-innovation-bei-jesus-sirach/473/article-p367.html","https://www.bsw.org/biblica/vol-92-2011/sir-38-1-15-als-beispiel-der-verknuepfung-von-tradition-und-innovation-bei-jesus-sirach/473/article-p356.html","https://www.biblegateway.com/passage/?search=Sirach+38%3A15&version=NRSVUE","https://bible.usccb.org/bible/sirach/0","https://www.jewishbible.org/articles/laws-of-tzaraat-in-leviticus-13-14-and-medical-leprosy/"]) assert.ok(htmlLinks.has(url), 'Missing verified citation '+url);
   for (const phrase of [
+    'not a settled reading or a direct collation', 'manuscript texts have not been independently collated', 'completed around 175 BCE', 'not a source for current clinical guidance',
     'same English translation', 'paraphrase', 'Abstract-level check only',
     'The primary Mari tablets were not examined.',
     'This survey has not undergone an outside specialist review.'
