@@ -12,6 +12,7 @@ import { applyCurrentConclusions } from './current-conclusions.mjs';
  */
 
 import fs from 'node:fs';
+import { syncReviewedPersons } from './sync-reviewed-persons.mjs';
 import path from 'node:path';
 import { marked } from 'marked';
 
@@ -337,9 +338,8 @@ audit sections onward is marked.</p>`,
   },
 ];
 
-// cited-persons.html is maintained by hand alongside Cited_Persons.md.
-// It is excluded from the generated pipeline to preserve its clean flag-tag
-// format; Cited_Persons.md entries are under review and not publication-ready.
+// Cited Persons retains its standalone layout; only explicitly reviewed
+// paragraphs are synchronized from the working draft (see sync-reviewed-persons.mjs).
 
 // ── Helpers ───────────────────────────────────────────────────────────────────
 
@@ -1864,4 +1864,8 @@ for (const doc of DOCS) {
   built++;
 }
 
+const personSource = fs.readFileSync('Cited_Persons.md','utf8');
+const personTemplate = fs.readFileSync('cited-persons.html','utf8');
+fs.writeFileSync(path.join(output,'cited-persons.html'),syncReviewedPersons(personSource,personTemplate),'utf8');
+console.log(`  wrote ${path.join(output,'cited-persons.html')} (reviewed paragraphs only)`);
 console.log(`\nBuild complete: ${built}/${DOCS.length} documents → ${output}/`);

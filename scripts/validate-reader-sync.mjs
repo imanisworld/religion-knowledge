@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { syncReviewedPersons } from './sync-reviewed-persons.mjs';
 
 const DOCUMENTS = [
   ['Bible_Deep_Dive_Master_Notes.md', 'master-notes.html', 'Bible Deep Dive: Study Notes'],
@@ -12,9 +13,8 @@ const DOCUMENTS = [
   ['Law_and_Covenant.md', 'law-covenant.html', 'Law & Covenant'],
 ];
 
-// cited-persons.html is hand-maintained; Cited_Persons.md is a working draft
-// under review. They are intentionally not held in sync, so the HTML gets
-// structural checks only (duplicate ids, link targets) — no Markdown pairing.
+// Standalone Cited Persons keeps its layout and unreviewed paragraphs.
+// Explicitly mapped paragraphs must match the reviewed source lines.
 const STANDALONE_READERS = [
   ['cited-persons.html', 'Cited Persons'],
 ];
@@ -174,6 +174,7 @@ for (const [markdownFile, htmlFile, expectedTitle] of DOCUMENTS) {
 
 for (const [htmlFile, expectedTitle] of STANDALONE_READERS) {
   const html = fs.readFileSync(htmlFile, 'utf8');
+  if (htmlFile==='cited-persons.html' && syncReviewedPersons(fs.readFileSync('Cited_Persons.md','utf8'),html)!==html) failures.push('Cited Persons: reviewed paragraph drift');
   const allIds = [...html.matchAll(/\bid=["']([^"']+)["']/g)].map((match) => match[1]);
   const duplicateIds = [...new Set(allIds.filter((id, index) => allIds.indexOf(id) !== index))];
   if (duplicateIds.length) failures.push(`${htmlFile}: duplicate ids: ${duplicateIds.join(', ')}`);
