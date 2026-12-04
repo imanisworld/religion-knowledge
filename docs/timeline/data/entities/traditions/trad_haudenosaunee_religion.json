@@ -11,30 +11,18 @@
     "North America"
   ],
   "dating": {
-    "dating_summary": "Material correlates of ceremonial practice generally (Ontario Iroquoian ossuary reburial tradition, ~1000-1300 CE) predate the earliest outsider written attestation (1636, and even that is Huron/Wyandot-recorded, a related but distinct Iroquoian confederacy, not Six-Nations-specific); the Confederacy's founding and the core religious/political narrative's composition are dated anywhere from 1142 to 1600 CE by different named scholars using incompatible methods, with no consensus resolution, and the tradition's own position declines to fix a date at all (\"time immemorial\").",
+    "dating_summary": "Public Haudenosaunee educational and Onondaga Nation sources describe the Great Law of Peace, thanksgiving and responsibilities to creation and community. The age of these teachings and the date of the Confederacy's founding are separate unresolved historical questions.",
     "earliest_archaeological_evidence": {
-      "range": {
-        "earliest": 1000,
-        "latest": 1300,
-        "precision": "CENTURY"
-      },
-      "note": "Ontario Iroquoian ossuary (communal reburial) tradition, interpreted archaeologically as reflecting the ceremonialism later described ethnographically as the Feast of the Dead (Ohgiwe). This dates a ceremonial correlate generally, not the specific creation narrative or Great Law content."
+      "range": null,
+      "note": "Ontario Iroquoian ossuary dates (1000–1300 CE) are regional research leads; no specific archaeological report establishing Haudenosaunee religious practice checked."
     },
     "earliest_written_attestation": {
-      "range": {
-        "earliest": 1636,
-        "latest": 1636,
-        "precision": "YEAR"
-      },
-      "note": "Jesuit Relations (Reuben Gold Thwaites, ed., 1896-1901 compilation), 1636 volume, records the name \"Ataentsic\" for a foundational sky-being — but this attestation is from Jesuit missionaries among the Huron/Wyandot, a related but historically and politically distinct Iroquoian confederacy, NOT one of the Six Nations. The earliest Six-Nations-specific outsider documentation is later and was not pinned to an exact date in this research pass."
+      "range": null,
+      "note": "The 1636 Jesuit Relations lead concerns Huron-Wyandot people; earliest specifically Haudenosaunee religious attestation remains unverified."
     },
     "surviving_manuscript_date": {
-      "range": {
-        "earliest": 1880,
-        "latest": 1916,
-        "precision": "CENTURY"
-      },
-      "note": "Seth Newhouse's ~1880-1885 Mohawk-to-English manuscript of the Great Law (not formally chiefs-approved); standard published English version edited by Arthur C. Parker (Seneca ethnologist), 1916."
+      "range": null,
+      "note": "Newhouse manuscript and Parker 1916 edition remain leads; exact witness dates and authorization unchecked."
     },
     "estimated_composition": {
       "range": null,
@@ -52,5 +40,39 @@
     }
   },
   "relationships": [],
-  "notes": "Category tags reflect: polytheism/animism (Sky Woman, the Twins, and a broader cosmology of named beings), ancestor_veneration (Feast of the Dead/Ohgiwe), mixed. The 19th-century Longhouse Religion (Gaihwi:io, founded by Handsome Lake beginning 1799) is a documented, relatively recent religious REFORM movement explicitly combining older Haudenosaunee tradition with selected Christian influences in response to post-Revolutionary-War social crisis (land loss, alcoholism) — not ancient tradition; see claim_handsome_lake_longhouse_reform. A strict \"good vs. evil\" moral-binary reading of the Twins (Sapling/Flint) shows likely Christian missionary overlay in some recorded 19th/20th-century versions (including apparent virgin-birth imagery); in less-Christianized tellings the Twins are paired complementary forces (day/night, life/death) with a relationship of rivalry rather than strict villainy, and Flint functions as a trickster rather than a devil-figure."
+  "notes": "Onondaga Nation describes relationships with creation, kinship, ceremony and responsibility. NMAI describes the Great Law and clan mothers. Prior claims about founding chronology, Handsome Lake's reform and Christian influence on creation narratives remain research leads; no universal theological classification asserted.",
+  "source_links": [
+    {
+      "label": "Smithsonian NMAI, Native Knowledge 360, The Practice of Peace, chapter 5",
+      "url": "https://americanindian.si.edu/nk360/american-revolution-perseverance/students/chapter-5/",
+      "supports": "Public chapter and glossary directly reread; institutional summary, not a complete oral recital or evidence of a founding date."
+    },
+    {
+      "label": "Onondaga Nation, Culture: Giving Thanks",
+      "url": "https://www.onondaganation.org/culture/",
+      "supports": "Official community-authored public page directly read; no restricted knowledge or survey of all Haudenosaunee people."
+    },
+    {
+      "label": "Onondaga Nation, Ceremonies",
+      "url": "https://www.onondaganation.org/culture/ceremonies/",
+      "supports": "Official public self-description directly read; no generalization to every nation or date for origin of ceremonies."
+    }
+  ],
+  "public_profile_facts": [
+    {
+      "statement": "The Smithsonian NMAI’s Practice of Peace educational chapter describes the Great Law of Peace as guiding conduct and governance, with clan mothers responsible for community welfare, ceremonies and selection of leaders.",
+      "source_url": "https://americanindian.si.edu/nk360/american-revolution-perseverance/students/chapter-5/",
+      "evidence_scope": "Public chapter and glossary directly reread; institutional summary, not a complete oral recital or evidence of a founding date."
+    },
+    {
+      "statement": "The Onondaga Nation describes the Thanksgiving Address as expressing gratitude to the Creator and natural world and bringing people together at gatherings.",
+      "source_url": "https://www.onondaganation.org/culture/",
+      "evidence_scope": "Official community-authored public page directly read; no restricted knowledge or survey of all Haudenosaunee people."
+    },
+    {
+      "statement": "The Onondaga Nation describes Faith Keepers’ responsibilities for ceremonies and connects thanksgiving and seasonal observances with duties to care for the earth.",
+      "source_url": "https://www.onondaganation.org/culture/ceremonies/",
+      "evidence_scope": "Official public self-description directly read; no generalization to every nation or date for origin of ceremonies."
+    }
+  ]
 }

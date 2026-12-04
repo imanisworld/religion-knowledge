@@ -58,7 +58,7 @@ function checkedFacts(row) {
   const known = new Set((row.source_links || []).map(item => item.url));
   const items = (row.public_profile_facts || []).filter(f => f.statement && f.evidence_scope &&
     known.has(f.source_url) && /^https:\/\//.test(f.source_url));
-  if (!items.length) return '<p class="missing">A source-specific summary of beliefs and practices has not yet been independently checked for this profile.</p>';
+  if (!items.length) return '<p class="missing">No source-linked finding has been attached to this profile.</p>';
   return '<ul class="checked-facts">' + items.map(item =>
     '<li><p>' + e(item.statement) + '</p><p class="subtle">' + e(item.evidence_scope) +
     '</p><a target="_blank" rel="noopener noreferrer" href="' + e(item.source_url) +
@@ -93,7 +93,7 @@ function profile(row, ids) {
     '<h2>'+e(row.name)+'</h2><p class="region">'+e(region)+'</p><p><a href="catalog.html#catalog-'+e(row.id)+'">View this record in the comparative catalog</a></p></header>'+
     '<div class="summary-grid"><div><strong>'+e(periodPreview[1])+'</strong><span>'+e(periodPreview[0])+'</span></div>'+
     '<div><strong>'+e(archaeological || 'Unresolved')+'</strong><span>Archaeological context (if dated)</span></div></div>'+
-    '<section><h3>What the timeline establishes</h3><p>'+e(d.dating_summary || 'No historical timeline summary has been reviewed for this tradition.')+'</p>'+
+    '<section><h3>Historical context and evidence limits</h3><p>'+e(d.dating_summary || 'No historical timeline summary has been reviewed for this tradition.')+'</p>'+
     '<p class="guardrail">Dates shown here describe specific sources or estimates. They do not establish a religion’s founding date, a single unchanging form, or when its practice ended.</p></section>'+
     '<section><h3>Types of historical evidence</h3>'+
     (dating ? '<dl class="evidence-list">'+dating+'</dl>' :
@@ -101,14 +101,14 @@ function profile(row, ids) {
     '</section>'+
     '<section><h3>People, place and working classifications</h3>'+
     '<dl class="compact-list"><div><dt>Region documented</dt><dd>'+e(region)+'</dd></div>'+
-    '<div><dt>Research labels</dt><dd>'+tags+'</dd></div></dl>'+
-    '<p class="subtle">These broad labels are indexing aids. They are not a complete description of community beliefs, practices, or identity.</p></section>'+
+    '<div><dt>Provisional research labels</dt><dd>'+tags+'</dd></div></dl>'+
+    '<p class="subtle">These provisional indexing labels may be disputed or unreviewed. They describe neither a community’s complete worldview nor the beliefs of individual members.</p></section>'+
     '<section><h3>Beliefs, practices and historical change</h3>'+
     checkedFacts(row)+
-    '<p class="subtle">These are limited findings from cited source descriptions. A full source-checked account of ceremonies and continuity remains in the research queue.</p>'+
-    '<details class="working-notes"><summary>Read working research notes</summary>'+notes(row)+'</details></section>'+
+    '<p class="subtle">Each finding identifies its source and evidentiary limits. A full source-checked account of ceremonies and continuity remains in the research queue. Independent historical and community review remains outstanding.</p>'+
+    '<details class="working-notes"><summary>Read unreviewed research leads</summary><p class="subtle">Earlier notes may contain incomplete or superseded interpretations. Use the cited findings above for the reviewed scope; further verification is required.</p>'+notes(row)+'</details></section>'+
     '<section><h3>Sources and verification</h3>'+links(row)+
-    '<p class="subtle">Links verify only the specific evidence described alongside them. Historical interpretation and claims about influence still require passage-level checks.</p></section>'+
+    '<p class="subtle">Source links identify the evidence used in each finding. Access, translation and interpretation limits are described alongside it; links alone do not establish accuracy, consent or historical influence.</p></section>'+
     similar(row,ids)+
     '</article>';
 }

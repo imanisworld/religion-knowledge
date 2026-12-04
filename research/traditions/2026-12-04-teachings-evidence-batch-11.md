@@ -1,0 +1,35 @@
+# Group 11 — Haudenosaunee, Lakota and Hopi
+2026-12-04 · PR #257 · #220/#196/#198
+
+Read all three staged dossiers before source work. Preserve original staged status and source-method fields. Heard direct access recovered; Confederacy domain blocked by robots. Official Onondaga and Hopi public descriptions prioritized. No restricted ritual detail reproduced.
+
+## Haudenosaunee religion
+
+- The Smithsonian NMAI’s Practice of Peace educational chapter describes the Great Law of Peace as guiding conduct and governance, with clan mothers responsible for community welfare, ceremonies and selection of leaders. [Smithsonian NMAI, Native Knowledge 360, The Practice of Peace, chapter 5](https://americanindian.si.edu/nk360/american-revolution-perseverance/students/chapter-5/). Public chapter and glossary directly reread; institutional summary, not a complete oral recital or evidence of a founding date.
+- The Onondaga Nation describes the Thanksgiving Address as expressing gratitude to the Creator and natural world and bringing people together at gatherings. [Onondaga Nation, Culture: Giving Thanks](https://www.onondaganation.org/culture/). Official community-authored public page directly read; no restricted knowledge or survey of all Haudenosaunee people.
+- The Onondaga Nation describes Faith Keepers’ responsibilities for ceremonies and connects thanksgiving and seasonal observances with duties to care for the earth. [Onondaga Nation, Ceremonies](https://www.onondaganation.org/culture/ceremonies/). Official public self-description directly read; no generalization to every nation or date for origin of ceremonies.
+
+Remaining scope: Public Haudenosaunee educational and Onondaga Nation sources describe the Great Law of Peace, thanksgiving and responsibilities to creation and community. The age of these teachings and the date of the Confederacy's founding are separate unresolved historical questions.
+
+## Lakota traditional religion
+
+- Smithsonian NMAI publishes a White Buffalo Calf Woman account attributed to John Lame Deer in 1967, connecting the sacred pipe with prayer and responsibilities to the people. [Smithsonian NMAI, Oceti Sakowin Homelands](https://americanindian.si.edu/nk360/plains-belonging-homelands/oceti-sakowin). Named narrator and dated public version directly reread. The recording date does not date the sacred narrative; underlying edition and permissions not separately checked.
+- The National Park Service identifies the Pipestone quarries as sacred to many Indigenous nations and lists the Oglala Lakota Nation among 23 nations consulted about the site. [National Park Service, Pipestone National Monument: Affiliated Tribal Nations (updated July 6, 2026)](https://www.nps.gov/pipe/learn/historyculture/affiliated-tribal-nations.htm). Public page directly read, including participating nations. Multi-nation sacred landscape and present consultation; no exclusive ownership or founding date.
+- In September 2019, the National Park Service announced an end to pipe sales at Pipestone’s visitor center after consultation with affiliated tribal nations, citing differing views and the sacred significance of the pipes. [National Park Service, Pipe Sales to End at Pipestone National Monument Visitor Center (September 12, 2019)](https://www.nps.gov/pipe/learn/news/pipe-sales-to-end-at-pipestone-national-monument-visitor-center.htm). Archived announcement directly read, including tribal representatives' statements. Documents a policy decision, not subsequent implementation, unanimous agreement or exclusively Lakota practice.
+
+Remaining scope: Named public Lakota oral accounts and contemporary cultural-site documentation establish sacred-pipe traditions and continuing spiritual responsibilities. Regional pipe archaeology cannot date the origin of Lakota-specific beliefs or a sacred narrative.
+
+## Hopi religion
+
+- The Hopi Cultural Preservation Office describes oral traditional knowledge as teaching human origins and how to live today, with meanings that deepen as understanding develops. [Hopi Tribe, Hopi Cultural Preservation Office](https://www.hopi-nsn.gov/tribal-services/department-natural-resources-2/hopi-cultural-preservation-office/). Official tribal page directly read. Public self-description; individual sacred accounts omitted.
+- The Hopi Cultural Preservation Office documents concerns about unauthorized publication and recording of sacred knowledge and explains the importance of protecting ceremonial practice. [Hopi Tribe, Hopi Cultural Preservation Office](https://www.hopi-nsn.gov/tribal-services/department-natural-resources-2/hopi-cultural-preservation-office/). Official tribal page directly read, Intellectual Property Rights section. Distinguishes intended audiences and permission; no claim of permission for external reuse.
+- The Heard Museum describes katsina carvings given as expressions of wishes for well-being, as well as carvings made for sale; its collection includes late nineteenth-century examples and later changing artistic styles. [Heard Museum, Hopi Katsina Dolls](https://heard.org/collection/katsina-dolls/). Full collection page directly opened, resolving prior page-access gap. Broad public description only; no object images, sacred figures or ceremonial schedules reproduced. Collection dates cannot date origins.
+
+Remaining scope: The Hopi Cultural Preservation Office describes traditional knowledge as a living oral teaching system. Public museum descriptions document katsina carvings and changing artistic styles. Origins of specific practices remain unresolved.
+
+## Decisions and blockers
+Huron-Wyandot 1636 and Hopi contact 1540 do not date the named traditions. Regional archaeological contexts do not date specific beliefs. Black Elk publication years are not manuscript dates. NMAI's approximate traditional chronology differs from prior c.900 claim; no calendar date promoted. Original excavation reports, early texts, winter count, Newhouse/Parker and Black Elk editions unchecked. Community self-description does not authorize reproducing private material. Preserve edges and staged records.
+
+Group 11: nine qualified findings integrated into Haudenosaunee, Lakota and Hopi; 18 of 27 candidate profiles expanded, 58 source-linked findings, 203 candidate registry entries, nine remaining. Group 10 all CI passed (47380836326 corpus, 47380836398 timeline, 47380836351 governance). Reconciled four concurrent website commits from main b54044c at 2b97e9c; preserved #268 and #270 work. Three staged dossiers reused; Heard full page accessible, prior staged statuses unchanged. Unverified first-attestation, manuscript and regional origin ranges cleared. Lakota sacred narrative calendar date remains unknown. Onondaga and Hopi public self-descriptions prioritized; no restricted ritual detail. Group 11 fresh CI and independent/community, owner and visual review pending. Next group 12: Anangu Tjukurpa, Arrernte Altyerre, Warlpiri Jukurrpa.
+
+IDs: TRAD-HAUD-001, TRAD-HAUD-002, TRAD-HAUD-003, TRAD-LAKOTA-001, TRAD-LAKOTA-002, TRAD-LAKOTA-003, TRAD-HOPI-001, TRAD-HOPI-002, TRAD-HOPI-003.

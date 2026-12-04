@@ -17,6 +17,48 @@ This lists **work still open**, not a request to reopen deployed fixes. Review c
 
 **Chronology and source-access control — all research workstreams:** For historical or literary comparisons, distinguish the date of the narrated event, earliest recoverable oral/written tradition, composition/redaction date range, earliest surviving witness, circulation/reception and later canonization. Establish who could plausibly have encountered which texts, languages, traditions and cultural settings; distinguish explicit quotation, probable literary dependence, common tradition, plausible exposure and unsupported speculation. Chronological precedence alone does not prove access or borrowing. Document date disputes and source-access evidence, and avoid treating later canonical arrangements as the order in which authors wrote or read the texts.
 
+## Active completion track
+
+**Traditions dev integration (owner direction, 4 Dec 2026):** #257's complete scoped evidence candidate `fed2f3e` (all three workflows passed) is integrated into shared dev based on `5997ab4`. Preserves #274/#280 Law navigation and source-identity changes and production baseline `fea8e48` including accuracy batch #281. All 27 profiles, 79 source-linked/registered findings, 14 evidence batches, audits and internal nine-tradition comparison retained. Registry 251 unique entries = 172 canonical baseline + 79 tradition claims; canonical entries unchanged. Dev-only integration, no production promotion or source status upgrades. Corpus/governance already run on dev; timeline data/UI filters include dev and PRs to dev. Production deployment workflow unchanged. Combined dev CI pending; local review under existing dev policy. Hosted preview not configured; public repo not private. Independent/community, source-exception, visual and owner review gates govern production promotion; restricted material stays excluded. No #196 reconstructed originals or public comparison page. Do not redo completed work or merge #257 separately into main; coordinate remaining candidates via #284. Stop broad research pending integrated review.
+
+- [x] Integrate #257 into shared dev with existing Law/source-identity work; 251 registry entries, unchanged production.
+- [ ] Check exact combined dev CI and coordinate remaining scoped candidates via #284; complete visual, evidence and permission reviews on integrated dev before owner-approved promotion. — Religions & Traditions (4 December 2026)
+
+Owner requested completion of existing research before new expansion. Continue [draft PR #257](https://github.com/imanisworld/religion-knowledge/pull/257); see [batch register and exact source gaps](research/traditions/RESEARCH_STATUS.md). This track does not cancel the separate UI and other research queues below.
+
+- [x] Record batches 01–05: comparison calibration; Bosman source locators and editions; Rattray/Opoku/Platvoet disagreement; K'iche' translated maize passage, object-specific evidence and documented modern research; Ugaritic dating alternatives and KTU 1.6 III.
+- [x] Batch 06: source-check Ugaritic divine assembly (KTU 1.2 I 19–28) and ritual texts (KTU 1.40 / RS 1.002 and KTU 1.41 / RS 1.003); translations/OCR examined, page images unavailable. Preserve disputed chronology, distinguish literary and prescriptive evidence, and carry forward previous KTU 1.6 findings.
+- [x] Reconcile current main and preserve both December audit checkpoints; integrate 12 scoped findings and matching registry entries into the three existing tradition records on draft #257. See `edceaee2` and the module checkpoint.
+- [x] Add source-provenance and uncertainty regression tests; timeline and governance workflows passed on integration commit `edceaee2`.
+- [x] All three workflows passed on `39f087a`; release source recheck found and corrected the Pardee translation locator (p. 65). Exact checks and limitations recorded in module status.
+- [ ] Recheck CI on new corrected head, independent/release review, source-access exceptions and human visual acceptance before merge/deploy.
+- [x] Inventory remaining 24 existing profiles in eight groups; see module status. Groups 07–14 draft integrated; all 27 records have scoped evidence.
+- [x] Group 07: integrate seven qualified Aksum/Kongo findings with original staged records unchanged; exact source/remaining gaps recorded in batch 07. Verify new CI and review before release.
+- [x] Group 08: nine scoped Kongo/Antonian/Ifá findings and registry entries integrated; date semantics corrected. See batch 08; fresh CI and release gates pending.
+- [x] Group 09: integrate nine qualified Fon/Shona/Yahwism findings; preserve source gaps and prior drafts. See batch 09; fresh CI pending.
+- [x] Group 10: nine scoped findings integrated; Group 09 all CI passed; latest main TODO carried forward. See batch 10.
+- [x] Group 11: nine scoped findings integrated; Group 10 all CI passed; concurrent website work reconciled. See batch 11; protect community knowledge boundaries.
+- [x] Groups 12–14: integrate 18 scoped findings for final nine profiles, preserve community boundaries and reconcile merged #268 registry corrections by ID. Group 11 CI passed. See batches 12–14.
+- [x] Initial source-specific coverage across all 27 existing profiles (76 findings, 73 added registry entries). No new module or relationship edges.
+- [x] Initial-coverage head `336fb98` passed all three CI workflows; reconciled concurrent main status updates and checked registry preservation (223 unique, including all 150 canonical entries).
+- [x] Consolidated release-audit pass: all 27 displayed profiles reread; corrected ten date-field dispositions, narrowed legacy notes, clarified evidence labels; reconciled 227-entry registry.
+- [x] Consolidated audit head `07f6987`: corpus, timeline and governance CI passed.
+- [ ] Final reconciled-head CI, source-access/permission exceptions, independent/community review and human visual acceptance before merge/deploy.
+- [ ] #196 original-grid recovery blocked pending exact Aug 31 export/file/commit; do not reconstruct missing originals.
+- [x] Bounded internal comparative synthesis: all 27 records and 73 claim IDs mapped; dated evidence, documented aims, practices, changes and limitations; three text-level calibration traditions. No duplicate reader.
+- [x] Initial five-tradition text comparison and dated survey evidence added; prior 6ce79ea all CI passed. See COMPARATIVE_SYNTHESIS.md.
+- [x] Jain, Sikh, Confucian and Daoist bounded passage comparison; SN 22.59 contrast and dated China surveys added. Nine-tradition textual sample complete; prior d87805d all CI passed.
+- [x] Assess #220/#196/#198 completion contract: 27 records, 76 scoped facts, 73 new registry claims, 3 legacy provenance exceptions; nine-tradition text sample committed. See [completion review](research/traditions/COMPLETION_REVIEW.md).
+- [x] Resolve all three legacy fact provenance exceptions at their narrow source scope; all 76 linked findings now match 76 registry claims (240 candidate entries). See COMPLETION_REVIEW.md.
+- [x] Review all 27 profiles for geographic specificity, historical change and continuity dispositions; 3 targeted source-backed additions, 79 findings/79 registry matches. Prior b4c6072 all CI passed. See COMPLETION_REVIEW.md.
+- [x] Finite source/permission disposition review: all 79 claims reviewed at recorded source scope; targeted original-source retrieval and cultural guidance rechecks documented. See COMPLETION_REVIEW.md. Remaining primary-source gaps are not silently resolved; retain narrow wording and restricted-material exclusions.
+- [ ] Release decision: owner approval of limited evidence edition, independent/community review or explicitly applicable authorized review disposition, and human visual acceptance. No broader expansion or public comparison publication by default.
+- [x] Integrated discovery/provenance head b4c6072 passed all three workflows.
+- [x] Prior integrated geography/continuity head 9cf1e1b passed all three workflows.
+- [ ] Check final reconciled-head CI and publication gates; coordinate human visual check with website QA.
+- [ ] Coordinate Field Guide Lev 19:33–34 resident-stranger scope with accuracy/Pauline queue.
+- [ ] After every batch, update the module status, relevant root status/TODO and issue/PR handoff. Report checked vs discovered sources, precise gaps, commit/PR and integration state; do not erase earlier decisions or duplicate work in another branch. Check live main and existing PRs before edits.
+
 ## Research accuracy audit — carry-forward queue (4 December 2026)
 
 Completed audit passes (do not restart the same review):

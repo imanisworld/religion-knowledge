@@ -10,26 +10,18 @@
     "Central Africa"
   ],
   "dating": {
-    "dating_summary": "Baptism of Nzinga a Nkuwu (as João I) 3 May 1491 was a MISSIONIZATION event that did not durably hold (he apostatized c. 1494-95); durable STATE_ADOPTION dates to Afonso I's reign from 1509, combined with documented terminological/visual SYNCRETISM continuing through the 17th century Kimpasi society and the Cardoso 1624 catechism.",
+    "dating_summary": "The Kongo court adopted Christianity in the context of Portuguese contact and missionization; the Met dates the king's conversion to 1491 and describes Afonso I's 1517 request for devotional objects. Locally made art reflects adaptation of Christian and Kongo religious forms.",
     "earliest_archaeological_evidence": {
       "range": null,
-      "note": "Elaborate hybrid crucifixes and other Kongo Christian visual-art objects survive from the 16th-18th centuries (Cécile Fromont, The Art of Conversion, UNC Press 2014) but this research pass did not verify a specific earliest-dated excavated example."
+      "note": "The Met catalogues a Kongo crucifix dated approximately the seventeenth century (2025.807.19) and describes earlier locally produced examples. This is a dated collection object, not proof of an earliest excavated Christian artifact."
     },
     "earliest_written_attestation": {
-      "range": {
-        "earliest": 1491,
-        "latest": 1491,
-        "precision": "YEAR"
-      },
-      "note": "Baptism of Nzinga a Nkuwu as João I, 3 May 1491, with son Nzinga a Mbemba (later Afonso I) and court officials baptized alongside him."
+      "range": null,
+      "note": "Met's 2015 essay dates Nzinga a Nkuwu's royal conversion to 1491 and identifies a surviving 1517 letter. Earliest written religious attestation remains unverified. Exact baptism date and participants unchecked."
     },
     "surviving_manuscript_date": {
-      "range": {
-        "earliest": 1624,
-        "latest": 1624,
-        "precision": "YEAR"
-      },
-      "note": "The 1624 Kikongo catechism produced under Jesuit Mateus Cardoso, translated by named Kongo \"best masters of the church,\" is the earliest surviving full catechism (a now-lost 1557 Carmelite catechism preceded it but its exact wording is not independently verifiable). Also: John K. Thornton, Afonso I Mvemba a Nzinga, King of Kongo: His Life and Correspondence (Hackett, 2020) — Afonso I's own surviving letters, most famously a series from 1526 protesting the Atlantic slave trade to King João III of Portugal."
+      "range": null,
+      "note": "The 1624 Kikongo catechism remains a bibliographic lead; specific surviving copy and priority claim unchecked. Met identifies Afonso I's 1517 letter by date and archival custody."
     },
     "estimated_composition": {
       "range": null,
@@ -38,7 +30,7 @@
     },
     "tradition_internal_claim": {
       "range": null,
-      "note": "N/A — an imported tradition with a documented, non-legendary founding sequence (unlike most traditions in this batch)."
+      "note": "No specific Kongo Christian origin account checked. Court adoption and local adaptation are separately documented historical questions."
     },
     "estimated_oral_origin": {
       "range": null,
@@ -66,5 +58,29 @@
       "claim_id": "claim_kongo_syncretism_translation"
     }
   ],
-  "notes": "Afonso I (r. 1509-1542) declared traditional \"idol\" worship illegal, burned at least one traditional shrine, built churches/schools, used Christian primogeniture doctrine to strengthen his own succession claim. Cécile Fromont documents the pre-existing Kongo dikenga/yowa cross-shaped cosmogram (four moments of the sun: kala/tukula/luvemba/musoni) as a genuine point of visual-cosmological convergence with the Christian crucifix, not a one-sided imposition."
+  "notes": "Met interprets particular Kongo Christian devotional objects in relation to protection, authority and local cosmology. The original 1517 Portuguese letter and 1624 catechism remain unchecked. Afonso's suppression, succession and institutional policies require documentary review.",
+  "source_links": [
+    {
+      "label": "Pereira and Windmuller-Luna, Kongo Christian Art (2015)",
+      "url": "https://www.metmuseum.org/exhibitions/listings/2015/kongo/blog/posts/kongo-christian-art",
+      "supports": "Museum essay and archival caption read directly. Original Portuguese letter and transcription not inspected. The request attests royal patronage; delivery of the requested objects remains unestablished."
+    },
+    {
+      "label": "Metropolitan Museum of Art, Crucifix, ca. 17th century (2025.807.19)",
+      "url": "https://www.metmuseum.org/art/collection/search/844679",
+      "supports": "Collection description read directly; object image unavailable. The ritual functions and symbolism are attributed curatorial interpretations. They do not establish that every Kongo Christian held identical beliefs or that the symbols had identical origins."
+    }
+  ],
+  "public_profile_facts": [
+    {
+      "statement": "Metropolitan Museum curators identify a letter dated June 8, 1517 from Afonso I of Kongo to Manuel I of Portugal requesting Christian devotional objects, including a silver cross and small altarpieces.",
+      "source_url": "https://www.metmuseum.org/exhibitions/listings/2015/kongo/blog/posts/kongo-christian-art",
+      "evidence_scope": "Museum essay and archival caption read directly. Original Portuguese letter and transcription not inspected. The request attests royal patronage; delivery of the requested objects remains unestablished."
+    },
+    {
+      "statement": "The Metropolitan Museum interprets Kongo crucifixes as devotional objects that could also convey authority and protection, relating the Christian cross to the Kongo cosmological diagram dikenga dia Kongo.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/844679",
+      "evidence_scope": "Collection description read directly; object image unavailable. The ritual functions and symbolism are attributed curatorial interpretations. They do not establish that every Kongo Christian held identical beliefs or that the symbols had identical origins."
+    }
+  ]
 }
