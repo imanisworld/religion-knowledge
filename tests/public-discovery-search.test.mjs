@@ -24,7 +24,7 @@ test('public metadata index covers each visible entity once with exact existing 
  const akan=rows.find(r=>r.url==='traditions.html#trad_akan_traditional_religion');
  assert.ok(akan);
  assert.match(akan.text,/Written dating: Not yet established|Written reference in research:|Surviving manuscript in research:/);
- assert.ok(rows.some(r=>r.title==='Baal / Hadad'&&r.url.startsWith('catalog.html#')));
+ assert.ok(rows.some(r=>r.title==='Baal / Hadad (Ugaritic storm god)'&&r.url==='catalog.html#catalog-dty_baal_hadad'));
 });
 test('missing or malformed public source fails closed',()=>{
  assert.throws(()=>extractPublicDiscovery('',traditions),/group missing/);
@@ -44,4 +44,18 @@ test('deployed Search contains exactly the generated discovery records; root ind
  assert.ok(page.includes('Research record · evidence limits apply'));
  assert.ok(page.includes('Historical profile · research in progress'));
  assert.match(catalog,/function revealHash\(\)/);
+});
+
+test('discovery connections lead to existing profiles and their exact catalog rows',()=>{
+ const hub=fs.readFileSync('comparisons.html','utf8');
+ assert.match(hub,/href="traditions\.html"/);
+ assert.match(hub,/href="catalog\.html#traditions"/);
+ for(const row of rows.filter(r=>r.discoveryStatus==='tradition-profile')){
+   const id=row.url.split('#')[1];
+   assert.ok(traditions.includes('href="catalog.html#catalog-'+id+'"'));
+   assert.ok(catalog.includes('id="catalog-'+id+'"'));
+   assert.ok(catalog.includes('href="traditions.html#'+id+'"'));
+ }
+ const page=fs.readFileSync('search.html','utf8');
+ assert.ok(page.includes("'Law & Covenant'"));
 });
