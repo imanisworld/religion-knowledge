@@ -18,6 +18,34 @@ Owner direction (2026-12-04): prioritize completion, maintain status/TODO and is
 
 ---
 
+## Research accuracy audit checkpoint — 4 December 2026 (US Eastern)
+
+**Targeted audit passes completed; corrections pending implementation.** This checkpoint supplements (does not replace) the October verified deployment and governance checkpoint below. Three audit passes reviewed the canonical claim registry and selected claims in Historical Framework and Method & Reference. These are AI-assisted source/logic checks, not independent specialist approval or full-document certification.
+
+| Pass | Completed review / record | Remaining gate |
+| --- | --- | --- |
+| 01 | [Issue #258](https://github.com/imanisworld/religion-knowledge/issues/258): four historical claim precision findings (Nicaea, Merneptah, Sennacherib, Paul); registry recount 148 = 18 verified + 127 verified with qualification + 1 needs qualification + 2 unreviewed. | Apply source-supported wording, update registry and affected generated outputs. |
+| 02 | [Issue #259](https://github.com/imanisworld/religion-knowledge/issues/259): eight targeted chronology/archaeology corrections, attribution and confidence findings, Historical Framework §§2.1–2.6. | Apply corrections and source anchors; remaining timeline rows not certified. |
+| 03 | [Issue #260](https://github.com/imanisworld/religion-knowledge/issues/260): targeted Historical Framework §§3–12 review; seven evidence/precision items plus reasoning and attribution findings. | Resolve source gates, correct contradictions and overgeneralizations; no blanket approval. |
+
+**Carry-forward rule:** Before new work, read this checkpoint, TODO.md, the open audit issues and current main. Preserve earlier findings, source limitations, completed triage and unrelated verified UI/research changes. Do not repeat completed passes unless underlying evidence or content has materially changed. Use current source line anchors and inspect overlapping corrections before editing. Issue creation does not mean content correction, deployment, or source verification is complete. No public content correction or registry status upgrade was applied by these three passes. Unregistered claims remain unreviewed; do not promote a claim based on a search excerpt, automated test or audit label alone.
+
+**Next research audit:** finish specific unresolved Historical Framework source gates listed in #260 (Josephus, comparative Quran transmission, imperial persecution/councils, historical examples, patristic biographies and gender inference), remaining chronology rows and targeted Method & Reference checks; then Sources_and_Primary_Texts.md. In parallel, prepare a bounded correction PR addressing #258–#260, preserving existing publication policy, source checks and generated-reader/search consistency. Keep the consolidation freeze; no new public chapter or deployment is authorized by this checkpoint. After every audit batch, update STATUS.md and TODO.md and the linked issue/PR; after implementation record exact merge, CI and deployment state separately. Do not reset other workstreams.
+
+---
+
+## Website audit checkpoint — 4 December 2026 (US Eastern)
+
+**Read first:** [Website audit and agent handoff](docs/ui/website-audit-20261204.md). Baseline `58a4907`; documentation of completed inspection and open defects only. This supplements the October checkpoint below and does not invalidate prior deployed fixes or change research approval status.
+
+- Completed: project inventory, 16-document editorial screening (98 higher-priority / 539 broad candidate lines), triage of the 73 Study Notes/Observations priority matches, static inspection of 40 Comparison Tables links, and inspection of generated Observations HTML/Search output. Do not repeat these baseline passes without a changed scope or regression purpose.
+- **Highest priority confirmed defects:** AUD-013 (superseded original claims visible before collapsed corrections), AUD-014 (Search surfaces superseded claims without a warning), AUD-015 (literal Markdown labels), and AUD-016 (untested study prediction presented categorically). Existing §12.4 correction can be reused; preserve audit history. Implementation is still open.
+- Discovery gaps: Catalog/Traditions absent from global Search; interactive Timeline intentionally not deployed. Coordinate coverage and teaching comparisons through #245, #220, #196 and #95. Draft [#257](https://github.com/imanisworld/religion-knowledge/pull/257) already advances passage-checked tradition teachings; no duplicate batch, no canonical/public promotion without gates.
+- Visual acceptance remains blocked/unverified; October UI work (#210/#230/#235/#248) stays implemented. QA-only #251 remains draft at inspection. No redesign without a specific demonstrated defect.
+- Agent rule: carry forward completed work, preserve concurrent work and source restrictions, reconcile against latest main, update this status and TODO in each relevant change. Distinguish inspection, implementation, merge, CI, deployment and visual verification.
+
+---
+
 ## Latest verified checkpoint — 20 October 2026 (US Eastern)
 
 The following are distinct statuses: **merged to `main`**, **deployed**, **automated-test passed**, **human visual-reviewed**, and **research approved for public publication**. One status does not imply another.
