@@ -33,8 +33,15 @@ setTimeout(() => {
         (child.textContent || '').trim().length > 16));
     const heading = active[0]?.querySelector('h1,h2,h3');
     const aboutOk = !!about?.querySelector('#sec-intro');
-    const titleSpacingOk = !!select && [...select.options].every(option =>
-      !/^§\d+(?:\.\d+)*[A-Za-z]/.test(option.textContent.trim()));
+    const titleSpacingOk = !!select && [...select.options].every(option => {
+      const section=chapters[Number(option.value)];
+      const heading=section?.querySelector(':scope > h2[id]') ||
+        section?.querySelector(':scope > h1[id]') ||
+        section?.querySelector(':scope > h3[id]') ||
+        section?.querySelector('h2[id],h1[id],h3[id]') || section;
+      const marker=heading?.querySelector(':scope > .num')?.textContent.trim();
+      return !marker || option.textContent.trim().startsWith(marker+' ');
+    });
     const firstOk = active.length === 1 && !!heading &&
       select && select.value === '0' &&
       !/Introduction/i.test(select.options[0].textContent) &&

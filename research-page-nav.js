@@ -161,6 +161,7 @@
       active = clamp(i, sections.length - 1);
       sections.forEach((sec, index) => {
         sec.hidden = index !== active;
+        if (opts.disclosures && sec.tagName === 'DETAILS') sec.open = index === active;
         sec.classList.toggle('rk-active-topic', index === active);
       });
       for (const c of allControls) {
@@ -172,7 +173,9 @@
       paginateItems(sections[active]);
       refreshTables();
       if (updateUrl) {
-        const anchor = sections[active].id;
+        const anchor = opts.disclosures
+          ? (sections[active].querySelector('summary h2[id]')?.id || sections[active].id)
+          : sections[active].id;
         const params = new URLSearchParams(location.hash.slice(1));
         if (opts.routeScoped && (params.has('doc') || params.has('state'))) {
           params.set('topic', anchor);
@@ -219,6 +222,7 @@
     window.addEventListener('hashchange', () => { if(root.isConnected) revealHash(true); }, {signal:listeners.signal});
     window.addEventListener('popstate', () => { if(root.isConnected) revealHash(true); }, {signal:listeners.signal});
     root.classList.add('rk-research-paginated');
+    if (opts.disclosures) root.classList.add('rk-disclosure-paginated');
     if (!revealHash()) show(0);
     const api = {show, refreshTables, dispose(){
       listeners.abort();
@@ -255,7 +259,11 @@
   window.ResearchPageNav = {attach, attachHeadings, detach};
   function init() {
     const main = document.querySelector('main[data-research-pager]');
-    if (main) { try { attach(main); } catch(error) { window.__researchPagerError=String(error)+' at '+(error.stack||''); console.error(error); } }
+    const disclosures = document.querySelector('[data-research-disclosures]');
+    try {
+      if (main) attach(main);
+      if (disclosures) attach(disclosures, {selector:':scope > details.chapter',disclosures:true});
+    } catch(error) { window.__researchPagerError=String(error)+' at '+(error.stack||''); console.error(error); }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();

@@ -101,3 +101,8 @@
   .rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) button:first-of-type {grid-column:1;grid-row:3}
   .rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) button:last-of-type {grid-column:2;grid-row:3}
 }
+
+.rk-disclosure-paginated > details.chapter[hidden] {display:none!important}
+.rk-disclosure-paginated > details.chapter.rk-active-topic {scroll-margin-top:calc(var(--rk-nav-h,56px) + .5rem)}
+/* The illness reader retains its native disclosures as the no-script fallback. */
+.rk-disclosure-paginated > .rk-topic-pager {max-width:100%}

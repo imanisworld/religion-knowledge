@@ -1175,19 +1175,19 @@ let flagOnly=false;
 const letterNav=document.createElement('nav');
 letterNav.className='reader-section-nav person-letter-nav';
 letterNav.setAttribute('aria-label','Browse Cited Persons by letter');
-letterNav.innerHTML='<div class="reader-section-title">Browse one letter at a time</div>'+
-  '<div class="reader-section-controls"><label for="person-letter-select">Choose a letter</label>'+
+letterNav.innerHTML='<div class="reader-section-heading"><span class="reader-section-title">Browse by letter</span>'+
+  '<span class="reader-section-status" role="status" aria-live="polite"></span></div>'+
+  '<div class="reader-section-controls"><button type="button" class="reader-prev" aria-label="Previous letter">← Previous</button>'+
+  '<label for="person-letter-select">Choose a letter</label>'+
   '<select id="person-letter-select" aria-label="Choose a letter"></select>'+
-  '<button type="button" class="reader-prev">Previous</button>'+
-  '<button type="button" class="reader-next">Next</button></div>'+
-  '<p class="reader-section-status" role="status" aria-live="polite"></p>';
+  '<button type="button" class="reader-next" aria-label="Next letter">Next →</button></div>';
 secs[0].before(letterNav);
 const letterFooter=document.createElement('nav');
 letterFooter.className='reader-section-footer';
 letterFooter.setAttribute('aria-label','Previous or next letter');
-letterFooter.innerHTML='<button type="button" class="reader-prev">Previous letter</button>'+
+letterFooter.innerHTML='<button type="button" class="reader-prev" aria-label="Previous letter">← Previous</button>'+
   '<span class="reader-footer-count" aria-hidden="true"></span>'+
-  '<button type="button" class="reader-next">Next letter</button>';
+  '<button type="button" class="reader-next" aria-label="Next letter">Next →</button>';
 secs[secs.length-1].after(letterFooter);
 const letterSelect=letterNav.querySelector('select');
 secs.forEach((sec,i)=>{
@@ -1240,7 +1240,10 @@ function refreshLetterPaging(matches){
   for(const a of tocA){
     const letter=a.getAttribute('href')?.slice(2);
     const target=secs.findIndex(sec=>sec.id==='sec-'+letter);
-    a.classList.toggle('here',target===selectedLetter);
+    const current=position>=0&&target===selectedLetter;
+    a.classList.toggle('here',current);
+    if(current)a.setAttribute('aria-current','location');
+    else a.removeAttribute('aria-current');
   }
   if(matches.length){try{sessionStorage.setItem(letterProgressKey,secs[selectedLetter].id)}catch(_){}}
 }
@@ -1250,7 +1253,7 @@ function chooseLetter(index,navigate=true){
   if(navigate)history.pushState({personLetter:index},'','#'+encodeURIComponent(secs[index].querySelector('h2')?.id||secs[index].id));
   runSearch();
   secs[index].scrollTop=0;
-  if(window.innerWidth<900||window.innerHeight<640)letterNav.scrollIntoView({block:'start',behavior:'auto'});
+  if(window.innerWidth<900||window.innerHeight<640)secs[index].scrollIntoView({block:'start',behavior:'instant'});
 }
 for(const nav of letterControls){
   nav.querySelector('.reader-prev').addEventListener('click',()=>{
@@ -1331,6 +1334,16 @@ function runSearch(){
 
 $('#search').addEventListener('input',runSearch);
 document.documentElement.classList.add('reader-paginated');
+function measureLetterPagers(){
+  document.documentElement.style.setProperty('--rk-pager-height',Math.ceil(letterNav.getBoundingClientRect().height)+'px');
+  document.documentElement.style.setProperty('--rk-footer-height',Math.ceil(letterFooter.getBoundingClientRect().height)+'px');
+}
+if(typeof ResizeObserver==='function'){
+  const observer=new ResizeObserver(measureLetterPagers);
+  observer.observe(letterNav);observer.observe(letterFooter);
+}
+window.addEventListener('resize',measureLetterPagers,{passive:true});
+measureLetterPagers();
 runSearch();
 if(location.hash)requestAnimationFrame(()=>{
   const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));
