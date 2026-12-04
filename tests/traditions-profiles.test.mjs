@@ -86,3 +86,24 @@ test('navigation only shows the active profile and preserves direct links', () =
   assert.match(styles,/\.tradition-profile\[hidden\]\{display:none!important\}/);
   assert.match(styles,/@media\(max-width:849px\), \(max-height:639px\)/);
 });
+
+
+test('December evidence integration preserves uncertainty and source-specific claim provenance', () => {
+  const byId = new Map(profiles.map(p => [p.id,p]));
+  const a = byId.get('trad_akan_traditional_religion');
+  const m = byId.get('trad_kiche_maya_religion');
+  const u = byId.get('trad_late_bronze_canaanite_religion');
+  assert.equal(a.dating.earliest_written_attestation.range, null);
+  assert.equal(m.dating.estimated_oral_origin.range, null);
+  assert.ok(a.public_profile_facts.length >= 4);
+  assert.ok(m.public_profile_facts.length >= 5);
+  assert.ok(u.public_profile_facts.length >= 6);
+  const registry = JSON.parse(fs.readFileSync('docs/research/claim-registry.json','utf8'));
+  for (const id of ["TRAD-AKAN-001","TRAD-AKAN-002","TRAD-AKAN-003","TRAD-MAYA-001","TRAD-MAYA-002","TRAD-MAYA-003","TRAD-MAYA-004","TRAD-UGARIT-001","TRAD-UGARIT-002","TRAD-UGARIT-003","TRAD-UGARIT-004","TRAD-UGARIT-005"]) {
+    const claim = registry.find(c => c.claim_id === id);
+    assert.ok(claim, 'Missing provenance: '+id);
+    const loc = claim.public_locations.find(l => l.file === 'traditions.html');
+    const row = byId.get(loc.anchor.slice(1));
+    assert.ok(row.public_profile_facts.some(f => f.statement === claim.claim_text && f.evidence_scope && row.source_links.some(s => s.url === f.source_url)));
+  }
+});

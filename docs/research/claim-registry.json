@@ -5189,5 +5189,327 @@
     "notes": "Qualification: Briggs's subject is Joshua and Ai, not the Numbers census as such; the earlier Cited Persons wording (\"applied the eleph proposal to Numbers\") was narrowed. Read through the ABR web reprint, not the printed volume. Status held at unreviewed under the five-entry follow-up gate (docs/research/cited-persons-five-entry-followup-20261020.md), which requires a verified edition before upgrading; the text was read only in a web copy. Publication and pp. 157-196 confirmed by Dozeman, Currents in Biblical Research (2017) bibliography (https://journals.sagepub.com/doi/full/10.1177/1476993X16661918); printed text not read. Print check 20 Oct 2026: no scan or full-text copy of Beyond the Jordan (2005) was found in the Internet Archive; the chapter text remains unread in print.",
     "last_verified": "2026-10-20",
     "reviewer": "audit-2026-10-20"
+  },
+  {
+    "claim_id": "TRAD-AKAN-001",
+    "claim_text": "Van Dantzig identifies a 1703 Dutch edition of Bosman’s account behind the English translation of 1705; surviving Dutch copies are also catalogued under 1704.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "A. van Dantzig, English Bosman and Dutch Bosman: A Comparison of Texts, History in Africa 2 (1975), 185–216",
+        "locator": "publisher extract and edition attribution, doi:10.2307/3171472",
+        "stance": "supports"
+      },
+      {
+        "citation": "Biodiversity Heritage Library, Bosman, Nauwkeurige beschryving (Utrecht, 1704)",
+        "locator": "catalogue item 122555",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_akan_traditional_religion"
+      }
+    ],
+    "notes": "Bibliographic distinction in batch 03; 1703 title page and original religious passages remain unchecked. The existing University of Ghana van Dantzig link documents the edition attribution. No founding date or earliest attestation of the full system follows. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+  },
+  {
+    "claim_id": "TRAD-AKAN-002",
+    "claim_text": "Rattray (1923, pp. 139–143) rejected Ellis’s claim that the Akan supreme-being conception was borrowed from Europeans and discussed Nyame and the abosom.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "R. S. Rattray, Ashanti (Clarendon Press, 1923)",
+        "locator": "pp. 139–143",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_akan_traditional_religion"
+      }
+    ],
+    "notes": "Digitized OCR examined in batch 04; printed page images unavailable. This establishes Rattray’s position; the historical age of the conception remains disputed. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+  },
+  {
+    "claim_id": "TRAD-AKAN-003",
+    "claim_text": "Platvoet (2012) argues that the creator attribute of Nyame developed through Muslim and Christian contact, while Asare Opoku (1978) treats the creator conception as fundamental to Akan belief.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Jan G. Platvoet, Nyame ne Aberewa, Ghana Bulletin of Theology 4 (2012), 41–68",
+        "locator": "p. 66, n. 92; author revision PDF p. 16",
+        "stance": "supports"
+      },
+      {
+        "citation": "Kofi Asare Opoku, West African Traditional Religion (1978)",
+        "locator": "p. 19, as quoted by Platvoet",
+        "stance": "contradicts"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_akan_traditional_religion"
+      }
+    ],
+    "notes": "Platvoet’s page image checked. Opoku’s position is cited through Platvoet; his original book was not independently read. The origin of the creator conception remains disputed. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval.",
+    "counterargument": "Opoku regards the creator conception as fundamental; Rattray rejects a recent imported supreme-being conception. Evidence of contact does not establish the origin of the specific attribute."
+  },
+  {
+    "claim_id": "TRAD-MAYA-001",
+    "claim_text": "The Popol Vuh describes the first human ancestors as formed from yellow and white maize.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Popol Vuh, Allen J. Christenson, literal translation and transcription (2004; electronic 2007)",
+        "locator": "p. 171, lines 4920–4940"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_kiche_maya_religion"
+      }
+    ],
+    "notes": "K’iche’ text and English translation, p. 171, lines 4920–4940, page image checked. Narrative teaching; earliest oral date and original manuscript folio remain unresolved. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+  },
+  {
+    "claim_id": "TRAD-MAYA-002",
+    "claim_text": "Princeton University Art Museum dates vessel 2008-350 to 600–800 CE and identifies its imagery as a Hero Twin defeating the underworld deity Pawatun.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Princeton University Art Museum, object 2008-350",
+        "locator": "Object catalogue and More Context"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Princeton University Art Museum, Uk’ib (drinking vessel), collection record",
+        "locator": "2008-350, curatorial description",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_kiche_maya_religion"
+      }
+    ],
+    "notes": "Museum object record and curatorial interpretation checked. The object does not date the complete colonial K’iche’ text. Coe’s revised identifications and the Met’s caution about changes in motifs are documented in batch 05. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+  },
+  {
+    "claim_id": "TRAD-MAYA-003",
+    "claim_text": "Jean Molesky-Poz’s 2006 study of Guatemalan Maya spirituality draws on interviews with ritual-calendar keepers and describes sacred geography, sacred time and ceremonial practice.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Jean Molesky-Poz, Contemporary Maya Spirituality: The Ancient Ways Are Not Lost (University of Texas Press, 2006)",
+        "locator": "publisher description and contents, chapters 1, 3–6",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_kiche_maya_religion"
+      }
+    ],
+    "notes": "Publisher description and contents checked; full ethnographic chapters not independently read. The study concerns particular practitioners and does not measure present-day prevalence. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+  },
+  {
+    "claim_id": "TRAD-MAYA-004",
+    "claim_text": "The Smithsonian describes the colonial-era recording of the Popol Vuh as preserving ancestral narratives and genealogies relevant to K’iche’ land rights.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Smithsonian National Museum of the American Indian, Creation Story of the Maya",
+        "locator": "opening contextual discussion",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_kiche_maya_religion"
+      }
+    ],
+    "notes": "Institutional contextual interpretation checked in batch 01. It concerns the recording of this particular text, not the original purpose of all Maya religion. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+  },
+  {
+    "claim_id": "TRAD-UGARIT-001",
+    "claim_text": "The Louvre dates Ugaritic Baal Cycle tablet fragment AO 16636 (KTU 1.6) to 1400–1200 BCE.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Louvre AO 16636, RS 5.155 and RS 2.[009]",
+        "locator": "Catalogue, dates and bibliography KTU3 1.6"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_late_bronze_canaanite_religion"
+      }
+    ],
+    "notes": "Museum catalogue, object identifiers, material date and excavation location checked. Date of surviving tablet fragment; composition and origin remain distinct. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+  },
+  {
+    "claim_id": "TRAD-UGARIT-002",
+    "claim_text": "In Smith’s translation of KTU 1.2 I 19–28, gods assemble in council, and Baal challenges their reaction to the envoys of Yamm.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "KTU 1.2 I",
+        "locator": "lines 19–28, Smith translation"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Mark S. Smith, The Ugaritic Baal Cycle, vol. I (Brill, 1994)",
+        "locator": "pp. 266–267",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_late_bronze_canaanite_religion"
+      }
+    ],
+    "notes": "Batch 06 inspected a digitized transcription; printed page images unavailable. Literary account of divine authority, not evidence of ritual performance. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+  },
+  {
+    "claim_id": "TRAD-UGARIT-003",
+    "claim_text": "Pardee interprets ritual text RS 1.002 (KTU 1.40) as addressing communal relationships, expiation of wrongdoing and uprightness.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "RS 1.002 (KTU 1.40)",
+        "locator": "section IV, lines 18′–25′, Pardee translation"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Dennis Pardee, Ritual and Cult at Ugarit (SBL, 2002)",
+        "locator": "text 22, pp. 77–82, especially 78–79",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_late_bronze_canaanite_religion"
+      }
+    ],
+    "notes": "Batch 06 inspected extracted text, pp. 77–82; page images unavailable and PDF failed to reopen in integration pass. Some passages are reconstructed. Pardee’s interpretation does not establish identity with biblical atonement or historical borrowing. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+  },
+  {
+    "claim_id": "TRAD-UGARIT-004",
+    "claim_text": "In Pardee’s translation, RS 1.003 (KTU 1.41) prescribes calendar-based royal offerings and related ritual actions.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "RS 1.003 (KTU 1.41)",
+        "locator": "lines 48–53, parallel RS 18.056"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Dennis Pardee, Ritual and Cult at Ugarit (SBL, 2002)",
+        "locator": "text 15, pp. 56–57",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_late_bronze_canaanite_religion"
+      }
+    ],
+    "notes": "Translation inspected in batch 06; link identifies the edition. Original page images remain unavailable. Ritual prescriptions do not establish actual frequency or uniform practice. Harvest-festival interpretation remains qualified. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+  },
+  {
+    "claim_id": "TRAD-UGARIT-005",
+    "claim_text": "In KTU 1.6 III, El interprets a dream of agricultural abundance as a sign that Baal has returned to life.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "KTU 1.6 III",
+        "locator": "lines 4–21; Kim translation"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Koowon Kim, When Even the Gods do not Know: Dream Divination in KTU 1.6 iii",
+        "locator": "pp. 47–48",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_late_bronze_canaanite_religion"
+      }
+    ],
+    "notes": "Kim’s translated passage and interpretation inspected in batch 02, pp. 47–48. Some lines are lost or reconstructed. This establishes a literary motif, not an annual resurrection rite or a universal religious objective. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
   }
 ]

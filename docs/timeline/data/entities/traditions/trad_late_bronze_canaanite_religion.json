@@ -24,7 +24,7 @@
         "latest": -1200,
         "precision": "CENTURY"
       },
-      "note": "The cuneiform tablets excavated at Ugarit/Ras Shamra preserve the Late Bronze Age textual corpus."
+      "note": "The cuneiform tablets excavated at Ugarit/Ras Shamra preserve the Late Bronze Age textual corpus. The Louvre dates Baal Cycle fragment AO 16636 (KTU 1.6) to 1400–1200 BCE. Smith and Pitard (2009, pp. 7–8) discuss competing fourteenth- and late-thirteenth-century scribal dates; the precise inscription date remains disputed."
     },
     "estimated_composition": null,
     "tradition_internal_claim": null,
@@ -38,7 +38,7 @@
       "claim_id": "claim_israelite_canaanite_continuity"
     }
   ],
-  "notes": "Do not collapse all Canaanite religion into Ugarit. The Ugaritic corpus is used because it preserves direct Northwest Semitic evidence for El, Baal/Hadad, divine council structures, and mythic language that can be compared with early Israelite religion.",
+  "notes": "Do not collapse all Canaanite religion into Ugarit. The Ugaritic corpus is used because it preserves direct Northwest Semitic evidence for El, Baal/Hadad, divine council structures, and mythic language that can be compared with early Israelite religion. Batches 02, 03 and 06 distinguish literary divine assemblies and agricultural imagery from ritual prescriptions about collective welfare, sacrifice and royal duties. Performance frequency, broader regional variation and later continuity are unresolved. No new transmission claim is asserted.",
   "source_links": [
     {
       "label": "French Ministry of Culture — Ugarit/Ras Shamra",
@@ -54,6 +54,31 @@
       "label": "University of Göttingen — Ugaritic poetic text corpus",
       "url": "https://eupt.uni-goettingen.de/Korpus.html",
       "supports": "Numbered tablet entries (e.g. KTU 1.1–1.6) and editorial corpus; not a proof of direct borrowing."
+    },
+    {
+      "label": "Louvre, AO 16636, Ras Shamra",
+      "url": "https://collections.louvre.fr/en/ark:/53355/cl010141546",
+      "supports": "Museum catalogue, object identifiers, material date and excavation location checked. Date of surviving tablet fragment; composition and origin remain distinct."
+    },
+    {
+      "label": "Smith, The Ugaritic Baal Cycle, vol. I (1994), pp. 266–267",
+      "url": "https://pdfcoffee.com/mark-s-smith-the-ugaritic-baal-cycle-volume-i-introduction-with-text-translation-and-commentary-of-ktu-11-12-pdf-free.html",
+      "supports": "Batch 06 inspected a digitized transcription; printed page images unavailable. Literary account of divine authority, not evidence of ritual performance."
+    },
+    {
+      "label": "Pardee, Ritual and Cult at Ugarit (2002), text 22",
+      "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf",
+      "supports": "Batch 06 inspected extracted text, pp. 77–82; page images unavailable and PDF failed to reopen in integration pass. Some passages are reconstructed. Pardee’s interpretation does not establish identity with biblical atonement or historical borrowing."
+    },
+    {
+      "label": "Pardee, Ritual and Cult at Ugarit (2002), text 15",
+      "url": "https://www.degruyterbrill.com/document/doi/10.15699/9781628376807/html",
+      "supports": "Translation inspected in batch 06; link identifies the edition. Original page images remain unavailable. Ritual prescriptions do not establish actual frequency or uniform practice. Harvest-festival interpretation remains qualified."
+    },
+    {
+      "label": "Kim, When Even the Gods do not Know: Dream Divination in KTU 1.6 iii",
+      "url": "https://www.academia.edu/36379734/When_Even_the_Gods_do_not_Know_Dream_Divination_in_KTU_1_6_iii",
+      "supports": "Kim’s translated passage and interpretation inspected in batch 02, pp. 47–48. Some lines are lost or reconstructed. This establishes a literary motif, not an annual resurrection rite or a universal religious objective."
     }
   ],
   "public_profile_facts": [
@@ -61,6 +86,31 @@
       "statement": "The Göttingen critical corpus lists the Baal Cycle tablets as KTU 1.1–1.6, a directly identifiable group of Ugaritic mythological texts.",
       "source_url": "https://eupt.uni-goettingen.de/Korpus.html",
       "evidence_scope": "Verified at corpus inventory level. Further passage-level checks are required for specific interpretations or claims of borrowing by other traditions."
+    },
+    {
+      "statement": "The Louvre dates Ugaritic Baal Cycle tablet fragment AO 16636 (KTU 1.6) to 1400–1200 BCE.",
+      "source_url": "https://collections.louvre.fr/en/ark:/53355/cl010141546",
+      "evidence_scope": "Museum catalogue, object identifiers, material date and excavation location checked. Date of surviving tablet fragment; composition and origin remain distinct."
+    },
+    {
+      "statement": "In Smith’s translation of KTU 1.2 I 19–28, gods assemble in council, and Baal challenges their reaction to the envoys of Yamm.",
+      "source_url": "https://pdfcoffee.com/mark-s-smith-the-ugaritic-baal-cycle-volume-i-introduction-with-text-translation-and-commentary-of-ktu-11-12-pdf-free.html",
+      "evidence_scope": "Batch 06 inspected a digitized transcription; printed page images unavailable. Literary account of divine authority, not evidence of ritual performance."
+    },
+    {
+      "statement": "Pardee interprets ritual text RS 1.002 (KTU 1.40) as addressing communal relationships, expiation of wrongdoing and uprightness.",
+      "source_url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf",
+      "evidence_scope": "Batch 06 inspected extracted text, pp. 77–82; page images unavailable and PDF failed to reopen in integration pass. Some passages are reconstructed. Pardee’s interpretation does not establish identity with biblical atonement or historical borrowing."
+    },
+    {
+      "statement": "In Pardee’s translation, RS 1.003 (KTU 1.41) prescribes calendar-based royal offerings and related ritual actions.",
+      "source_url": "https://www.degruyterbrill.com/document/doi/10.15699/9781628376807/html",
+      "evidence_scope": "Translation inspected in batch 06; link identifies the edition. Original page images remain unavailable. Ritual prescriptions do not establish actual frequency or uniform practice. Harvest-festival interpretation remains qualified."
+    },
+    {
+      "statement": "In KTU 1.6 III, El interprets a dream of agricultural abundance as a sign that Baal has returned to life.",
+      "source_url": "https://www.academia.edu/36379734/When_Even_the_Gods_do_not_Know_Dream_Divination_in_KTU_1_6_iii",
+      "evidence_scope": "Kim’s translated passage and interpretation inspected in batch 02, pp. 47–48. Some lines are lost or reconstructed. This establishes a literary motif, not an annual resurrection rite or a universal religious objective."
     }
   ]
 }

@@ -9,14 +9,14 @@
     "West Africa"
   ],
   "dating": {
-    "dating_summary": "The tripartite Nyame/abosom/asamanfo structure as commonly taught is substantially a 20th-century scholarly codification (Danquah 1944, Rattray 1923/1927, Opoku 1978) layered onto older, undated oral-ritual practice; Bosman's account was published in Dutch in 1703 and English in 1705, but the precise religious passage remains unchecked; no archaeological or oral-origin date can be assigned with precision.",
+    "dating_summary": "Early European reports, later ethnography and Akan scholarship document different historical descriptions of Nyame, abosom and ancestors. The origin date of the tradition and of the full tripartite formulation remains unresolved. The development of the creator conception is disputed.",
     "earliest_archaeological_evidence": {
       "range": null,
       "note": "UNKNOWN specifically for this cosmological system; Akan shrine-site archaeology exists but no dated find-specific attestation of Nyame/abosom worship was verified in this research pass."
     },
     "earliest_written_attestation": {
       "range": null,
-      "note": "Bosman's Coast of Guinea account exists in a Dutch edition dated 1703 and an English translation dated 1705 (University of Ghana bibliographic comparison, A. van Dantzig). No exact passage documenting this particular Nyame/abosom/asamanfo structure has yet been verified here. Publication dates of the account do not establish the earliest documented practice or the tradition's origin."
+      "note": "Van Dantzig identifies a Dutch 1703 edition behind the English 1705 translation; catalogue records also identify a Utrecht 1704 edition. Bosman's Letter X contains coastal religious reports (1704 pp.137–138; 1705 pp.146–147, located via Platvoet), but original page images and precise evidence for the full Nyame/abosom/asamanfo system remain unchecked."
     },
     "surviving_manuscript_date": {
       "range": {
@@ -28,7 +28,7 @@
     },
     "estimated_composition": {
       "range": null,
-      "method": "The scholarly codification into the Nyame/abosom/asamanfo tripartite structure is substantially a 20th-century interpretive product (Danquah explicitly used Christian/Greek monotheistic categories as his comparative frame, per Fighting Words, Peter Lang 2017) layered onto older practice — this is a reasonable reading of the historiography, not a scholar's own verbatim claim.",
+      "method": "Twentieth-century accounts by Rattray, Danquah and Asare Opoku are scholarly descriptions of an older tradition. The origin and development of the tripartite formulation remain unresolved. Platvoet disputes the antiquity of the creator conception specifically.",
       "disputed": true
     },
     "tradition_internal_claim": {
@@ -42,7 +42,7 @@
     }
   },
   "relationships": [],
-  "notes": "J.B. Danquah, The Akan Doctrine of God (1944; 2nd ed. 1968) — Danquah himself an anticolonial political-intellectual figure (co-founder UGCC, died in Nkrumah-era detention 1965), not a neutral ethnographer; his monotheism-framing of Nyame/Onyankopon/Odomankoma/Borebore is now itself subject to critique. R.S. Rattray, Religion and Art in Ashanti (Oxford, 1927). Anthony Ephirim-Donkor, African Religion Defined: A Systematic Study of Ancestor Worship Among the Akan.",
+  "notes": "J.B. Danquah, The Akan Doctrine of God (1944; 2nd ed. 1968) — Danquah himself an anticolonial political-intellectual figure (co-founder UGCC, died in Nkrumah-era detention 1965), not a neutral ethnographer; his monotheism-framing of Nyame/Onyankopon/Odomankoma/Borebore is now itself subject to critique. R.S. Rattray, Religion and Art in Ashanti (Oxford, 1927). Anthony Ephirim-Donkor, African Religion Defined: A Systematic Study of Ancestor Worship Among the Akan. Batches 03–04 record competing interpretations and source-access gaps. Bosman's coastal testimony cannot establish a uniform Akan belief. Pre-contact origins and present-day practice need separate evidence.",
   "source_links": [
     {
       "label": "University of Ghana — English Bosman and Dutch Bosman: A Comparison of Texts",
@@ -53,6 +53,21 @@
       "label": "Ghana Journal of Religion and Theology — Rattray and the Akan concept of sunsum",
       "url": "https://www.ajol.info/index.php/gjrt/article/view/230066",
       "supports": "Modern critical perspective on how an early-20th-century colonial ethnographer described an Akan spiritual concept."
+    },
+    {
+      "label": "Biodiversity Heritage Library, Bosman 1704 edition",
+      "url": "https://www.biodiversitylibrary.org/item/122555",
+      "supports": "Bibliographic distinction in batch 03; 1703 title page and original religious passages remain unchecked. The existing University of Ghana van Dantzig link documents the edition attribution. No founding date or earliest attestation of the full system follows."
+    },
+    {
+      "label": "Rattray, Ashanti (1923), chapter XIII",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.5672/2015.5672.Ashanti_djvu.txt",
+      "supports": "Digitized OCR examined in batch 04; printed page images unavailable. This establishes Rattray’s position; the historical age of the conception remains disputed."
+    },
+    {
+      "label": "Platvoet, Nyame ne Aberewa (2012; author revision 2016)",
+      "url": "https://jangplatvoet.nl/content/uploads/2016/10/NyameNeAberewa.2016.pdf#page=16",
+      "supports": "Platvoet’s page image checked. Opoku’s position is cited through Platvoet; his original book was not independently read. The origin of the creator conception remains disputed."
     }
   ],
   "public_profile_facts": [
@@ -60,6 +75,21 @@
       "statement": "A 2022 scholarly article describes sunsum as a central Akan spiritual concept and critically examines how R. S. Rattray, a colonial official and ethnographer, represented it.",
       "source_url": "https://www.ajol.info/index.php/gjrt/article/view/230066",
       "evidence_scope": "Verified against the scholarly abstract, not a primary Akan ritual text. It does not verify the full Nyame/abosom/asamanfo system or its origin date."
+    },
+    {
+      "statement": "Van Dantzig identifies a 1703 Dutch edition of Bosman’s account behind the English translation of 1705; surviving Dutch copies are also catalogued under 1704.",
+      "source_url": "https://www.biodiversitylibrary.org/item/122555",
+      "evidence_scope": "Bibliographic distinction in batch 03; 1703 title page and original religious passages remain unchecked. The existing University of Ghana van Dantzig link documents the edition attribution. No founding date or earliest attestation of the full system follows."
+    },
+    {
+      "statement": "Rattray (1923, pp. 139–143) rejected Ellis’s claim that the Akan supreme-being conception was borrowed from Europeans and discussed Nyame and the abosom.",
+      "source_url": "https://archive.org/stream/in.ernet.dli.2015.5672/2015.5672.Ashanti_djvu.txt",
+      "evidence_scope": "Digitized OCR examined in batch 04; printed page images unavailable. This establishes Rattray’s position; the historical age of the conception remains disputed."
+    },
+    {
+      "statement": "Platvoet (2012) argues that the creator attribute of Nyame developed through Muslim and Christian contact, while Asare Opoku (1978) treats the creator conception as fundamental to Akan belief.",
+      "source_url": "https://jangplatvoet.nl/content/uploads/2016/10/NyameNeAberewa.2016.pdf#page=16",
+      "evidence_scope": "Platvoet’s page image checked. Opoku’s position is cited through Platvoet; his original book was not independently read. The origin of the creator conception remains disputed."
     }
   ]
 }
