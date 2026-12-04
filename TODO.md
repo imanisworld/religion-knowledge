@@ -1,5 +1,9 @@
 # Repository To-Do — verified working queue
 
+**Illness field parity — #245 (4 Dec 2026):** Review on dev `a588c05c`: six evidence cards, 18 body fields, six card URLs, 13 registry claims and nine Search title/anchor pairs matched at recorded wording scope. 20 shared external URLs; four registry-only citation leads remain (Poirier, USCCB Sirach introduction, Zapff, Olanisebe). See [field disposition](research/illness-explanations/FIELD-PARITY.md) for source limits and formatting follow-up. Added regression tests; no public content or evidence-status changes. Fresh CI/integration pending. Do not repeat unchanged parity review.
+
+- [x] Complete bounded Illness field-parity inspection; see module report. Regression integration and four citation/source-scope follow-ups remain open.
+
 **Prophecy field parity — #245 / #293 (4 Dec 2026):** Reviewed all 65 historical cases (650 content fields, 287 reference pairs) and 141 Christian readings; zero substantive discrepancies. Two permanent parity tests; no public content or registry changes. Prior candidate `f0d768e6` passed [preflight](https://github.com/imanisworld/religion-knowledge/actions/runs/47430157031), [governance](https://github.com/imanisworld/religion-knowledge/actions/runs/47430157022) and [corpus](https://github.com/imanisworld/religion-knowledge/actions/runs/47430157014). Reconciled to dev `989a9ee1`; preserve concurrent changes and require fresh exact-head checks before integration. Do not repeat unchanged parity review. #293 and #284 track integration/ownership. The 122 framework-level reading source checks, 54 broader case-source checks, visual/independent review and production gates remain open.
 
 - [x] Complete bounded Prophecy data-to-reader field parity review; preserve the two regression tests in #293.
