@@ -302,6 +302,8 @@ function statusKey(value){
   return'other';
 }
 function statusLabel(value){
+  const exact={in_force:'In force',in_force_limited:'In force, limited',unenforceable:'Unenforceable',repealed:'Repealed',superseded:'Superseded',historical:'Historical'};
+  if(Object.hasOwn(exact,value))return exact[value];
   const key=statusKey(value);
   return {'in-force':'In force','limited':'Limited / narrowed','unenforceable':'Unenforceable','historical':'Historical / repealed','other':'Status review'}[key];
 }
@@ -317,6 +319,7 @@ function normalizeStructured(list){
       id:r.id,name:r.formal_citation,jurisdiction,subject:r.subject||'',
       classification:code,relationship:(RELATIONSHIPS[code]||{}).label||'Unclassified',dFacets:code==='D'?dFacetsFor(r.id):[],
       legalEffect:r.legal_effect||'',religionConnection:r.religion_connection||'',
+      legalLevel:r.legal_level||'',decisionDate:r.date_enacted_or_decided||'',enforcementNote:r.enforcement_note||'',
       otherCauses:(r.competing_causes||[]).join('; '),scopeNote:r.scope_note||'',confidence:r.confidence||'',status:r.status||'',
       evidence:[...(r.evidence_type||[]),r.primary_authority,r.explanatory_authority].filter(Boolean).join(' · '),
       lastVerified:r.last_verified||'',
@@ -390,6 +393,10 @@ function renderFilters(){
 function recordRow(r){
   const effect=r.legalEffect.length>220?r.legalEffect.slice(0,217)+'…':r.legalEffect;
   const details=[
+    r.legalEffect.length>220?'<div class="wide"><b>Full legal effect</b>'+esc(r.legalEffect)+'</div>':'',
+    r.legalLevel?'<div><b>Legal level</b>'+esc(r.legalLevel)+'</div>':'',
+    r.decisionDate?'<div><b>Enacted / decided</b>'+esc(r.decisionDate)+'</div>':'',
+    r.enforcementNote?'<div class="wide"><b>Enforcement note</b>'+esc(r.enforcementNote)+'</div>':'',
     r.religionConnection?'<div><b>Religion connection</b>'+esc(r.religionConnection)+'</div>':'',
     r.otherCauses?'<div><b>Competing explanations</b>'+esc(r.otherCauses)+'</div>':'',
     r.scopeNote?'<div class="wide"><b>Scope &amp; evidence limits</b>'+esc(r.scopeNote)+'</div>':'',
@@ -614,6 +621,7 @@ function renderStateContext(ctx){
     pop.survey_period?'<span>Pew survey: '+esc(pop.survey_period)+'</span>':'',
     pop.margin_of_error?'<span>State MOE: '+esc(pop.margin_of_error)+'</span>':'',
     ctx.last_verified?'<span>Context verified: '+esc(ctx.last_verified)+'</span>':'',
+    power.as_of?'<span>Officeholders as of: '+esc(power.as_of)+'</span>':'',
     '<span>Coverage: '+(verified?'first pass coded':'coding pending')+'</span>'
   ].filter(Boolean).join('');
   const shareHtml=shares.length
@@ -628,7 +636,7 @@ function renderStateContext(ctx){
           h.affiliation_source?'<a href="'+esc(h.affiliation_source)+'" target="_blank" rel="noopener">Affiliation ↗</a>':''
         ].filter(Boolean).join('');
         const cls=h.affiliation_status==='unknown'?'affiliation unknown':'affiliation';
-        return '<tr><td data-label="Power position">'+esc(h.office)+'</td><td data-label="Current holder">'+esc(h.name)+'</td><td data-label="Publicly documented religion"><div class="'+cls+'">'+esc(h.affiliation)+'</div>'+(h.affiliation_detail?'<div class="law-subject">'+esc(h.affiliation_detail)+'</div>':'')+'</td><td data-label="Evidence"><div class="evidence-links">'+links+'</div>'+(h.source_note?'<div class="law-subject">'+esc(h.source_note)+'</div>':'')+'</td></tr>';
+        return '<tr><td data-label="Power position">'+esc(h.office)+'</td><td data-label="Holder (at review date)">'+esc(h.name)+'</td><td data-label="Documented religion or historical association"><div class="'+cls+'">'+esc(h.affiliation)+'</div>'+(h.affiliation_detail?'<div class="law-subject">'+esc(h.affiliation_detail)+'</div>':'')+'</td><td data-label="Evidence"><div class="evidence-links">'+links+'</div>'+(h.source_note?'<div class="law-subject">'+esc(h.source_note)+'</div>':'')+'</td></tr>';
       }).join('')+'</tbody></table></div>'+
       (power.summary?'<p class="context-summary">'+esc(power.summary)+'</p>':'')
     : '<div class="context-empty">The standard power-position review has not yet been completed for this state. Unknown affiliations will remain unknown rather than being inferred.</div>';
@@ -650,10 +658,11 @@ function composeStatePage(md,ctx){
 }
 
 function renderComparison(){
+  const statesWithLawRecords=new Set(records.filter(r=>r.route?.startsWith('#state=')).map(r=>r.route)).size;
   $('#content').innerHTML=
     renderOverview()+
     '<section class="section-block" id="compare-laws"><div class="db-head"><div><h2>Compare laws</h2><p>Start with the relationship between religion and the rule, then check what the rule does and whether it still operates today.</p></div></div>'+
-    '<p class="note"><strong>Coverage note:</strong> Only 16 of 50 states currently have normalized classified state-law records; 34 states have first-pass state profiles without classified rows. Texas §21.06 is deliberately withheld from A–E until its 1973 provision-specific motive is supported. Open each row’s Details to see qualifications.</p>'+
+    '<p class="note"><strong>Coverage note:</strong> Only '+statesWithLawRecords+' of '+states.length+' states currently have normalized classified state-law records; '+(states.length-statesWithLawRecords)+' states have first-pass state profiles without classified rows. Texas §21.06 is deliberately withheld from A–E until its 1973 provision-specific motive is supported. Open each row’s Details to see qualifications.</p>'+
     renderFilters()+
     '<div class="table-wrap"><table class="compare-table responsive-table law-table"><thead><tr><th>Law / rule</th><th>Place</th><th>Religion relationship</th><th>What it does / did</th><th>Current status</th></tr></thead><tbody id="comparisonBody"></tbody></table></div>'+
     '<nav class="rk-topic-pager rk-table-pager" id="law-row-pager" aria-label="Law table pages"><button type="button" data-previous>Previous</button><button type="button" data-next>Next</button><span class="rk-pager-status" data-status></span></nav></section>'+

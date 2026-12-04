@@ -45,7 +45,7 @@ test('reader navigation remains accessible, searchable and deep-linkable', () =>
   assert.match(scripts, /sessionStorage\.setItem\(readerProgressKey, sections\[index\]\.id\)/);
   assert.match(scripts, /sessionStorage\.getItem\(readerProgressKey\)/);
   assert.match(scripts, /const previous = previousTopicIndex\(\)/);
-  assert.match(scripts, /if \(!openHashTarget\(\{ scroll: false \}\)\)/);
+  assert.match(scripts, /const explicitTarget = openHashTarget\(\{ scroll: false \}\)/);
   assert.match(scripts, /target\.closest\('\.reader-about'\)/);
   assert.match(scripts, /aria-live="polite"/);
   assert.match(scripts, /section\.hidden = hits\.length === 0 \|\| i !== index/);
@@ -91,7 +91,11 @@ test('laptop reading workspace keeps controls and a scrollable passage in one vi
 });
 
 test('reader dark theme is legible and light remains the saved-preference default', () => {
-  const dark = stylesheet.match(/:root\[data-theme=dark\] body\.rk-reader-page \{([\s\S]*?)\}/);
+  const shared = readFileSync('site-shell.css', 'utf8');
+  const dark = shared.match(/:root\[data-theme=dark\] \.rk-with-sitebar\{([\s\S]*?)\}/);
+  const overrides = stylesheet.match(/:root\[data-theme=dark\] body\.rk-reader-page \{([\s\S]*?)\}/);
+  assert.ok(overrides, 'Missing reader-specific surface tokens');
+  assert.doesNotMatch(overrides[1], /--(?:ground|paper|ink|ink2|ink3|rule|accent|accent-soft):/);
   assert.ok(dark, 'Missing dark-mode reading palette');
   const colors = Object.fromEntries([...dark[1].matchAll(/--([\w-]+):\s*(#[0-9a-f]{6})/gi)]
     .map(([, key, color]) => [key, color]));
@@ -107,4 +111,49 @@ test('reader dark theme is legible and light remains the saved-preference defaul
   for (const html of ['master-notes.html','field-guide.html']) {
     assert.match(readFileSync(html,'utf8'), /data-theme="light"/);
   }
+});
+
+
+test('reader UI selects exactly one TOC destination and exposes mobile sticky navigation', () => {
+  assert.match(scripts, /const selectedAnchor = exact/);
+  assert.match(scripts, /link\.classList\.toggle\('here', selected\)/);
+  assert.match(scripts, /link\.setAttribute\('aria-current', 'location'\)/);
+  assert.match(scripts, /link\.removeAttribute\('aria-current'\)/);
+  assert.doesNotMatch(scripts, /link\.classList\.toggle\('here', !!target && sectionFromTarget\(target\) === index\)/);
+  assert.match(scripts, /reader-section-heading/);
+  assert.match(scripts, /← Previous/);
+  assert.match(scripts, /Next →/);
+  assert.match(stylesheet, /\.reader-paginated \.reader-section-nav\s*\{[^}]*position:sticky/s);
+  assert.match(stylesheet, /\.reader-paginated \.reader-section-footer\s*\{[^}]*position:fixed/s);
+  assert.match(stylesheet, /padding-bottom:calc\(6rem \+ env\(safe-area-inset-bottom\)\)/);
+  assert.match(stylesheet, /grid-template-columns:auto minmax\(0,1fr\) auto/);
+});
+
+
+test('audit actions are progressively disclosed but reading focus stays immediate', () => {
+  assert.match(scripts, /menu\.className = 'reader-audit-menu'/);
+  assert.match(scripts, /menu\.append\(auditSummary, actions\)/);
+  assert.match(scripts, /auditButtons\.forEach\(button => actions\.append\(button\)\)/);
+  assert.match(scripts, /'Audit tools'/);
+  assert.match(stylesheet, /\.reader-audit-menu > summary:focus-visible/);
+  assert.match(stylesheet, /#tools #focusbtn/);
+});
+
+
+test('reading position is saved locally, restored only without an explicit deep link and sized against the actual docks', () => {
+  assert.match(scripts, /positionKey = 'religion-reader-position-v1:' \+ location.pathname/);
+  assert.match(scripts, /if \(restoringPosition \|\| query \|\| auditStatus/);
+  assert.match(scripts, /localStorage\.setItem\(positionKey/);
+  assert.match(scripts, /else restorePosition\(savedPosition\)/);
+  assert.match(scripts, /if \(!restoringPosition\) return/);
+  assert.match(scripts, /new ResizeObserver\(measurePagers\)/);
+  assert.match(stylesheet, /scroll-padding-top:calc\(var\(--rk-nav-h,56px\) \+ var\(--rk-pager-height,80px\)/);
+  assert.match(stylesheet, /padding-bottom:calc\(var\(--rk-footer-height,64px\) \+ 1.5rem\)/);
+});
+
+
+test('legacy dark palette declarations do not override shared navigation colors', () => {
+  assert.doesNotMatch(stylesheet, /background:#5A3F4A|background:#32343A/);
+  assert.match(stylesheet, /@media\(max-height:420px\)/);
+  assert.match(stylesheet, /section :is\(\[id\],a,button,summary,input,select\)/);
 });

@@ -5,6 +5,7 @@ import { buildSearchIndex } from './build-search-index.mjs';
 import { buildPublicCatalog } from './build-public-catalog.mjs';
 import { buildTraditionsPage } from './build-traditions-profiles.mjs';
 import { buildRoadmapPage } from './build-public-roadmap.mjs';
+import { withReadingPreferences } from './public-reader-ui.mjs';
 
 const RESEARCH_READERS = [
   ['master-notes.html', 'Study Notes', 'The full study — audits, corrections, and the reading in progress.'],
@@ -62,6 +63,7 @@ const MISC_FILES = [
   'highlight-referral.js',
   'correction-form.js',
   'site-shell.css',
+  'reading-preferences.js',
   'reader-chapters.js',
   'reader-chapters.css',
   'research-page-nav.js',
@@ -478,6 +480,18 @@ fs.writeFileSync(path.join(output, 'index.html'), buildIndexHtml(identity), 'utf
 fs.writeFileSync(path.join(output, 'catalog.html'), buildPublicCatalog(), 'utf8');
 fs.writeFileSync(path.join(output, 'traditions.html'), buildTraditionsPage(), 'utf8');
 fs.writeFileSync(path.join(output, 'roadmap.html'), buildRoadmapPage(), 'utf8');
+
+// Every public library page, old or newly added, must inherit the shared
+// shell. Keep the internal app's separate interface outside this contract.
+for (const file of fs.readdirSync(output).filter(name => name.endsWith('.html'))) {
+  const html = fs.readFileSync(path.join(output, file), 'utf8');
+  if (!/<link\b[^>]*href=["']site-shell\.css["'][^>]*>/i.test(html) ||
+      !/<body\b[^>]*class=["'][^"']*\brk-with-sitebar\b/i.test(html)) {
+    throw new Error('Public page missing shared library UI: ' + file);
+  }
+  // A single built-site enhancement is inherited by old and new pages alike.
+  fs.writeFileSync(path.join(output, file), withReadingPreferences(html), 'utf8');
+}
 
 // Build search index from the reader HTML files already copied to dist
 const searchIndex = buildSearchIndex(output, { includePublicDiscovery: true });

@@ -33,10 +33,19 @@ setTimeout(() => {
         (child.textContent || '').trim().length > 16));
     const heading = active[0]?.querySelector('h1,h2,h3');
     const aboutOk = !!about?.querySelector('#sec-intro');
+    const titleSpacingOk = !!select && [...select.options].every(option => {
+      const section=chapters[Number(option.value)];
+      const heading=section?.querySelector(':scope > h2[id]') ||
+        section?.querySelector(':scope > h1[id]') ||
+        section?.querySelector(':scope > h3[id]') ||
+        section?.querySelector('h2[id],h1[id],h3[id]') || section;
+      const marker=heading?.querySelector(':scope > .num')?.textContent.trim();
+      return !marker || option.textContent.trim().startsWith(marker+' ');
+    });
     const firstOk = active.length === 1 && !!heading &&
       select && select.value === '0' &&
       !/Introduction/i.test(select.options[0].textContent) &&
-      chapters.length >= 3 && blanks.length === 0 && aboutOk && compactNavOk;
+      chapters.length >= 3 && blanks.length === 0 && aboutOk && compactNavOk && titleSpacingOk;
     let navOk = false;
     if (firstOk) {
       const old = select.value;
@@ -56,6 +65,41 @@ setTimeout(() => {
       jump.remove();
     }
     const isLaptop = innerWidth >= 900 && innerHeight >= 640;
+    const auditMenu = document.querySelector('.reader-audit-menu');
+    const toggle = document.querySelector('#toggleAudits');
+    const auditOk = !toggle || !!auditMenu && !auditMenu.open &&
+      auditMenu.contains(toggle) &&
+      !auditMenu.contains(document.querySelector('#focusbtn'));
+    const selectedLinks = [...document.querySelectorAll('#toc a.here')];
+    const singleCurrent = selectedLinks.length === 1 &&
+      selectedLinks[0].getAttribute('aria-current') === 'location';
+    const topPager = document.querySelector('.reader-section-nav');
+    const bottomPager = document.querySelector('.reader-section-footer');
+    const dockOk = isLaptop ? !!topPager && !!bottomPager :
+      getComputedStyle(topPager).position === (innerHeight <= 420 ? 'static' : 'sticky') &&
+      getComputedStyle(bottomPager).position === 'fixed';
+    const menu=document.getElementById('menu');
+    const correction=document.getElementById('cf-btn');
+    const menuPlaced=!!menu?.closest('.rk-sitebar-inner') &&
+      (innerWidth>1080 || getComputedStyle(menu).position==='static');
+    const correctionPlaced=!correction || !!correction.closest('#tools') &&
+      getComputedStyle(correction).position==='static';
+    const toolbar=document.getElementById('tools');
+    const toolsFit=innerWidth>899 || [...toolbar.querySelectorAll('button,summary')]
+      .filter(el=>el.getClientRects().length).every(el=>{
+        const rect=el.getBoundingClientRect(),bar=toolbar.getBoundingClientRect();
+        return rect.left>=bar.left-2&&rect.right<=bar.right+2&&rect.right<=innerWidth+2;
+      });
+    const focusTarget = topPager.querySelector('.reader-next:not(:disabled)') ||
+      topPager.querySelector('select');
+    focusTarget.focus({preventScroll:true});
+    const focusOk = document.activeElement === focusTarget &&
+      getComputedStyle(focusTarget).outlineStyle !== 'none';
+    const controlsFit = [...topPager.querySelectorAll('button,select'), ...bottomPager.querySelectorAll('button')]
+      .every(control => {
+        const rect = control.getBoundingClientRect();
+        return rect.width > 0 && rect.height >= 43 && rect.left >= -2 && rect.right <= innerWidth + 2;
+      });
     let laptopOk = true;
     if (isLaptop) {
       const mainBox = page.getBoundingClientRect();
@@ -68,10 +112,10 @@ setTimeout(() => {
         footerBox.bottom <= innerHeight + 5;
     }
     document.body.dataset.readerTopicSmoke =
-      (firstOk && navOk && hashOk && laptopOk) ? 'pass' : 'fail';
+      (firstOk && navOk && hashOk && laptopOk && singleCurrent && dockOk && auditOk && focusOk && controlsFit && menuPlaced && correctionPlaced && toolsFit) ? 'pass' : 'fail';
     document.body.dataset.readerTopicDetail = JSON.stringify({
       chapters:chapters.length,blank:blanks.map(s => s.id).slice(0,8),
-      firstOk,navOk,hashOk,laptopOk,compactNavOk,viewport:[innerWidth,innerHeight]
+      firstOk,navOk,hashOk,laptopOk,singleCurrent,dockOk,auditOk,compactNavOk,titleSpacingOk,focusOk,controlsFit,menuPlaced,correctionPlaced,toolsFit,viewport:[innerWidth,innerHeight]
     });
   } catch (error) {
     document.body.dataset.readerTopicSmoke = 'fail';
@@ -85,7 +129,7 @@ for name in ('master-notes', 'field-guide', 'history', 'sources',
     if '</body>' not in source:
         raise SystemExit(name + ': HTML document missing body terminator')
     Path(name + '.reader-smoke.html').write_text(
-        source.replace('</body>', probe + '\n</body>'), encoding='utf-8')
+        source.replace('</body>', '<script src="reading-preferences.js"></script>\n'+probe + '\n</body>'), encoding='utf-8')
 PY
 
 python3 -m http.server 8766 --bind 127.0.0.1 >/tmp/religion-reader-http.log 2>&1 &
@@ -106,7 +150,11 @@ if [[ "$READY" -ne 1 ]]; then
 fi
 
 for page in master-notes field-guide history sources other-side translations method-reference glossary; do
-  for size in 1280,800 390,844; do
+  sizes=(1280,800 390,844)
+  # Short CSS viewport approximates a 1280×900 desktop at 200% zoom.
+  # This is a reflow proxy, not an actual browser zoom or keyboard traversal test.
+  if [[ "$page" == master-notes ]]; then sizes+=(640,450); fi
+  for size in "${sizes[@]}"; do
     output="/tmp/religion-$page-$size-reader-dom.html"
     log="/tmp/religion-$page-$size-reader-chrome.log"
     "$BROWSER" --headless --no-sandbox --disable-gpu \
@@ -208,6 +256,19 @@ setTimeout(() => {
     if (!select || select.options.length < 4) {
       document.body.dataset.readerRoundtrip = 'fail-no-topics'; return;
     }
+    const settings = document.getElementById('rk-reading-settings');
+    settings?.click();
+    const dialog = document.querySelector('.rk-reading-dialog');
+    const size = document.getElementById('rk-reading-text');
+    if (!dialog?.open || !size) {
+      document.body.dataset.readerRoundtrip = 'fail-settings'; return;
+    }
+    size.value = 'large';
+    size.dispatchEvent(new Event('change', {bubbles:true}));
+    dialog.close();
+    if (document.body.dataset.rkText !== 'large') {
+      document.body.dataset.readerRoundtrip = 'fail-settings-apply'; return;
+    }
     select.value = '2';
     select.dispatchEvent(new Event('change', { bubbles:true }));
     const selected = document.querySelector('main > section:not([hidden])');
@@ -230,10 +291,12 @@ setTimeout(() => {
       getComputedStyle(document.querySelector('main')).overflow === 'hidden' &&
       getComputedStyle(section).overflowY === 'auto'
     );
-    document.body.dataset.readerRoundtrip = resumed && light && about && laptop
+    const preferences = document.body.dataset.rkText === 'large' &&
+      document.getElementById('rk-reading-text')?.value === 'large';
+    document.body.dataset.readerRoundtrip = resumed && light && about && laptop && preferences
       ? 'pass' : 'fail';
     document.body.dataset.readerRoundtripDetail = JSON.stringify({
-      resumed,light,about,laptop,id,active:active[0]?.id,viewport:[innerWidth,innerHeight]
+      resumed,light,about,laptop,preferences,id,active:active[0]?.id,viewport:[innerWidth,innerHeight]
     });
   }
 },0);
@@ -243,7 +306,8 @@ setTimeout(() => {
   if (sessionStorage.getItem('reader-roundtrip-stage') !== 'visiting-observations') return;
   const target = document.getElementById('s2-1');
   const source = target?.closest('main > section');
-  if (!source || source.hidden || document.documentElement.dataset.theme !== 'light') {
+  if (!source || source.hidden || document.documentElement.dataset.theme !== 'light' ||
+      document.body.dataset.rkText !== 'large') {
     document.body.dataset.readerRoundtrip = 'fail-deep-link'; return;
   }
   // Visit another topic by hash then use the browser Back action.
@@ -269,7 +333,7 @@ setTimeout(() => {
 for name, probe in [('master-notes',master_probe),('field-guide',field_probe)]:
     html = Path(name+'.html').read_text(encoding='utf-8')
     Path(name+'.return-smoke.html').write_text(
-        html.replace('</body>',probe+'\n</body>'),encoding='utf-8')
+        html.replace('</body>','<script src="reading-preferences.js"></script>\n'+probe+'\n</body>'),encoding='utf-8')
 PY
 
 for size in 1280,800 390,844; do

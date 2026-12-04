@@ -9,7 +9,7 @@ for(let i=0;i<args.length;i++){
  else if(args[i]==='--artifact-dir'&&args[i+1])artifact=path.resolve(args[++i]);
  else throw Error('Usage: regenerate-derived.mjs [--check] [--artifact-dir DIR]');
 }
-const paths=['master-notes.html','field-guide.html','history.html','sources.html','other-side.html','translations.html','method-reference.html','glossary.html','law-covenant.html','search-index.json','data/normalized/generated/'];
+const paths=['cited-persons.html','master-notes.html','field-guide.html','history.html','sources.html','other-side.html','translations.html','method-reference.html','glossary.html','law-covenant.html','search-index.json','data/normalized/generated/'];
 function git(a,env=process.env){
  const p=spawnSync('git',a,{env,encoding:'utf8',maxBuffer:64*1024*1024});
  if(p.error||p.status!==0)throw Error('git '+a.join(' ')+': '+(p.error?.message||p.stderr));
@@ -39,7 +39,29 @@ try{
    const names=changed.trim().split('\n').map(s=>s.split('\t'));
    if(names.every(a=>a.length===2 && a[0]==='M')){
      const files=names.map(a=>a[1]), textFiles=files.filter(f=>f!=='search-index.json');
-     const patch=textFiles.length?git(['diff','--cached','--no-color','--no-ext-diff','--full-index','--unified=0',revision,'--',...textFiles],env):'';
+     // Reuse exact old lines, including moved lines. This avoids massive diff
+     // expansion when generated records move or only their offsets change.
+     const lineCopies=textFiles.map(file=>{
+       const before=git(['rev-parse',revision+':'+file]).trim();
+       const after=git(['rev-parse',':'+file],env).trim();
+       const old=git(['show',revision+':'+file]).split('\n');
+       const next=fs.readFileSync(file,'utf8').split('\n');
+       const first=new Map();
+       old.forEach((line,i)=>{if(!first.has(line))first.set(line,i)});
+       const edits=[];
+       let previous=-2;
+       for(const line of next){
+         const at=old[previous+1]===line?previous+1:first.get(line);
+         if(at===undefined){edits.push(line);previous=-2;continue}
+         const last=edits.at(-1);
+         if(Array.isArray(last)&&last[0]+last[1]===at)last[1]++;
+         else edits.push([at,1]);
+         previous=at;
+       }
+       const restored=edits.flatMap(e=>Array.isArray(e)?old.slice(e[0],e[0]+e[1]):[e]).join('\n');
+       if(restored!==next.join('\n'))throw Error('Derived transport roundtrip failed: '+file);
+       return {file,before,after,edits};
+     });
      let search=null, transferable=true;
      if(files.includes('search-index.json')){
        const old=JSON.parse(git(['show',revision+':search-index.json']));
@@ -48,7 +70,7 @@ try{
        if(!Array.isArray(old)||!Array.isArray(next)||old.length!==next.length||suffix===null)transferable=false;
        else search={before:git(['rev-parse',revision+':search-index.json']).trim(),after:git(['rev-parse',':search-index.json'],env).trim(),length:next.length,suffix,edits:next.flatMap((x,i)=>JSON.stringify(x)===JSON.stringify(old[i])?[]:[[i,x]])};
      }
-     const payload=JSON.stringify({revision,files,patch,search});
+     const payload=JSON.stringify({revision,files,lineCopies,search});
      if(transferable && Buffer.byteLength(payload,'utf8')<=600000){
        const encoded=Buffer.from(payload,'utf8').toString('base64');
        console.log('DERIVED_REVIEW_BEGIN '+revision+' '+encoded.length);
