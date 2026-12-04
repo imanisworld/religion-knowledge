@@ -56,6 +56,11 @@ setTimeout(() => {
       jump.remove();
     }
     const isLaptop = innerWidth >= 900 && innerHeight >= 640;
+    const auditMenu = document.querySelector('.reader-audit-menu');
+    const toggle = document.querySelector('#toggleAudits');
+    const auditOk = !toggle || !!auditMenu && !auditMenu.open &&
+      auditMenu.contains(toggle) &&
+      !auditMenu.contains(document.querySelector('#focusbtn'));
     const selectedLinks = [...document.querySelectorAll('#toc a.here')];
     const singleCurrent = selectedLinks.length === 1 &&
       selectedLinks[0].getAttribute('aria-current') === 'location';
@@ -76,10 +81,10 @@ setTimeout(() => {
         footerBox.bottom <= innerHeight + 5;
     }
     document.body.dataset.readerTopicSmoke =
-      (firstOk && navOk && hashOk && laptopOk && singleCurrent && dockOk) ? 'pass' : 'fail';
+      (firstOk && navOk && hashOk && laptopOk && singleCurrent && dockOk && auditOk) ? 'pass' : 'fail';
     document.body.dataset.readerTopicDetail = JSON.stringify({
       chapters:chapters.length,blank:blanks.map(s => s.id).slice(0,8),
-      firstOk,navOk,hashOk,laptopOk,singleCurrent,dockOk,compactNavOk,viewport:[innerWidth,innerHeight]
+      firstOk,navOk,hashOk,laptopOk,singleCurrent,dockOk,auditOk,compactNavOk,viewport:[innerWidth,innerHeight]
     });
   } catch (error) {
     document.body.dataset.readerTopicSmoke = 'fail';
