@@ -1,5 +1,8 @@
 # Repository To-Do — verified working queue
 
+**Prophecy Christian interpretation source review — pass 03 (4 Dec 2026):** #293 field-parity implementation merged; do not repeat. Bounded author-passage retrieval for four existing framework readings (Psalm 22 and Isaiah 40:3); see `research/prophecy-audit/CHRISTIAN_INTERPRETATION_SOURCE_REVIEW_20261204_PASS03.md`. Four candidate attributions supported at narrow author/institution scope; not independent fulfillment evidence. Structured/public reading counts remain 18 passage-specific, 122 framework, 1 doctrine-only until synchronized, governed implementation. No historical verdict, public content or registry change; preserve original wording and source gates. Next integrate this memo, then implement only the four scoped changes.
+
+
 **#308 governance correction (4 Dec 2026):** Initial corpus 47440690893 and preflight 47440691121 passed; governance 47440690891 rejected missing changed-reader research-review declaration. Added explicit reader locations and structured, bounded source-access metadata for IL-JOHN-001, IL-SIRACH-001 and IL-TZARAAT-001 only; corrected Sirach introduction locator to completion by c.175 BCE and recorded NRSVue verse footnote. All 265 existing IDs, claim wording, status and confidence preserved. The earlier note that registry was untouched refers to the initial candidate only. No independent specialist review or manuscript collation. Exact-head validation required; no production promotion.
 
 
