@@ -11,3 +11,6 @@ Owner direction, 4 December 2026. Main is production; dev is integration.
 
 ## Administrative enforcement
 Branch-protection read returned 403, repository rulesets list was empty. Authorized administrator must verify/enable PR-only main changes, required up-to-date Integration preflight/corpus/governance checks, no force pushes/deletion, and required production approval. Do not require path-filtered jobs on unrelated changes. Optional production environment approval adds a separate deployment barrier. No administrative enforcement or hosted preview claimed.
+
+
+For committed public-derived files only, failed-generation CI also emits a bounded exact-base text transport for clients unable to retrieve ZIP contents. The ZIP remains available. Verify original and generated Git blob hashes before applying; never automatically push or include private material.
