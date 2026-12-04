@@ -31,6 +31,7 @@ test('public roadmap fails closed on private paths, unknown fields, invalid date
 test('generated page contains only curated statuses and public reader destinations',()=>{
   const root='dist/reader-site',html=fs.readFileSync(path.join(root,'roadmap.html'),'utf8');
   assert.equal(html,buildRoadmapPage(data));
+  assert.equal((html.match(/<script src="reading-preferences\.js"><\/script>/g)||[]).length,1);
   assert.match(html,/<h1>Public Research Roadmap &amp; Updates<\/h1>/);
   assert.match(html,/Status last reviewed <time datetime="/);
   for(const e of data.entries){

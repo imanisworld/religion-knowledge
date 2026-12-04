@@ -64,6 +64,25 @@
   const locationLabel = document.querySelector('#reader-current');
   const hereLabel = document.querySelector('#here');
   const filters = Array.from(document.querySelectorAll('.filt'));
+
+  // Audit controls support research review, but should not occupy the default
+  // reading workspace. Keep the existing buttons and their event handlers.
+  const auditToolbar = document.querySelector('#tools');
+  const auditButtons = auditToolbar
+    ? Array.from(auditToolbar.querySelectorAll('#toggleAudits, .filt')) : [];
+  let auditSummary = null;
+  if (auditToolbar && auditButtons.length) {
+    const menu = document.createElement('details');
+    menu.className = 'reader-audit-menu';
+    auditSummary = document.createElement('summary');
+    auditSummary.textContent = 'Audit tools';
+    const actions = document.createElement('div');
+    actions.className = 'reader-audit-actions';
+    menu.append(auditSummary, actions);
+    auditButtons[0].before(menu);
+    auditButtons.forEach(button => actions.append(button));
+    auditToolbar.querySelector('.reader-tool-label')?.remove();
+  }
   let active = 0;
   let query = '';
   let auditStatus = '';
@@ -75,9 +94,18 @@
       section.querySelector('h2[id],h1[id],h3[id]') || section;
   }
 
+  function headingText(target, fallback = '') {
+    const label = (target.textContent || fallback).replace(/\s+/g, ' ').trim();
+    const marker = target.querySelector(':scope > .num');
+    const number = marker?.textContent.trim();
+    // The rendered heading uses a flex gap around the numbered span, but
+    // textContent does not. Preserve that gap in pickers and breadcrumbs.
+    return number && label.startsWith(number) && !label.startsWith(number + ' ')
+      ? number + ' ' + label.slice(number.length).trim()
+      : label;
+  }
   function title(section, index) {
-    const target = heading(section);
-    return (target.textContent || 'Section ' + index).replace(/\s+/g, ' ').trim();
+    return headingText(heading(section), 'Section ' + index);
   }
 
   const names = sections.map(title);
@@ -85,13 +113,52 @@
   // A URL fragment always wins over saved progress, especially when following
   // a cited passage from another reader. No history/hash is rewritten on load.
   const readerProgressKey = 'religion-reader-topic:' + location.pathname;
+  const positionKey = 'religion-reader-position-v1:' + location.pathname;
+  let restoringPosition = true;
+  let positionTimer;
+  function readPosition() {
+    try {
+      const value = JSON.parse(localStorage.getItem(positionKey) || 'null');
+      return value && typeof value.id === 'string' && Number.isFinite(value.fraction) &&
+        value.fraction >= 0 && value.fraction <= 1 ? value : null;
+    } catch (_) { return null; }
+  }
+  function scrollMetrics(section) {
+    const laptop = window.matchMedia('(min-width:900px) and (min-height:640px)').matches;
+    if (laptop) return {offset:section.scrollTop,range:Math.max(0,section.scrollHeight-section.clientHeight),laptop};
+    const header = document.querySelector('.rk-sitebar')?.getBoundingClientRect().height || 0;
+    const topDock = getComputedStyle(wrapper).position === 'sticky' ? wrapper.getBoundingClientRect().height : 0;
+    const bottomDock = footer.getBoundingClientRect().height;
+    const top = header + topDock + 8;
+    const rect = section.getBoundingClientRect();
+    return {offset:Math.max(0,top-rect.top),range:Math.max(0,rect.height-(innerHeight-top-bottomDock)),laptop,top};
+  }
+  function savePosition() {
+    if (restoringPosition || query || auditStatus || sections[active].hidden) return;
+    const {offset,range} = scrollMetrics(sections[active]);
+    const fraction = range > 0 ? Math.max(0,Math.min(1,offset/range)) : 0;
+    try { localStorage.setItem(positionKey, JSON.stringify({id:sections[active].id,fraction})); } catch (_) {}
+  }
+  function queuePosition() {
+    if (restoringPosition) return;
+    clearTimeout(positionTimer);
+    positionTimer = setTimeout(savePosition,180);
+  }
+  function restorePosition(saved) {
+    if (!saved || saved.id !== sections[active].id || saved.fraction <= 0) return;
+    const section = sections[active];
+    const {range,laptop,top} = scrollMetrics(section);
+    if (laptop) section.scrollTop = saved.fraction*range;
+    else window.scrollTo({top:window.scrollY + section.getBoundingClientRect().top - top + saved.fraction*range,behavior:'instant'});
+  }
   function saveCurrentTopic(index) {
     try { sessionStorage.setItem(readerProgressKey, sections[index].id); } catch (_) {}
   }
   function previousTopicIndex() {
     let id = '';
     try { id = sessionStorage.getItem(readerProgressKey) || ''; } catch (_) {}
-    return id ? sections.findIndex(section => section.id === id) : -1;
+    const savedId = id || readPosition()?.id;
+    return savedId ? sections.findIndex(section => section.id === savedId) : -1;
   }
   sections.forEach((section, i) => {
     section.tabIndex = 0;
@@ -102,14 +169,16 @@
   wrapper.className = 'reader-section-nav';
   wrapper.setAttribute('aria-label', 'Reading section');
   wrapper.innerHTML =
-    '<div class="reader-section-title">Read one section at a time</div>' +
+    '<div class="reader-section-heading">' +
+      '<span class="reader-section-title">Reading section</span>' +
+      '<span class="reader-section-status" role="status" aria-live="polite"></span>' +
+    '</div>' +
     '<div class="reader-section-controls">' +
+      '<button type="button" class="reader-prev" aria-label="Previous reading section">← Previous</button>' +
       '<label for="reader-section-select">Choose a topic</label>' +
       '<select id="reader-section-select" aria-label="Choose a reading section"></select>' +
-      '<button type="button" class="reader-prev">Previous</button>' +
-      '<button type="button" class="reader-next">Next</button>' +
-    '</div>' +
-    '<p class="reader-section-status" role="status" aria-live="polite"></p>';
+      '<button type="button" class="reader-next" aria-label="Next reading section">Next →</button>' +
+    '</div>';
 
   const select = wrapper.querySelector('select');
   let chapterGroup = null;
@@ -117,7 +186,7 @@
     const chapter = section.querySelector(':scope > h1[id]');
     if (chapter) {
       chapterGroup = document.createElement('optgroup');
-      chapterGroup.label = chapter.textContent.trim();
+      chapterGroup.label = headingText(chapter);
       select.append(chapterGroup);
     }
     const option = document.createElement('option');
@@ -132,12 +201,23 @@
   footer.className = 'reader-section-footer';
   footer.setAttribute('aria-label', 'Next or previous section');
   footer.innerHTML =
-    '<button type="button" class="reader-prev">Previous section</button>' +
+    '<button type="button" class="reader-prev" aria-label="Previous reading section">← Previous</button>' +
     '<span class="reader-footer-count" aria-hidden="true"></span>' +
-    '<button type="button" class="reader-next">Next section</button>';
+    '<button type="button" class="reader-next" aria-label="Next reading section">Next →</button>';
   sections[sections.length - 1].after(footer);
 
   const controls = [wrapper, footer];
+  const root = document.documentElement;
+  function measurePagers() {
+    root.style.setProperty('--rk-pager-height', Math.ceil(wrapper.getBoundingClientRect().height) + 'px');
+    root.style.setProperty('--rk-footer-height', Math.ceil(footer.getBoundingClientRect().height) + 'px');
+  }
+  if (typeof ResizeObserver === 'function') {
+    const observer = new ResizeObserver(measurePagers);
+    observer.observe(wrapper);
+    observer.observe(footer);
+  }
+  window.addEventListener('resize', measurePagers, {passive:true});
   const options = Array.from(select.options);
 
   function matching(index) {
@@ -170,9 +250,10 @@
   }
   function show(index, { navigate = false, scroll = false } = {}) {
     if (index < 0 || index >= sections.length) return;
+    if (navigate) restoringPosition = false;
     active = index;
-    saveCurrentTopic(index);
     const hits = available();
+    if (!query && !auditStatus && hits.length) saveCurrentTopic(index);
     sections.forEach((section, i) => {
       section.hidden = hits.length === 0 || i !== index;
       section.setAttribute('aria-hidden', String(hits.length === 0 || i !== index));
@@ -184,7 +265,9 @@
     const state = query || auditStatus
       ? (position < 0 ? 'No matching section' : 'Match ' + (position + 1) + ' of ' + hits.length)
       : 'Section ' + (index + 1) + ' of ' + sections.length;
-    wrapper.querySelector('.reader-section-status').textContent = state + ' · ' + names[index];
+    // State is visible once in each stationary pager; the selected topic is
+    // already shown in the selector and the breadcrumb.
+    wrapper.querySelector('.reader-section-status').textContent = state;
     footer.querySelector('.reader-footer-count').textContent = state;
     if (locationLabel) locationLabel.textContent = names[index];
     if (hereLabel) hereLabel.textContent = names[index];
@@ -197,10 +280,24 @@
       });
     });
     if (toc) {
-      toc.querySelectorAll('a[href^="#"]').forEach(link => {
-        const anchor = link.getAttribute('href').slice(1);
-        const target = anchor && document.getElementById(decodeURIComponent(anchor));
-        link.classList.toggle('here', !!target && sectionFromTarget(target) === index);
+      const links = Array.from(toc.querySelectorAll('a[href^="#"]'));
+      const hashId = decodeURIComponent(location.hash.replace(/^#/, ''));
+      const hashTarget = hashId && document.getElementById(hashId);
+      // On explicit topic navigation, highlight its heading. On deep links,
+      // highlight the exact visible TOC entry where possible. Never mark
+      // every child of an active chapter as selected.
+      const exact = !navigate && sectionFromTarget(hashTarget) === index &&
+        links.find(link => decodeURIComponent(link.getAttribute('href').slice(1)) === hashId);
+      const selectedAnchor = exact
+        ? hashId
+        : firstAnchor(index);
+      links.forEach(link => {
+        const anchor = decodeURIComponent(link.getAttribute('href').slice(1));
+        const target = anchor && document.getElementById(anchor);
+        const selected = anchor === selectedAnchor;
+        link.classList.toggle('here', selected);
+        if (selected) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
         const linkedSection = sectionFromTarget(target);
         link.classList.toggle('dim', !!(query || auditStatus) &&
           (linkedSection < 0 || !matching(linkedSection)));
@@ -219,7 +316,7 @@
     if (scroll) {
       // Return to the reader controls, rather than the document masthead.
       if (!window.matchMedia('(min-width:900px) and (min-height:640px)').matches) {
-        wrapper.scrollIntoView({ block: 'start', behavior: 'auto' });
+        sections[index].scrollIntoView({ block: 'start', behavior: 'instant' });
       }
     }
   }
@@ -255,6 +352,12 @@
       const next = auditStatus === button.dataset.st ? '' : button.dataset.st;
       auditStatus = next;
       filters.forEach(b => b.classList.toggle('on', b.dataset.st === next && !!next));
+      if (auditSummary) {
+        const activeButton = filters.find(b => b.classList.contains('on'));
+        auditSummary.textContent = activeButton
+          ? 'Audit tools · ' + activeButton.textContent.replace('⚑', '').trim()
+          : 'Audit tools';
+      }
       if (auditStatus) {
         sections.forEach(section => section.querySelectorAll('.audit').forEach(audit => {
           audit.open = audit.dataset.status === auditStatus;
@@ -297,6 +400,7 @@
     }
     const index = sectionFromTarget(target);
     if (index < 0) return;
+    restoringPosition = false;
     if ((query || auditStatus) && !matching(index)) {
       query = ''; auditStatus = '';
       if (search) search.value = '';
@@ -308,8 +412,12 @@
       document.querySelector('#overlay')?.classList.remove('show');
     }
   }, true);
-  window.addEventListener('hashchange', () => openHashTarget());
+  window.addEventListener('hashchange', () => {
+    restoringPosition = false;
+    openHashTarget();
+  });
   window.addEventListener('popstate', () => {
+    restoringPosition = false;
     if (!openHashTarget()) show(0);
   });
 
@@ -330,15 +438,27 @@
   // Report progress for that region rather than only for the page itself.
   const progressBar = document.querySelector('#progress i');
   sections.forEach(section => section.addEventListener('scroll', () => {
-    if (!progressBar || section.hidden) return;
+    if (section.hidden) return;
+    queuePosition();
+    if (!progressBar) return;
     const remaining = section.scrollHeight - section.clientHeight;
     progressBar.style.width = (remaining > 0 ? section.scrollTop / remaining * 100 : 100) + '%';
   }, { passive: true }));
 
   document.documentElement.classList.add('reader-paginated');
-  if (!openHashTarget({ scroll: false })) {
+  measurePagers();
+  const savedPosition = readPosition();
+  const explicitTarget = openHashTarget({ scroll: false });
+  if (!explicitTarget) {
     const previous = previousTopicIndex();
     show(previous >= 0 ? previous : 0);
   }
-  if (location.hash) requestAnimationFrame(() => openHashTarget());
+  window.addEventListener('scroll', queuePosition, {passive:true});
+  window.addEventListener('pagehide', savePosition);
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    if (!restoringPosition) return;
+    if (explicitTarget) openHashTarget();
+    else restorePosition(savedPosition);
+    restoringPosition = false;
+  }));
 })();
