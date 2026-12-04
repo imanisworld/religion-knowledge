@@ -8,6 +8,18 @@
 
 ---
 
+## Website audit checkpoint — 4 December 2026 (US Eastern)
+
+**Read first:** [Website audit and agent handoff](docs/ui/website-audit-20261204.md). Baseline `58a4907`; documentation of completed inspection and open defects only. This supplements the October checkpoint below and does not invalidate prior deployed fixes or change research approval status.
+
+- Completed: project inventory, 16-document editorial screening (98 higher-priority / 539 broad candidate lines), triage of the 73 Study Notes/Observations priority matches, static inspection of 40 Comparison Tables links, and inspection of generated Observations HTML/Search output. Do not repeat these baseline passes without a changed scope or regression purpose.
+- **Highest priority confirmed defects:** AUD-013 (superseded original claims visible before collapsed corrections), AUD-014 (Search surfaces superseded claims without a warning), AUD-015 (literal Markdown labels), and AUD-016 (untested study prediction presented categorically). Existing §12.4 correction can be reused; preserve audit history. Implementation is still open.
+- Discovery gaps: Catalog/Traditions absent from global Search; interactive Timeline intentionally not deployed. Coordinate coverage and teaching comparisons through #245, #220, #196 and #95. Draft [#257](https://github.com/imanisworld/religion-knowledge/pull/257) already advances passage-checked tradition teachings; no duplicate batch, no canonical/public promotion without gates.
+- Visual acceptance remains blocked/unverified; October UI work (#210/#230/#235/#248) stays implemented. QA-only #251 remains draft at inspection. No redesign without a specific demonstrated defect.
+- Agent rule: carry forward completed work, preserve concurrent work and source restrictions, reconcile against latest main, update this status and TODO in each relevant change. Distinguish inspection, implementation, merge, CI, deployment and visual verification.
+
+---
+
 ## Latest verified checkpoint — 20 October 2026 (US Eastern)
 
 The following are distinct statuses: **merged to `main`**, **deployed**, **automated-test passed**, **human visual-reviewed**, and **research approved for public publication**. One status does not imply another.

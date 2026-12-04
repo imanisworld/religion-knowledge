@@ -12,6 +12,14 @@ Write for curious readers who may know nothing about the Bible, ancient history,
 
 **Scoped release exception (owner authorization, 20 Oct 2026):** The bounded Biblical Prophecy Audit (PR #202) and Illness Explanations (PR #213) may progress through integration and publication with their AI-reviewed evidence limitations explicitly disclosed. Outside specialist review is waived for these two editions only. This does not relax source-attribution requirements, authorize unverifiable Cited Persons promotions on PR #212, or lift the general consolidation freeze for other new research. Preserve existing Traditions navigation and generated outputs, and require current-main reconciliation plus green integrated CI before each merge.
 
+## Current website audit / agent carry-forward (4 Dec 2026)
+
+Before opening a new branch or changing public content, read [STATUS.md](STATUS.md), [TODO.md](TODO.md) and [the December website audit](docs/ui/website-audit-20261204.md), then check current main and related active PRs. Continue the existing queue rather than repeating completed baseline scans, research triage, or merged UI changes. Update the three tracking records with every material change, including exact commit/PR, what was implemented, validation evidence, blockers and remaining work. Never label a draft, CI pass or prior deployment as current visual acceptance.
+
+Current priority: AUD-013/014, corrected-first reader presentation and correction-aware Search. The original claims, audit dates, attribution, source qualifications and audit trail remain preserved in canonical Markdown under convention 3 below. Public presentation should lead with the reviewed current conclusion and clearly label historical superseded statements; Search should not surface a known superseded claim as current. Implement this in the generators with regression tests, not by manually editing generated HTML or erasing historical records. Where multiple audits or unresolved claims prevent a safe current conclusion, retain uncertainty and require an explicit reviewed mapping.
+
+Follow the existing plain-language rule; remove formulaic contrasts and AI commentary without altering quotations or substantive scholarly distinctions. Coordinate accuracy/bias review for claims requiring new evidence. Preserve #210/#230/#235/#248; #251 is QA-only, and #257 already carries an internal tradition-teachings/comparison batch. Retain consolidation freeze and publication gates. No automatic Timeline publication, data promotion, or second redesign.
+
 ## Repo structure
 
 ```
