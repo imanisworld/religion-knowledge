@@ -94,9 +94,18 @@
       section.querySelector('h2[id],h1[id],h3[id]') || section;
   }
 
+  function headingText(target, fallback = '') {
+    const label = (target.textContent || fallback).replace(/\s+/g, ' ').trim();
+    const marker = target.querySelector(':scope > .num');
+    const number = marker?.textContent.trim();
+    // The rendered heading uses a flex gap around the numbered span, but
+    // textContent does not. Preserve that gap in pickers and breadcrumbs.
+    return number && label.startsWith(number) && !label.startsWith(number + ' ')
+      ? number + ' ' + label.slice(number.length).trim()
+      : label;
+  }
   function title(section, index) {
-    const target = heading(section);
-    return (target.textContent || 'Section ' + index).replace(/\s+/g, ' ').trim();
+    return headingText(heading(section), 'Section ' + index);
   }
 
   const names = sections.map(title);
@@ -138,7 +147,7 @@
     const chapter = section.querySelector(':scope > h1[id]');
     if (chapter) {
       chapterGroup = document.createElement('optgroup');
-      chapterGroup.label = chapter.textContent.trim();
+      chapterGroup.label = headingText(chapter);
       select.append(chapterGroup);
     }
     const option = document.createElement('option');
