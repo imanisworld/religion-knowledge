@@ -66,11 +66,11 @@ These are the hard anchors. They are physical objects with dates, and they are n
 
 **What it is.** <cite index="57-1">Three near-identical complete hexagonal clay prisms — the Taylor and Jerusalem Prisms (691 BC) and the ISAC prism (689 BC) — plus at least eight fragmentary prisms in the British Museum.</cite> The Chicago copy is in the Institute for the Study of Ancient Cultures.
 
-**What it says.** The Assyrian king's own annals of his 701 BCE campaign, describing the capture of Levantine cities and the siege of Jerusalem — with the famous line that he shut Hezekiah up like a bird in a cage.
+**What it says.** The Assyrian king's annals of the 701 BCE campaign describe captured cities and Hezekiah confined in Jerusalem. The prism does not explicitly describe a siege of Jerusalem or claim its capture ([Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism)).
 
-**What makes it exceptional.** <cite index="57-1">It gives a different perspective on these events from the Books of Kings, and some passages in 2 Kings 18–19 agree with at least a few of the claims on the prism.</cite> The prism records tribute and the shutting-up, and does **not** claim Jerusalem was taken. 2 Kings says the siege lifted. Two hostile sources, one event, compatible facts, incompatible explanations.
+**What makes it exceptional.** <cite index="57-1">It gives a different perspective on these events from the Books of Kings, and some passages in 2 Kings 18–19 agree with at least a few of the claims on the prism.</cite> The prism records tribute and confinement. [2 Kings 18](https://bible.usccb.org/bible/2kings/18) also reports tribute; [2 Kings 19](https://bible.usccb.org/bible/2kings/19) describes divine deliverance. The sources corroborate the campaign while differing in details and explanations.
 
-**This is the best-corroborated event in the Hebrew Bible.** ⟨INFERENCE — a judgement about relative strength, not a quoted finding⟩ Give that corroboration its full weight while keeping historical agreement separate from theological explanation.
+**The 701 BCE campaign against Judah is well corroborated.** This corroboration concerns the historical campaign, not independent confirmation of every detail or theological explanation.
 
 → [Translation (Livius.org)](https://www.livius.org/sources/content/anet/287-the-sennacherib-prism/) · [Background (Wikipedia)](https://en.wikipedia.org/wiki/Sennacherib's_Annals)
 
