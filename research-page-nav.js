@@ -21,14 +21,16 @@
     }
     const previous = document.createElement('button');
     previous.type = 'button';
-    previous.textContent = 'Previous';
+    previous.textContent = '← Previous';
+    previous.setAttribute('aria-label', 'Previous ' + (label.includes('case') || label.includes('Case') ? 'case' : label.includes('Table') ? 'table page' : 'section'));
     const next = document.createElement('button');
     next.type = 'button';
-    next.textContent = 'Next';
+    next.textContent = 'Next →';
+    next.setAttribute('aria-label', 'Next ' + (label.includes('case') || label.includes('Case') ? 'case' : label.includes('Table') ? 'table page' : 'section'));
     const status = document.createElement('span');
     status.className = 'rk-pager-status';
     status.setAttribute('aria-live', 'polite');
-    nav.append(title, select, previous, next, status);
+    nav.append(title, previous, select, next, status);
     return {nav, select, previous, next, status};
   }
 
