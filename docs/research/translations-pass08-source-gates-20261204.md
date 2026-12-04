@@ -38,3 +38,13 @@ These would need a scoped PR with regenerated readers, Search and normalized dat
 - Search-only leads: Macintosh abstract wording, Condren 2024, Wright 1986 JTS, and the 1952 RSV burning newspaper excerpts.
 
 Next action for this gate set: obtain the full texts of Burer & Wallace, Belleville, Hoover, O'Neill, Macintosh and Condren, plus the DigitalNC OCR. Then decide whether to implement refinements 1–4 through a governed PR. No production promotion.
+
+## Implementation addendum (4 Dec 2026, PR #313)
+
+Refinements 1–4 were implemented after rechecking each source the same day, directly on BibleGateway: the ESV Genesis 3:16 and 4:7 page (labelled Text Edition: 2025), the Romans 16:7 parallel in NRSVue, ESV, NET and KJV, and the NRSVue version page with the SBL preface. All edits are additions; no existing sentence was removed.
+
+1. §4: a new bullet gives the current online ESV wording and the "Or *to*, or *toward*, or *against*" footnote, with the caution about the print rollout retained. Registry entry TR-ESV-003.
+2. §5 Romans 16:7: a new paragraph records each edition's reading. NRSVue has "prominent among the apostles", ESV 2025 and NET have "well known to the apostles", and KJV has "of note among the apostles". It also records NET's note citing Burer & Wallace. The Greek is not adjudicated. Registry entry TR-JUNIA-002.
+3. §3: the preface's bounded policy is quoted after the existing sentence, which is kept rather than replaced as originally proposed, so the text stays additive. The quotation covers the patriarchal-culture limit and the occasional retention of "he/him" in legal texts in Leviticus and Deuteronomy. Registry entry TR-NRSVUE-002.
+4. All three entries are `direct_textual` and `verified_with_qualification`, limited to edition wording. No lexical conclusion was registered.
+

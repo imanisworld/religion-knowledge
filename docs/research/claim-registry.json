@@ -9761,5 +9761,125 @@
         }
       ]
     }
+  },
+  {
+    "claim_id": "TR-ESV-003",
+    "claim_text": "The ESV Text Edition 2025, as served online by BibleGateway, renders Genesis 3:16 and 4:7 with 'for' and 'and', and footnotes both verses 'Or to, or toward, or against'.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "ESV Text Edition 2025, Genesis 3:16 and 4:7 with footnotes (BibleGateway)",
+        "locator": "https://www.biblegateway.com/passage/?search=Genesis+3%3A16%3BGenesis+4%3A7&version=ESV"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Online text only; printed copies may differ during the publisher's phased rollout. The footnote shows the publisher keeps an adversative option open; it does not settle the meaning of the Hebrew.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "translations.html",
+        "anchor": "#s4"
+      }
+    ],
+    "notes": "Online edition read 2026-12-04; no print copy checked. Complements TR-ESV-002 (publisher announcement).",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Wording and footnotes of two verses in one online edition",
+      "limitations": "No print inventory; lexical meaning of 'el and teshuqah not adjudicated.",
+      "competing_views": "Lexical studies (Macintosh 2016; Condren 2024) not read in full.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Genesis 3:16 and 4:7 text and footnotes; page labelled Text Edition: 2025"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "TR-JUNIA-002",
+    "claim_text": "Current editions divide on Romans 16:7: NRSVue reads 'prominent among the apostles', ESV (Text Edition 2025) and NET read 'well known to the apostles', KJV reads 'of note among the apostles'; NET's note cites Burer and Wallace for the elative reading.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Romans 16:7 in NRSVue, ESV, NET and KJV with notes (BibleGateway parallel)",
+        "locator": "https://www.biblegateway.com/passage/?search=Romans+16%3A7&version=NRSVUE%3BESV%3BNET%3BKJV"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Edition choices record each committee's decision; they are not evidence for which Greek reading is correct. See TR-JUNIA-001 for the competing scholarly arguments.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "translations.html",
+        "anchor": "#s5"
+      }
+    ],
+    "notes": "Online texts read 2026-12-04; print editions not checked.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Wording and notes of Romans 16:7 in four online editions",
+      "limitations": "Online texts only; the underlying Greek arguments are not adjudicated.",
+      "competing_views": "Burer and Wallace (2001) vs Belleville (2005); full articles not read (TR-JUNIA-001).",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Romans 16:7 text and footnotes in NRSVue, ESV, NET, KJV; ESV page labelled Text Edition: 2025"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "TR-NRSVUE-002",
+    "claim_text": "The NRSVue preface states a bounded gender-language policy: masculine-oriented language is removed when this does not alter passages reflecting ancient patriarchal culture, and 'he' or 'him' is retained only occasionally, for example in several legal texts in Leviticus and Deuteronomy.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "SBL, Preface to the NRSV Updated Edition, as reproduced on BibleGateway's NRSVue version page",
+        "locator": "https://www.biblegateway.com/versions/New-Revised-Standard-Version-Updated-Edition-NRSVue-Bible/"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Third-party reproduction; the printed preface wording was not compared. A stated policy does not show how consistently it was applied in each passage.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "translations.html",
+        "anchor": "#s3"
+      }
+    ],
+    "notes": "BibleGateway reproduction read 2026-12-04; biblia.com preface redirected to a sign-in host and was not read.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Stated gender-language policy in the NRSVue preface",
+      "limitations": "Third-party reproduction; application in individual passages not checked.",
+      "competing_views": "Critics and supporters of inclusive-language translation were not surveyed.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Preface section on gender language, including the Leviticus and Deuteronomy example"
+        }
+      ]
+    }
   }
 ]
