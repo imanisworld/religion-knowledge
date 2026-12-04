@@ -3,6 +3,14 @@
   'use strict';
   const main = document.querySelector('main');
   if (!main || document.body.matches('.rk-landing-page,.rk-search-page')) return;
+  // Put the existing navigation trigger in the header, not over the text.
+  const menu = document.getElementById('menu');
+  const header = document.querySelector('.rk-sitebar-inner');
+  if (menu && header && document.body.classList.contains('rk-reader-page')) {
+    header.prepend(menu);
+    header.classList.add('rk-has-reader-menu');
+    menu.setAttribute('aria-controls','rail');
+  }
   const key = 'religion-reader-preferences-v1';
   const groups = [
     {id:'text', title:'Text size', options:[['standard','Standard'],['large','Large'],['larger','Extra large']]},

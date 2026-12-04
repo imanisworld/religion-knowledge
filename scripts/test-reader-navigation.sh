@@ -78,6 +78,12 @@ setTimeout(() => {
     const dockOk = isLaptop ? !!topPager && !!bottomPager :
       getComputedStyle(topPager).position === (innerHeight <= 420 ? 'static' : 'sticky') &&
       getComputedStyle(bottomPager).position === 'fixed';
+    const menu=document.getElementById('menu');
+    const correction=document.getElementById('cf-btn');
+    const menuPlaced=!!menu?.closest('.rk-sitebar-inner') &&
+      (innerWidth>1080 || getComputedStyle(menu).position==='static');
+    const correctionPlaced=!correction || !!correction.closest('#tools') &&
+      getComputedStyle(correction).position==='static';
     const focusTarget = topPager.querySelector('.reader-next:not(:disabled)') ||
       topPager.querySelector('select');
     focusTarget.focus({preventScroll:true});
@@ -100,10 +106,10 @@ setTimeout(() => {
         footerBox.bottom <= innerHeight + 5;
     }
     document.body.dataset.readerTopicSmoke =
-      (firstOk && navOk && hashOk && laptopOk && singleCurrent && dockOk && auditOk && focusOk && controlsFit) ? 'pass' : 'fail';
+      (firstOk && navOk && hashOk && laptopOk && singleCurrent && dockOk && auditOk && focusOk && controlsFit && menuPlaced && correctionPlaced) ? 'pass' : 'fail';
     document.body.dataset.readerTopicDetail = JSON.stringify({
       chapters:chapters.length,blank:blanks.map(s => s.id).slice(0,8),
-      firstOk,navOk,hashOk,laptopOk,singleCurrent,dockOk,auditOk,compactNavOk,titleSpacingOk,focusOk,controlsFit,viewport:[innerWidth,innerHeight]
+      firstOk,navOk,hashOk,laptopOk,singleCurrent,dockOk,auditOk,compactNavOk,titleSpacingOk,focusOk,controlsFit,menuPlaced,correctionPlaced,viewport:[innerWidth,innerHeight]
     });
   } catch (error) {
     document.body.dataset.readerTopicSmoke = 'fail';
@@ -117,7 +123,7 @@ for name in ('master-notes', 'field-guide', 'history', 'sources',
     if '</body>' not in source:
         raise SystemExit(name + ': HTML document missing body terminator')
     Path(name + '.reader-smoke.html').write_text(
-        source.replace('</body>', probe + '\n</body>'), encoding='utf-8')
+        source.replace('</body>', '<script src="reading-preferences.js"></script>\n'+probe + '\n</body>'), encoding='utf-8')
 PY
 
 python3 -m http.server 8766 --bind 127.0.0.1 >/tmp/religion-reader-http.log 2>&1 &

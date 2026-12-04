@@ -694,3 +694,37 @@ body.rk-reader-page{font-size:18px;line-height:1.65}
 :is(.rk-reading-trigger,.rk-reading-dialog :is(button,select)):focus-visible {
   outline:var(--rk-focus-width) solid var(--accent);outline-offset:2px
 }
+
+/* Keep the reader menu out of the passage and breadcrumb at every width. */
+.rk-reader-page .rk-sitebar-inner > #menu {
+  position:static;flex:none;width:44px;height:44px;padding:0;
+  margin:0;align-items:center;justify-content:center;
+  color:var(--rk-ink);background:var(--rk-paper);
+  border:1px solid var(--rk-rule);border-radius:var(--rk-control-radius);
+}
+.rk-reader-page .rk-sitebar-inner > #menu:focus-visible {
+  outline:var(--rk-focus-width) solid var(--rk-accent);outline-offset:2px
+}
+@media(max-width:1080px) {
+  .rk-reader-page .rk-sitebar-inner > #menu {display:grid!important;place-items:center}
+  html.focus-reading .rk-reader-page .rk-sitebar-inner > #menu {display:none!important}
+}
+@media(max-width:720px) {
+  .rk-sitebar-inner.rk-has-reader-menu {grid-template-columns:auto minmax(0,1fr) auto}
+  .rk-has-reader-menu > #menu {grid-column:1;grid-row:1}
+  .rk-has-reader-menu > .rk-brand {grid-column:2;grid-row:1;overflow-wrap:anywhere}
+  .rk-has-reader-menu > .rk-site-control {grid-column:3;grid-row:1}
+  .rk-has-reader-menu > .rk-global-nav {grid-column:1/-1}
+  html.focus-reading .rk-has-reader-menu {grid-template-columns:minmax(0,1fr) auto}
+  html.focus-reading .rk-has-reader-menu > .rk-brand {grid-column:1}
+  html.focus-reading .rk-has-reader-menu > .rk-site-control {grid-column:2}
+}
+.rk-reader-page #tools > #cf-btn {
+  position:static;flex:none;min-height:var(--rk-control-height);
+  padding:var(--rk-control-padding);font:var(--rk-control-font);
+  color:var(--ink);background:var(--paper);border:1px solid var(--rule);
+  border-radius:var(--rk-control-radius);box-shadow:none;transform:none
+}
+.rk-reader-page #tools > #cf-btn:focus-visible {
+  outline:var(--rk-focus-width) solid var(--accent);outline-offset:2px
+}

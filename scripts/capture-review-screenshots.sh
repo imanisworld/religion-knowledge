@@ -23,7 +23,9 @@ import json, re, sys
 from pathlib import Path
 root, mode, out=Path(sys.argv[1]), sys.argv[2], Path(sys.argv[3])
 pages=sorted(p.stem for p in root.glob("*.html")) if mode=="--full" else ["index","master-notes","search","catalog","traditions","religion-law"]
-routes={"master-notes":"#s3", "search":"?q=Akan","traditions":"#trad_akan_traditional_religion","catalog":"#catalog-dty_baal_hadad","religion-law":"#doc=federal","illness-explanations":"#illness-2"}
+# The baseline matrix captures entry views, avoiding the headless initial
+# fragment-scroll compositor issue. Browser smoke tests retain direct-link checks.
+routes={"search":"?q=Akan","religion-law":"#doc=federal"}
 samples=[]
 for page in pages:
     original=(root/(page+".html")).read_text(encoding="utf-8")
@@ -58,7 +60,7 @@ count=0
 while IFS='|' read -r page theme size file route; do
   label="${file%.png}"
   timeout --kill-after=3s 20s "$browser" --headless --no-sandbox --disable-gpu \
-    --no-first-run --disable-background-networking --hide-scrollbars \
+    --no-first-run --disable-background-networking --hide-scrollbars --run-all-compositor-stages-before-draw \
     --host-resolver-rules='MAP fonts.googleapis.com ~NOTFOUND, MAP fonts.gstatic.com ~NOTFOUND' \
     --user-data-dir="$tmp/profile-$label" --window-size="$size" \
     --virtual-time-budget=4200 --screenshot="$out/$file" \
@@ -66,6 +68,9 @@ while IFS='|' read -r page theme size file route; do
       tail -20 "$tmp/$label.log" >&2; exit 1;
     }
   test -s "$out/$file"
+  # Uniform blank captures were 2.7–5.3 KB; reject suspiciously small
+  # screenshots, while retaining human inspection for partial blank areas.
+  [[ "$(wc -c < "$out/$file")" -ge 10000 ]] || { echo "Suspiciously small visual capture: $file" >&2; exit 1; }
   count=$((count+1))
 done <"$tmp/plan"
 echo "VISUAL_REVIEW_CAPTURED=$count ($mode; human acceptance required)"
