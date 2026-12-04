@@ -222,11 +222,29 @@ Ha-satan — the Accuser, not 'Satan the devil.' A legal/adversarial role in ear
 
 ### 3.2 Jeremiah
 
+**Current reading (4 December 2026).** Jeremiah 29:1–14 addresses deportees in Babylon after the removal of Jeconiah. Its promise of restoration is collective and situated in exile; it does not directly promise prosperity to every individual reader. Jeremiah 27:6–11 already anticipates a future end to Babylon's dominance while advising submission in the meantime. Jeremiah 21:8–10 offers survival to those who surrender, rather than predicting that everyone will die. These passages distinguish circumstances, audiences and stages of judgment and restoration. Their differences alone do not establish a logical contradiction.
+
+Jeremiah 31:31–34 names Israel and Judah in its covenant-renewal promise, including the internalization of divine law. Hebrews 8:6–13 explicitly applies that passage to its argument about Jesus as covenant mediator. Christian application is already attested in first-century writings, not first introduced centuries later (compare the existing Observations §12.2 audit). The original context and later Christian interpretation are distinct; whether the latter is theologically warranted remains a separate question.
+
+#### ⚑ AUDIT — Jeremiah: context, surrender and covenant renewal
+
+`CHECKED 4 DEC 2026`
+
+**AS RECORDED:**
+
 52 chapters of contradictory doom and hope. Jeremiah 29:11 ('plans for a future and a hope') is addressed to exiles being told to settle in Babylon for 70 years — not a personal life promise. The surrounding verses (29:16-19) describe God sending sword, famine, and plague to those still in Jerusalem.
 
 Jeremiah 31:31 (the 'new covenant') is addressed to 'the house of Israel and the house of Judah' — not Gentiles, not a new religion. Christians retrofitted this centuries later. Jewish tradition reads it as future restoration of Israel.
 
 The book contradicts itself: surrender to Babylon (ch. 27) vs. Babylon is evil and will be destroyed (ch. 50-51). Restoration after 70 years (29:10) vs. everyone will die (21:9). New covenant because the old one failed (31:31) while still preaching old covenant theology throughout.
+
+**STATUS: Overstated** — the earlier account omits the survival condition and temporal sequence, and repeats a chronology error already corrected in Observations.
+
+**AUDIT** — ⟨DOCUMENTED⟩ [Jeremiah 21:8–10, NRSVue](https://www.biblegateway.com/passage/?search=Jeremiah+21%3A8-10&version=NRSVUE); [Jeremiah 27:6–11, 29:1–14 and 31:31–34, NABRE](https://bible.usccb.org/bible/jeremiah/27) ([29](https://bible.usccb.org/bible/jeremiah/29), [31](https://bible.usccb.org/bible/jeremiah/31)); [Hebrews 8:6–13, NABRE](https://bible.usccb.org/bible/hebrews/8). English passages consulted. Reuse the existing Observations §12.2 chronology correction; original-language collation and complete composition/source-history review remain open.
+
+**CORRECTED:** *The passages articulate judgment and restoration in different settings, including conditional survival and the anticipated end of Babylonian dominance. The covenant promise names Israel and Judah; first-century Christians already applied new-covenant language to Jesus. This does not decide the theological legitimacy of that later application.*
+
+---
 
 ### 3.3 Ezekiel
 
@@ -242,7 +260,23 @@ Satirical. God shows mercy to Nineveh — the Assyrian empire that destroyed Isr
 
 ### 3.6 Micah
 
+**Current reading (4 December 2026).** Micah 6:6–8 contrasts escalating offerings with the requirements of justice, kindness and humility before God. The passage foregrounds ethics within a discussion of worship. Whether it rejects ritual itself or criticizes worship without justice requires interpretation; the verse alone does not establish that all Torah ritual requirements are abolished. Compare the existing Observations §§12.10–12.11 audits and Amos 5:14–24.
+
+#### ⚑ AUDIT — Micah 6:8: ethical emphasis and ritual
+
+`CHECKED 4 DEC 2026`
+
+**AS RECORDED:**
+
 Micah 6:8 — the OT's most concise ethical statement: 'What does the Lord require of you but to do justice, and to love kindness, and to walk humbly with your God?' This directly contradicts the elaborate ritual requirements in Exodus/Leviticus. Not sacrifice, not temple attendance, not tithing — just justice, kindness, humility.
+
+**STATUS: Overstated** — the wording of Micah does not by itself establish a contradiction of the entire ritual system.
+
+**AUDIT** — ⟨DOCUMENTED⟩ [Micah 6:1–8 and Amos 5:14–24, NRSVue](https://www.biblegateway.com/passage/?search=Micah+6%3A1-8%2CAmos+5%3A14-24&version=NRSVUE), English passages opened. Carry forward the existing Observations §12.11 correction rather than claiming a new consensus or rereading scholarship not accessed in this pass. Specific John Barton attribution remains unreviewed in CP-BARTON-002.
+
+**CORRECTED:** *Micah emphasizes ethical conduct over escalating offerings in this passage. The relationship between the prophetic critique and Torah ritual law is a further interpretive question.*
+
+---
 
 ### 3.7 The Minor Prophets Formula
 
@@ -519,7 +553,21 @@ Matthew has ten distinct **formula-quotations** — R.T. France's [EVANGELICAL, 
 
 ### 6.3 Luke — Read Third
 
+**Current reading (4 December 2026).** Luke 1:1–4 presents earlier accounts, transmitted testimony and the narrator's stated investigative purpose. Treat motives beyond that statement as hypotheses. In Luke 23:4, 14–15 and 22, Pilate repeatedly declares that Jesus has not committed a crime warranting his death. Herod's assessment is reported by Pilate in verse 15; the Herod scene does not record an independent declaration of innocence by Herod. Pilate nevertheless authorizes the outcome. The distribution of narrative culpability, historical responsibility and proposed apologetic or Christological motives are separate questions. No collective Jewish guilt follows from this account.
+
+#### ⚑ AUDIT — Luke's trial narrative and narrative purpose
+
+`CHECKED 4 DEC 2026`
+
+**AS RECORDED:**
+
 Gentile audience. Emphasizes mercy and the poor. Softens some of the harder edges. Luke's academic-style opening (1:1-4) — claiming to write an 'orderly account' based on investigation — is defensive posturing that signals the author knows competing accounts exist. Pairs with Acts (same author, same project: legitimizing Paul's mission to the Gentiles).
+
+**STATUS: Overstated** — see the corrected current reading above. Earlier wording and any previous dated audit are retained as historical records, not current conclusions.
+
+**AUDIT** — [Luke 1](https://bible.usccb.org/bible/luke/1) and [Luke 23:4–25, NABRE](https://bible.usccb.org/bible/luke/23). Reuses the Gospel/Acts memo. Luke 23 checked directly; earlier scholarship and the historical clemency question remain open. The older audit below is preserved as historical, including its overstated conclusion.
+
+**CORRECTED:** *Luke 1:1–4 presents earlier accounts, transmitted testimony and the narrator's stated investigative purpose. Treat motives beyond that statement as hypotheses. In Luke 23:4, 14–15 and 22, Pilate repeatedly declares that Jesus has not committed a crime warranting his death. Herod's assessment is reported by Pilate in verse 15; the Herod scene does not record an independent declaration of innocence by Herod. Pilate nevertheless authorizes the outcome. The distribution of narrative culpability, historical responsibility and proposed apologetic or Christological motives are separate questions. No collective Jewish guilt follows from this account.*
 
 #### ⚑ AUDIT — Does Luke Soften Roman Culpability?
 
@@ -591,6 +639,14 @@ Where Christian theology is actually constructed. Paul never met Jesus. His lett
 
 ## 7. Critical Dimensions to Track (All NT)
 
+**Current reading (4 December 2026).** Paul's generally accepted letters precede the canonical Gospels in the usual composition chronology. Reading Mark, Matthew, Luke, John and then Paul is a study sequence, not a chronological trajectory. Track authorship, date, genre, sources, differences between accounts, uses of earlier scriptures, translation choices and reception. Compare particular statements about Jesus and Paul's theology rather than assume a single progression from human prophet to divine figure. Questions about power and theological motives are hypotheses to test, not established intentions.
+
+#### ⚑ AUDIT — Reading order is not composition order
+
+`CHECKED 4 DEC 2026`
+
+**AS RECORDED:**
+
 Authorship and dating: who wrote this, when, for what community, and what was their political situation.
 
 OT citations: how are they being used, does the original context support the claim, and is this fulfillment or retrofit?
@@ -604,6 +660,14 @@ Theological evolution: how does 'Jesus as prophet/healer' become 'Jesus as cosmi
 Greek translation issues: same problem as Hebrew, different language. Words matter; translation choices create doctrine.
 
 What Jesus actually says vs. what Paul builds: these are frequently in tension. Paul's theology of atonement, resurrection as cosmic event, and Gentile inclusion goes far beyond anything in the Synoptic Gospels.
+
+**STATUS: Overstated** — see the corrected current reading above. Earlier wording and any previous dated audit are retained as historical records, not current conclusions.
+
+**AUDIT** — [Yale RLST 152, lecture 2 transcript](https://openmedia.yale.edu/projects/iphone/departments/rlst/rlst152/transcript02.html), opening discussion of Pauline letters; [BYU Religious Studies Center, The Canonization of the New Testament](https://rsc.byu.edu/vol-24-no-1-2023/canonization-new-testament), sections on letters and Gospels; [Mark introduction, NABRE](https://bible.usccb.org/bible/mark/0). Accessible scholarly/educational summaries, not independent dating of manuscripts or oral traditions.
+
+**CORRECTED:** *Paul's generally accepted letters precede the canonical Gospels in the usual composition chronology. Reading Mark, Matthew, Luke, John and then Paul is a study sequence, not a chronological trajectory. Track authorship, date, genre, sources, differences between accounts, uses of earlier scriptures, translation choices and reception. Compare particular statements about Jesus and Paul's theology rather than assume a single progression from human prophet to divine figure. Questions about power and theological motives are hypotheses to test, not established intentions.*
+
+---
 
 ## 8. John — The Theological Blueprint
 
@@ -715,11 +779,41 @@ Holy Spirit arrives, people speak in tongues, Peter quotes Joel 2:28 claiming fu
 
 ### 9.2 The Jerusalem Council (Acts 15)
 
+**Current reading (4 December 2026).** Acts 15 describes a dispute over circumcision and Gentile observance of the law. In the received text, verses 19–29 name four requirements: avoidance of idol-related food or pollution, blood, meat from strangled animals and prohibited sexual conduct (rendered unlawful marriage in NABRE). Circumcision is not imposed by this decree. The narrative does not itself establish a universal date of institutional separation from Judaism or the historical acceptance of the decision by every community.
+
+#### ⚑ AUDIT — The Acts decree lists four requirements
+
+`CHECKED 4 DEC 2026`
+
+**AS RECORDED:**
+
 The actual argument: do Gentiles need to follow Jewish law, including circumcision? Decision: no circumcision, just avoid idol food and blood. This is where Christianity formally separates from Judaism institutionally. Paul's position wins. ⟨INFERENCE⟩ That outcome determines everything about what Christianity becomes — a religion accessible to the entire Roman world, not a Jewish sect.
+
+**STATUS: Overstated** — see the corrected current reading above. Earlier wording and any previous dated audit are retained as historical records, not current conclusions.
+
+**AUDIT** — [Acts 15:1–29, NABRE](https://bible.usccb.org/bible/acts/15), especially 19–20 and 28–29. English text checked; Greek terminology, decree variants and historical implementation not independently established.
+
+**CORRECTED:** *Acts 15 describes a dispute over circumcision and Gentile observance of the law. In the received text, verses 19–29 name four requirements: avoidance of idol-related food or pollution, blood, meat from strangled animals and prohibited sexual conduct (rendered unlawful marriage in NABRE). Circumcision is not imposed by this decree. The narrative does not itself establish a universal date of institutional separation from Judaism or the historical acceptance of the decision by every community.*
+
+---
 
 ### 9.3 The hero problem — Acts vs. Paul's own letters
 
+**Current reading (4 December 2026).** Galatians 2:6–10 reports that the Jerusalem leaders added nothing to Paul's presentation, recognized his Gentile mission and asked him to remember the poor. Acts 15:19–29 reports a decree containing four requirements for Gentile believers. The accounts differ in focus and reported obligations; whether the meetings are identical, and whether the stated obligations concern the same matter, are relevant to assessing an event-level contradiction. Neither a complete contradiction nor a complete harmonization follows merely from juxtaposing these passages. Galatians 2:11–14 also reports Paul's confrontation with Peter, which Acts does not narrate. Omission alone does not establish fabrication or motive.
+
+#### ⚑ AUDIT — Scope and chronology of Galatians 2 and Acts 15
+
+`CHECKED 4 DEC 2026`
+
+**AS RECORDED:**
+
 Acts makes Peter and Paul look like they broadly agree, minor friction smoothed over. Paul's letter to the Galatians (2:11) says he opposed Peter 'to his face' because Peter was being hypocritical about eating with Gentiles — performing Jewish observance when Jewish Christians were watching, dropping it when they weren't. Acts doesn't include this. Acts is managing the founding mythology. Paul's letters are the actual receipts.
+
+**STATUS: Overstated** — see the corrected current reading above. Earlier wording and any previous dated audit are retained as historical records, not current conclusions.
+
+**AUDIT** — [Galatians 2:1–14](https://bible.usccb.org/bible/galatians/2) and [Acts 15:19–29](https://bible.usccb.org/bible/acts/15), NABRE English passages opened. Earlier named competing chronologies and scholarship preserved in historical audit below; full commentaries not reread.
+
+**CORRECTED:** *Galatians 2:6–10 reports that the Jerusalem leaders added nothing to Paul's presentation, recognized his Gentile mission and asked him to remember the poor. Acts 15:19–29 reports a decree containing four requirements for Gentile believers. The accounts differ in focus and reported obligations; whether the meetings are identical, and whether the stated obligations concern the same matter, are relevant to assessing an event-level contradiction. Neither a complete contradiction nor a complete harmonization follows merely from juxtaposing these passages. Galatians 2:11–14 also reports Paul's confrontation with Peter, which Acts does not narrate. Omission alone does not establish fabrication or motive.*
 
 #### ⚑ AUDIT — Galatians 2 vs. Acts 15: One Meeting or Two?
 
@@ -833,6 +927,14 @@ Paul's chain: Abraham believed and it was "reckoned to him as righteousness" (3:
 
 ### 9.5.4 Galatians 3:28 — "no longer Jew or Greek, slave or free, male and female"
 
+**Current reading (4 December 2026).** A pre-Pauline baptismal formula is one influential proposal for Galatians 3:28, not an uncontested finding. D. Francois Tolmie's 2014 literature survey identifies Troy W. Martin (2003) and Bernard C. Lategan (2012) as challenging the hypothesis; Lategan proposes that Paul formulated the statement himself. The formula's origin, literary context, actual social practice in early communities and implications for later gender or slavery debates are separate questions. The verse cannot by itself establish that early Christian communities universally practiced social equality. Retain the earlier named interpretations as research leads, not independently verified statements of each author's entire argument.
+
+#### ⚑ AUDIT — Origin of the Galatians 3:28 formula
+
+`CHECKED 4 DEC 2026`
+
+**AS RECORDED:**
+
 **The formula predates Paul.** Hans Dieter Betz [CRITICAL], *Galatians: A Commentary on Paul's Letter to the Churches in Galatia*, Hermeneia (a major critical commentary series; Fortress Press, 1979) — 3:27–28 reflects a pre-Pauline baptismal formula, paralleled at 1 Corinthians 12:13 and Colossians 3:11: Paul is quoting existing liturgical tradition, not composing new theology in the moment. Wayne Meeks [CRITICAL], "The Image of the Androgyne: Some Uses of a Symbol in Earliest Christianity," *History of Religions* 13.3 (1974): 165–208 — traces the formula to Genesis 1:27 androgyne traditions, read as ritually enacting a reunification symbolism in earliest Christian baptismal practice. Dennis R. MacDonald [CRITICAL], *There Is No Male and Female: The Fate of a Dominical Saying in Paul and Gnosticism* (Fortress Press, 1987) — argues the "no male and female" clause specifically circulated as an independent saying attributed to Jesus, attested separately in *Gospel of Thomas* logion 22, before Paul folded it into the formula.
 
 **Social practice, not only spiritual metaphor.** Elisabeth Schüssler Fiorenza [FEMINIST CRITICAL], *In Memory of Her: A Feminist Theological Reconstruction of Christian Origins* (Crossroad, 1983) — reads 3:28 as evidence of an actual egalitarian social ethos in earliest Christian communities, baptism replacing circumcision as the marker of full membership regardless of ethnicity, status, or sex. ⟨DOCUMENTED⟩ She is the named source for the tension already flagged elsewhere in this corpus (Field Guide §3.2, §12.6) between 3:28 and the household codes at Ephesians 6:5 and Colossians 3:22 — her argument is that the household codes represent a later institutional walking-back of the baptismal ethos, not an independent tradition that happens to sit uneasily beside it.
@@ -840,6 +942,14 @@ Paul's chain: Abraham believed and it was "reckoned to him as righteousness" (3:
 **The complementarian pushback**, stated fairly: Benjamin L. Merkle [EVANGELICAL, COMPLEMENTARIAN], "Male and Female in Galatians 3:28," *Southeastern Theological Review* 13.1, and Peter R. Schemm Jr. [EVANGELICAL, COMPLEMENTARIAN], writing in the *Journal of Biblical Manhood and Womanhood* — both read the verse, via its Genesis 1:27 echo, as describing unity-in-Christ without erasing functional or creational distinctions between men and women. On this reading 3:28 is being asked to do more work than it was built for when it is deployed as a freestanding argument for eliminating gender-role distinctions rather than as a statement about equal standing before God.
 
 **Conclusion:** the historical claim (pre-Pauline baptismal formula, genuine social practice for a time) and the theological claim (what it implies for ongoing church practice, including gender roles) are separable, and most of the real disagreement is at the second level, not the first. Camp-label accordingly — don't let "the verse is contested" blur into "the formula's origin is contested," which it isn't.
+
+**STATUS: Overstated** — see the corrected current reading above. Earlier wording and any previous dated audit are retained as historical records, not current conclusions.
+
+**AUDIT** — [Tolmie, Tendencies in the interpretation of Galatians 3:28 since 1990, Acta Theologica (2014), §3](https://www.scielo.org.za/j/at/a/FJmL6p4KYbnHtxxcYDrGLHg/?lang=en). Survey passage opened; individual Martin/Lategan papers, earlier monographs, Greek text and historical practice not independently checked.
+
+**CORRECTED:** *A pre-Pauline baptismal formula is one influential proposal for Galatians 3:28, not an uncontested finding. D. Francois Tolmie's 2014 literature survey identifies Troy W. Martin (2003) and Bernard C. Lategan (2012) as challenging the hypothesis; Lategan proposes that Paul formulated the statement himself. The formula's origin, literary context, actual social practice in early communities and implications for later gender or slavery debates are separate questions. The verse cannot by itself establish that early Christian communities universally practiced social equality. Retain the earlier named interpretations as research leads, not independently verified statements of each author's entire argument.*
+
+---
 
 ### 9.5.5 The Hagar/Sarah allegory (4:21–31)
 
@@ -995,6 +1105,14 @@ Applied to every contested passage from here forward, and retroactively to every
 
 ### 11.2 Audit Queue — Closed
 
+**Current reading (4 December 2026).** The original eleven-item audit queue was recorded as complete in an earlier review. This is a historical checkpoint, not a statement that all current Study Notes claims have been verified. The December 2026 pass 09 has completed initial disposition review of the document; remaining source-access, original-language, scholarly and implementation gates are tracked in issue #285 and the shared status documents. Preserve the earlier outcomes, but do not treat them as final evidence certification.
+
+#### ⚑ AUDIT — Scope of the legacy closed queue
+
+`CHECKED 4 DEC 2026`
+
+**AS RECORDED:**
+
 All originally flagged items have been audited; corrections are filed inline beneath the claims they revise, marked ⚑, immediately after the section audited. Originals are preserved unaltered above each audit.
 
 **Formerly highest exposure**
@@ -1017,4 +1135,10 @@ All originally flagged items have been audited; corrections are filed inline ben
 - Ha-satan as adversarial role rather than cosmic villain (§1.3) — audited. Holds.
 
 *Audit status: 11 of 11 complete, queue empty. Corrections are filed inline beneath the claims they revise, marked ⚑. Originals preserved unaltered.*
+
+**STATUS: Overstated** — see the corrected current reading above. Earlier wording and any previous dated audit are retained as historical records, not current conclusions.
+
+**AUDIT** — Project audit history and the pass 09 disposition memos; no new historical claim or source-status promotion.
+
+**CORRECTED:** *The original eleven-item audit queue was recorded as complete in an earlier review. This is a historical checkpoint, not a statement that all current Study Notes claims have been verified. The December 2026 pass 09 has completed initial disposition review of the document; remaining source-access, original-language, scholarly and implementation gates are tracked in issue #285 and the shared status documents. Preserve the earlier outcomes, but do not treat them as final evidence certification.*
 

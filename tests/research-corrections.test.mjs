@@ -25,3 +25,40 @@ test('the translation evidence ledger retains both dated ESV wordings',()=>{
   assert.match(current,/2016 used “contrary to your husband”/);
   assert.match(current,/2025 revision restored “for your husband\.?”/);
 });
+
+
+test('Study Notes carries forward the Jeremiah and Micah corrections without erasing the original notes',()=>{
+  const text=read('Bible_Deep_Dive_Master_Notes.md');
+  const section=(start,end)=>text.slice(text.indexOf(start),text.indexOf(end,text.indexOf(start)+start.length));
+  const jer=section('### 3.2 Jeremiah','### 3.3 Ezekiel'),mic=section('### 3.6 Micah','### 3.7 The Minor Prophets Formula');
+  const current=s=>s.slice(0,s.indexOf('#### ⚑ AUDIT'));
+  assert.match(current(jer),/offers survival to those who surrender/);
+  assert.match(current(jer),/First-century|first-century/);
+  assert.doesNotMatch(current(jer),/vs\. everyone will die/);
+  assert.match(jer.slice(jer.indexOf('**AS RECORDED:**')),/everyone will die/);
+  assert.match(current(mic),/does not establish that all Torah ritual requirements are abolished/);
+  assert.match(mic.slice(mic.indexOf('**AS RECORDED:**')),/directly contradicts/);
+});
+
+
+test('Study Notes corrected search snippets exclude archived audit wording',()=>{
+  const rows=JSON.parse(read('search-index.json'));
+  for(const id of ['s3-2','s3-6']){
+    const matches=rows.filter(x=>x.url==='master-notes.html#'+id);
+    assert.equal(matches.length,1);
+    const row=matches[0];
+    assert.equal(row.flag,true);
+    assert.equal(row.correctionStatus,'current-corrected');
+    assert.match(row.text,/^Current reading/);
+    assert.doesNotMatch(row.text,/AS RECORDED|directly contradicts|vs\. everyone will die/);
+  }
+});
+
+
+test('Study Notes follow-on corrections are current-first, with historical wording retained',()=>{
+ const text=read('Bible_Deep_Dive_Master_Notes.md');
+ const fixtures=[['### 6.3 Luke',/Herod.s assessment is reported by Pilate/,/independently declared Jesus innocent/],['## 7. Critical Dimensions',/letters precede the canonical Gospels/,/Mark → Matthew → Luke → John → Paul/],['### 9.2 The Jerusalem Council',/four requirements/,/just avoid idol food and blood/],['### 9.3 The hero problem',/asked him to remember the poor/,/cannot both be accurate/],['### 9.5.4 Galatians',/not an uncontested finding/,/which it isn.t/],['### 11.2 Audit Queue',/historical checkpoint/,/queue empty/]];
+ for(const [heading,corrected,archived] of fixtures){const start=text.indexOf(heading);assert.ok(start>=0);const tail=text.slice(start);const next=tail.slice(tail.indexOf('\n')+1).search(/^#{2,3} /m);const section=next<0?tail:tail.slice(0,tail.indexOf('\n')+1+next);const cut=section.indexOf('#### ⚑ AUDIT');assert.ok(cut>0);assert.match(section.slice(0,cut),corrected);assert.match(section.slice(cut),archived);}
+ const rows=JSON.parse(read('search-index.json'));
+ for(const [id,status] of [['s6-3','current-corrected'],['s7','current-corrected'],['s9-2','current-corrected'],['s9-3','current-disputed'],['s9-5-4','current-disputed'],['s11-2','current-corrected']]){const matches=rows.filter(x=>x.url==='master-notes.html#'+id);assert.equal(matches.length,1);assert.equal(matches[0].flag,true);assert.equal(matches[0].correctionStatus,status);assert.match(matches[0].text,/^Current reading/);assert.doesNotMatch(matches[0].text,/AS RECORDED|queue empty|just avoid idol food and blood/);}
+});

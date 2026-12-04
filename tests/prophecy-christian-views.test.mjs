@@ -91,3 +91,81 @@ test('eighteen original passage-specific attestations stay distinct from broad c
   assert.match(cath.explanation,/does not prescribe an exhaustive official commentary/);
   assert.match(md,/Original|original/i);
 });
+
+
+// Compare rendered text, not presentation markup; source Markdown emphasis is
+// intentionally converted into HTML. Keep this dependency-free like the
+// existing reader tests. This detects drift, not historical or source truth.
+function parityText(value) {
+  return value.replace(/<[^>]*>/g,'')
+    .replace(/&(#x[0-9a-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi,(_,k)=>
+      k[0]==='#' ? String.fromCodePoint(k[1].toLowerCase()==='x' ? parseInt(k.slice(2),16) : Number(k.slice(1)))
+        : ({amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' '})[k.toLowerCase()])
+    .replace(/\s+/g,' ').trim();
+}
+function paritySource(value) {
+  return value.replace(/\*([^*]+)\*/g,'$1').replace(/\s+/g,' ').trim();
+}
+
+test('structured source-to-public parity: historical fields and references',()=>{
+  const articles=[...html.matchAll(/<article class="case">([\s\S]*?)<\/article>/g)].map(x=>x[1]);
+  const fields={original:'Original expression',setting:'Earlier situation',laterUse:'Later use',
+    relationship:'Relationship',evidence:'Historical evidence & limits',sourceStatus:'Current assessment'};
+  assert.equal(articles.length,base.records.length);
+  for(const row of base.records){
+    const blocks=articles.filter(a=>a.includes('id="case-'+row.id+'"'));
+    assert.equal(blocks.length,1,row.id+' article identity');
+    const block=blocks[0];
+    assert.equal(parityText(block.match(/<h3[^>]*>([\s\S]*?)<\/h3>/)[1]),
+      paritySource(row.earlier+' — '+row.label),row.id+' heading');
+    assert.equal(parityText(block.match(/<p class="meta">([\s\S]*?)<\/p>/)[1]),
+      paritySource('Later use/test: '+row.later+' · '+row.kind),row.id+' meta');
+    const rendered=new Map([...block.matchAll(/<dt>(.*?)<\/dt><dd>([\s\S]*?)<\/dd>/g)]
+      .map(x=>[parityText(x[1]),parityText(x[2])]));
+    for(const [key,label] of Object.entries(fields)){
+      assert.equal(rendered.get(label),paritySource(row[key]),row.id+' '+key);
+    }
+    const historical=block.split('<details class="christian-views">')[0];
+    const refs=[...historical.matchAll(/<a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)]
+      .map(x=>[parityText(x[2]),parityText(x[1])]);
+    assert.deepEqual(refs,row.refs,row.id+' references');
+  }
+});
+
+test('structured source-to-public parity: each interpretation and its source limits',()=>{
+  const headings=[...md.matchAll(/^### .+ \{#([^}]+)\}\s*$/gm)];
+  const used=new Set();
+  for(const row of base.records){
+    const start=html.indexOf('<h3 id="case-'+row.id+'">');
+    const block=html.slice(start,html.indexOf('</article>',start));
+    const details=block.split('<details class="christian-views">')[1];
+    assert.ok(details,row.id+' interpretations');
+    const items=[...details.matchAll(/<li><strong>(.*?)<\/strong> — ([\s\S]*?) <a href="([^"]+)"[^>]*>(.*?)<\/a><span class="source-note"> \(([\s\S]*?)\)<\/span><\/li>/g)];
+    const views=v.cases[row.id];
+    assert.equal(items.length,views.length,row.id+' rendered interpretation count');
+    assert.ok(details.includes('<summary>Different Christian readings ('+views.length+')</summary>'),row.id+' summary count');
+    const hi=headings.findIndex(x=>x[1]===row.id);
+    assert.ok(hi>=0,row.id+' Markdown identity');
+    const research=md.slice(headings[hi].index,headings[hi+1]?.index??md.length);
+    for(let i=0;i<views.length;i++){
+      const view=views[i],item=items[i],source=v.source_registry[view.source_key];
+      const key=row.id+' interpretation '+i;
+      used.add(view.source_key);
+      assert.equal(parityText(item[1]),paritySource(view.label),key+' label');
+      assert.equal(parityText(item[2]),paritySource(view.explanation),key+' explanation');
+      assert.equal(parityText(item[3]),source.url,key+' source URL');
+      assert.equal(parityText(item[5]),paritySource(source.scope),key+' source limitations');
+      const expected=view.source_level==='passage_specific_primary_statement'
+        ? 'Passage-specific source' : 'Source for this approach';
+      assert.equal(parityText(item[4]),expected,key+' source level');
+      if(view.source_level==='official_doctrine_not_full_verse_exegesis'){
+        assert.match(parityText(item[1]),/official doctrine/i,key+' doctrine-only label');
+        assert.match(parityText(item[2]),/does not prescribe an exhaustive official commentary/i,key+' doctrine-only limitation');
+      }
+      for(const value of [view.label,view.explanation,source.url,source.scope]){
+        assert.ok(research.includes(value),key+' Markdown parity: '+value.slice(0,70));
+      }
+    }
+  }
+  assert.deepEqual([...used].sort(),Object.keys(v.source_registry).sort());
+});

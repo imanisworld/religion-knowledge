@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "lastReviewed": "2026-12-04",
+  "entries": [
+    {
+      "id": "search-discovery",
+      "status": "released",
+      "title": "Search and research discovery",
+      "summary": "Expanded discovery of religions, cultures, deities, and historical profiles, with clearer evidence labels.",
+      "verifiedReleaseDate": "2026-12-04",
+      "href": "search.html"
+    },
+    {
+      "id": "traditions",
+      "status": "in-review",
+      "title": "Religions & Traditions",
+      "summary": "Reviewing historical profiles, source access, and the limits of the available evidence before releasing further additions.",
+      "href": "traditions.html"
+    },
+    {
+      "id": "biblical-translations",
+      "status": "in-review",
+      "title": "Biblical translations",
+      "summary": "Checking edition-specific wording, manuscript evidence, attribution, and competing interpretations.",
+      "href": "translation-evidence.html"
+    },
+    {
+      "id": "religion-law",
+      "status": "in-review",
+      "title": "Religion & Law",
+      "summary": "Reviewing legal sources, historical influence, and current legal context before releasing additional research.",
+      "href": "religion-law.html"
+    },
+    {
+      "id": "reading-accessibility",
+      "status": "in-development",
+      "title": "Reading and accessibility",
+      "summary": "Improving navigation, mobile reading, and the visibility of research evidence labels.",
+      "href": "index.html"
+    },
+    {
+      "id": "comparative-teachings",
+      "status": "planned",
+      "title": "Comparative religious teachings",
+      "summary": "Further comparisons of teachings in their historical and textual contexts, with source and interpretation limits kept visible.",
+      "href": "comparisons.html"
+    }
+  ]
+}
