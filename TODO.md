@@ -58,6 +58,8 @@ See [detailed findings, evidence and acceptance criteria](docs/ui/website-audit-
 
 ## Priority 1B — post-deployment website spot-check
 
+- [ ] **Public Research Roadmap & Updates page:** Build a public-facing overview of planned research, active work, source/correction review, and recently released updates. Maintain a public-safe curated status manifest reconciled with TODO.md, STATUS.md and topic-specific records; do not expose internal files or private notes. Show last verified update, plain-language scope/status and links to released research; distinguish planned work from approved publication and merged changes from confirmed deployment. No speculative deadlines or unverified conclusions. Integrate with public navigation, mobile/light/dark accessibility and link regression checks; review public exposure and current-main CI before release. This queue item does not authorize publication of unreleased research.
+
 - [x] Deploy compact document switching, Cited Persons alphabet paging and specialist bounded navigation: merged [PR #230](https://github.com/imanisworld/religion-knowledge/pull/230) and [PR #235](https://github.com/imanisworld/religion-knowledge/pull/235). Phone/laptop browser checks passed.
 - [x] Exclude internal review, status and staging documents from the production research file bundle while preserving source data needed by readers (PR #235).
 - [x] Confirm successful `main` checkpoint `fa8f1d2c` ([corpus CI](https://github.com/imanisworld/religion-knowledge/actions/runs/39526975598), [Cloudflare deploy](https://github.com/imanisworld/religion-knowledge/actions/runs/39527083916)).
