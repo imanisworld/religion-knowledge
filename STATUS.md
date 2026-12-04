@@ -358,3 +358,6 @@ This project does not yet have tagged public releases. Until versioning is estab
 
 
 **Priority 2 #234 — claimed source-check workstream, 4 Dec 2026:** Pass 15 completed bounded Northampton archive discovery; independent edited-volume note identifies 1698–1751 borough conviction lists. Exact manuscript reference and parish receipts remain access-blocked; archive enquiry is next, no payment/send authorized. See [topic checklist](research/cursing-classism/TODO.md) and #234. Do not duplicate pass 15; remaining topic evidence tasks open, research-only. No public page, claim-registry or production change.
+
+
+**Pass 09 correction batch 02 (stacked on #297 `51861ad0`):** bounded current-reading corrections in §§6.3,7,9.2–3,9.5.4,11.2; earlier wording and dated audits retained. Five new source-bounded claims (265 candidate vs parent 260). Luke 23, Acts 15, Gal 2, Tolmie §3 and two chronology summaries checked; original-language, full specialist texts, competing author/date and social-practice gates remain. Extend the existing scoped current-first Search mapping and exact regression fixtures rather than introduce another system. Parent #297 must integrate first; regenerate all derived outputs and validate exact combined revision before dev merge. No repeat of disposition triage or publication. Other pass 09 findings remain queued.
