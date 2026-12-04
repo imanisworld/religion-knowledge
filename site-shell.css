@@ -763,3 +763,10 @@ body.rk-reader-page{font-size:18px;line-height:1.65}
 .rk-related-reading summary {cursor:pointer;font-weight:600;color:var(--accent)}
 .rk-related-reading ul {display:flex;flex-wrap:wrap;gap:.3rem 1rem;list-style:none;padding:0;margin:.5rem 0}
 .rk-related-reading a {color:var(--accent);text-underline-offset:.18em}
+
+.rk-saved-reading{margin:.8rem 0;padding:.6rem;border:1px solid var(--rule);border-radius:var(--rk-panel-radius)}
+.rk-saved-reading summary{font-weight:600;color:var(--accent);cursor:pointer}
+.rk-bookmarks{list-style:none;padding:0;margin:.5rem 0}
+.rk-bookmarks li{display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding:.4rem 0}
+.rk-bookmarks a{color:var(--accent);overflow-wrap:anywhere;min-width:0}
+.rk-bookmarks button{flex:none;min-height:var(--rk-control-height)}

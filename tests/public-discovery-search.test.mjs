@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { buildPublicCatalog } from '../scripts/build-public-catalog.mjs';
 import { buildTraditionsPage } from '../scripts/build-traditions-profiles.mjs';
-import { extractPublicDiscovery } from '../scripts/public-discovery-search.mjs';
+import { extractPublicDiscovery, extractPublicSynthesis } from '../scripts/public-discovery-search.mjs';
 
 const catalog=buildPublicCatalog(),traditions=buildTraditionsPage();
 const rows=extractPublicDiscovery(catalog,traditions);
@@ -35,7 +35,11 @@ test('deployed Search contains exactly the generated discovery records; root ind
  const root=JSON.parse(fs.readFileSync('search-index.json','utf8'));
  const dist=JSON.parse(fs.readFileSync('dist/reader-site/search-index.json','utf8'));
  assert.equal(root.some(r=>r.discoveryStatus),false);
- assert.deepEqual(dist.filter(r=>r.discoveryStatus),rows);
+ assert.deepEqual(dist.filter(r=>['catalog-record','tradition-profile'].includes(r.discoveryStatus)),rows);
+ const synthesis=extractPublicSynthesis(fs.readFileSync('patterns-synthesis.html','utf8'));
+ assert.deepEqual(dist.filter(r=>r.discoveryStatus==='synthesis-pattern'),synthesis);
+ assert.equal(synthesis.length,11);
+ assert.ok(synthesis.every(r=>r.evidenceQualifier&&r.url.startsWith('patterns-synthesis.html#')));
  assert.deepEqual(dist.filter(r=>!r.discoveryStatus),root);
  assert.ok(dist.some(r=>r.correctionStatus==='current-corrected'));
  const page=fs.readFileSync('search.html','utf8');
