@@ -156,6 +156,7 @@ jobs:
         run: |
           node --test tests/library-order.test.mjs tests/public-roadmap.test.mjs
           bash scripts/test-roadmap-browser.sh
+          bash scripts/test-library-browser.sh
 
       - name: Run complete repository test suite after generating site
         run: node --test

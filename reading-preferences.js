@@ -126,9 +126,14 @@
   save.addEventListener('click',()=>{
     const file=location.pathname.split('/').pop();
     if(!/^[a-z][a-z0-9-]*\.html$/.test(file))return;
-    const active=main.querySelector('.rk-active-topic:not([hidden])')||main.querySelector(':scope > section:not([hidden])');
+    const active=main.querySelector('.rk-active-topic:not([hidden]),.tradition-profile:not([hidden])')||
+      main.querySelector(':scope > section:not([hidden])');
     const heading=active?.querySelector('h2[id],h3[id],summary h2[id]');
-    const anchor=location.hash||(heading?.id?'#'+encodeURIComponent(heading.id):active?.id?'#'+encodeURIComponent(active.id):'');
+    let hashTarget=null;
+    try { hashTarget=document.getElementById(decodeURIComponent(location.hash.slice(1))); }catch(_){}
+    const explicitRoute=file==='religion-law.html'&&/^#(?:overview|doc=|state=)/.test(location.hash);
+    const useHash=explicitRoute||!!hashTarget&&!hashTarget.closest('[hidden]')&&(!active||active.contains(hashTarget)||active===hashTarget);
+    const anchor=useHash?location.hash:heading?.id?'#'+encodeURIComponent(heading.id):active?.id?'#'+encodeURIComponent(active.id):'';
     const href=file+anchor,title=document.title+(active?.querySelector('h2,h3')?' — '+active.querySelector('h2,h3').textContent.trim():'');
     const rows=[{href,title},...getBookmarks().filter(x=>x.href!==href)].slice(0,100);
     message.textContent=storeBookmarks(rows)?'Saved on this device.':'Unable to save in this browser.';

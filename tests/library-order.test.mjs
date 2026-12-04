@@ -30,3 +30,18 @@ test('manifest rejects duplicate pages and Search keys; index coverage is preser
   assert.throws(()=>validateSearchCoverage(idx.filter(x=>x.doc!=='History')),/coverage drift/);
   assert.throws(()=>validateSearchCoverage([...idx,{doc:'History',url:'wrong.html#x'}]),/route/);
 });
+
+
+test('shared library reading continuity is local, stable-anchor based and does not override explicit routes',()=>{
+  const preferences=readFileSync('reading-preferences.js','utf8');
+  const specialist=readFileSync('research-page-nav.js','utf8');
+  const traditions=readFileSync('traditions.js','utf8');
+  assert.match(preferences,/religion-library-bookmarks-v1/);
+  assert.match(preferences,/Save current reading/);
+  assert.match(preferences,/No saved reading yet/);
+  assert.match(specialist,/religion-specialist-topic-v1/);
+  assert.match(specialist,/resumeEnabled&&!location.hash/);
+  assert.match(specialist,/!opts.routeScoped/);
+  assert.match(traditions,/religion-tradition-profile-v1/);
+  assert.match(traditions,/if\(!location.hash\)try/);
+});
