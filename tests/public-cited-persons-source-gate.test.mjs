@@ -32,3 +32,50 @@ test('the five unresolved biographies warn public readers about their source gap
   assert.doesNotMatch(publicHtml, /Applied the <em>eleph<\/em> proposal to Numbers/);
   assert.doesNotMatch(publicHtml, /circulated as an independent Jesus saying before Paul used it/);
 });
+
+
+test('bounded attribution corrections preserve unresolved source warnings',()=>{
+  const checks=[
+  [
+    "person-macintyre-alasdair",
+    "MacIntyre, Alasdair",
+    "justice and common interest"
+  ],
+  [
+    "person-mackie-jl",
+    "Mackie, J.L.",
+    "ordinary moral practice"
+  ],
+  [
+    "person-macrina-the-younger",
+    "Macrina the Younger",
+    "literary and theological"
+  ],
+  [
+    "person-maitzen-stephen",
+    "Maitzen, Stephen",
+    "Skeptical Theism and Moral Obligation"
+  ],
+  [
+    "person-maimonides",
+    "Maimonides",
+    "fourteen principles"
+  ],
+  [
+    "person-malamat-abraham",
+    "Malamat, Abraham",
+    "folder 23"
+  ]
+];
+  for(const [id,name,phrase] of checks){
+    const row=source.split('\n').find(x=>x.startsWith('⟨UNRESOLVED⟩ **'+name+'**'));
+    assert.ok(row,name+' marker must remain unresolved');
+    assert.ok(row.includes(phrase),name+' corrected source missing');
+    const html=publicHtml.match(new RegExp('<p id="'+id+'">([\\s\\S]*?)<\\/p>'));
+    assert.ok(html,name+' missing reader');
+    assert.ok(html[1].includes(phrase),name+' correction not rendered');
+    const search=index.find(x=>x.url==='cited-persons.html#'+id);
+    assert.ok(search,name+' missing Search result');
+    assert.match(search.text,/Unresolved|Unverified attribution|still need|still needs/i);
+  }
+});

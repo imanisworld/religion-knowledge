@@ -9,7 +9,7 @@ for(let i=0;i<args.length;i++){
  else if(args[i]==='--artifact-dir'&&args[i+1])artifact=path.resolve(args[++i]);
  else throw Error('Usage: regenerate-derived.mjs [--check] [--artifact-dir DIR]');
 }
-const paths=['master-notes.html','field-guide.html','history.html','sources.html','other-side.html','translations.html','method-reference.html','glossary.html','law-covenant.html','search-index.json','data/normalized/generated/'];
+const paths=['cited-persons.html','master-notes.html','field-guide.html','history.html','sources.html','other-side.html','translations.html','method-reference.html','glossary.html','law-covenant.html','search-index.json','data/normalized/generated/'];
 function git(a,env=process.env){
  const p=spawnSync('git',a,{env,encoding:'utf8',maxBuffer:64*1024*1024});
  if(p.error||p.status!==0)throw Error('git '+a.join(' ')+': '+(p.error?.message||p.stderr));

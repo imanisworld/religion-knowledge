@@ -31,3 +31,7 @@ The single curated manifest is `docs/ui/public-roadmap.json`; `scripts/build-pub
 ## Deployment configuration
 
 Use only `wrangler.jsonc` and explicitly select it in deploy commands. Keep the exact tested Wrangler CLI version aligned between deploy.yml and validate-deployment-packaging.yml; review upstream release/security notes and update both in a scoped dev PR. The latter uses `--dry-run` with no Cloudflare credentials, validates packaging on relevant changes, and does not upload or deploy. Do not create formal release tags or deploy production before the existing acceptance and owner gates.
+
+## Reviewed Cited Persons synchronization
+
+The standalone Cited Persons reader is not a full projection of the working draft. `scripts/sync-reviewed-persons.mjs` maps only explicitly reviewed unresolved entries to their existing stable paragraph IDs; unrelated paragraphs and layout are preserved. Add or revise a mapped entry only with a source-specific review and regression in a scoped PR; do not use the map as status/promotion approval. Warning precedes content for Search. The unified generation check now includes the standalone reader; validate both canonical and public warnings, Search and unchanged marker counts. Do not expand to unreviewed entries or change status without the existing review gates.
