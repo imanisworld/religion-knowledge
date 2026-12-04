@@ -21,6 +21,8 @@ Remaining work (not yet corrected or certified):
 
 ## Priority 0 — December website audit defects and carry-forward
 
+**Implementation candidate (4 Dec 2026):** AUD-013/014 bounded pilot for Observations §12.4 on branch `audit/corrected-first-pilot-20261204`, stacked on reconciled handoff #262. The reader generator applies an explicit section mapping: current disputed interpretation first, superseded wording in a closed historical disclosure, existing dated audit unchanged. Search uses only that current summary with a flag. Canonical Markdown and normalized app data unchanged. Generated reader/index prepared deterministically from the baseline with matching transformation; regression tests added. Full Node CI, browser testing and review still required; no merge/deploy/visual verification. Other sections and multiple-audit mappings remain open. Do not generalize blindly or restart this pilot.
+
 See [detailed findings, evidence and acceptance criteria](docs/ui/website-audit-20261204.md).
 
 - [x] Baseline inventory, editorial scan across 16 documents, triage of 73 priority Study Notes/Observations candidate lines and static inspection of 40 Comparison Tables local links. Do not restart those completed inspection passes on unchanged content.

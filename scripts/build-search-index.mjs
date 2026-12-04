@@ -1,3 +1,4 @@
+import { currentConclusionText } from './current-conclusions.mjs';
 /**
  * Build search-index.json from all HTML reader files.
  * Run: node scripts/build-search-index.mjs [--output path/to/search-index.json]
@@ -76,14 +77,15 @@ function extractSections(html, filename, docTitle) {
     const nextPos = headings[i + 1]?.pos ?? html.length;
     const body = html.slice(h.end, nextPos);
     // Skip the section if it's mostly nav/metadata (< 30 chars of body text)
-    const text = stripHtml(body);
+    const current = currentConclusionText(body, stripHtml);
+    const text = current ?? stripHtml(body);
     if (text.length < 30) continue;
     entries.push({
       url: `${filename}#${h.id}`,
       doc: docTitle,
       title: h.title,
       text: text.slice(0, 600),
-      flag: false,
+      flag: current !== null,
     });
   }
   return entries;

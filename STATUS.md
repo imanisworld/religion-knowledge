@@ -26,6 +26,8 @@
 
 ## Website audit checkpoint — 4 December 2026 (US Eastern)
 
+**Implementation candidate (4 Dec 2026):** AUD-013/014 bounded pilot for Observations §12.4 on branch `audit/corrected-first-pilot-20261204`, stacked on reconciled handoff #262. The reader generator applies an explicit section mapping: current disputed interpretation first, superseded wording in a closed historical disclosure, existing dated audit unchanged. Search uses only that current summary with a flag. Canonical Markdown and normalized app data unchanged. Generated reader/index prepared deterministically from the baseline with matching transformation; regression tests added. Full Node CI, browser testing and review still required; no merge/deploy/visual verification. Other sections and multiple-audit mappings remain open. Do not generalize blindly or restart this pilot.
+
 **Read first:** [Website audit and agent handoff](docs/ui/website-audit-20261204.md). Baseline `58a4907`; documentation of completed inspection and open defects only. This supplements the October checkpoint below and does not invalidate prior deployed fixes or change research approval status.
 
 - Completed: project inventory, 16-document editorial screening (98 higher-priority / 539 broad candidate lines), triage of the 73 Study Notes/Observations priority matches, static inspection of 40 Comparison Tables links, and inspection of generated Observations HTML/Search output. Do not repeat these baseline passes without a changed scope or regression purpose.
