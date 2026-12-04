@@ -672,11 +672,14 @@ function renderComparison(){
 }
 function paginateLawReference(){
   const content=$('#content');
-  if(content.querySelectorAll('.reference-dashboard > section.reference-panel').length>=2)
-    window.ResearchPageNav.attach(content,{selector:'.reference-dashboard > section.reference-panel'});
-  else window.ResearchPageNav.attachHeadings(content);
+  if(content.querySelector('.reference-dashboard > section.reference-panel'))
+    window.ResearchPageNav.attach(content,{selector:'.reference-dashboard > section.reference-panel',routeScoped:true,allowSingle:true});
+  else window.ResearchPageNav.attachHeadings(content,{routeScoped:true});
 }
+let routeSequence=0;
 async function route(){
+  const sequence=++routeSequence;
+  window.ResearchPageNav.detach($('#content'));
   const raw=location.hash.slice(1);
   const params=new URLSearchParams(raw);
   const state=params.get('state'),doc=params.get('doc');
@@ -687,6 +690,7 @@ async function route(){
       const s=states.find(x=>x.slug===state);if(!s){location.hash='overview';return}
       $('#content').innerHTML='<p class="loading">Loading '+esc(s.name)+'…</p>';
       const md=await getText(ROOT+'us-states/'+s.file);
+      if(sequence!==routeSequence)return;
       $('#content').innerHTML=contentReturn(s.name)+composeStatePage(md,stateContexts[state]);
       setActive('state',state);paginateLawReference();return;
     }
@@ -694,6 +698,7 @@ async function route(){
       const d=DOCS.find(x=>x.key===doc);if(!d){location.hash='overview';return}
       $('#content').innerHTML='<p class="loading">Loading '+esc(d.label)+'…</p>';
       const md=await getText(ROOT+d.file);
+      if(sequence!==routeSequence)return;
       const rendered=doc==='methodology'?renderMethodologyReference(md):doc==='federal'?renderFederalReference(md):renderMarkdown(md);
       $('#content').innerHTML=contentReturn(d.label)+rendered;
       setActive('doc',doc);paginateLawReference();return;
@@ -704,7 +709,7 @@ async function route(){
       return;
     }
     location.hash='overview';
-  }catch(err){$('#content').innerHTML=contentReturn('Load error')+'<h1>Could not load this research file</h1><p>'+esc(err.message)+'</p>'}
+  }catch(err){if(sequence!==routeSequence)return;$('#content').innerHTML=contentReturn('Load error')+'<h1>Could not load this research file</h1><p>'+esc(err.message)+'</p>'}
 }
 async function init(){
   try{
