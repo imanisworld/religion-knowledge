@@ -23,5 +23,5 @@ test('the translation evidence ledger retains both dated ESV wordings',()=>{
   assert.ok(start>=0&&end>start);
   const current=text.slice(start,end);
   assert.match(current,/2016 used “contrary to your husband”/);
-  assert.match(current,/2025 revision restored “for your husband”/);
+  assert.match(current,/2025 revision restored “for your husband\.?”/);
 });
