@@ -225,15 +225,15 @@ Handle this precisely; popular summaries often overstate or understate what the 
 
 **Tacitus,** *Annals* 15.44, c. 115 CE. Records that Christus was executed under Pilate during Tiberius's reign and that the movement spread from Judea to Rome. The passage is a hostile, non-Christian account ([Tacitus, Annals 15.44, text and commentary](https://dcc.dickinson.edu/tacitus-annals/15-44)). **Source limitation (7 Aug 2026; clarified 4 Dec 2026):** Tacitus does not name his source for the execution detail. His authorship and tone establish a distinct perspective; they do not demonstrate that his information came independently from Roman archives rather than Christian reports.
 
-**Josephus,** two passages. The James reference (*Antiquities* 20.200) mentions James, "the brother of Jesus who was called Christ," and is widely accepted as authentic. The longer *Testimonium Flavianum* (*Antiquities* 18.63–64) contains language — explicit affirmation of the resurrection and messianic titles — that many scholars regard as later Christian interpolation, while a substantial core describing a wise man executed by Pilate is argued by several recent scholars to be original.
+**Josephus,** two passages. The received text of [*Antiquities* 20.200](https://adfonteslibrary.org/work-st-josephus-antiquities-20) refers to James as Jesus's brother and identifies Jesus as the one called Christ. Its authenticity is widely accepted, although the passage and its transmission remain subject to textual criticism. The longer *Testimonium Flavianum* (18.63–64) is disputed: proposals include an authentic core with Christian modifications, greater authenticity, and wholesale later insertion.
 
-**Do not say the Testimonium is a forgery as though it were established.** Tim O'Neill [ATHEIST, History for Atheists] documents this precisely: Ken Olson and Paul Hopper have argued the passage is a wholesale later insertion rather than a Josephan text with Christian additions — solid work by qualified scholars with no obvious agenda — but they remain in the minority, while the idea that the Testimonium is a "forgery" has become almost an article of faith among online mythicism enthusiasts, stated as hard fact rather than as a minority interpretation.
+**Current debate.** T. C. Schmidt's [*Josephus and Jesus* (2025)](https://academic.oup.com/book/60034) argues for greater authenticity and access to people familiar with Jesus's trial. Steve Mason's [2026 review article](https://doi.org/10.1177/00211400251411327) distinguishes the authorship argument from the claim of eyewitness access and challenges the latter. Authenticity of wording and independence or quality of information are separate questions. Neither wholesale fabrication nor eyewitness testimony is established by the evidence cited here.
 
 **Also:** Pliny the Younger (c. 112 CE, administrative correspondence on how to handle Christians), Suetonius, Lucian, and later Talmudic references. Individually limited, together they establish that early Christians worshipped a crucified founder, that Roman officials knew of them, and that Jewish polemicists recognized Jesus-centered factions.
 
 **What this evidence establishes:** a Galilean Jewish teacher was executed by Roman authority under Pilate, and a movement formed around him that spread fast. That is well supported.
 
-**What it does not establish:** anything about miracles, resurrection, virgin birth, or divinity. No independent, contemporary non-Christian source verifies those claims. Keep the two separate and you cannot be trapped.
+**Limits.** The cited non-Christian accounts do not independently verify miracles, resurrection, virgin birth or divinity. They are relevant historical evidence about the movement and its reported origins; the scope and independence of each witness require separate assessment.
 
 ## 4. Manuscripts and Transmission
 
@@ -267,9 +267,7 @@ Slow, contested, regional, and never decided by a single vote.
 - **393 / 397 CE — Hippo and Carthage** ratify regional lists.
 - **The Eastern churches never fully converged.** The Ethiopian Orthodox canon is larger. The Syriac Peshitta long omitted several books. Catholic, Protestant, and Orthodox Old Testaments still differ.
 
-**The honest critical point:** **the process was human, political, and contested for three centuries** — not a conspiracy that picked the books. The criteria (apostolic origin, orthodoxy, widespread use) were applied by people who already held the positions the criteria selected for, and there is still no single Christian canon today.
-
-That argument is stronger than the conspiracy version because it is true and cannot be refuted by a historian.
+**Canon formation.** The evidence in §5 documents a gradual process involving different communities, disputed books and changing institutional decisions. ⟨INFERENCE⟩ Criteria such as apostolic origin, doctrinal consistency and widespread use could interact with pre-existing beliefs and practices; their application should be evaluated case by case. Christian traditions retain differing canons.
 
 ## 6. Islam — Minimal Parallel Timeline
 
@@ -284,9 +282,9 @@ For comparative work, the same evidentiary standards apply.
 | c. 650 CE | Uthmanic recension — standardization is dated here **by later Islamic tradition**; early manuscripts support a very early textual tradition, but details of the recension and the suppression of variants remain debated |
 | 8th–9th c. | Hadith collections compiled; *sira* biographies written |
 
-**Structural comparison worth holding:** the Quran was standardized far closer to its origin than the New Testament was — a real point in its favor on transmission, and one Muslim apologists press hard. But the *sira* and hadith, which supply nearly all biographical detail about Muhammad, were written down one to two centuries later — a gap comparable to or worse than the Gospels'. Ibn Ishaq's biography survives only in Ibn Hisham's later edition.
+**Transmission comparison.** Marijn van Putten's [2019 manuscript study](https://doi.org/10.1017/S0041977X19000338) identifies shared orthographic features of early manuscripts that support a common written ancestor for the Uthmanic textual tradition. This supports early codification, without establishing every detail of the traditional recension or eliminating variant readings. New Testament canon formation concerns which books a community recognized as scripture; it is a different question from standardizing the wording of a text. Compare dates, variants, transmission and canon boundaries separately. Major surviving hadith collections and *sira* works were compiled in the eighth and ninth centuries, drawing on earlier traditions of varying dates and transmission histories. Ibn Ishaq's original biography does not survive as a complete independent work: Ibn Hisham preserves its principal continuous recension, and other authors, including al-Tabari, preserve additional material ([Islam Museum, manuscript and transmission overview](https://www.islam.museum/en/work/sira-ibn-ishaq-ibn-hisham/)).
 
-**The symmetry to note:** each tradition applies rigorous source criticism to the other's texts and not to its own. That observation is more useful than any individual fact.
+**Comparative method.** Apply the same questions about dating, source dependence, textual variants and corroboration to the evidence from each tradition. Neither religious affiliation nor skepticism determines the reliability of an individual source.
 
 ## 7. Constantine and Nicaea — What the Evidence Shows
 
@@ -312,33 +310,33 @@ The documented history is more useful than the myth.
 - **313 CE** — Constantine and Licinius extend religious toleration to Christians and others, including restoration of Christian property. [Lactantius, *On the Deaths of the Persecutors* 34–35, 48 (translation)](https://sourcebooks.fordham.edu/source/edict-milan.asp). This does not establish a state religion.
 - **325 CE** — Nicaea.
 - **380 CE** — Edict of Thessalonica under Theodosius makes Nicene Christianity the state religion.
-- **391–392 CE** — Theodosius bans public pagan sacrifice; temples close.
+- **391–392 CE** — Theodosius issues restrictions on pagan sacrifices and cult practices; enforcement and the persistence of worship vary by place ([St Andrews Encyclopaedia of Theology, Christianity and Graeco-Roman Paganism](https://www.saet.ac.uk/Christianity/ChristianityandGraecoRomanPaganism)).
 
-**The mechanism worth naming** ⟨INFERENCE — the dates are documented; the framing is Claude's⟩**:** in under eighty years Christianity moved from persecuted minority to persecuting majority, and the persecuted-to-persecutor transition took about one generation after acquiring state power. That is a claim about institutions and power, it is fully documented, and it does not require any conspiracy.
+**Institutional change.** ⟨INFERENCE⟩ The fourth-century sequence illustrates how imperial sponsorship and legislation changed the relationship between Christianity and other religious communities. The transition varied by region and institution; legislation alone does not establish population-wide conversion, enforcement or the end of pagan worship.
 
 **Pre-Constantine persecution was real but sporadic** — mostly localized, with empire-wide efforts under Decius (250) and Diocletian (303–311). Note also that toleration preceded Milan: Gallienus issued an edict of toleration around 260, and Galerius's Edict of Serdica in 311 ended the Diocletianic persecution two years before Milan. Christianity was not a uniformly persecuted minority right up to 313. Popular accounts overstate both its continuity and its death toll.
 
 ## 9. ⚑ COMMON SKEPTICAL CLAIMS — What the Evidence Supports
 
-These claims circulate widely but are false or badly overstated. Every item below is rejected by secular historians, not only by apologists.
+These examples illustrate common historical arguments and the limits of their supporting evidence. Assess each separately; disagreement among historians and religious interpretations should remain visible.
 
 **"Constantine created the Bible / Nicaea voted on Jesus's divinity."** False. See §7. Traces to a ninth-century manuscript via Voltaire and Dan Brown.
 
 **"Jesus never existed."** Mythicism is a fringe position among historians, including atheist and agnostic ones — Bart Ehrman [CRITICAL, agnostic] and the late Maurice Casey [CRITICAL, secular] both wrote book-length refutations of it. Richard Carrier is its main credentialed defender and has not persuaded the field. The historically supported starting point is an apocalyptic Jewish preacher executed by Rome; the later development of claims about divinity is a separate question.
 
-**"Jesus is a copy of Horus / Mithras / Dionysus / Krishna."** Almost entirely fabricated. The specific parallels — Horus born of a virgin on December 25th with twelve disciples, crucified and resurrected — are not in any Egyptian source. This traces to Gerald Massey (19th c.) and *Zeitgeist* (2007). Egyptologists reject it flatly.
+**"Jesus is a copy of Horus / Mithras / Dionysus / Krishna."** Each proposed parallel requires its own ancient textual or material evidence and a plausible transmission history. For Horus, the [Metropolitan Museum's account of the Osiris myth](https://www.metmuseum.org/art/collection/search/545961) describes Isis conceiving Horus after reviving Osiris; this differs from the Christian infancy narratives. This example alone does not adjudicate every claimed parallel or establish the origins of modern comparative claims.
 
-**"The Church caused the Dark Ages and suppressed science."** The conflict thesis, from Draper (1874) and White (1896), has been abandoned by historians of science. Medieval universities were church institutions; Copernicus was a canon; Aquinas built on Aristotle. Real critiques of religious interference exist and are specific — make those instead.
+**"The Church caused the Dark Ages and suppressed science."** Historians of science have largely moved beyond a single universal conflict narrative toward examining specific relationships in their historical contexts, including cooperation and conflict ([*BJHS Themes*, 2024](https://www.cambridge.org/core/journals/bjhs-themes/article/history-of-science-religion-and-the-big-picture/C50A94C2744104FBC87DB0011903D495)). Institutional support for learning and instances of religious interference should both be documented.
 
-**"Christians burned the Library of Alexandria."** It declined over centuries through multiple causes. The dramatic single-destruction story is not supported.
+**"Christians burned the Library of Alexandria."** Distinguish the original Ptolemaic library from the Serapeum, destroyed in 391 CE. Scholarship disputes whether the latter still housed a library: [Vestrheim (2016)](https://eos.ptf.edu.pl/index.php/eos/article/view/203) questions evidence for a Serapeum collection; a [2022 *Klio* article](https://doi.org/10.1515/klio-2021-0021) argues for its destruction with the temple. The fate of the original library and that of the Serapeum require separate evidence.
 
-**"Hypatia was murdered for defending science."** She was killed in 415 CE in a factional political and ecclesiastical conflict in Alexandria. Real, ugly, and not a martyrdom for science. The *Agora* version is fiction.
+**"Hypatia was murdered for defending science."** Hypatia was killed in Alexandria in 415 CE. [Socrates Scholasticus, *Ecclesiastical History* VII.15](https://www.newadvent.org/fathers/26017.htm), describes political rivalry and religious zeal in the attack and condemns the perpetrators. His account does not establish that scientific findings were the specific cause of her murder or that Cyril ordered it. See also the [Coptic Encyclopedia entry](https://ccdl.claremont.edu/digital/collection/cce/id/2159/rec/1).
 
-**"Christmas is just Saturnalia / Sol Invictus."** Contested and weaker than usually claimed. The Sol Invictus festival on December 25th may be *later* than the Christian date, not earlier.
+**"Christmas is just Saturnalia / Sol Invictus."** Two major approaches to the December 25 date emphasize influence from Roman religious festivals and Christian chronological calculation, respectively. [C. P. E. Nothaft (2012)](https://www.cambridge.org/core/journals/church-history/article/abs/origins-of-the-christmas-date-some-recent-trends-in-historical-research/3767138672A4C2DFBED6BD1B004FB78A) calls for considering both. The order of surviving attestations alone does not establish the direction of borrowing.
 
 **"The Bible is like a game of telephone — copied so many times it's meaningless."** Comparing textual witnesses allows scholars to identify variants and infer earlier readings. The oldest surviving manuscript is not a hard limit on textual inference. See §4 for the distinction between textual reconstruction and historical verification.
 
-**"Nicaea removed reincarnation from the Bible."** No evidence. Origen's speculations on pre-existence were condemned at Constantinople in 553, not Nicaea, and never appeared in canonical texts.
+**"Nicaea removed reincarnation from the Bible."** Surviving evidence does not establish such a decision at Nicaea (see §7). Origen is named in anathema 11 of [Constantinople II (553)](https://www.newadvent.org/fathers/3812.htm); attribution of the separate anti-Origenist anathemas to that council is disputed (see the [editorial introduction to the translated decrees](https://origin.ewtn.com/catholicism/library/history-and-text-1456)). Pre-existence, reincarnation and eventual restoration are distinct doctrines.
 
 **The resource:** Tim O'Neill's **History for Atheists** is an atheist site devoted to correcting bad atheist history. It is a useful place to check a historical claim before relying on it.
 
@@ -346,17 +344,17 @@ These claims circulate widely but are false or badly overstated. Every item belo
 
 **"5,800 manuscripts."** Counts depend on date and definition. See §4 for the distinction between assigned identifiers, surviving witnesses and independent lines of transmission.
 
-**"The 1 Corinthians 15:3–7 creed dates to within a few years of the crucifixion."** The early-creed identification is real and mainstream — the formulaic language and Paul's handing-on vocabulary mark it as pre-Pauline material, plausibly from the 30s. Note precisely what it establishes: that people believed in a resurrection appearance very early. Early belief is not evidence of the event believed in. Movements generate rapid conviction routinely; the question is what produced it.
+**"The 1 Corinthians 15:3–7 creed dates to within a few years of the crucifixion."** [1 Corinthians 15:3–8](https://bible.usccb.org/bible/1corinthians/15) explicitly presents material Paul says he received. A pre-Pauline origin is widely argued, with a date in the 30s plausible but not established by the wording alone. The passage is early testimony to resurrection and appearance claims and is relevant historical evidence. Its date and sincerity alone do not independently verify the events described.
 
-**"The apostles died for what they saw — nobody dies for a known lie."** The martyrdom traditions are late, mostly from apocryphal Acts of the second century and later, and reliable evidence exists for almost none of the individual deaths. Even granting the premise: people die for sincerely held beliefs constantly, across every religion, which shows sincerity, not accuracy.
+**"The apostles died for what they saw — nobody dies for a known lie."** The evidence varies by person. Even an explicitly apologetic treatment by [Sean McDowell (2013)](https://www.biola.edu/blogs/biola-magazine/2013/did-the-apostles-really-die-as-martyrs-for-their-f) distinguishes stronger cases (Peter, Paul and James son of Zebedee) from substantially weaker traditions for others. Assess the evidence for each death, motive, opportunity to recant and claimed eyewitness knowledge separately. Willingness to suffer can support sincerity; sincerity by itself does not establish the truth of a belief.
 
 **"Archaeology has confirmed the Bible."** It has confirmed the setting repeatedly. See §1.3. Ask which specific event, then ask what the evidence would look like if it were only the setting that was accurate.
 
 **"The Hittites were thought mythical until archaeology proved the Bible right."** Overstated, and it is an argument from one past vindication to unlimited future credit. The same reasoning would have vindicated the conquest of Jericho, which the archaeology did not support.
 
-**"Christianity ended slavery."** Abolition was driven substantially by Christians — Wilberforce, the Quakers — and that is real. So was the biblical defense of slavery, using Colossians 3:22 and Ephesians 6:5, for eighteen centuries prior. The text supported both sides, which is the actual point. See Study Notes §6.5 for the disputed-letter dimension, which sharpens this considerably.
+**"Christianity ended slavery."** In British and American abolition movements, Christian arguments and activism mattered, alongside resistance by enslaved people, Black abolitionist leadership, and arguments grounded in human equality and rights. Christians also defended slavery through biblical interpretation, including household-code passages. The [Library of Congress abolition exhibition](https://www.loc.gov/exhibits/african-american-odyssey/abolition.html) documents Black and white abolitionists and competing Christian arguments in the United States. Distinguish these specific historical movements from the global history of slavery. See Study Notes §6.5 for the disputed-letter question.
 
-**"The Crusades were defensive."** Partly defensible for the First Crusade in context of Seljuk expansion; not defensible for the Fourth, which sacked Christian Constantinople. Do not accept the framing wholesale and do not reject it wholesale.
+**"The Crusades were defensive."** The First Crusade followed a Byzantine request for military assistance and also pursued armed pilgrimage and the capture of Jerusalem, with religious, political and territorial objectives. The Fourth Crusade culminated in the sack of Constantinople in 1204. These episodes require separate assessments ([OpenStax, §§13.3–13.4](https://openstax.org/books/world-history-volume-1/pages/13-3-patriarch-and-papacy-the-church-and-the-call-to-crusade); [The Crusading Movement](https://openstax.org/books/world-history-volume-1/pages/13-4-the-crusading-movement)).
 
 ## 11. Handling Uncertainty in Reading and Conversation
 
@@ -374,7 +372,7 @@ This is honest, opens a path to better sources, and prevents an uncertain claim 
 
 ### 12.1 The shared core
 
-Across the major early Christian writers — men and women, across the centuries this section covers — a real common core exists: Jesus central to salvation, his crucifixion and resurrection, the authority of Scripture, the importance of baptism, prayer/repentance/moral discipline, preserving apostolic teaching, martyrdom as a supreme act of faithfulness, ascetic and sexual discipline commonly (not universally) valued, the reality of resurrection and final judgment, and rejection of idolatry. Much of this crystallized in the Nicene Creed (325/381 CE — see §7). Everything below this line is where they didn't agree.
+Many surviving early Christian writings discuss Jesus's role in salvation, crucifixion and resurrection, scriptural authority, baptism, moral discipline and apostolic teaching. The Nicene and Constantinopolitan creeds provide specific formulations of faith, Christology and related doctrines; they do not exhaust the disagreements about ethics, authority and religious practice (see §§7 and 12.3). The surviving writers are neither a uniform group nor a representative sample of all Christians.
 
 ### 12.2 Chronological table
 
@@ -390,7 +388,7 @@ Across the major early Christian writers — men and women, across the centuries
 | 1500s | Protestant Reformation | Luther, Calvin, Zwingli | Jesus, Scripture, salvation | Papal authority, justification, sacraments |
 | 1600s–1900s | Protestant denominations multiply | Baptists, Methodists, Pentecostals, and others | Basic Christian core (see §12.1) | Baptism, predestination, spiritual gifts, women's ordination, salvation |
 
-**Maximus the Confessor's punishment is worth stating plainly, not softening.** He opposed Monothelitism — the doctrine, briefly imperially favored, that Christ had only one will rather than two (divine and human) — and was tried, mutilated (tongue excised, right hand severed — most sources place this in 661), and exiled to Lazica in the Caucasus, where he died on 13 August 662. Monothelitism was itself condemned as heresy nineteen years later, at the Third Council of Constantinople (680–681). Sources: Pauline Allen and Bronwen Neil, *Maximus the Confessor and His Companions: Documents from Exile* (Oxford University Press, 2002) — a translation of the trial/exile documents themselves — and Andrew Louth, *Maximus the Confessor* (Routledge, 1996).
+**Maximus the Confessor.** Maximus opposed the imperially favored doctrine of one will in Christ, defending two wills. His second trial took place in 662, and he was exiled to Lazica, where he died that year. [Pauline Allen and Bronwen Neil (2002), introduction §7](https://www.myriobiblos.gr/texts/english/allenneil_maximus_7.html) discuss the sources reporting mutilation; the [*Oxford Handbook of Maximus the Confessor*, preface](https://academic.oup.com/edited-volume/38661/chapter/335782530) treats the mutilation as possible rather than certain. The Third Council of Constantinople (680–681) subsequently condemned Monothelitism.
 
 ### 12.3 Where they actually disagreed
 
@@ -400,11 +398,11 @@ Across the major early Christian writers — men and women, across the centuries
 | Free will and grace | Origen and most Eastern writers: substantial human freedom | Augustine: the will is damaged by sin; grace is decisive |
 | Original sin | Augustine: humanity inherits a profoundly fallen condition | Eastern writers: inherited mortality/corruption emphasized over inherited guilt |
 | Predestination | Augustine: strong doctrine of election | Most Eastern writers: markedly less deterministic |
-| Hell | Augustine: eternal conscious punishment | Origen: entertained eventual universal restoration; condemned at Constantinople II, 553 |
+| Hell | Augustine: eternal conscious punishment | Origen: entertained eventual restoration; named in anathema 11 of Constantinople II (553); attribution of separate anti-Origenist anathemas is disputed (see §9) |
 | Scripture interpretation | Origen: allegorical/spiritual readings | Antiochene writers (Chrysostom, Theodore of Mopsuestia): historical/literal emphasis — see caveat below |
 | Marriage vs. celibacy | Jerome: celibacy clearly superior | Others defended marriage more strongly |
 | Rebaptizing converts from heretical groups | Cyprian of Carthage: rebaptize | Stephen of Rome: earlier baptism can remain valid |
-| Christ's one will or two | Monothelite position (imperially favored, mid-600s) | Maximus the Confessor: two wills — opposed Monothelitism, died for it, see §12.2 |
+| Christ's one will or two | Monothelite position (imperially favored, mid-600s) | Maximus the Confessor: two wills — tried and exiled; died in exile in 662, see §12.2 |
 | Church authority | Rome: increasing claim to universal jurisdiction | Eastern bishops: resisted universal papal control |
 | Canon | Some accepted Hebrews, Revelation, James, 2 Peter | Others doubted or rejected them — see §5 |
 
@@ -430,7 +428,7 @@ Across the major early Christian writers — men and women, across the centuries
 - Justin Martyr — 2nd c. (c. 100–165) — philosophical defense of Christianity
 - Irenaeus of Lyons — 2nd c. (c. 130–202) — anti-Gnostic, apostolic tradition
 - Tertullian — late 2nd/early 3rd c. (c. 155–220) — major Latin theologian; later Montanist
-- Origen — 3rd c. (c. 185–253) — allegory, free will, speculative theology; condemned posthumously, Constantinople II, 553
+- Origen — 3rd c. (c. 185–253) — allegory, free will, speculative theology; named in anathema 11 of Constantinople II (553); see §9 for the separate anathemas' disputed attribution
 - Cyprian of Carthage — 3rd c. (c. 200–258) — church authority, baptism, the *lapsi* controversy
 - Athanasius of Alexandria — 4th c. (c. 296–373) — defended Jesus' full divinity against Arius
 - Basil the Great — 4th c. (c. 330–379) — Trinity, monasticism
@@ -443,7 +441,7 @@ Across the major early Christian writers — men and women, across the centuries
 - Cyril of Alexandria — 5th c. (c. 376–444) — Christological disputes (opposed Nestorius)
 - Leo the Great — 5th c. (c. 400–461) — papal authority; Christology at Chalcedon
 - Gregory the Great — pope 590–604 — major Western pope-theologian, spans 6th/7th c.
-- Maximus the Confessor — c. 580–662 — opposed Monothelitism; mutilated and exiled for it — see §12.2
+- Maximus the Confessor — c. 580–662 — opposed Monothelitism; tried and exiled, reportedly mutilated; see §12.2
 - John of Damascus — c. 675–749 — defended icons against Byzantine Iconoclasm
 
 **Disputed or "losing-side" figures** (the label "heretic" is retrospective — see §12.4):
@@ -472,7 +470,7 @@ Across the major early Christian writers — men and women, across the centuries
 - Egeria — 4th c. pilgrim; her travel account (*Itinerarium Egeriae*) is a major primary source for early Christian liturgy in Jerusalem
 - Proba — 4th c. Christian poet; retold biblical themes using recombined lines of Virgil (a *cento*)
 
-**Did the Mothers and Fathers disagree along sex lines?** No — and this is the actual finding, not a caveat to it ⟨INFERENCE⟩. The visible pattern is theological network, not gender: Macrina and Gregory of Nyssa share an Eastern, more hopeful theology; Melania the Elder sits in Origenist circles; Jerome and Paula share an intensely ascetic emphasis. The honest limitation is evidentiary, not conceptual: far less writing by women survives, because women were excluded from the episcopal hierarchy that controlled councils and textual preservation, not because they weren't participating in the same disputes. The surviving record tells you what male institutions preserved about women's theology at least as much as it tells you what women actually believed.
+**Gender and the surviving evidence.** ⟨INFERENCE⟩ The examples here illustrate some shared theological networks and priorities, such as the relationships of Macrina and Gregory of Nyssa, or Jerome and Paula. They do not establish whether theological positions differed systematically by sex. Surviving evidence is uneven and often mediated through male-authored accounts; women's roles in authorship, copying, patronage and transmission also merit attention (see [Yale University Library's guide to women in early Christianity](https://guides.library.yale.edu/ancientchristianity/women)). The causes of preservation bias and any gender-linked pattern require separate evidence.
 
 ---
 
