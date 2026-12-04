@@ -6396,5 +6396,217 @@
       }
     ],
     "notes": "Journal abstract and bibliographic record directly read; full article not examined. This is an attributed critique of scholarly synthesis, not a denial of specific communities' beliefs. See batch 10; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-HAUD-001",
+    "claim_text": "The Smithsonian NMAI’s Practice of Peace educational chapter describes the Great Law of Peace as guiding conduct and governance, with clan mothers responsible for community welfare, ceremonies and selection of leaders.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Smithsonian NMAI, Native Knowledge 360, The Practice of Peace, chapter 5",
+        "locator": "Chapter 5, introductory glossary and Great Law paragraphs",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 11 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_haudenosaunee_religion"
+      }
+    ],
+    "notes": "Public chapter and glossary directly reread; institutional summary, not a complete oral recital or evidence of a founding date. See batch 11; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-HAUD-002",
+    "claim_text": "The Onondaga Nation describes the Thanksgiving Address as expressing gratitude to the Creator and natural world and bringing people together at gatherings.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Onondaga Nation, Culture: Giving Thanks",
+        "locator": "Giving Thanks section"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 11 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_haudenosaunee_religion"
+      }
+    ],
+    "notes": "Official community-authored public page directly read; no restricted knowledge or survey of all Haudenosaunee people. See batch 11; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-HAUD-003",
+    "claim_text": "The Onondaga Nation describes Faith Keepers’ responsibilities for ceremonies and connects thanksgiving and seasonal observances with duties to care for the earth.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Onondaga Nation, Ceremonies",
+        "locator": "Opening paragraphs on responsibilities and Faith Keepers"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 11 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_haudenosaunee_religion"
+      }
+    ],
+    "notes": "Official public self-description directly read; no generalization to every nation or date for origin of ceremonies. See batch 11; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-LAKOTA-001",
+    "claim_text": "Smithsonian NMAI publishes a White Buffalo Calf Woman account attributed to John Lame Deer in 1967, connecting the sacred pipe with prayer and responsibilities to the people.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Smithsonian NMAI, Oceti Sakowin Homelands",
+        "locator": "White Buffalo Calf Woman story and 1967 attribution",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 11 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_lakota_religion"
+      }
+    ],
+    "notes": "Named narrator and dated public version directly reread. The recording date does not date the sacred narrative; underlying edition and permissions not separately checked. See batch 11; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-LAKOTA-002",
+    "claim_text": "The National Park Service identifies the Pipestone quarries as sacred to many Indigenous nations and lists the Oglala Lakota Nation among 23 nations consulted about the site.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "National Park Service, Pipestone National Monument: Affiliated Tribal Nations (updated July 6, 2026)",
+        "locator": "Opening description and list of consulting nations",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 11 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_lakota_religion"
+      }
+    ],
+    "notes": "Public page directly read, including participating nations. Multi-nation sacred landscape and present consultation; no exclusive ownership or founding date. See batch 11; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-LAKOTA-003",
+    "claim_text": "In September 2019, the National Park Service announced an end to pipe sales at Pipestone’s visitor center after consultation with affiliated tribal nations, citing differing views and the sacred significance of the pipes.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "National Park Service, Pipe Sales to End at Pipestone National Monument Visitor Center (September 12, 2019)",
+        "locator": "September 12, 2019 release, paragraphs 2–6",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 11 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_lakota_religion"
+      }
+    ],
+    "notes": "Archived announcement directly read, including tribal representatives' statements. Documents a policy decision, not subsequent implementation, unanimous agreement or exclusively Lakota practice. See batch 11; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-HOPI-001",
+    "claim_text": "The Hopi Cultural Preservation Office describes oral traditional knowledge as teaching human origins and how to live today, with meanings that deepen as understanding develops.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Hopi Tribe, Hopi Cultural Preservation Office",
+        "locator": "Traditional Knowledge; Multi-level learning"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 11 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_hopi_religion"
+      }
+    ],
+    "notes": "Official tribal page directly read. Public self-description; individual sacred accounts omitted. See batch 11; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-HOPI-002",
+    "claim_text": "The Hopi Cultural Preservation Office documents concerns about unauthorized publication and recording of sacred knowledge and explains the importance of protecting ceremonial practice.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Hopi Tribe, Hopi Cultural Preservation Office",
+        "locator": "Intellectual Property Rights"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 11 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_hopi_religion"
+      }
+    ],
+    "notes": "Official tribal page directly read, Intellectual Property Rights section. Distinguishes intended audiences and permission; no claim of permission for external reuse. See batch 11; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-HOPI-003",
+    "claim_text": "The Heard Museum describes katsina carvings given as expressions of wishes for well-being, as well as carvings made for sale; its collection includes late nineteenth-century examples and later changing artistic styles.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Heard Museum, Hopi Katsina Dolls",
+        "locator": "Introductory paragraphs and changes in carving styles",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 11 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_hopi_religion"
+      }
+    ],
+    "notes": "Full collection page directly opened, resolving prior page-access gap. Broad public description only; no object images, sacred figures or ceremonial schedules reproduced. Collection dates cannot date origins. See batch 11; independent/community review pending."
   }
 ]

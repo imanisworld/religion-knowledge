@@ -122,3 +122,16 @@ test('Group 08 retains unresolved historical dates and exact provenance', () => 
     assert.ok(row.public_profile_facts.some(f => f.statement === claim.claim_text && f.evidence_scope && row.source_links.some(s => s.url === f.source_url)));
   }
 });
+
+
+test('Group 11 preserves community-specific scope and provenance', () => {
+ const byId = new Map(profiles.map(p=>[p.id,p]));
+ for (const id of ["trad_haudenosaunee_religion","trad_lakota_religion","trad_hopi_religion"]) assert.equal(byId.get(id).dating.earliest_written_attestation.range,null);
+ assert.equal(byId.get('trad_lakota_religion').dating.tradition_internal_claim.range,null);
+ const registry=JSON.parse(fs.readFileSync('docs/research/claim-registry.json','utf8'));
+ for (const id of ["TRAD-HAUD-001","TRAD-HAUD-002","TRAD-HAUD-003","TRAD-LAKOTA-001","TRAD-LAKOTA-002","TRAD-LAKOTA-003","TRAD-HOPI-001","TRAD-HOPI-002","TRAD-HOPI-003"]) {
+  const claim=registry.find(c=>c.claim_id===id); assert.ok(claim,'Missing provenance: '+id);
+  const row=byId.get(claim.public_locations.find(l=>l.file==='traditions.html').anchor.slice(1));
+  assert.ok(row.public_profile_facts.some(f=>f.statement===claim.claim_text && f.evidence_scope.length>50 && row.source_links.some(s=>s.url===f.source_url)));
+ }
+});

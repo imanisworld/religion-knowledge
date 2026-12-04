@@ -11,26 +11,18 @@
     "North America"
   ],
   "dating": {
-    "dating_summary": "General kiva ceremonial architecture in the Ancestral Puebloan archaeological record dates to c. 500 CE onward (regional, not Hopi-specific); evidence specifically tied to the katsina cult as a distinguishable religious complex is later and archaeologically debated, argued by E. Charles Adams to emerge/spread around the 14th century. First European documentary contact is 1540 (military encounter, not ethnography); no indigenous manuscript tradition exists, and the tradition remains a living, continuously practiced oral/ceremonial system.",
+    "dating_summary": "The Hopi Cultural Preservation Office describes traditional knowledge as a living oral teaching system. Public museum descriptions document katsina carvings and changing artistic styles. Origins of specific practices remain unresolved.",
     "earliest_archaeological_evidence": {
-      "range": {
-        "earliest": 500,
-        "latest": 1300,
-        "precision": "MILLENNIUM"
-      },
-      "note": "Kiva architecture (ceremonial room structures) is traceable in the Ancestral Puebloan record to c. 500 CE (Basketmaker-era communal pithouses), with dedicated kiva structures separate from living quarters emerging by the Pueblo I period (750-900 CE) — general regional religious architecture, not proof of Hopi-specific katsina practice. E. Charles Adams, The Origin and Development of the Pueblo Katsina Cult (University of Arizona Press, 1991), argues for katsina-cult emergence specifically around the 14th century, based on research at Homolʼovi-area pueblos considered Hopi-ancestral — contested/actively researched, not settled consensus."
+      "range": null,
+      "note": "Ancestral Puebloan kiva dates and Adams's katsina-origin hypothesis remain research leads; neither dates the entire Hopi religion. Heard Museum reports late nineteenth-century collection examples."
     },
     "earliest_written_attestation": {
-      "range": {
-        "earliest": 1540,
-        "latest": 1540,
-        "precision": "YEAR"
-      },
-      "note": "Pedro de Tovar's detachment from the Coronado expedition (with Fray Juan de Padilla) reached \"Tusayán\" (Hopi country) in July 1540, documented in the Castañeda narrative (published by George Parker Winship, 14th Annual Report of the Bureau of Ethnology, Smithsonian, 1892-93) — first European documentary contact, not ethnography of religious practice specifically."
+      "range": null,
+      "note": "1540 Spanish contact is a historical lead, not a checked specific religious attestation."
     },
     "surviving_manuscript_date": {
       "range": null,
-      "note": "No indigenous written manuscript tradition exists; Hopi religion is fundamentally oral. The closest candidates are outsider ethnographic transcriptions (H.R. Voth, Jesse Walter Fewkes, early 20th century) whose production is itself part of the restricted-knowledge/consent controversy documented in this batch — see claim_katsina_restriction_and_ethnographic_controversy."
+      "note": "No specific textual witness verified; oral traditional knowledge. Outsider publication does not establish permission for reuse."
     },
     "estimated_composition": {
       "range": null,
@@ -39,7 +31,7 @@
     },
     "tradition_internal_claim": {
       "range": null,
-      "note": "Emergence through a sequence of prior worlds (three earlier worlds destroyed due to human corruption) into the current Fourth World (Tuwaqachi), via a place of emergence, the Sipapuni, identified in tradition with a travertine spring-dome on the Little Colorado River. Clan migrations followed emergence, converging at the Hopi mesas; every kiva floor contains a small sipapu opening ritually re-instantiating the emergence threshold."
+      "note": "Hopi Cultural Preservation Office describes oral teachings concerning human origins and guidance for present life. Specific sacred narratives and initiation content omitted in accordance with community knowledge boundaries."
     },
     "estimated_oral_origin": {
       "range": null,
@@ -48,5 +40,34 @@
     }
   },
   "relationships": [],
-  "notes": "Old Oraibi's popular claim to be \"the oldest continuously inhabited settlement in the US\" is a contested tourism superlative with a real competing claimant (Acoma Pueblo) and no precise scholarly founding date — see claim_old_oraibi_dating_contested. Katsinam (spirit beings central to Hopi religion, embodied by masked dancers, teaching a moral/pedagogical role) are one of the most documented cases of formally restricted Indigenous religious knowledge in North American ethnography; per this project's ethical constraint, this batch reports only the general, uncontroversially-published structural facts about katsinam as a category and the documented history of restriction/controversy itself, and deliberately does not enumerate specific named katsinas, ceremonial procedure, or kiva-society initiation content — see claim_katsina_restriction_and_ethnographic_controversy. No Deity/Being entities are modeled for this culture in this batch as a result."
+  "notes": "Hopi Cultural Preservation Office provides the Tribe's public account of knowledge and concerns about unauthorized disclosure. Collection dates document objects and changing carving styles. Community input and permission gates remain, including for previously collected material. No restricted ritual procedures, named sacred figures or images reproduced.",
+  "source_links": [
+    {
+      "label": "Hopi Tribe, Hopi Cultural Preservation Office",
+      "url": "https://www.hopi-nsn.gov/tribal-services/department-natural-resources-2/hopi-cultural-preservation-office/",
+      "supports": "Official tribal page directly read. Public self-description; individual sacred accounts omitted."
+    },
+    {
+      "label": "Heard Museum, Hopi Katsina Dolls",
+      "url": "https://heard.org/collection/katsina-dolls/",
+      "supports": "Full collection page directly opened, resolving prior page-access gap. Broad public description only; no object images, sacred figures or ceremonial schedules reproduced. Collection dates cannot date origins."
+    }
+  ],
+  "public_profile_facts": [
+    {
+      "statement": "The Hopi Cultural Preservation Office describes oral traditional knowledge as teaching human origins and how to live today, with meanings that deepen as understanding develops.",
+      "source_url": "https://www.hopi-nsn.gov/tribal-services/department-natural-resources-2/hopi-cultural-preservation-office/",
+      "evidence_scope": "Official tribal page directly read. Public self-description; individual sacred accounts omitted."
+    },
+    {
+      "statement": "The Hopi Cultural Preservation Office documents concerns about unauthorized publication and recording of sacred knowledge and explains the importance of protecting ceremonial practice.",
+      "source_url": "https://www.hopi-nsn.gov/tribal-services/department-natural-resources-2/hopi-cultural-preservation-office/",
+      "evidence_scope": "Official tribal page directly read, Intellectual Property Rights section. Distinguishes intended audiences and permission; no claim of permission for external reuse."
+    },
+    {
+      "statement": "The Heard Museum describes katsina carvings given as expressions of wishes for well-being, as well as carvings made for sale; its collection includes late nineteenth-century examples and later changing artistic styles.",
+      "source_url": "https://heard.org/collection/katsina-dolls/",
+      "evidence_scope": "Full collection page directly opened, resolving prior page-access gap. Broad public description only; no object images, sacred figures or ceremonial schedules reproduced. Collection dates cannot date origins."
+    }
+  ]
 }
