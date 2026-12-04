@@ -95,14 +95,14 @@ All section numbers below refer to Observations (`Field_Guide_Conversation_Refer
 
 | Date | Event |
 |---|---|
-| c. 1208 BCE | Merneptah Stele — first extrabiblical mention of Israel, as a people not a place |
+| c. 1208 BCE | Merneptah Stele — earliest widely accepted extrabiblical mention of Israel, marked as a people; earlier Berlin pedestal reading disputed (Historical Framework §2.1) |
 | c. 1200–1000 | Highland settlement in Canaan — gradual, no conquest layer |
-| c. 1000 | Traditional date for David — **existence firm, scale disputed** |
+| c. 1000 | Traditional date for David; Tel Dan inscription attests the House of David in the ninth century; earlier kingdom's scale disputed |
 | c. 840 | Tel Dan Stele ("House of David") and Mesha Stele (earliest extrabiblical YHWH) |
 | 722 | Assyria destroys the northern kingdom |
 | 701 | Sennacherib campaigns against Judah — well corroborated by Assyrian inscriptions and biblical accounts; details differ ([Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism)) |
 | c. 622 | Josiah's reform; "book of the law" found in the Temple |
-| 586 | Jerusalem falls; First Temple destroyed; exile |
+| 587/586 | Jerusalem falls; First Temple destroyed; exact year debated (Historical Framework §2.2) |
 | 539 | Cyrus takes Babylon |
 | c. 516 | Second Temple completed |
 
@@ -113,7 +113,7 @@ All section numbers below refer to Observations (`Field_Guide_Conversation_Refer
 | Date | Event |
 |---|---|
 | 333–332 BCE | Alexander conquers the Levant; Greek becomes the elite language |
-| c. 250 | Septuagint — Hebrew scriptures translated into Greek |
+| third century BCE onward | Septuagint — Greek translation of the Pentateuch, followed by other books (Historical Framework §2.4) |
 | c. 165 | **Daniel written** — latest book in the Hebrew Bible |
 | 167–160 | Maccabean revolt |
 | 63 | Pompey takes Jerusalem — Rome arrives |
@@ -143,7 +143,7 @@ All section numbers below refer to Observations (`Field_Guide_Conversation_Refer
 |---|---|
 | c. 112 | Pliny the Younger's letter — earliest outside description of Christian worship |
 | c. 115 | Tacitus on Christus executed under Pilate |
-| c. 140 | Marcion's canon — the first known list, declared heretical |
+| c. 140 | Marcion's early defined Christian collection — gospel related to Luke and Pauline letters; textual relationship and influence debated |
 | c. 180 | Irenaeus argues for exactly four Gospels |
 | 311 | Galerius permits Christian worship under conditions |
 | 313 | Constantine and Licinius extend religious toleration ([Lactantius 34–35, 48](https://sourcebooks.fordham.edu/source/edict-milan.asp)) |
