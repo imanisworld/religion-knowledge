@@ -76,8 +76,18 @@ setTimeout(() => {
     const topPager = document.querySelector('.reader-section-nav');
     const bottomPager = document.querySelector('.reader-section-footer');
     const dockOk = isLaptop ? !!topPager && !!bottomPager :
-      getComputedStyle(topPager).position === 'sticky' &&
+      getComputedStyle(topPager).position === (innerHeight <= 420 ? 'static' : 'sticky') &&
       getComputedStyle(bottomPager).position === 'fixed';
+    const focusTarget = topPager.querySelector('.reader-next:not(:disabled)') ||
+      topPager.querySelector('select');
+    focusTarget.focus({preventScroll:true});
+    const focusOk = document.activeElement === focusTarget &&
+      getComputedStyle(focusTarget).outlineStyle !== 'none';
+    const controlsFit = [...topPager.querySelectorAll('button,select'), ...bottomPager.querySelectorAll('button')]
+      .every(control => {
+        const rect = control.getBoundingClientRect();
+        return rect.width > 0 && rect.height >= 43 && rect.left >= -2 && rect.right <= innerWidth + 2;
+      });
     let laptopOk = true;
     if (isLaptop) {
       const mainBox = page.getBoundingClientRect();
@@ -90,10 +100,10 @@ setTimeout(() => {
         footerBox.bottom <= innerHeight + 5;
     }
     document.body.dataset.readerTopicSmoke =
-      (firstOk && navOk && hashOk && laptopOk && singleCurrent && dockOk && auditOk) ? 'pass' : 'fail';
+      (firstOk && navOk && hashOk && laptopOk && singleCurrent && dockOk && auditOk && focusOk && controlsFit) ? 'pass' : 'fail';
     document.body.dataset.readerTopicDetail = JSON.stringify({
       chapters:chapters.length,blank:blanks.map(s => s.id).slice(0,8),
-      firstOk,navOk,hashOk,laptopOk,singleCurrent,dockOk,auditOk,compactNavOk,titleSpacingOk,viewport:[innerWidth,innerHeight]
+      firstOk,navOk,hashOk,laptopOk,singleCurrent,dockOk,auditOk,compactNavOk,titleSpacingOk,focusOk,controlsFit,viewport:[innerWidth,innerHeight]
     });
   } catch (error) {
     document.body.dataset.readerTopicSmoke = 'fail';
@@ -128,7 +138,11 @@ if [[ "$READY" -ne 1 ]]; then
 fi
 
 for page in master-notes field-guide history sources other-side translations method-reference glossary; do
-  for size in 1280,800 390,844; do
+  sizes=(1280,800 390,844)
+  # Short CSS viewport approximates a 1280×900 desktop at 200% zoom.
+  # This is a reflow proxy, not an actual browser zoom or keyboard traversal test.
+  if [[ "$page" == master-notes ]]; then sizes+=(640,450); fi
+  for size in "${sizes[@]}"; do
     output="/tmp/religion-$page-$size-reader-dom.html"
     log="/tmp/religion-$page-$size-reader-chrome.log"
     "$BROWSER" --headless --no-sandbox --disable-gpu \

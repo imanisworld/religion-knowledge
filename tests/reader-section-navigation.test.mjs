@@ -150,3 +150,10 @@ test('reading position is saved locally, restored only without an explicit deep 
   assert.match(stylesheet, /scroll-padding-top:calc\(var\(--rk-nav-h,56px\) \+ var\(--rk-pager-height,80px\)/);
   assert.match(stylesheet, /padding-bottom:calc\(var\(--rk-footer-height,64px\) \+ 1.5rem\)/);
 });
+
+
+test('legacy dark palette declarations do not override shared navigation colors', () => {
+  assert.doesNotMatch(stylesheet, /background:#5A3F4A|background:#32343A/);
+  assert.match(stylesheet, /@media\(max-height:420px\)/);
+  assert.match(stylesheet, /section :is\(\[id\],a,button,summary,input,select\)/);
+});
