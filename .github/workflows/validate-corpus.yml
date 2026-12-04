@@ -69,7 +69,9 @@ jobs:
         run: git diff --exit-code -- search-index.json
 
       - name: Check corrected-first reader and Search pilot
-        run: node --test tests/current-conclusions.test.mjs
+        run: |
+          node --test tests/current-conclusions.test.mjs
+          bash scripts/test-current-conclusions-browser.sh
 
       - name: Check public Cited Persons evidence warnings and corrected citations
         run: |
