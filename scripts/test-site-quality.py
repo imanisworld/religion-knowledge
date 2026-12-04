@@ -29,6 +29,16 @@ class QualityTest(unittest.TestCase):
             self.assertEqual(req.call_args_list[-1].args,("https://example.org/next","GET"))
         with patch.object(audit,"request_once",return_value=(403,None)):
             self.assertEqual(audit.verify("https://example.org")["result"],"restricted-or-rate-limited")
+    def test_review_register_retains_results_and_rechecks_changed_findings(self):
+        import json
+        with tempfile.TemporaryDirectory() as tmp:
+            file=pathlib.Path(tmp)/"review.json"
+            file.write_text(json.dumps({"schemaVersion":1,"editorial":[{"id":"known","status":"retain-quotation","reason":"quote","reviewedOn":"2026-12-04"}],"links":[{"url":"https://example.org/a","status":"independent-access","reason":"prior access","reviewedOn":"2026-12-04"}]}))
+            report={"editorial":[{"id":"known"},{"id":"changed"}],"network":[{"url":"https://example.org/a","result":"missing-candidate"}]}
+            audit.attach_review_register(report,file)
+            self.assertEqual(report["editorialReviewCounts"],{"retain-quotation":1,"unreviewed":1})
+            self.assertEqual(report["network"][0]["result"],"missing-candidate")
+            self.assertEqual(report["network"][0]["priorReview"]["status"],"independent-access")
     def test_markdown_url_delimiter(self):
         self.assertEqual(audit.clean_url("https://example.org/work_(edition))."),"https://example.org/work_(edition)")
 
