@@ -1,5 +1,7 @@
 # Repository To-Do — verified working queue
 
+**Shared UI carry-forward — #305 / PR #306:** Owner requires past and future public research pages to inherit UI changes. Candidate centralizes default dark surfaces and pager primitives in site-shell.css, updates both shared reader navigation families, and adds a build-time shell requirement plus dynamic public-page inventory regression. Integration rules updated in docs/DEV_INTEGRATION.md. Do not create duplicate page-specific UI. Specialized interaction parity (Illness/Cited Persons; coordinate Gender and Law), exact-head CI, and rendered visual acceptance remain open. Internal app is separately scoped. No research content or production change.
+
 **Reader UI / ADHD-friendly reading pass — #305 / [PR #306](https://github.com/imanisworld/religion-knowledge/pull/306) (4 Dec 2026):** Shared-reader candidate removes multi-item TOC highlighting, creates a clearer content/panel hierarchy, collapses secondary audit controls, compacts top controls, and makes phone/short-viewport next/previous navigation persist. No source edits or production release. Avoid overlapping PR.
 
 - [x] Trace screenshot defects to shared renderer JS/CSS; implement one active TOC item with aria-current and more predictable top/bottom pager.
