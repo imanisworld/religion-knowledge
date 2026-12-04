@@ -250,9 +250,10 @@
   }
   function show(index, { navigate = false, scroll = false } = {}) {
     if (index < 0 || index >= sections.length) return;
+    if (navigate) restoringPosition = false;
     active = index;
-    saveCurrentTopic(index);
     const hits = available();
+    if (!query && !auditStatus && hits.length) saveCurrentTopic(index);
     sections.forEach((section, i) => {
       section.hidden = hits.length === 0 || i !== index;
       section.setAttribute('aria-hidden', String(hits.length === 0 || i !== index));
@@ -399,6 +400,7 @@
     }
     const index = sectionFromTarget(target);
     if (index < 0) return;
+    restoringPosition = false;
     if ((query || auditStatus) && !matching(index)) {
       query = ''; auditStatus = '';
       if (search) search.value = '';
@@ -410,8 +412,12 @@
       document.querySelector('#overlay')?.classList.remove('show');
     }
   }, true);
-  window.addEventListener('hashchange', () => openHashTarget());
+  window.addEventListener('hashchange', () => {
+    restoringPosition = false;
+    openHashTarget();
+  });
   window.addEventListener('popstate', () => {
+    restoringPosition = false;
     if (!openHashTarget()) show(0);
   });
 
@@ -450,6 +456,7 @@
   window.addEventListener('scroll', queuePosition, {passive:true});
   window.addEventListener('pagehide', savePosition);
   requestAnimationFrame(() => requestAnimationFrame(() => {
+    if (!restoringPosition) return;
     if (explicitTarget) openHashTarget();
     else restorePosition(savedPosition);
     restoringPosition = false;

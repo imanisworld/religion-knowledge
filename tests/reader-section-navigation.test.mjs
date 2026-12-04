@@ -45,7 +45,7 @@ test('reader navigation remains accessible, searchable and deep-linkable', () =>
   assert.match(scripts, /sessionStorage\.setItem\(readerProgressKey, sections\[index\]\.id\)/);
   assert.match(scripts, /sessionStorage\.getItem\(readerProgressKey\)/);
   assert.match(scripts, /const previous = previousTopicIndex\(\)/);
-  assert.match(scripts, /if \(!openHashTarget\(\{ scroll: false \}\)\)/);
+  assert.match(scripts, /const explicitTarget = openHashTarget\(\{ scroll: false \}\)/);
   assert.match(scripts, /target\.closest\('\.reader-about'\)/);
   assert.match(scripts, /aria-live="polite"/);
   assert.match(scripts, /section\.hidden = hits\.length === 0 \|\| i !== index/);
@@ -137,4 +137,16 @@ test('audit actions are progressively disclosed but reading focus stays immediat
   assert.match(scripts, /'Audit tools'/);
   assert.match(stylesheet, /\.reader-audit-menu > summary:focus-visible/);
   assert.match(stylesheet, /#tools #focusbtn/);
+});
+
+
+test('reading position is saved locally, restored only without an explicit deep link and sized against the actual docks', () => {
+  assert.match(scripts, /positionKey = 'religion-reader-position-v1:' \+ location.pathname/);
+  assert.match(scripts, /if \(restoringPosition \|\| query \|\| auditStatus/);
+  assert.match(scripts, /localStorage\.setItem\(positionKey/);
+  assert.match(scripts, /else restorePosition\(savedPosition\)/);
+  assert.match(scripts, /if \(!restoringPosition\) return/);
+  assert.match(scripts, /new ResizeObserver\(measurePagers\)/);
+  assert.match(stylesheet, /scroll-padding-top:calc\(var\(--rk-nav-h,56px\) \+ var\(--rk-pager-height,80px\)/);
+  assert.match(stylesheet, /padding-bottom:calc\(var\(--rk-footer-height,64px\) \+ 1.5rem\)/);
 });

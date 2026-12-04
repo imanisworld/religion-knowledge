@@ -105,3 +105,20 @@ test('built public library pages share a UI shell and shared navigation control 
   assert.match(logic, /← Previous/);
   assert.match(logic, /Next →/);
 });
+
+
+test('every built library page inherits the shared reading settings script', () => {
+  const script = fs.readFileSync('reading-preferences.js','utf8');
+  assert.ok(fs.existsSync(path.join(folder,'reading-preferences.js')));
+  for (const page of fs.readdirSync(folder).filter(name=>name.endsWith('.html'))) {
+    const html = fs.readFileSync(path.join(folder,page),'utf8');
+    assert.equal((html.match(/<script src="reading-preferences\.js"><\/script>/g)||[]).length,1,page);
+  }
+  for (const id of ['text','spacing','width']) assert.ok(script.includes("id:'"+id+"'"));
+  assert.match(script, /localStorage\.setItem\(key, JSON\.stringify\(state\)\)/);
+  assert.match(script, /dialog\.showModal\(\)/);
+  const shell=fs.readFileSync('site-shell.css','utf8');
+  assert.match(shell, /data-rk-text="larger"/);
+  assert.match(shell, /data-rk-spacing="wide"/);
+  assert.match(shell, /data-rk-width="narrow"/);
+});

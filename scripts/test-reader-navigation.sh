@@ -34,7 +34,7 @@ setTimeout(() => {
     const heading = active[0]?.querySelector('h1,h2,h3');
     const aboutOk = !!about?.querySelector('#sec-intro');
     const titleSpacingOk = !!select && [...select.options].every(option =>
-      !/^§\\d+(?:\\.\\d+)*[A-Za-z]/.test(option.textContent.trim()));
+      !/^§\d+(?:\.\d+)*[A-Za-z]/.test(option.textContent.trim()));
     const firstOk = active.length === 1 && !!heading &&
       select && select.value === '0' &&
       !/Introduction/i.test(select.options[0].textContent) &&
@@ -223,6 +223,19 @@ setTimeout(() => {
     if (!select || select.options.length < 4) {
       document.body.dataset.readerRoundtrip = 'fail-no-topics'; return;
     }
+    const settings = document.getElementById('rk-reading-settings');
+    settings?.click();
+    const dialog = document.querySelector('.rk-reading-dialog');
+    const size = document.getElementById('rk-reading-text');
+    if (!dialog?.open || !size) {
+      document.body.dataset.readerRoundtrip = 'fail-settings'; return;
+    }
+    size.value = 'large';
+    size.dispatchEvent(new Event('change', {bubbles:true}));
+    dialog.close();
+    if (document.body.dataset.rkText !== 'large') {
+      document.body.dataset.readerRoundtrip = 'fail-settings-apply'; return;
+    }
     select.value = '2';
     select.dispatchEvent(new Event('change', { bubbles:true }));
     const selected = document.querySelector('main > section:not([hidden])');
@@ -245,10 +258,12 @@ setTimeout(() => {
       getComputedStyle(document.querySelector('main')).overflow === 'hidden' &&
       getComputedStyle(section).overflowY === 'auto'
     );
-    document.body.dataset.readerRoundtrip = resumed && light && about && laptop
+    const preferences = document.body.dataset.rkText === 'large' &&
+      document.getElementById('rk-reading-text')?.value === 'large';
+    document.body.dataset.readerRoundtrip = resumed && light && about && laptop && preferences
       ? 'pass' : 'fail';
     document.body.dataset.readerRoundtripDetail = JSON.stringify({
-      resumed,light,about,laptop,id,active:active[0]?.id,viewport:[innerWidth,innerHeight]
+      resumed,light,about,laptop,preferences,id,active:active[0]?.id,viewport:[innerWidth,innerHeight]
     });
   }
 },0);
@@ -258,7 +273,8 @@ setTimeout(() => {
   if (sessionStorage.getItem('reader-roundtrip-stage') !== 'visiting-observations') return;
   const target = document.getElementById('s2-1');
   const source = target?.closest('main > section');
-  if (!source || source.hidden || document.documentElement.dataset.theme !== 'light') {
+  if (!source || source.hidden || document.documentElement.dataset.theme !== 'light' ||
+      document.body.dataset.rkText !== 'large') {
     document.body.dataset.readerRoundtrip = 'fail-deep-link'; return;
   }
   // Visit another topic by hash then use the browser Back action.
@@ -284,7 +300,7 @@ setTimeout(() => {
 for name, probe in [('master-notes',master_probe),('field-guide',field_probe)]:
     html = Path(name+'.html').read_text(encoding='utf-8')
     Path(name+'.return-smoke.html').write_text(
-        html.replace('</body>',probe+'\n</body>'),encoding='utf-8')
+        html.replace('</body>','<script src="reading-preferences.js"></script>\n'+probe+'\n</body>'),encoding='utf-8')
 PY
 
 for size in 1280,800 390,844; do
