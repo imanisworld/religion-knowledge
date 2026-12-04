@@ -19,3 +19,5 @@ General visual capture previously used a 10 KB compressed file size heuristic de
 - [ ] Explicit owner sign-off on exact reviewed candidate and approved dev-to-main PR; only then follow existing deployment and post-release validation.
 
 This workstream does not edit research, collection/navigation implementation, publication status or shared root tracking files while their integration owner is active. Coordination in #284; link this memo at the next shared documentation checkpoint.
+
+**Local validation:** exact committed verifier/test Git blob hashes matched the locally tested copies. All four unit tests passed on local Node 22.16.0; the verifier also accepted all 14 baseline and 92 prior full-matrix PNGs (106 total), with the full set checked in about one second. CI on repository Node 24 and fresh browser captures remains required. Reconciled the #314 documentation-only dev advance without changing its files.
