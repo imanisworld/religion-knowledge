@@ -226,12 +226,31 @@ def main():
         # Deduplicate URL fragments for HTTP checks; retain exact citation URLs in inventory.
         unique=sorted({urldefrag(row["url"])[0] for row in report["links"]})
         batch=unique[args.start:args.start+args.limit] if args.limit else unique[args.start:]
+        results={}
+        # A bounded worker pool prevents unbounded parallel requests; record completion
+        # incrementally so an interrupted full audit cannot masquerade as coverage.
+        args.output.parent.mkdir(parents=True,exist_ok=True)
+        def save_progress():
+            report["network"]=[{"url":u,**results[u]} for u in batch if u in results]
+            report["networkCoverage"]={"distinctHttpTargets":len(unique),"start":args.start,"checked":len(results),"unchecked":len(unique)-len(results),"nextStart":args.start+len(results) if len(results)==len(batch) and args.start+len(results)<len(unique) else None}
+            args.output.write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+        save_progress()
         with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
-            report["network"]=[{"url":u,**r} for u,r in zip(batch,pool.map(verify,batch))]
-        report["networkCoverage"]={"distinctHttpTargets":len(unique),"start":args.start,"checked":len(batch),"unchecked":len(unique)-len(batch),"nextStart":args.start+len(batch) if args.start+len(batch)<len(unique) else None}
+            futures={pool.submit(verify,u):u for u in batch}
+            for f in concurrent.futures.as_completed(futures):
+                results[futures[f]]=f.result()
+                if len(results)%50==0:
+                    save_progress()
+        save_progress()
     args.output.parent.mkdir(parents=True,exist_ok=True)
     args.output.write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     print("SITE_QUALITY_SUMMARY="+json.dumps({"files":report["files"],"editorialCandidates":len(report["editorial"]),"externalCitationURLs":len(report["links"]),"networkCoverage":report.get("networkCoverage"),"networkResults":{v:sum(x["result"]==v for x in report.get("network",[])) for v in sorted({x["result"] for x in report.get("network",[])})}}))
+    for finding in report["editorial"]:
+        print("EDITORIAL_CANDIDATE="+json.dumps(finding,ensure_ascii=False))
+    if args.network:
+        for entry in report["network"]:
+            if entry["result"]=="missing-candidate":
+                print("MISSING_LINK_CANDIDATE="+json.dumps(entry,ensure_ascii=False))
     # Candidate language and transient HTTP outcomes require review, not automatic rewriting.
     # Reachability proves neither source identity, passage support, nor permission to publish.
 
