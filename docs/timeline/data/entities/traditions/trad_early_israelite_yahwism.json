@@ -8,7 +8,7 @@
     "Levant"
   ],
   "dating": {
-    "dating_summary": "This entity models pre-exilic Iron Age Yahwistic religion as a changing field rather than a single timeless theology; its start is not assigned a fake point date, and later exclusive monotheism is not projected backward onto every early community.",
+    "dating_summary": "Iron Age inscriptions from Kuntillet Ajrud attest regional Yahweh blessing formulas and debated references to asherah; later Judahite silver plaques contain a related priestly blessing. Exact origins and distribution of practices remain unresolved.",
     "earliest_archaeological_evidence": null,
     "earliest_written_attestation": null,
     "surviving_manuscript_date": null,
@@ -17,5 +17,34 @@
     "estimated_oral_origin": null
   },
   "relationships": [],
-  "notes": "The 'mixed' tag is deliberate: early Israelite religion changed across regions and centuries. This node does not claim that every Israelite group held the same pantheon, cult practice, or degree of exclusivity."
+  "notes": "The 'mixed' tag is deliberate: early Israelite religion changed across regions and centuries. This node does not claim that every Israelite group held the same pantheon, cult practice, or degree of exclusivity. Smoak and Schniedewind (2019) discuss the regional and chronological differences between these inscriptions and Judahite blessings, and multiple interpretations of asherah. Original excavation volumes not read in this batch. No new influence or transmission claim.",
+  "source_links": [
+    {
+      "label": "Jeremy Smoak and William Schniedewind, Religion at Kuntillet ʿAjrud, Religions 10(3), 211 (2019)",
+      "url": "https://www.mdpi.com/2077-1444/10/3/211",
+      "supports": "Sections 3–4 directly read; translated pithos inscriptions and dating from the authors citing excavation report Aḥituv et al. 2012 pp.87,95. Original report and artifact images unchecked; inscription dates do not establish earliest Yahweh worship."
+    },
+    {
+      "label": "Israel Museum, I Will Lift Up Mine Eyes: Prayer in Judaism, Christianity and Islam (2009)",
+      "url": "https://www.imj.org.il/en/exhibitions/i-will-lift-mine-eyes",
+      "supports": "Exhibition description directly read; Smoak and Schniedewind section 3 compare Ketef Hinnom and Kuntillet Ajrud formulas. No date assigned to the compilation of Numbers or the entire Torah."
+    }
+  ],
+  "public_profile_facts": [
+    {
+      "statement": "Kuntillet Ajrud inscriptions 3.1 and 3.6, dated in the scholarly account to the late ninth and early eighth centuries BCE, invoke Yahweh associated with Samaria and Teman alongside asherah.",
+      "source_url": "https://www.mdpi.com/2077-1444/10/3/211",
+      "evidence_scope": "Sections 3–4 directly read; translated pithos inscriptions and dating from the authors citing excavation report Aḥituv et al. 2012 pp.87,95. Original report and artifact images unchecked; inscription dates do not establish earliest Yahweh worship."
+    },
+    {
+      "statement": "Smoak and Schniedewind discuss competing interpretations of asherah at Kuntillet Ajrud, including a goddess associated with Yahweh, a cult object, or a shrine.",
+      "source_url": "https://www.mdpi.com/2077-1444/10/3/211",
+      "evidence_scope": "Section 4 directly read; authors note grammatical and contextual uncertainty and describe named competing positions. No definitive consort identification or uniform Israelite theology asserted."
+    },
+    {
+      "statement": "The Israel Museum dates two silver plaques containing a form of the priestly blessing to the late seventh or early sixth century BCE.",
+      "source_url": "https://www.imj.org.il/en/exhibitions/i-will-lift-mine-eyes",
+      "evidence_scope": "Exhibition description directly read; Smoak and Schniedewind section 3 compare Ketef Hinnom and Kuntillet Ajrud formulas. No date assigned to the compilation of Numbers or the entire Torah."
+    }
+  ]
 }

@@ -5924,5 +5924,241 @@
       }
     ],
     "notes": "Object metadata and curator's interpretation of medieval Ilé-Ifẹ̀ royal artistic context read directly; no object-specific evidence for Ifá divination or a date of origin follows. See research/traditions/2026-12-04-teachings-evidence-batch-08.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-FON-001",
+    "claim_text": "UNESCO’s Royal Palaces of Abomey record describes royal spirit houses, royal tombs and continuing traditional ceremonies within the historic palace complex.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "UNESCO World Heritage Centre, Royal Palaces of Abomey (323), Authenticity",
+        "locator": "Directly read Authenticity and Brief synthesis; royal chronology 1625–1900 concerns the palace complex. Local royal practice, not a Vodun founding date or uniform Fon observance.",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 09 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_fon_vodun"
+      }
+    ],
+    "notes": "Directly read Authenticity and Brief synthesis; royal chronology 1625–1900 concerns the palace complex. Local royal practice, not a Vodun founding date or uniform Fon observance. See batch 09; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-FON-002",
+    "claim_text": "The Met identifies Fon bocio figure 1984.190, dated late nineteenth to mid-twentieth century, as a protective object of a kind prescribed by ritual specialists.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Met object 1984.190",
+        "locator": "catalogue and transcript 1536"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Met, Bocio with opposing faces (1984.190); Suzanne Preston Blier audio transcript",
+        "locator": "Object metadata, description and Blier transcript directly read; attributed ritual function. Later object date does not establish ancient origin or efficacy.",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 09 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_fon_vodun"
+      }
+    ],
+    "notes": "Object metadata, description and Blier transcript directly read; attributed ritual function. Later object date does not establish ancient origin or efficacy. See batch 09; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-FON-003",
+    "claim_text": "The Met’s catalogue of nineteenth-century royal asen 1979.206.82 describes commemorative altars used for offerings and communication with ancestors in family and royal shrines.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Met object 1979.206.82",
+        "locator": "catalogue, nineteenth century"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Sandro Capo Chichi, Met Royal asen with bird (2025 catalogue essay)",
+        "locator": "Directly read object record and curator interpretation; probable royal attribution is qualified. No claim of identical practices in all periods.",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 09 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_fon_vodun"
+      }
+    ],
+    "notes": "Directly read object record and curator interpretation; probable royal attribution is qualified. No claim of identical practices in all periods. See batch 09; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-SHONA-001",
+    "claim_text": "UNESCO’s Matobo Hills heritage account identifies Mwari worship as a living oracular tradition associated with local sacred sites and ancestral spirits.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "UNESCO World Heritage Centre, Matobo Hills (306), Brief synthesis",
+        "locator": "Directly read heritage description; Iron Age origin is explicitly conditional, and older occupation and rock art do not date this practice. No Great Zimbabwe continuity inference.",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 09 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_shona_religion"
+      }
+    ],
+    "notes": "Directly read heritage description; Iron Age origin is explicitly conditional, and older occupation and rock art do not date this practice. No Great Zimbabwe continuity inference. See batch 09; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-SHONA-002",
+    "claim_text": "Musekiwa’s 2025 account describes Shona oral traditions in which Mwari creates life and spirit mediums petition for rain, fertility and communal guidance.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Takudzwa Musekiwa, Shona Oral Traditions and the Quest for Cognitive Justice, Public Humanities 1 (2025), e135",
+        "locator": "Directly read Shona oralities section and methodology: personal experience, community conversations and literature review. Situated modern interpretation, not independently dated ancient belief or population survey.",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 09 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_shona_religion"
+      }
+    ],
+    "notes": "Directly read Shona oralities section and methodology: personal experience, community conversations and literature review. Situated modern interpretation, not independently dated ancient belief or population survey. See batch 09; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-SHONA-003",
+    "claim_text": "Musekiwa describes the bira ceremony as a setting for communication with ancestral spirits through music, dance and mediumship.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Takudzwa Musekiwa, Shona Oral Traditions and the Quest for Cognitive Justice, Public Humanities 1 (2025), e135",
+        "locator": "Directly read Shona oralities section, with reference to Berliner (1993); Berliner original not checked. No universal adherence, origin date or restricted ritual instructions inferred.",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 09 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_shona_religion"
+      }
+    ],
+    "notes": "Directly read Shona oralities section, with reference to Berliner (1993); Berliner original not checked. No universal adherence, origin date or restricted ritual instructions inferred. See batch 09; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-YAHW-001",
+    "claim_text": "Kuntillet Ajrud inscriptions 3.1 and 3.6, dated in the scholarly account to the late ninth and early eighth centuries BCE, invoke Yahweh associated with Samaria and Teman alongside asherah.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Kuntillet Ajrud pithoi A and B",
+        "locator": "KA 3.1, 3.6, translations reproduced in section 3"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Jeremy Smoak and William Schniedewind, Religion at Kuntillet ʿAjrud, Religions 10(3), 211 (2019)",
+        "locator": "Sections 3–4 directly read; translated pithos inscriptions and dating from the authors citing excavation report Aḥituv et al. 2012 pp.87,95. Original report and artifact images unchecked; inscription dates do not establish earliest Yahweh worship.",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 09 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_early_israelite_yahwism"
+      }
+    ],
+    "notes": "Sections 3–4 directly read; translated pithos inscriptions and dating from the authors citing excavation report Aḥituv et al. 2012 pp.87,95. Original report and artifact images unchecked; inscription dates do not establish earliest Yahweh worship. See batch 09; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-YAHW-002",
+    "claim_text": "Smoak and Schniedewind discuss competing interpretations of asherah at Kuntillet Ajrud, including a goddess associated with Yahweh, a cult object, or a shrine.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Jeremy Smoak and William Schniedewind, Religion at Kuntillet ʿAjrud, Religions 10(3), 211 (2019)",
+        "locator": "Section 4 directly read; authors note grammatical and contextual uncertainty and describe named competing positions. No definitive consort identification or uniform Israelite theology asserted.",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 09 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_early_israelite_yahwism"
+      }
+    ],
+    "notes": "Section 4 directly read; authors note grammatical and contextual uncertainty and describe named competing positions. No definitive consort identification or uniform Israelite theology asserted. See batch 09; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-YAHW-003",
+    "claim_text": "The Israel Museum dates two silver plaques containing a form of the priestly blessing to the late seventh or early sixth century BCE.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Ketef Hinnom silver plaques",
+        "locator": "Israel Museum exhibition description, 2009"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Israel Museum, I Will Lift Up Mine Eyes: Prayer in Judaism, Christianity and Islam (2009)",
+        "locator": "Exhibition description directly read; Smoak and Schniedewind section 3 compare Ketef Hinnom and Kuntillet Ajrud formulas. No date assigned to the compilation of Numbers or the entire Torah.",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 09 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_early_israelite_yahwism"
+      }
+    ],
+    "notes": "Exhibition description directly read; Smoak and Schniedewind section 3 compare Ketef Hinnom and Kuntillet Ajrud formulas. No date assigned to the compilation of Numbers or the entire Torah. See batch 09; independent review pending."
   }
 ]
