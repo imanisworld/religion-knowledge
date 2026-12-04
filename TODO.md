@@ -16,7 +16,7 @@ Completed audit passes (do not restart the same review):
 
 Remaining work (not yet corrected or certified):
 
-- [ ] Continue [draft #268](https://github.com/imanisworld/religion-knowledge/pull/268): source/registry edits and four CI-generated HTML readers prepared. Preserve concurrent website fixes. Regenerate Search and normalized chunks/manifest; review diffs, run full CI and merge only after gates. No public research correction yet.
+- [ ] Continue [draft #268](https://github.com/imanisworld/religion-knowledge/pull/268): source/registry edits and four CI-generated HTML readers prepared. Preserve concurrent website fixes. Search index recovered and hash-verified (10 of 812 entries changed); regenerate normalized chunks/manifest, review diffs, run full CI and merge only after gates. No public research correction yet.
 
 - [ ] Implement bounded corrections from #258–#260, #263 and #266, reconciling overlapping claims across source Markdown and registry; preserve existing attribution and source uncertainty. Verify sources at the level required by research governance before changing claim status. Rebuild affected reader/search/app artifacts as applicable and pass CI through a PR. Track implementation separately from audit completion; do not close issues on issue creation or search-only evidence.
 - [ ] Finish remaining specific source gates listed in #260, #263 and #266; prioritize implementing already supported fixes, including the direct Lev 19:18–19 error, before expanding the audit backlog. Coordinate with website audit AUD-013/014/016; preserve concurrent work. Continue remaining chronology and targeted Method & Reference checks. Do not repeat the five completed targeted passes or the completed Cited Persons triage of 171 unresolved entries.
