@@ -97,6 +97,10 @@ Comparative synthesis completed as an internal candidate: all 27 records represe
 
 [Internal comparative synthesis](COMPARATIVE_SYNTHESIS.md).
 
+### Final checkpoint — audit CI passed
+
+Final checkpoint: date/evidence-label audit head 07f6987 passed [corpus/site build and tests](https://github.com/imanisworld/religion-knowledge/actions/runs/47387025873), [timeline](https://github.com/imanisworld/religion-knowledge/actions/runs/47387023900) and [governance](https://github.com/imanisworld/religion-knowledge/actions/runs/47387025398). Internal synthesis committed at 243db70, with no public reader or registry changes. Reconciled two newer main documentation commits at 019d9aaf; preserve their queues. Final merged-branch CI needs checking; original grids still blocked, independent/community review and human visual acceptance outstanding. Do not restart the initial coverage or consolidated date audit.
+
 ### Next actions in order
 1. Completed scoped Ugaritic check in batch 06 (translated council and two ritual texts). Carry forward prior KTU 1.6, broad artifact dates and disputed scribal chronology. Defer wider corpus review and missing page images as explicit gaps; do not redo verified transmission edges without contrary evidence.
 2. Draft integration completed; review the bounded findings for these three existing IDs: `trad_akan_traditional_religion`, `trad_kiche_maya_religion`, `trad_late_bronze_canaanite_religion`. Preserve Akan null earliest attestation for the full tripartite system; distinguish Opoku's indirect attribution from direct verification. Narrow Maya continuity claims to identified motifs and objects, preserve copy-date uncertainty, and distinguish cultural access from religious adherence. Keep Ugaritic literary and ritual evidence separate. Unknown/disputed fields may remain explicitly qualified; no invented resolution.
