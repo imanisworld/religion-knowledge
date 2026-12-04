@@ -59,3 +59,12 @@ test('discovery connections lead to existing profiles and their exact catalog ro
  const page=fs.readFileSync('search.html','utf8');
  assert.ok(page.includes("'Law & Covenant'"));
 });
+
+test('document selector is native, labeled, and has readable evidence labels',()=>{
+ const page=fs.readFileSync('search.html','utf8');
+ assert.match(page,/<label for="document-filter">Search within<\/label>/);
+ assert.match(page,/<select id="document-filter"/);
+ assert.match(page,/select\.add\(new Option\(doc,doc\)\)/);
+ assert.match(page,/e\.target instanceof HTMLSelectElement/);
+ assert.match(page,/\.flag-chip\{font-family:var\(--f-body\);font-size:\.875rem/);
+});

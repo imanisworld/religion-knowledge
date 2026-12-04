@@ -27,6 +27,13 @@ const timer=setInterval(()=>{
   clearInterval(timer);
   const label=tradition?'Historical profile · research in progress':'Research record · evidence limits apply';
   if(!a || !a.textContent.includes(label)){document.body.dataset.discoverySmoke='fail-search';return;}
+  const select=document.getElementById('document-filter');
+  const labelSize=parseFloat(getComputedStyle(a.querySelector('.flag-chip')).fontSize);
+  const arrow=new KeyboardEvent('keydown',{key:'ArrowDown',bubbles:true,cancelable:true});
+  select?.dispatchEvent(arrow);
+  const selected=select?.value===mode && [...select.options].some(o=>o.value==='Law & Covenant');
+  const fits=select && select.getBoundingClientRect().right<=innerWidth+1;
+  if(!selected||!fits||arrow.defaultPrevented||labelSize<14){document.body.dataset.discoverySmoke='fail-filter-readability';document.body.dataset.discoveryDetail=JSON.stringify({selected,fits,prevented:arrow.defaultPrevented,labelSize});return;}
   sessionStorage.setItem('discovery-mode',tradition?'tradition':'deity');
   a.click();
 },100);
