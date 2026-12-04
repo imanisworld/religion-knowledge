@@ -257,3 +257,18 @@ test('existing ID registry preserves unchanged records when a paragraph is inser
   assert.equal(updated.records[1].id, original.records[0].id);
   assert.equal(updated.records[2].id, original.records[1].id);
 });
+
+test('author-qualified ChatGPT inference is not attributed to Claude or the user', () => {
+  const sourceFile='Field_Guide_Conversation_Reference.md';
+  const out=parseMarkdown({sourceFile,content:'# Topic\n\n•  ⟨INFERENCE — ChatGPT⟩ An editorial inference.'});
+  const r=out.records[0];
+  assert.equal(r.provenance_type,'CHATGPT');
+  assert.equal(r.speaker,'ChatGPT');
+  assert.equal(r.representation_type,'INFERENCE');
+  assert.equal(r.attribution_evidence.value,'⟨INFERENCE — ChatGPT⟩');
+  assert.doesNotMatch(r.text,/⟨INFERENCE/);
+  const mixed=parseMarkdown({sourceFile,content:'# Topic\n\n⟨INFERENCE⟩ Claude. ⟨INFERENCE — ChatGPT⟩ ChatGPT.'}).records[0];
+  assert.equal(mixed.provenance_type,'REVIEW_REQUIRED');
+  assert.equal(mixed.review_required,true);
+  assert.match(mixed.text,/⟨INFERENCE — ChatGPT⟩/);
+});

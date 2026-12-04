@@ -56,10 +56,22 @@ function markerInfo(raw) {
     };
   }
   if (/⟨INFERENCE(?:\s*—[^⟩]*)?⟩/i.test(raw)) {
-    return {
-      provenance_type: PROVENANCE.CLAUDE,
+    // The original unsuffixed convention identifies Claude. An explicitly
+    // author-qualified ChatGPT marker identifies only the new editorial reasoning.
+    const chatgpt = /⟨INFERENCE\s*—\s*ChatGPT\s*⟩/i.test(raw);
+    const legacy = /⟨INFERENCE⟩/i.test(raw);
+    if (chatgpt && legacy) return {
+      provenance_type: PROVENANCE.REVIEW_REQUIRED,
       representation_type: 'INFERENCE',
-      speaker: 'Claude',
+      speaker: null,
+      attribution_confidence: 'UNKNOWN',
+      attribution_evidence: { method: 'multiple_explicit_markers', value: 'Mixed Claude and ChatGPT inference markers' },
+      review_required: true,
+    };
+    return {
+      provenance_type: chatgpt ? PROVENANCE.CHATGPT : PROVENANCE.CLAUDE,
+      representation_type: 'INFERENCE',
+      speaker: chatgpt ? 'ChatGPT' : 'Claude',
       attribution_confidence: 'PROVEN',
       attribution_evidence: { method: 'explicit_marker', value: raw.match(/⟨INFERENCE[^⟩]*⟩/i)?.[0] ?? '⟨INFERENCE⟩' },
       review_required: false,

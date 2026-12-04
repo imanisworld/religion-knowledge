@@ -452,6 +452,7 @@ function postProcessInline(html) {
   html = html
     .replace(/⟨DOCUMENTED⟩/g, '<span class="mark doc">DOCUMENTED</span>')
     .replace(/⟨UNRESOLVED⟩/g, '<span class="mark unresolved">UNRESOLVED</span>')
+    .replace(/⟨INFERENCE\s*—\s*ChatGPT\s*⟩/gi, '<span class="mark inf">INFERENCE — ChatGPT</span>')
     .replace(/⟨INFERENCE⟩/g, '<span class="mark inf">INFERENCE</span>')
     .replace(/⟨YOURS⟩/g, '<span class="mark you">YOURS</span>');
 

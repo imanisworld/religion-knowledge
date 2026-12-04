@@ -265,7 +265,7 @@ Reference for Bible reading and thoughtful conversation. Each entry identifies a
 
 •  Evolutionary basis for altruism, cooperation, and fairness is well-documented.
 
-•  ⟨INFERENCE⟩ A philosophical question about moral motivation: if fear of punishment or hope of reward is the sole motive for an action, does the action express moral conviction or compliance with an incentive? The answer depends on the account of morality being used; the question does not establish the motives of believers generally.
+•  ⟨INFERENCE — ChatGPT⟩ A philosophical question about moral motivation: if fear of punishment or hope of reward is the sole motive for an action, does the action express moral conviction or compliance with an incentive? The answer depends on the account of morality being used; the question does not establish the motives of believers generally.
 
 **Why this assessment holds — questions for conversation:**
 
@@ -2330,7 +2330,7 @@ The claim "God told me personally" cannot be evaluated from outside. The framewo
 
 •  The cross-cultural content data is the sharpest single point: if the mechanism were divine speech, you'd expect the content to be consistent across cultures. American voice-hearers hearing violent and disturbing content while Ghanaian and Indian voice-hearers hear warm, relational, divine content is exactly what you'd predict from a culturally loaded inner-speech mechanism — and the opposite of what you'd predict from a God who speaks.
 
-•  ⟨INFERENCE⟩ Luhrmann and colleagues' absorption research suggests that attention and prayer practice may shape reported spiritual experiences. This provides a possible psychological mechanism; trainability alone cannot establish or exclude divine agency. The theological interpretation and the empirical account require separate evaluation.
+•  ⟨INFERENCE — ChatGPT⟩ Luhrmann and colleagues' absorption research suggests that attention and prayer practice may shape reported spiritual experiences. This provides a possible psychological mechanism; trainability alone cannot establish or exclude divine agency. The theological interpretation and the empirical account require separate evaluation.
 
 •  The Epley finding addresses the "personal relationship" claim at the belief level: people's God shares their political views, their moral judgments, their social priorities. The God of a pacifist opposes war. The God of a nationalist supports the nation. This is documented, not argued.
 
@@ -2338,7 +2338,7 @@ The claim "God told me personally" cannot be evaluated from outside. The framewo
 
 # 22. THEODICY AND FREE WILL — THE LOGICAL STRUCTURE OF THE PROBLEM
 
-The free-will defense is one theological response to the problem of evil. This section examines how that defense relates to biblical passages about human choice and divine action, the philosophical assumptions it requires, and objections to its explanatory scope. The frequency of its use and the historical motives of its proponents require separate evidence.
+⟨INFERENCE — ChatGPT⟩ The free-will defense is one theological response to the problem of evil. This section examines how that defense relates to biblical passages about human choice and divine action, the philosophical assumptions it requires, and objections to its explanatory scope. The frequency of its use and the historical motives of its proponents require separate evidence.
 
 ## 22.1 The Predestination Texts: What the Text Actually Says
 
