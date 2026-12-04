@@ -5452,7 +5452,7 @@
         "anchor": "#trad_late_bronze_canaanite_religion"
       }
     ],
-    "notes": "Batch 06 inspected extracted text, pp. 77–82; page images unavailable and PDF failed to reopen in integration pass. Some passages are reconstructed. Pardee’s interpretation does not establish identity with biblical atonement or historical borrowing. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+    "notes": "Pardee's text, pp. 77–82, reopened through the publisher PDF in the release check; pp. 78–79 support his three-part interpretation. Page-image retrieval failed; some passages are reconstructed. No identity with biblical atonement or historical borrowing follows. See batches 06 and release review in research/traditions/RESEARCH_STATUS.md. Draft integration; independent specialist approval pending."
   },
   {
     "claim_id": "TRAD-UGARIT-004",
@@ -5469,7 +5469,7 @@
     "secondary_sources": [
       {
         "citation": "Dennis Pardee, Ritual and Cult at Ugarit (SBL, 2002)",
-        "locator": "text 15, pp. 56–57",
+        "locator": "text 15, pp. 56–57 introduction; pp. 63–65 translation, especially p. 65 (lines 48–53)",
         "stance": "supports"
       }
     ],
@@ -5481,7 +5481,7 @@
         "anchor": "#trad_late_bronze_canaanite_religion"
       }
     ],
-    "notes": "Translation inspected in batch 06; link identifies the edition. Original page images remain unavailable. Ritual prescriptions do not establish actual frequency or uniform practice. Harvest-festival interpretation remains qualified. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+    "notes": "Publisher PDF translated text, pp. 63–65, especially p. 65, RS 1.003 lines 48–53, rechecked. The linked publisher edition identifies the book. Page-image retrieval failed. Ritual prescriptions do not establish performance frequency or uniform practice; festival interpretation remains qualified. Release-review correction: batch 06 cited the introductory pages rather than the exact translation page. Original audit preserved. Independent specialist approval pending."
   },
   {
     "claim_id": "TRAD-UGARIT-005",

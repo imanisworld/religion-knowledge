@@ -24,11 +24,32 @@ Integration commit `edceaee25f099791cb101958442e26d56a11040d`: 12 additional sou
 
 Provenance IDs: `TRAD-AKAN-001`–`003`, `TRAD-MAYA-001`–`004`, `TRAD-UGARIT-001`–`005`. Specific source access limitations are carried into each fact and registry entry. The original Bosman pages, Opoku book, Rattray printed images, Ximénez folios, full ethnographic chapters and original Ugaritic page images remain outstanding; no inferred founding dates or broad continuity claims. Keep remaining source gaps visible and reopen only when accessible evidence or a material correction warrants it.
 
+### Release review checkpoint
+
+Release review: all three workflows passed on `39f087a73f0dad877306b379bf1e80d35daaf548` ([corpus 47376477882](https://github.com/imanisworld/religion-knowledge/actions/runs/47376477882), [timeline 47376477889](https://github.com/imanisworld/religion-knowledge/actions/runs/47376477889), [governance 47376477921](https://github.com/imanisworld/religion-knowledge/actions/runs/47376477921)). At review, branch was 0 behind main. Source recheck recovered Pardee publisher PDF via indexed link; RS 1.003:48–53 translation is p.65, not pp.56–57 (introduction). Corrected locator and access scope in the candidate data/registry; rerun CI on the new head. Platvoet p.16 and Christenson p.171 page images reread; Princeton, Texas Press, Smithsonian, Louvre and Kim sources reopened. BHL item and Rattray OCR endpoints failed direct reopening; bibliographic metadata accessible. Smith OCR host unstable; Brill edition located, not independently reread in full. Pardee text recovered but page-image requests failed. This is an AI-assisted recheck, not outside review or human visual acceptance. No merge/deployment; owner release gate remains.
+
+### Remaining 24-profile inventory (planned groups; not completed)
+
+Verified the 27 existing tradition filenames on the candidate head. Excluding the three integrated records gives 24 IDs, grouped below into eight bounded work groups. Reuse existing staged claim dossiers and check their access/review status before doing new source discovery. Group numbers are scheduling labels, not promises of one research note per group.
+
+| Group | Existing IDs |
+|---|---|
+| 07 | `trad_aksumite_paganism`, `trad_aksumite_christianity`, `trad_kongo_christianity` |
+| 08 | `trad_kongo_traditional_religion`, `trad_antonianism`, `trad_ifa_orisa` |
+| 09 | `trad_fon_vodun`, `trad_shona_religion`, `trad_early_israelite_yahwism` |
+| 10 | `trad_mexica_religion`, `trad_inca_state_religion`, `trad_guarani_religion` |
+| 11 | `trad_haudenosaunee_religion`, `trad_lakota_religion`, `trad_hopi_religion` |
+| 12 | `trad_anangu_tjukurpa`, `trad_arrernte_altyerre`, `trad_warlpiri_jukurrpa` |
+| 13 | `trad_tiwi_pukumani`, `trad_yolngu_wangarr`, `trad_tasmanian_aboriginal_religion` |
+| 14 | `trad_dine_bahane`, `trad_juhoansi_trance_healing`, `trad_xam_cosmology` |
+
+First group reuses the staged Aksumite coin, Frumentius letter, and Kongo royal request dossiers; inspect them before searching. Retain community knowledge boundaries for all Indigenous traditions. Do not silently replace any draft status or transmit unsupported influence claims.
+
 ### Next actions in order
 1. Completed scoped Ugaritic check in batch 06 (translated council and two ritual texts). Carry forward prior KTU 1.6, broad artifact dates and disputed scribal chronology. Defer wider corpus review and missing page images as explicit gaps; do not redo verified transmission edges without contrary evidence.
 2. Draft integration completed; review the bounded findings for these three existing IDs: `trad_akan_traditional_religion`, `trad_kiche_maya_religion`, `trad_late_bronze_canaanite_religion`. Preserve Akan null earliest attestation for the full tripartite system; distinguish Opoku's indirect attribution from direct verification. Narrow Maya continuity claims to identified motifs and objects, preserve copy-date uncertainty, and distinguish cultural access from religious adherence. Keep Ugaritic literary and ritual evidence separate. Unknown/disputed fields may remain explicitly qualified; no invented resolution.
 3. Current-main reconciliation completed at the recorded base; recheck for newer concurrent changes before merge. Verify the generated profile reader and relevant derived data via final-head CI, review actual browser behavior, source access and applicable publication approval. Update status after integration, merge and deployment separately. Do not claim a gate passed without checking it.
-4. Inventory the remaining 24 canonical IDs and work in batches of three. Recover previously drafted #196 grids where available; don't rebuild duplicate modules or substitute a new chronology for lost provenance. Compare traditions independently by historical context, original teachings, purposes where ascertainable, change, modern interpretations/practice and actual overlaps/differences. Do not impose a salvation framework on every tradition.
+4. Remaining 24 IDs inventoried above. Proceed by the eight planned groups, starting with existing staged dossiers. Recover previously drafted #196 grids where available; don't rebuild duplicate modules or substitute a new chronology for lost provenance. Compare traditions independently by historical context, original teachings, purposes where ascertainable, change, modern interpretations/practice and actual overlaps/differences. Do not impose a salvation framework on every tradition.
 
 **Handoff rule:** at the end of each batch record the file/commit/PR, exact checks and limitations, next action and integration state here and in the relevant root/issue tracking. Reopen completed source work only for new evidence, a detected mistake or a specifically listed source gap. Drafts are research leads, not canonical public evidence. Preserve the consolidation freeze and unrelated UI work. 
 

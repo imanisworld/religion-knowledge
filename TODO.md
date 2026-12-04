@@ -12,8 +12,10 @@ Owner requested completion of existing research before new expansion. Continue [
 - [x] Batch 06: source-check Ugaritic divine assembly (KTU 1.2 I 19–28) and ritual texts (KTU 1.40 / RS 1.002 and KTU 1.41 / RS 1.003); translations/OCR examined, page images unavailable. Preserve disputed chronology, distinguish literary and prescriptive evidence, and carry forward previous KTU 1.6 findings.
 - [x] Reconcile current main and preserve both December audit checkpoints; integrate 12 scoped findings and matching registry entries into the three existing tradition records on draft #257. See `edceaee2` and the module checkpoint.
 - [x] Add source-provenance and uncertainty regression tests; timeline and governance workflows passed on integration commit `edceaee2`.
-- [ ] Release gate: verify final-head CI and generated readers, browser and source-link checks, and applicable review/owner approval. No manual HTML changes or publication before gates. Record merge, deployment and visual acceptance separately.
-- [ ] Inventory remaining 24 profiles, complete finite evidence batches and track each field's disposition (supported, corrected, disputed, blocked, not applicable). Recover existing #196 comparison grids in parallel if originals accessible; compare scoped findings instead of creating another overlapping reader.
+- [x] All three workflows passed on `39f087a`; release source recheck found and corrected the Pardee translation locator (p. 65). Exact checks and limitations recorded in module status.
+- [ ] Recheck CI on new corrected head, independent/release review, source-access exceptions and human visual acceptance before merge/deploy.
+- [x] Inventory remaining 24 existing profiles in eight groups; see module status. Next group: Aksumite paganism, Aksumite Christianity, Kongo Christianity.
+- [ ] Complete finite evidence batches and track each field's disposition (supported, corrected, disputed, blocked, not applicable). Recover existing #196 comparison grids in parallel if originals accessible; compare scoped findings instead of creating another overlapping reader.
 - [ ] After every batch, update the module status, relevant root status/TODO and issue/PR handoff. Report checked vs discovered sources, precise gaps, commit/PR and integration state; do not erase earlier decisions or duplicate work in another branch. Check live main and existing PRs before edits.
 
 ## Research accuracy audit — carry-forward queue (4 December 2026)
