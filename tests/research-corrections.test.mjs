@@ -25,3 +25,17 @@ test('the translation evidence ledger retains both dated ESV wordings',()=>{
   assert.match(current,/2016 used “contrary to your husband”/);
   assert.match(current,/2025 revision restored “for your husband\.?”/);
 });
+
+
+test('Study Notes carries forward the Jeremiah and Micah corrections without erasing the original notes',()=>{
+  const text=read('Bible_Deep_Dive_Master_Notes.md');
+  const section=(start,end)=>text.slice(text.indexOf(start),text.indexOf(end,text.indexOf(start)+start.length));
+  const jer=section('### 3.2 Jeremiah','### 3.3 Ezekiel'),mic=section('### 3.6 Micah','### 3.7 The Minor Prophets Formula');
+  const current=s=>s.slice(0,s.indexOf('#### ⚑ AUDIT'));
+  assert.match(current(jer),/offers survival to those who surrender/);
+  assert.match(current(jer),/First-century|first-century/);
+  assert.doesNotMatch(current(jer),/everyone will die/);
+  assert.match(jer.slice(jer.indexOf('**AS RECORDED:**')),/everyone will die/);
+  assert.match(current(mic),/does not establish that all Torah ritual requirements are abolished/);
+  assert.match(mic.slice(mic.indexOf('**AS RECORDED:**')),/directly contradicts/);
+});

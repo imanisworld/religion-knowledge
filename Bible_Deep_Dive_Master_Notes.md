@@ -222,11 +222,29 @@ Ha-satan — the Accuser, not 'Satan the devil.' A legal/adversarial role in ear
 
 ### 3.2 Jeremiah
 
+**Current reading (4 December 2026).** Jeremiah 29:1–14 addresses deportees in Babylon after the removal of Jeconiah. Its promise of restoration is collective and situated in exile; it does not directly promise prosperity to every individual reader. Jeremiah 27:6–11 already anticipates a future end to Babylon's dominance while advising submission in the meantime. Jeremiah 21:8–10 offers survival to those who surrender, rather than predicting that everyone will die. These passages distinguish circumstances, audiences and stages of judgment and restoration. Their differences alone do not establish a logical contradiction.
+
+Jeremiah 31:31–34 names Israel and Judah in its covenant-renewal promise, including the internalization of divine law. Hebrews 8:6–13 explicitly applies that passage to its argument about Jesus as covenant mediator. Christian application is already attested in first-century writings, not first introduced centuries later (compare the existing Observations §12.2 audit). The original context and later Christian interpretation are distinct; whether the latter is theologically warranted remains a separate question.
+
+#### ⚑ AUDIT — Jeremiah: context, surrender and covenant renewal
+
+`CHECKED 4 DEC 2026`
+
+**AS RECORDED:**
+
 52 chapters of contradictory doom and hope. Jeremiah 29:11 ('plans for a future and a hope') is addressed to exiles being told to settle in Babylon for 70 years — not a personal life promise. The surrounding verses (29:16-19) describe God sending sword, famine, and plague to those still in Jerusalem.
 
 Jeremiah 31:31 (the 'new covenant') is addressed to 'the house of Israel and the house of Judah' — not Gentiles, not a new religion. Christians retrofitted this centuries later. Jewish tradition reads it as future restoration of Israel.
 
 The book contradicts itself: surrender to Babylon (ch. 27) vs. Babylon is evil and will be destroyed (ch. 50-51). Restoration after 70 years (29:10) vs. everyone will die (21:9). New covenant because the old one failed (31:31) while still preaching old covenant theology throughout.
+
+**STATUS: Overstated** — the earlier account omits the survival condition and temporal sequence, and repeats a chronology error already corrected in Observations.
+
+**AUDIT** — ⟨DOCUMENTED⟩ [Jeremiah 21:8–10, NRSVue](https://www.biblegateway.com/passage/?search=Jeremiah+21%3A8-10&version=NRSVUE); [Jeremiah 27:6–11, 29:1–14 and 31:31–34, NABRE](https://bible.usccb.org/bible/jeremiah/27) ([29](https://bible.usccb.org/bible/jeremiah/29), [31](https://bible.usccb.org/bible/jeremiah/31)); [Hebrews 8:6–13, NABRE](https://bible.usccb.org/bible/hebrews/8). English passages consulted. Reuse the existing Observations §12.2 chronology correction; original-language collation and complete composition/source-history review remain open.
+
+**CORRECTED:** *The passages articulate judgment and restoration in different settings, including conditional survival and the anticipated end of Babylonian dominance. The covenant promise names Israel and Judah; first-century Christians already applied new-covenant language to Jesus. This does not decide the theological legitimacy of that later application.*
+
+---
 
 ### 3.3 Ezekiel
 
@@ -242,7 +260,23 @@ Satirical. God shows mercy to Nineveh — the Assyrian empire that destroyed Isr
 
 ### 3.6 Micah
 
+**Current reading (4 December 2026).** Micah 6:6–8 contrasts escalating offerings with the requirements of justice, kindness and humility before God. The passage foregrounds ethics within a discussion of worship. Whether it rejects ritual itself or criticizes worship without justice requires interpretation; the verse alone does not establish that all Torah ritual requirements are abolished. Compare the existing Observations §§12.10–12.11 audits and Amos 5:14–24.
+
+#### ⚑ AUDIT — Micah 6:8: ethical emphasis and ritual
+
+`CHECKED 4 DEC 2026`
+
+**AS RECORDED:**
+
 Micah 6:8 — the OT's most concise ethical statement: 'What does the Lord require of you but to do justice, and to love kindness, and to walk humbly with your God?' This directly contradicts the elaborate ritual requirements in Exodus/Leviticus. Not sacrifice, not temple attendance, not tithing — just justice, kindness, humility.
+
+**STATUS: Overstated** — the wording of Micah does not by itself establish a contradiction of the entire ritual system.
+
+**AUDIT** — ⟨DOCUMENTED⟩ [Micah 6:1–8 and Amos 5:14–24, NRSVue](https://www.biblegateway.com/passage/?search=Micah+6%3A1-8%2CAmos+5%3A14-24&version=NRSVUE), English passages opened. Carry forward the existing Observations §12.11 correction rather than claiming a new consensus or rereading scholarship not accessed in this pass. Specific John Barton attribution remains unreviewed in CP-BARTON-002.
+
+**CORRECTED:** *Micah emphasizes ethical conduct over escalating offerings in this passage. The relationship between the prophetic critique and Torah ritual law is a further interpretive question.*
+
+---
 
 ### 3.7 The Minor Prophets Formula
 
