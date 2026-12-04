@@ -45,7 +45,8 @@ setTimeout(()=>{
     const original=history?.open && history.textContent.includes('Both passed without fulfillment');
     history?.querySelector('summary')?.click();
     audit?.querySelector('summary')?.click();
-    const provenance=audit?.open && audit.textContent.includes('CHECKED 12 AUG 2026');
+    const stamp=audit?.querySelector('.stamp');
+    const provenance=audit?.open && audit.textContent.includes('CHECKED 12 AUG 2026') && !!stamp?.getClientRects().length && parseFloat(getComputedStyle(stamp).fontSize)>=14;
     audit?.querySelector('summary')?.click();
     const theme=document.getElementById('themebtn');
     const prior=document.documentElement.dataset.theme;

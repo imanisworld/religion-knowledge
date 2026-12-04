@@ -618,3 +618,17 @@ body.rk-reader-page{font-size:18px;line-height:1.65}
 @media(max-width:640px) {
   .rk-reader-page #rail .document-picker {margin-top:.45rem}
 }
+
+/* Evidence labels and navigation must remain readable in the existing layout. */
+.rk-reader-page :is(.badge,.stamp,.fld,.mark){font-size:.875rem;line-height:1.35;letter-spacing:0}
+.rk-reader-page .audit>summary{flex-wrap:wrap}
+.rk-reader-page .audit .atitle{min-width:0}
+.rk-reader-page .audit>summary .stamp{display:inline-block;white-space:normal;max-width:100%}
+.rk-reader-page .superseded-history>summary{font-size:1rem;line-height:1.5;cursor:pointer;color:var(--accent);padding:.35rem 0}
+.rk-reader-page .superseded-history>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.rk-global-nav a:focus-visible,.rk-site-control:focus-visible{outline:2px solid var(--rk-accent);outline-offset:2px}
+@media(max-width:720px){
+  .rk-global-nav{scrollbar-width:thin}
+  .rk-global-nav::-webkit-scrollbar{display:block;height:4px}
+  .rk-global-nav a,.rk-site-control{font-size:.85rem;min-height:32px}
+}

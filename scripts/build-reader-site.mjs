@@ -471,7 +471,7 @@ fs.writeFileSync(path.join(output, 'catalog.html'), buildPublicCatalog(), 'utf8'
 fs.writeFileSync(path.join(output, 'traditions.html'), buildTraditionsPage(), 'utf8');
 
 // Build search index from the reader HTML files already copied to dist
-const searchIndex = buildSearchIndex(output);
+const searchIndex = buildSearchIndex(output, { includePublicDiscovery: true });
 const searchIndexJson = JSON.stringify(searchIndex);
 fs.writeFileSync(path.join(output, 'search-index.json'), searchIndexJson, 'utf8');
 

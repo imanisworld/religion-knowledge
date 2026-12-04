@@ -110,3 +110,9 @@ h1{font-size:clamp(2rem,3vw,2.55rem);line-height:1.08;margin:.15rem 0}
 .checked-facts li{margin:.7rem 0;padding:.1rem .2rem}
 .checked-facts p{margin:.25rem 0 .3rem}
 .checked-facts a{font-size:.82rem;font-weight:700}
+
+/* Historical evidence and its qualifications share a readable label size. */
+.rk-traditions-page :is(.summary-grid span,.evidence-status,.evidence-item dt,.compact-list dt,.tradition-item small,.chooser>summary span,.profile-controls span){font-size:.875rem;line-height:1.45}
+.rk-traditions-page .evidence-item dd>p{font-size:.9rem}
+.rk-traditions-page .subtle,.rk-traditions-page .sources p{font-size:.875rem!important}
+.rk-traditions-page .profile-controls button{min-height:36px;font-size:.875rem}
