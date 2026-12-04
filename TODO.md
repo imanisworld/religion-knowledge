@@ -26,7 +26,8 @@ Owner requested completion of existing research before new expansion. Continue [
 - [x] Consolidated release-audit pass: all 27 displayed profiles reread; corrected ten date-field dispositions, narrowed legacy notes, clarified evidence labels; reconciled 227-entry registry.
 - [ ] Final integrated CI, source-access/permission exceptions, independent/community review and human visual acceptance before merge/deploy.
 - [ ] #196 original-grid recovery blocked pending exact Aug 31 export/file/commit; do not reconstruct missing originals.
-- [ ] Bounded internal comparative synthesis from existing registered findings, with historical setting, practices, purposes, changes and unknowns; no duplicate public module.
+- [x] Bounded internal comparative synthesis: all 27 records and 73 claim IDs mapped; dated evidence, documented aims, practices, changes and limitations; three text-level calibration traditions. No duplicate reader.
+- [ ] Extend comparison beyond existing historical/Indigenous profile sample through existing primary-text research (Judaism, Hindu traditions, Buddhism, Islam, others); do not confuse this with restoring #196 originals.
 - [ ] After every batch, update the module status, relevant root status/TODO and issue/PR handoff. Report checked vs discovered sources, precise gaps, commit/PR and integration state; do not erase earlier decisions or duplicate work in another branch. Check live main and existing PRs before edits.
 
 ## Research accuracy audit — carry-forward queue (4 December 2026)
