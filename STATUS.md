@@ -8,6 +8,12 @@
 
 ---
 
+## Pauline reading and comparative research queue — 4 December 2026 (US Eastern)
+
+**Owner-requested scope; planned, not researched to publication standard.** [TODO.md](TODO.md) now tracks the comparative study of love (1 Corinthians 13), the body/community metaphor and slavery (12:12–27; 7:20–24), alongside related questions about household holiness and inherited responsibility, bodily autonomy, sex/food restrictions, self-discipline, and gendered hair/head-covering conventions. Check Leviticus, Aristotle, Mozi and Seneca (Letters 47 and 95) against primary texts and relevant scholarship. Reuse existing Galatians 3:27–28 notes and comparative-teaching work (#245/#220/#196/#95; draft #257); no duplicate module or claim promotion. Existing revelation/psychological-experience and apocalyptic-expectations tasks remain separate, open, and cross-linked where relevant. The public roadmap is still queued; only public-safe status summaries may be considered for that page after its release gates. No research findings, registry changes, generated readers, or website publication are authorized by this backlog update. Preserve this entry and the corresponding TODO item during concurrent audit/implementation reconciliation.
+
+---
+
 ## Research accuracy audit checkpoint — 4 December 2026 (US Eastern)
 
 **Targeted audit passes completed; corrections pending implementation.** This checkpoint supplements (does not replace) the October verified deployment and governance checkpoint below. Five audit passes reviewed the canonical claim registry and selected claims in Historical Framework and Method & Reference. These are AI-assisted source/logic checks, not independent specialist approval or full-document certification.
@@ -31,6 +37,8 @@
 ---
 
 ## Website audit checkpoint — 4 December 2026 (US Eastern)
+
+**Consolidated website checkpoint (4 Dec 2026):** Search/accessibility #271 is open; latest functional head `48aa2c98` passed governance and earlier corpus stages including the corrected-reader mobile audit-date check. Full discovery/reader/site suite still running at last inspection ([corpus 47383307042](https://github.com/imanisworld/religion-knowledge/actions/runs/47383307042), [governance 47383307036](https://github.com/imanisworld/religion-knowledge/actions/runs/47383307036)). No merge/deployment asserted. Preserved #268 merged source/data/reader/registry/index changes and the new Pauline comparative research queue (`9479739b`). Separate [#274](https://github.com/imanisworld/religion-knowledge/pull/274) is stacked on #271 for the dynamic Law navigation defect; its own integrated tests and retargeting are pending. Finish #271 then #274; do not redo the implemented work, cancel tests just to add unrelated changes, or promote new research. Remaining site release identity (AUD-006), external source links and manual visual acceptance are separate gates.
 
 **Integrated website follow-through (4 Dec 2026):** #268 accuracy batch merged at `83b976933351bf2904f427424a64355ec27824fa`; reconciled #271 in `13d6c8b9` by preserving all 15 non-overlapping source/reader/index/registry/data blobs exactly and merging only the two tracking documents. AUD-004/011 source inspection found 9.6px Search evidence chips, 10.88px reader attribution labels at 16px root, hidden audit check dates on phones, and hidden horizontal scrolling for document filters. Candidate updates replace the Search chips with a labeled native selector, maintain query/collection deep links and native keyboard navigation, set evidence labels to 14px at the standard root, show audit dates at phone sizes and improve focus indication and historical profile labels. Existing palette, bounded reader layout, original research and previous fixes remain unchanged. Chromium assertions added for selector/label visibility and visible audit dates; exact latest-head CI and live visual review remain required. #271 covers public metadata only; no full-text teaching promotion. No generic redesign or repeat of completed research passes.
 
