@@ -40,7 +40,7 @@ Before any dates, the categories. Most bad arguments — on both sides — are c
 2. **What did the writer have access to, and what were they trying to accomplish?**
 3. **Is there anything independent, or does all of it trace back to one source?**
 
-That third one does the most work. Five sources that all copy one source are one source. This is why "we have multiple attestations" is often weaker than it sounds — and why Tacitus matters more than a fifth Gospel would.
+Source dependence affects the weight of multiple attestations. Several accounts derived from the same information do not supply independent corroboration. Tacitus is a non-Christian author, but the independence of his information must be assessed separately.
 
 ### 1.3 What "confirmed by archaeology" can and cannot mean
 
@@ -52,18 +52,18 @@ It is a separate question whether the **events** happened. A novel set in 1920s 
 
 ## 2. Historical Timeline
 
-Use this timeline to place texts and events in sequence. Dates before roughly 900 BCE are approximate and contested; from the Assyrian period onward, chronology is firm because it is anchored to dated eclipses and king lists.
+Use this timeline to place texts and events in sequence. Confidence varies by event and evidence. Assyrian chronological records provide important anchors, but later dates can also be disputed (for example, Jerusalem's destruction in 587/586 BCE).
 
 ### 2.1 Bronze Age and the emergence of Israel
 
 | Date | Event | Evidence status |
 |---|---|---|
-| c. 1550–1200 BCE | Egyptian New Kingdom controls Canaan | Firm — Egyptian records, Amarna letters |
+| c. 1500–1150 BCE | Egyptian military and administrative presence in Canaan | Approximate regional chronology — [Israel Museum, Pharaoh in Canaan](https://imj.org.il/en/exhibitions/pharaoh-canaan) |
 | c. 1200 BCE | Late Bronze Age collapse; palace civilizations fall across the eastern Mediterranean | Firm — widespread disruption and destruction across many centers |
-| c. 1208 BCE | **Merneptah Stele** — earliest extrabiblical mention of "Israel," as a people, not a place | Firm — the object exists |
+| c. 1208 BCE | **Merneptah Stele** — earliest widely accepted extrabiblical mention of Israel, marked as a people | Earlier proposed Berlin pedestal reading disputed — [van der Veen, Theis and Görg (2010)](https://egyptianexpedition.org/articles/israel-in-canaan-long-before-pharaoh-merenptah-a-fresh-look-at-berlin-statue-pedestal-relief-21687/) |
 | c. 1200–1000 BCE | Highland settlement in Canaan: hundreds of small unwalled villages | Firm — survey archaeology |
 
-**What this means.** The people called Israel are on the ground by 1208 BCE. The archaeological picture of their emergence looks like *gradual settlement of Canaanite highlands*, not conquest from outside. No archaeological pattern supports a single rapid conquest of Canaan at the scale Joshua describes, and the material culture is continuous with Canaanite culture — same pottery, same houses, same language family. The distinguishing marker is negative: an absence of pig bones.
+**What this means.** The people called Israel are on the ground by 1208 BCE. A major archaeological interpretation emphasizes gradual settlement in the Canaanite highlands and material-cultural continuity. The settlement evidence alone cannot identify the language or ethnicity of every inhabitant. Pig remains occur at differing frequencies; their scarcity is not an exclusive ethnic marker, since ecology and subsistence strategies also matter ([The Bible and Interpretation, discussion of Iron Age faunal evidence](https://bibleinterp.arizona.edu/articles/2015/06/pet398010)). The scale and nature of conquest and migration remain separate historical questions.
 
 ### 2.2 Monarchy, Assyria, Babylon
 
@@ -76,7 +76,7 @@ Use this timeline to place texts and events in sequence. Dates before roughly 90
 | 701 BCE | **Sennacherib campaigns against Judah and confines Hezekiah in Jerusalem** | Well corroborated — Sennacherib's Prism, Lachish reliefs, 2 Kings 18–19; details differ |
 | c. 622 BCE | Josiah's reform; "book of the law" found in the Temple | Biblical only |
 | 597 BCE | First Babylonian deportation | Firm — Babylonian Chronicles |
-| 586 BCE | Jerusalem falls; First Temple destroyed | Firm |
+| 587/586 BCE | Jerusalem falls; First Temple destroyed | Event well supported; exact year debated — [archaeological overview](https://biblical-archaeology.org/en/locations/destruction-of-jerusalem/) |
 | 539 BCE | Cyrus takes Babylon | Firm |
 | 539 BCE | **Cyrus Cylinder** — Babylonian propaganda text. **Does NOT mention Judah, Jerusalem, or Jews.** See §2.2a | Object firm; relevance to Judean return indirect and debated |
 | c. 516 BCE | Second Temple completed | Reasonably firm |
@@ -99,14 +99,14 @@ Use this timeline to place texts and events in sequence. Dates before roughly 90
 
 ### 2.3 A live scholarly question: how big was David's kingdom?
 
-Not *whether David existed* — the Tel Dan Stele established that a dynasty traced itself to a David within about 150 years of his supposed reign. The question is **scale**.
+The [Tel Dan Stele](https://thejewishmuseum.org/exhibitions/tel-dan-stele/) records an external Aramaean reference to the House of David in the ninth century BCE. It supports the historical existence of a Davidic dynasty; the founder's biography and the scale of the earlier kingdom remain separate questions.
 
 - **Israel Finkelstein** (Tel Aviv) [CRITICAL, "low chronology"]: 10th-century Jerusalem was a modest highland town; the united monarchy as described is a retrojection from the 7th century.
 - **Amihai Mazar** [CRITICAL, "modified conventional chronology"]: a middle position — a real but smaller polity.
 - **William Dever** [CRITICAL, anti-minimalist]: attacks the minimalists hard while rejecting biblical literalism.
 - **Yosef Garfinkel** [CONSERVATIVE-LEANING]: Khirbet Qeiyafa, a fortified site radiocarbon-dated near 1000 BCE, shows more state formation than minimalists allow.
 
-**Best-supported synthesis** ⟨INFERENCE — Claude's read of where the evidence lands between the named camps above⟩**:** the Tel Dan inscription strongly supports that a ninth-century dynasty identified itself as Davidic. That evidences the dynasty's self-description, not the man's deeds. The empire described in Samuel–Kings is not archaeologically supported at that scale. Both findings matter.
+**Best-supported synthesis** ⟨INFERENCE — Claude's read of where the evidence lands between the named camps above⟩**:** the Tel Dan inscription supports an externally recognized Davidic dynasty. It does not directly record the dynasty's own self-description or David's deeds. The archaeological debate over the scale of the kingdom remains open.
 
 ### 2.4 The Second Temple period
 
@@ -115,7 +115,7 @@ This period supplies the often-missing context between Malachi and Matthew, when
 | Date | Event |
 |---|---|
 | 333–332 BCE | Alexander conquers the Levant. Greek becomes the administrative and elite language. |
-| c. 250 BCE | **Septuagint** — Hebrew scriptures translated into Greek in Alexandria |
+| third century BCE onward | **Septuagint** — Pentateuch translated into Greek in Ptolemaic Egypt, probably Alexandria; other books translated subsequently ([Oxford Bibliographies](https://academic.oup.com/reference/62341/reference-article-abstract/561720572)) |
 | 175–164 BCE | Antiochus IV Epiphanes; Temple desecrated; Hellenization crisis |
 | 167–160 BCE | **Maccabean revolt** |
 | 140–63 BCE | Hasmonean independent Jewish state |
@@ -130,7 +130,7 @@ This period supplies the often-missing context between Malachi and Matthew, when
 - **Messianic expectation** in its first-century form.
 - **The sects:** Pharisees, Sadducees, Essenes, Zealots. None of them exist in the Old Testament.
 - **Synagogue, scribal culture, and Torah study** as the center of religious life.
-- **The Septuagint**, which is what the New Testament authors quote — including Isaiah 7:14's *parthenos*.
+- **The Septuagint** influenced many New Testament quotations, including Matthew's use of Isaiah 7:14. New Testament quotations also sometimes align with Hebrew textual forms or other Greek readings ([Gilles Dorival, 2021, chapter 3, abstract](https://academic.oup.com/book/39198/chapter-abstract/338691558)). The specific linguistic interpretation of Isaiah remains a separate translation question.
 
 **Reading and conversation note:** when ideas such as hell, Satan, angels, and resurrection appear in a discussion, compare their treatment in the Torah with their developed forms by the first century. The Second Temple period supplies essential historical context for that development.
 
@@ -165,17 +165,17 @@ This period supplies the often-missing context between Malachi and Matthew, when
 
 ### 2.6 Pre-Exilic Folk Religion and the Asherah Evidence
 
-The standard picture of ancient Israelite religion as strictly monotheist from early on is contradicted by both the biblical text itself and material evidence from the 9th–8th centuries BCE. The evidence indicates that devotion to Asherah — whether understood as the goddess or as a cultic symbol associated with her — was an ordinary feature of popular Yahwism during the monarchy period, not an aberrant intrusion.
+Biblical prohibitions and inscriptions from the ninth–eighth centuries BCE document religious diversity alongside Yahweh worship. The meaning of asherah in the inscriptions is disputed, and two excavated sites cannot establish how prevalent these practices were across Israel and Judah.
 
 **The inscriptions.**
 
-Two archaeologically excavated sites preserve the formula "Yahweh and his Asherah" as a routine blessing.
+Two archaeological sites preserve blessing formulas associating Yahweh with asherah; the precise reading and referent are debated ([Religion at Kuntillet ʿAjrud, 2019](https://www.mdpi.com/2077-1444/10/3/211)).
 
-*Kuntillet Ajrud* (northeastern Sinai, ca. 820–745 BCE): Pithos A reads "I bless you by YHWH of Samaria and his Asherah"; Pithos B reads "I bless you by YHWH of Teman and his Asherah." Ze'ev Meshel [CRITICAL], the site's excavator, published the full excavation report (Israel Exploration Society, 2012). The inscriptions appear on storage jars at a waystation — the blessing context is routine, not liturgical.
+*Kuntillet Ajrud* (northeastern Sinai, ca. 820–745 BCE): Pithos A reads "I bless you by YHWH of Samaria and his Asherah"; Pithos B reads "I bless you by YHWH of Teman and his Asherah." Ze'ev Meshel [CRITICAL], the site's excavator, published the full excavation report (Israel Exploration Society, 2012). The inscriptions occur on jars; the site's function and the context of the formulas are debated, including proposals that they reflect scribal exercises.
 
 *Khirbet el-Qom* (western Judah, ca. 750 BCE): "Blessed be Uryahu by Yahweh and by his Asherah." Found on a tomb wall. The same formula as Kuntillet Ajrud, at a geographically distant site in Judah proper, in a different inscription type.
 
-⟨INFERENCE⟩ Two independent sites, same formula, different inscription types and material contexts, spanning the 9th–8th century BCE across different regions. Evidence of widespread practice, not a local aberration.
+⟨INFERENCE⟩ Related formulas at geographically distinct sites support the existence of a practice beyond one location; their distribution does not establish population-wide frequency.
 
 **The condemnation texts — what they reveal by existing.**
 
@@ -185,7 +185,7 @@ The Deuteronomistic editors condemn Asherah-related practice repeatedly and spec
 - 1 Kings 15:13 — Asa removes his grandmother Maacah from the queen-mother position for making an Asherah object; he burns it at the Kidron Valley
 - 2 Kings 23:6 — Josiah removes the Asherah pole from *inside the Jerusalem temple*, burns it at the Kidron Valley, grinds it to powder, and scatters the dust over graves
 
-⟨INFERENCE⟩ Prohibition is evidence of practice. The pole was inside the Jerusalem temple itself in 2 Kings 23. Repeated urgent suppression campaigns — Asa's reform, Josiah's reform — detailed enough to name which individuals kept which objects and where — are the signal of a mainstream practice being pushed out, not a marginal one.
+⟨INFERENCE⟩ Prohibitions indicate the authors' concern with these practices. The accounts in Kings describe the removal of cultic objects, including one in the temple; they are literary testimony, not independent verification of each reported reform or evidence measuring the practices' prevalence.
 
 **The Queen of Heaven — the text preserves the resistance.**
 
@@ -201,7 +201,7 @@ The phrase *ʾšrth* in the inscriptions has generated sustained debate: does th
 
 *Mediating positions:* Judith M. Hadley [CRITICAL] (*The Cult of Asherah in Ancient Israel and Judah*, Cambridge University Press, 2000) proposes that object and goddess were not cleanly separable in practice — the asherah pole functioned as an embodiment of the deity. At Kuntillet Ajrud specifically, Hadley reads the term as a cultic object understood to embody the goddess.
 
-⟨INFERENCE⟩ The grammatical argument (Emerton, Olyan) remains the default in mainstream treatments. But regardless of how the noun/name question resolves, the formula appears in routine blessing contexts at two independent sites. Whatever Asherah was — pole, symbol, or goddess — invoking "Yahweh and his Asherah" was standard practice in 8th-century Israel and Judah.
+The referent of asherah remains debated; goddess, cultic object and other interpretations have been proposed ([Religion at Kuntillet ʿAjrud, 2019, discussion of the possessive suffix](https://www.mdpi.com/2077-1444/10/3/211)). ⟨INFERENCE⟩ The formulas establish usage at the two documented sites; their meaning and prevalence elsewhere cannot be inferred with the same confidence.
 
 **The convergence and differentiation model.**
 
@@ -217,13 +217,13 @@ Iain Provan, V. Philips Long, and Tremper Longman III [CONSERVATIVE-EVANGELICAL]
 
 **What this evidence establishes.**
 
-The inscriptions demonstrate that invoking Yahweh alongside Asherah was ordinary enough to appear in routine blessing formulas at two independent sites across different regions. The biblical condemnation texts record repeated, detailed suppression campaigns — including one focused on a cultic object stored inside the Jerusalem temple. The Queen of Heaven texts preserve explicit popular resistance to prophetic monolatry, in the text's own words. ⟨INFERENCE⟩ The religion the Deuteronomistic editors condemned was not a foreign import or elite aberration: it was the popular religion of Israel and Judah during the monarchy period. The Israel that emerges from Josiah's reform, the Babylonian exile, and the return is a different theological construction from the one that preceded it.
+The inscriptions document related blessings at two sites. Biblical accounts portray suppression of practices involving asherah; Jeremiah's Queen of Heaven passages separately portray resistance to prophetic reform. The texts do not explicitly identify the Queen of Heaven as Asherah. ⟨INFERENCE⟩ These sources support a picture of religious diversity and contested worship, while the distribution of practices, chronology of reform and degree of continuity remain historical questions.
 
 ## 3. Sources Outside the New Testament
 
 Handle this precisely; popular summaries often overstate or understate what the evidence supports.
 
-**Tacitus,** *Annals* 15.44, c. 115 CE. Records that Christus was executed under Pilate during Tiberius's reign and that the movement spread from Judea to Rome. Modern scholarship treats the reference as independent and hostile to Christianity, which strengthens its evidentiary weight. Hostile witnesses do not invent flattering origins for people they despise. **Caveat added 7 Aug 2026:** Tacitus does not name his source. He independently attests what he understood the movement's origin to be; whether the execution detail derives from Roman records or from what Christians in Rome said about themselves is unknown, and it should not be asserted as independently derived from official archives.
+**Tacitus,** *Annals* 15.44, c. 115 CE. Records that Christus was executed under Pilate during Tiberius's reign and that the movement spread from Judea to Rome. The passage is a hostile, non-Christian account ([Tacitus, Annals 15.44, text and commentary](https://dcc.dickinson.edu/tacitus-annals/15-44)). **Source limitation (7 Aug 2026; clarified 4 Dec 2026):** Tacitus does not name his source for the execution detail. His authorship and tone establish a distinct perspective; they do not demonstrate that his information came independently from Roman archives rather than Christian reports.
 
 **Josephus,** two passages. The James reference (*Antiquities* 20.200) mentions James, "the brother of Jesus who was called Christ," and is widely accepted as authentic. The longer *Testimonium Flavianum* (*Antiquities* 18.63–64) contains language — explicit affirmation of the resurrection and messianic titles — that many scholars regard as later Christian interpolation, while a substantial core describing a wise man executed by Pilate is argued by several recent scholars to be original.
 
@@ -239,9 +239,7 @@ Handle this precisely; popular summaries often overstate or understate what the 
 
 The manuscript argument is the most common apologetic move and the most commonly mishandled from both sides.
 
-**A common claim:** roughly 5,800 Greek New Testament manuscripts, plus about 10,000 Latin and thousands more in other languages — more than any other ancient work by orders of magnitude, so the New Testament is the best-attested text from antiquity.
-
-**The factual part is true.** Homer is the nearest comparison and it is not close.
+**Manuscript counts:** a 2023 chapter in [The Cambridge History of Ancient Christianity](https://doi.org/10.1017/9781108620420.023) reported 6,014 assigned Gregory-Aland identifiers. The [Institute for New Testament Textual Research](https://www.uni-muenster.de/INTF/en/forschung/cbgm/index.html) describes approximately 5,700 extant manuscripts, most copied in the second millennium. Assigned identifiers, extant objects and independent textual witnesses are different measures. The textual tradition is extensive; a comparative ranking requires consistent counts across works.
 
 **What the numbers actually establish:** the discipline's stated goal is the *initial text* (Ausgangstext) — the earliest recoverable form — using all surviving evidence, and for much of the New Testament that reconstruction is highly confident. That is a real achievement and worth conceding without hedging.
 
@@ -250,21 +248,21 @@ The manuscript argument is the most common apologetic move and the most commonly
 **What they do not establish:**
 
 1. **Quantity measures copying, not accuracy.** Christianity became the state religion of an empire with scriptoria. The number reflects institutional power over fourteen centuries. It is a measure of the religion's success, not of the text's truth.
-2. **The gap is where the damage happens.** The earliest substantial manuscripts are second- and third-century; the events are first-century. Manuscripts cannot reach behind the earliest copy. Reconstructing the second-century text is not reconstructing an original.
+2. **Limits of reconstruction.** No New Testament autograph survives. The [INTF's method](https://www.uni-muenster.de/INTF/en/forschung/cbgm/index.html) uses relationships between variants to infer the initial text, which need not coincide in date with the oldest extant witness. The reconstruction is a reasoned hypothesis; the degree of confidence varies by passage. Textual reconstruction does not independently establish the events narrated.
 3. **Most manuscripts are late and derivative.** The overwhelming majority are medieval minuscules copied from copies. Five thousand descendants of one exemplar is still one line of evidence.
 4. **We know substantial passages were added,** because the manuscripts themselves show it: the longer ending of Mark (16:9–20), the woman caught in adultery (John 7:53–8:11), the Johannine Comma (1 John 5:7–8). Modern critical editions bracket or footnote all three. The manuscript tradition is the evidence *that the text changed*, not merely evidence *for* the text.
 5. **Reconstructing the words is not establishing the events.** Even a perfectly transmitted text is a perfectly transmitted first-century claim.
 
-**Concise formulation:** *"We can reconstruct what the second-century text said with considerable confidence. A separate question concerns the earlier decades that no surviving manuscript can directly reach."*
+**Concise formulation:** textual criticism reconstructs the earliest attainable text from surviving evidence, with uncertainty that varies by passage. Historical verification of reported events requires separate evidence.
 
 ## 5. How the Canon Was Actually Formed
 
 Slow, contested, regional, and never decided by a single vote.
 
-- **c. 140 CE — Marcion** produces the first known canon: an edited Luke plus ten Pauline letters, rejecting the Hebrew scriptures entirely. Declared heretical. His challenge probably accelerated everyone else's list-making.
+- **c. 140 CE — Marcion** promoted an early defined Christian collection consisting of a gospel closely related to Luke and ten Pauline letters, excluding the Jewish Scriptures. The direction of dependence between the gospels and the extent of Marcion's influence on other Christian collections remain debated ([Cambridge research repository, Marcion and the Corruption of Paul’s Gospel](https://www.repository.cam.ac.uk/items/eee1175b-c295-4b46-8d41-cb4007ead6c0); see §12.3).
 - **c. 180 CE — Irenaeus** argues for exactly four Gospels, on the reasoning that there are four winds and four corners of the earth. That is the actual argument in *Against Heresies*.
-- **c. 170–200 CE — the Muratorian Fragment**, the earliest surviving list, already close to the final shape but not identical.
-- **Third century** — Origen and Eusebius classify books as accepted, disputed, or spurious. Hebrews, James, 2 Peter, 2–3 John, Jude, and Revelation sit in the disputed column for a long time.
+- **Muratorian Fragment** — traditionally dated to the late second century; some scholars argue for a fourth-century composition ([Hahneman, 1992](https://academic.oup.com/book/1386); [The Original Language of the Muratorian Fragment, 2015](https://academic.oup.com/jts/article-abstract/66/2/596/2386035)). Its list differs from the eventual 27-book canon.
+- **Third and early fourth centuries** — Origen's discussions of scriptural books are quoted in Eusebius's [Church History VI.25](https://www.newadvent.org/fathers/250106.htm). In the early fourth century Eusebius surveys accepted and disputed books and other writings in [Church History III.25](https://www.newadvent.org/fathers/250103.htm). The treatment of individual books varied.
 - **367 CE — Athanasius's 39th Festal Letter** is the first surviving list matching the 27-book New Testament exactly.
 - **393 / 397 CE — Hippo and Carthage** ratify regional lists.
 - **The Eastern churches never fully converged.** The Ethiopian Orthodox canon is larger. The Syriac Peshitta long omitted several books. Catholic, Protestant, and Orthodox Old Testaments still differ.
@@ -338,7 +336,7 @@ These claims circulate widely but are false or badly overstated. Every item belo
 
 **"Christmas is just Saturnalia / Sol Invictus."** Contested and weaker than usually claimed. The Sol Invictus festival on December 25th may be *later* than the Christian date, not earlier.
 
-**"The Bible is like a game of telephone — copied so many times it's meaningless."** Wrong model. Textual criticism works by comparing surviving copies, and errors in independent lines can be detected and corrected precisely because there are many manuscripts. Use the argument in §4 instead: the reconstruction is real but only reaches the second century.
+**"The Bible is like a game of telephone — copied so many times it's meaningless."** Comparing textual witnesses allows scholars to identify variants and infer earlier readings. The oldest surviving manuscript is not a hard limit on textual inference. See §4 for the distinction between textual reconstruction and historical verification.
 
 **"Nicaea removed reincarnation from the Bible."** No evidence. Origen's speculations on pre-existence were condemned at Constantinople in 553, not Nicaea, and never appeared in canonical texts.
 
@@ -346,7 +344,7 @@ These claims circulate widely but are false or badly overstated. Every item belo
 
 ## 10. ⚑ COMMON APOLOGETIC CLAIMS — What the Evidence Supports
 
-**"5,800 manuscripts."** True. See §4. Accept the number while evaluating the inference separately.
+**"5,800 manuscripts."** Counts depend on date and definition. See §4 for the distinction between assigned identifiers, surviving witnesses and independent lines of transmission.
 
 **"The 1 Corinthians 15:3–7 creed dates to within a few years of the crucifixion."** The early-creed identification is real and mainstream — the formulaic language and Paul's handing-on vocabulary mark it as pre-Pauline material, plausibly from the 30s. Note precisely what it establishes: that people believed in a resurrection appearance very early. Early belief is not evidence of the event believed in. Movements generate rapid conviction routinely; the question is what produced it.
 
@@ -412,7 +410,7 @@ Across the major early Christian writers — men and women, across the centuries
 
 **The Alexandrian/Antiochene split needs a caveat.** [CRITICAL] Frances Young, *Biblical Exegesis and the Formation of Christian Culture* (Cambridge University Press, 1997), argues the standard "Alexandria = allegory, Antioch = literal history" textbook binary is overdrawn — the real methodological difference concerned how to read Scripture as unified narrative, not a clean allegorical-vs-literal split, and both schools used both techniques to some degree. This reframing has gained ground in patristics scholarship since the 1990s. The table row above is standard shorthand — not wrong, but it compresses a more nuanced dispute.
 
-**Marcion deserves more than "rejected the Old Testament."** He proposed, around the 140s CE, the first known fixed Christian scriptural canon: an edited Luke plus ten Pauline letters, no Old Testament. [CRITICAL, early 20th c.] Adolf von Harnack, *Marcion: Das Evangelium vom fremden Gott* (1921, expanded 1924), argued this forced the proto-orthodox church to define its own canon in direct response — a "catalyst" framing repeated in scholarship for decades. It is not settled. [CRITICAL, revisionist] John Barton directly disputes it, arguing in "Marcion Revisited" (in McDonald and Sanders, eds., *The Canon Debate*, pp. 341–354; reprinted in Barton, *The Old Testament: Canon, Literature and Theology*, 2007, ch. 6) that, "to put it in a somewhat exaggerated form, Marcion was not responsible for Christians adopting a New Testament; he was responsible for their retaining an Old Testament" — that Marcion's canon provoked the church into keeping the Hebrew Bible more than it provoked the New Testament's formation. David Trobisch, *On the Origin of Christian Scripture* (2024), offers a third position: the canonical NT reads as a deliberate, centrally edited "second edition" responding to a Marcionite prototype. **Treat Harnack's version as a real, historically influential thesis, not a settled fact** ⟨INFERENCE — the three positions are documented; the "not settled" framing is Claude's synthesis of the disagreement between them⟩.
+**Marcion deserves more than "rejected the Old Testament."** He promoted an early defined Christian scriptural collection around the 140s CE: a gospel closely related to Luke and ten Pauline letters, without the Jewish Scriptures. The textual relationship between the gospels remains disputed (see §5). [CRITICAL, early 20th c.] Adolf von Harnack, *Marcion: Das Evangelium vom fremden Gott* (1921, expanded 1924), argued this forced the proto-orthodox church to define its own canon in direct response — a "catalyst" framing repeated in scholarship for decades. It is not settled. [CRITICAL, revisionist] John Barton directly disputes it, arguing in "Marcion Revisited" (in McDonald and Sanders, eds., *The Canon Debate*, pp. 341–354; reprinted in Barton, *The Old Testament: Canon, Literature and Theology*, 2007, ch. 6) that, "to put it in a somewhat exaggerated form, Marcion was not responsible for Christians adopting a New Testament; he was responsible for their retaining an Old Testament" — that Marcion's canon provoked the church into keeping the Hebrew Bible more than it provoked the New Testament's formation. David Trobisch, *On the Origin of Christian Scripture* (2024), offers a third position: the canonical NT reads as a deliberate, centrally edited "second edition" responding to a Marcionite prototype. **Treat Harnack's version as a real, historically influential thesis, not a settled fact** ⟨INFERENCE — the three positions are documented; the "not settled" framing is Claude's synthesis of the disagreement between them⟩.
 
 ### 12.4 Why "Church Father" is itself a retrospective label
 
@@ -453,7 +451,7 @@ Across the major early Christian writers — men and women, across the centuries
 - Arius — the Son not eternal in the same sense as the Father
 - Pelagius — emphasized human moral capacity and free will; opposed by Augustine
 - Nestorius — condemned at Ephesus (431) for allegedly dividing Christ into two persons; his own objection was specifically to calling Mary *Theotokos*. **The label attached to his name likely misrepresents both him and the tradition named after him:** [CRITICAL] Sebastian Brock, "The 'Nestorian' Church: A Lamentable Misnomer," *Bulletin of the John Rylands Library* 78.3 (1996), 23–35, argues the Church of the East's connection to Nestorius is "of a very tenuous nature" — across its eight synods (486–612) Nestorius's name never once appears, while Theodore of Mopsuestia is repeatedly affirmed as its actual theological touchstone. This is the standard reference on the mislabeling, not a fringe position.
-- Marcion — proposed the first fixed Christian canon (edited Luke + ten Pauline letters, no OT); excommunicated c. 144 — see §12.3 for his disputed role in provoking the mainstream canon
+- Marcion — promoted an early defined Christian collection (gospel closely related to Luke + ten Pauline letters, without the Jewish Scriptures); excommunicated c. 144 — see §§5 and 12.3 for the disputed textual relationship and influence on canon formation
 - Montanus — continuing prophecy, ecstatic spiritual gifts ("New Prophecy"); later joined by Tertullian
 
 **Church Mothers** (the category is far less standardized, and the surviving evidence is much thinner — see the note below):
