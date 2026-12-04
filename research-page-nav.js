@@ -42,6 +42,7 @@
 
   function attach(root, opts = {}) {
     if (!root || instances.has(root)) return instances.get(root);
+    const listeners = new AbortController();
     const selector = opts.selector || ':scope > section';
     const sections = Array.from(root.querySelectorAll(selector));
     if (sections.length < 2) return null;
@@ -135,8 +136,16 @@
       tablePagers.forEach(render => render());
     }
 
+    function targetHash() {
+      const raw = location.hash.slice(1);
+      if (opts.routeScoped) {
+        const params = new URLSearchParams(raw);
+        return params.has('doc') || params.has('state') ? (params.get('topic') || '') : '';
+      }
+      return decodeURIComponent(raw);
+    }
     function selectedFromHash() {
-      const raw = decodeURIComponent(location.hash.slice(1));
+      const raw = targetHash();
       if (!raw || raw.includes('=')) return -1;
       const target = document.getElementById(raw);
       return target ? sections.findIndex(section => section === target || section.contains(target)) : -1;
@@ -156,12 +165,17 @@
       paginateItems(sections[active]);
       refreshTables();
       if (updateUrl) {
-        history.pushState(null, '', '#' + encodeURIComponent(sections[active].id));
+        const anchor = sections[active].id;
+        const params = new URLSearchParams(location.hash.slice(1));
+        if (opts.routeScoped && (params.has('doc') || params.has('state'))) {
+          params.set('topic', anchor);
+          history.pushState(null, '', '#' + params.toString());
+        } else history.pushState(null, '', '#' + encodeURIComponent(anchor));
         controls.nav.scrollIntoView({block:'start', behavior:'auto'});
       }
     }
     function revealHash(scroll = false) {
-      const id = decodeURIComponent(location.hash.slice(1));
+      const id = targetHash();
       const sectionIndex = selectedFromHash();
       if (sectionIndex < 0) return false;
       show(sectionIndex);
@@ -194,18 +208,24 @@
       const cards = paginateItems(sections[i]);
       const card = target.closest('article.case');
       if (cards && card) cards.set(cards.cases.indexOf(card));
-    }, true);
-    window.addEventListener('hashchange', () => { if(root.isConnected) revealHash(true); });
-    window.addEventListener('popstate', () => { if(root.isConnected) revealHash(true); });
+    }, {capture:true,signal:listeners.signal});
+    window.addEventListener('hashchange', () => { if(root.isConnected) revealHash(true); }, {signal:listeners.signal});
+    window.addEventListener('popstate', () => { if(root.isConnected) revealHash(true); }, {signal:listeners.signal});
     root.classList.add('rk-research-paginated');
     if (!revealHash()) show(0);
-    const api = {show, refreshTables};
+    const api = {show, refreshTables, dispose(){
+      listeners.abort();
+      root.classList.remove('rk-research-paginated');
+      instances.delete(root);
+    }};
     instances.set(root, api);
     return api;
   }
 
   // Transform markdown-rendered standalone law/state headings into compact topics.
-  function attachHeadings(root) {
+  function detach(root) { instances.get(root)?.dispose(); }
+
+  function attachHeadings(root, opts = {}) {
     if (!root) return;
     let headings = Array.from(root.children).filter(x => x.tagName === 'H2');
     if (headings.length < 2) return;
@@ -223,9 +243,9 @@
         node = after;
       }
     }
-    return attach(root, {selector:':scope > section.rk-law-topic'});
+    return attach(root, {...opts,selector:':scope > section.rk-law-topic'});
   }
-  window.ResearchPageNav = {attach, attachHeadings};
+  window.ResearchPageNav = {attach, attachHeadings, detach};
   function init() {
     const main = document.querySelector('main[data-research-pager]');
     if (main) { try { attach(main); } catch(error) { window.__researchPagerError=String(error)+' at '+(error.stack||''); console.error(error); } }

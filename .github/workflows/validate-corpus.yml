@@ -128,6 +128,7 @@ jobs:
           bash scripts/test-traditions-browser.sh
           node --test tests/public-discovery-search.test.mjs
           bash scripts/test-public-discovery-browser.sh
+          bash scripts/test-law-route-roundtrip.sh
           test -s dist/reader-site/catalog.html
           grep -Fq 'id="deities"' dist/reader-site/catalog.html
           grep -Fq 'id="people"' dist/reader-site/catalog.html

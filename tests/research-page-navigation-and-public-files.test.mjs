@@ -63,3 +63,14 @@ test('deployment excludes internal research controls but includes linked public 
   const dirs=fs.readdirSync(path.join(folder,'research'));
   assert.deepEqual(dirs.sort(),['gender-over-time','religion-law','synthesis','translation-evidence'].sort());
 });
+
+test('dynamic law routes reset old pagination and preserve scoped topic identity',()=>{
+ const js=fs.readFileSync('research-page-nav.js','utf8');
+ const page=fs.readFileSync('religion-law.html','utf8');
+ assert.match(js,/listeners\.abort\(\)/);
+ assert.match(js,/instances\.delete\(root\)/);
+ assert.match(js,/params\.set\('topic', anchor\)/);
+ assert.match(page,/window\.ResearchPageNav\.detach\(/);
+ assert.equal((page.match(/if\(sequence!==routeSequence\)return/g)||[]).length,3);
+ assert.match(page,/routeScoped:true/);
+});
