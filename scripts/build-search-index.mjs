@@ -1,4 +1,4 @@
-import { currentConclusionText } from './current-conclusions.mjs';
+import { currentConclusionText, currentConclusionStatus } from './current-conclusions.mjs';
 /**
  * Build search-index.json from all HTML reader files.
  * Run: node scripts/build-search-index.mjs [--output path/to/search-index.json]
@@ -86,7 +86,7 @@ function extractSections(html, filename, docTitle) {
       title: h.title,
       text: text.slice(0, 600),
       flag: current !== null,
-      ...(current !== null ? { correctionStatus: 'current-disputed' } : {}),
+      ...(current !== null ? { correctionStatus: currentConclusionStatus(body) } : {}),
     });
   }
   return entries;

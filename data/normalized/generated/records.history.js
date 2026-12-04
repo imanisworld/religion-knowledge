@@ -2848,8 +2848,8 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
   },
   {
     "id": "rk_4d76e4f395e08f5e5de3",
-    "text": "Biblical canon: the surviving records do not establish that the council selected or fixed the biblical books. Eusebius records agreement on matters of faith and Easter observance (Life of Constantine III.14–19, [translation](https://www.newadvent.org/fathers/25023.htm)). For the canon question specifically, see [Riemer Roukema, 2025](https://doi.org/10.1080/21692327.2025.2564797).",
-    "raw_text": "**Biblical canon:** the surviving records do not establish that the council selected or fixed the biblical books. Eusebius records agreement on matters of faith and Easter observance (*Life of Constantine* III.14–19, [translation](https://www.newadvent.org/fathers/25023.htm)). For the canon question specifically, see [Riemer Roukema, 2025](https://doi.org/10.1080/21692327.2025.2564797).",
+    "text": "Biblical canon: the surviving records do not establish that the council selected or fixed the biblical books. Eusebius records agreement on matters of faith and Easter observance (Life of Constantine III.14–19, [translation](https://www.newadvent.org/fathers/25023.htm)). For the canon question specifically, see [Roukema and Heikens, 2025](https://doi.org/10.1080/21692327.2025.2564797).",
+    "raw_text": "**Biblical canon:** the surviving records do not establish that the council selected or fixed the biblical books. Eusebius records agreement on matters of faith and Easter observance (*Life of Constantine* III.14–19, [translation](https://www.newadvent.org/fathers/25023.htm)). For the canon question specifically, see [Roukema and Heikens, 2025](https://doi.org/10.1080/21692327.2025.2564797).",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",

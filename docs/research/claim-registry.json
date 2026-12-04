@@ -27,8 +27,8 @@
         "stance": "supports"
       },
       {
-        "citation": "Riemer Roukema, The first Nicene Council and the New Testament canon (2025)",
-        "locator": "DOI 10.1080/21692327.2025.2564797; accessible excerpt only",
+        "citation": "Riemer Roukema and Christoph B. Heikens, The first Nicene Council and the New Testament canon: In search of the origin of an invented tradition and its consequences for the Church’s spirituality, International Journal of Philosophy and Theology 86(2–4), 218–237 (2025)",
+        "locator": "Abstract and bibliographic metadata read at https://pure.pthu.nl/en/publications/the-first-nicene-council-and-the-new-testament-canon-in-search-of/ ; DOI 10.1080/21692327.2025.2564797; full article not read",
         "stance": "supports"
       }
     ],
@@ -53,7 +53,7 @@
         "anchor": "#s7"
       }
     ],
-    "notes": "Pass 01 #258, translation of Eusebius III.14–19 checked; Roukema 2025 accessible search excerpt, full publisher page unavailable. Existing Chadwick and Young page citations retained from prior audit, not reread in this pass."
+    "notes": "Pass 01 #258, translation of Eusebius III.14–19 checked; Roukema and Heikens (2025): university research portal abstract and bibliographic metadata checked; full article not read. Existing Chadwick and Young page citations retained from prior audit, not reread in this pass."
   },
   {
     "claim_id": "MR-MERNEPTAH-001",
@@ -134,16 +134,20 @@
         "anchor": "#22-monarchy-assyria-babylon"
       },
       {
-        "file": "history.html",
-        "anchor": "#s2-2a"
-      },
-      {
         "file": "Sources_and_Primary_Texts.md",
         "anchor": "#14-the-sennacherib-prism--691-bce"
       },
       {
         "file": "sources.html",
         "anchor": "#s1-4"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s2-2"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#2-2a-correction-the-cyrus-cylinder"
       }
     ],
     "notes": "Pass 01 #258; Israel Museum exhibit and translated 2 Kings 18–19 checked. Existing scholarly book page citations not reread. Original Akkadian edition remains unverified."
@@ -181,7 +185,11 @@
     "public_locations": [
       {
         "file": "Method_and_Reference.md",
-        "anchor": "#5-3-jesus-and-the-new-testament"
+        "anchor": "#57-source-gaps--key-intervals-to-remember"
+      },
+      {
+        "file": "method-reference.html",
+        "anchor": "#s5-7"
       }
     ],
     "notes": "Pass 01 #258; NRSVUE 1 Cor 15:3–8 checked. Full undisputed-letter corpus and previously cited Brown/Ehrman page ranges were not reread. Existing dating retained in timeline; no upgraded confidence.",
@@ -5307,6 +5315,22 @@
       {
         "file": "method-reference.html",
         "anchor": "#s5-4"
+      },
+      {
+        "file": "Historical_Framework.md",
+        "anchor": "#25-roman-judea-into-the-christian-era"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s2-5"
+      },
+      {
+        "file": "Historical_Framework.md",
+        "anchor": "#122-chronological-table"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s12-2"
       }
     ],
     "notes": "Pass 02 #259; translated texts of 311 and 313 checked; distinguish legal permission, later expanded protection, and actual enforcement."

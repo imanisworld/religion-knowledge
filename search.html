@@ -431,7 +431,7 @@ function runSearch(raw) {
       : rec.url;
     const li = document.createElement('li');
     li.innerHTML = `<a class="rcard" href="${escapeHtml(destUrl)}" data-idx="${idx}">
-      <div class="rdoc">${escapeHtml(rec.doc)}${rec.correctionStatus === 'current-disputed' ? '<span class="flag-chip">Audit correction · disputed interpretation</span>' : rec.flag ? '<span class="flag-chip">&#9873; flagged</span>' : ''}</div>
+      <div class="rdoc">${escapeHtml(rec.doc)}${rec.correctionStatus === 'current-disputed' ? '<span class="flag-chip">Audit correction · disputed interpretation</span>' : rec.correctionStatus === 'current-corrected' ? '<span class="flag-chip">Audit correction · chronology corrected</span>' : rec.flag ? '<span class="flag-chip">&#9873; flagged</span>' : ''}</div>
       <div class="rtitle">${highlightText(rec.title, terms)}</div>
       <div class="rsnip">${highlightText(snip, terms)}</div>
     </a>`;

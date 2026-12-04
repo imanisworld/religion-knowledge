@@ -296,7 +296,7 @@ The popular claim that Nicaea created the biblical canon is false, and the corre
 
 **What Nicaea (325 CE) actually did:** its key purpose was resolving the Arian controversy over the status of Jesus as God the Son in relation to God the Father, producing the Nicene Creed that became the basis for later Christological formulations. It also set a common date for Easter and issued disciplinary canons.
 
-**Biblical canon:** the surviving records do not establish that the council selected or fixed the biblical books. Eusebius records agreement on matters of faith and Easter observance (*Life of Constantine* III.14–19, [translation](https://www.newadvent.org/fathers/25023.htm)). For the canon question specifically, see [Riemer Roukema, 2025](https://doi.org/10.1080/21692327.2025.2564797).
+**Biblical canon:** the surviving records do not establish that the council selected or fixed the biblical books. Eusebius records agreement on matters of faith and Easter observance (*Life of Constantine* III.14–19, [translation](https://www.newadvent.org/fathers/25023.htm)). For the canon question specifically, see [Roukema and Heikens, 2025](https://doi.org/10.1080/21692327.2025.2564797).
 
 **Where the myth comes from:** a late-ninth-century Greek manuscript, the *Synodicon Vetus*, claims that at Nicaea the canonical books were miraculously separated from the spurious ones by being placed on an altar, with the inspired works found on top after prayer. That account was later picked up by Voltaire in the eighteenth century and reached mass culture through *The Da Vinci Code*.
 
