@@ -41,7 +41,7 @@ test('mapping fails closed on a missing or changed source and leaves other files
 test('corrected Search results display explicit evidence status and retain the exact section link', () => {
   const entries = JSON.parse(fs.readFileSync('search-index.json','utf8'));
   const corrected = entries.filter(e => e.correctionStatus);
-  assert.deepEqual(corrected.map(e => [e.url,e.correctionStatus]), [["field-guide.html#s12-2","current-corrected"],["field-guide.html#s12-4","current-disputed"],["field-guide.html#s12-7","current-disputed"],["field-guide.html#s12-9","current-disputed"],["field-guide.html#s12-10","current-disputed"],["field-guide.html#s12-11","current-disputed"],["field-guide.html#s12-12","current-disputed"],["field-guide.html#s13-4","current-disputed"]]);
+  assert.deepEqual(corrected.map(e => [e.url,e.correctionStatus]), [["master-notes.html#s3-2","current-corrected"],["master-notes.html#s3-6","current-corrected"],["master-notes.html#s6-3","current-corrected"],["master-notes.html#s7","current-corrected"],["master-notes.html#s9-2","current-corrected"],["master-notes.html#s9-3","current-disputed"],["master-notes.html#s9-5-4","current-disputed"],["master-notes.html#s11-2","current-corrected"],["field-guide.html#s12-2","current-corrected"],["field-guide.html#s12-4","current-disputed"],["field-guide.html#s12-7","current-disputed"],["field-guide.html#s12-9","current-disputed"],["field-guide.html#s12-10","current-disputed"],["field-guide.html#s12-11","current-disputed"],["field-guide.html#s12-12","current-disputed"],["field-guide.html#s13-4","current-disputed"]]);
   const searchPage = fs.readFileSync('search.html','utf8');
   assert.ok(searchPage.includes("rec.correctionStatus === 'current-disputed'"));
   assert.ok(searchPage.includes('Audit correction · disputed interpretation'));
@@ -52,5 +52,7 @@ test('corrected Search results display explicit evidence status and retain the e
 test('chronology correction has a distinct Search status', () => {
  const searchPage=fs.readFileSync('search.html','utf8');
  assert.ok(searchPage.includes('Audit correction · chronology corrected'));
+ assert.ok(searchPage.includes('Audit correction · corrected reading'));
+ assert.ok(searchPage.includes("rec.url === 'field-guide.html#s12-2'"));
  assert.equal(currentConclusionText('<p data-current-conclusion="true" data-correction-status="current-corrected">chronology</p>',s=>s),'chronology');
 });

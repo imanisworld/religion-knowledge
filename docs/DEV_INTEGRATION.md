@@ -23,3 +23,11 @@ For committed public-derived files only, failed-generation CI also emits a bound
 
 
 - Follow-through: all Node workflows use the existing `.nvmrc` (24 LTS) and latest patch within that line, retaining verified pinned Actions. The link audit runs on relevant dev source changes and weekly on dev after the workflow reaches the default branch; avoids root tracking-doc-only reruns. Existing governance date checks now also reject impossible/future dates across the registry and report annual review cues for verified scholarly interpretations, not automatic expiration. Use [Web Platform Baseline](https://web.dev/baseline/) for browser support. Dev builds preserve 12 representative desktop/light and mobile/dark screenshot samples (temporary theme seed only) and exact release identity; human review and broader interaction coverage remain separate. Coordinate routine update proposals with existing evidence/change checklist; default-branch security PRs must be reconciled to dev first.
+
+## Public research roadmap
+
+The single curated manifest is `docs/ui/public-roadmap.json`; `scripts/build-public-roadmap.mjs` renders it at build time. Update only material public-safe status changes, cross-checking the relevant module and current development/production records. `lastReviewed` means a real status review, not build time. A `released` entry needs a verified deployment date and exact deployment evidence in the tracking record; merge alone is insufficient. Do not paste internal notes, unpublished results, personal material, deadlines or private paths. The raw manifest stays outside the public allowlist. Validate with existing corpus, local-link and roadmap browser tests; preserve final visual and release approval gates.
+
+## Deployment configuration
+
+Use only `wrangler.jsonc` and explicitly select it in deploy commands. Keep the exact tested Wrangler CLI version aligned between deploy.yml and validate-deployment-packaging.yml; review upstream release/security notes and update both in a scoped dev PR. The latter uses `--dry-run` with no Cloudflare credentials, validates packaging on relevant changes, and does not upload or deploy. Do not create formal release tags or deploy production before the existing acceptance and owner gates.

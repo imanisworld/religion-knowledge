@@ -1,0 +1,48 @@
+name: Validate deployment packaging
+on:
+  pull_request:
+    branches: [dev, main]
+    paths:
+      - 'wrangler.*'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.nvmrc'
+      - '.github/workflows/deploy.yml'
+      - '.github/workflows/validate-deployment-packaging.yml'
+      - 'scripts/build-reader-site.mjs'
+      - 'tests/deployment-configuration.test.mjs'
+  push:
+    branches: [dev]
+    paths:
+      - 'wrangler.*'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.nvmrc'
+      - '.github/workflows/deploy.yml'
+      - '.github/workflows/validate-deployment-packaging.yml'
+      - 'scripts/build-reader-site.mjs'
+      - 'tests/deployment-configuration.test.mjs'
+permissions:
+  contents: read
+jobs:
+  dry-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          check-latest: true
+          cache: npm
+      - run: npm ci
+      - run: node --test tests/deployment-configuration.test.mjs
+      - name: Validate exact production packaging without credentials or upload
+        env:
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          npm exec --yes --package=wrangler@4.171.0 -- wrangler deploy --config wrangler.jsonc --dry-run --outdir "$RUNNER_TEMP/wrangler-dry-run"
+          test -s dist/reader-site/release.json
+          test -s dist/reader-site/roadmap.html

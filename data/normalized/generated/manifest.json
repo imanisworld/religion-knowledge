@@ -1,24 +1,24 @@
 {
   "parser_version": "1.2.0",
   "canonical_files": 8,
-  "records": 2021,
+  "records": 2070,
   "warnings": 0,
-  "review_required": 106,
+  "review_required": 99,
   "provenance_counts": {
-    "REVIEW_REQUIRED": 106,
-    "PRE_CONVENTION": 757,
-    "SOURCE": 563,
+    "REVIEW_REQUIRED": 99,
+    "PRE_CONVENTION": 749,
+    "SOURCE": 627,
     "CLAUDE": 564,
     "MY_WORDS": 27,
     "MY_QUESTION": 1,
     "CHATGPT": 3
   },
   "record_type_counts": {
-    "OBSERVATION": 1412,
-    "AUDIT_NOTE": 344,
-    "CLAIM": 36,
-    "AUDIT_STATUS": 36,
-    "CORRECTION": 34,
+    "OBSERVATION": 1397,
+    "AUDIT_NOTE": 384,
+    "CLAIM": 44,
+    "AUDIT_STATUS": 44,
+    "CORRECTION": 42,
     "AUDIT_REASONING": 32,
     "AUDIT_SURVIVAL": 1,
     "QUESTION": 20,
@@ -28,8 +28,8 @@
     {
       "source_file": "Bible_Deep_Dive_Master_Notes.md",
       "file": "records.master.js",
-      "records": 381,
-      "size_bytes": 715402
+      "records": 430,
+      "size_bytes": 805865
     },
     {
       "source_file": "Field_Guide_Conversation_Reference.md",

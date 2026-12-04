@@ -4,6 +4,7 @@ import path from 'node:path';
 import { buildSearchIndex } from './build-search-index.mjs';
 import { buildPublicCatalog } from './build-public-catalog.mjs';
 import { buildTraditionsPage } from './build-traditions-profiles.mjs';
+import { buildRoadmapPage } from './build-public-roadmap.mjs';
 
 const RESEARCH_READERS = [
   ['master-notes.html', 'Study Notes', 'The full study — audits, corrections, and the reading in progress.'],
@@ -31,9 +32,10 @@ const DISCOVERY_PAGES = [
   ['traditions.html', 'Religions & Traditions', 'Explore 27 historical profiles with documented periods, types of evidence, and research limitations.'],
   ['comparisons.html', 'Comparison Tables', 'See timelines and tables comparing history, law, gender, and biblical texts.'],
   ['search.html', 'Search the Library', 'Look up a name, word, place, or question across the research.'],
+  ['roadmap.html', 'Research Roadmap & Updates', 'See recent releases, current reviews, and planned research.'],
 ];
 // The catalog is generated from Timeline data at build time; it is not a committed reader file.
-const GENERATED_PAGES = new Set(['catalog.html','traditions.html']);
+const GENERATED_PAGES = new Set(['catalog.html','traditions.html','roadmap.html']);
 const READERS = [...RESEARCH_READERS, ...PERSONAL_PAGES, ...DISCOVERY_PAGES]
   .filter(([file]) => !GENERATED_PAGES.has(file));
 
@@ -475,6 +477,7 @@ const identity = sourceIdentity();
 fs.writeFileSync(path.join(output, 'index.html'), buildIndexHtml(identity), 'utf8');
 fs.writeFileSync(path.join(output, 'catalog.html'), buildPublicCatalog(), 'utf8');
 fs.writeFileSync(path.join(output, 'traditions.html'), buildTraditionsPage(), 'utf8');
+fs.writeFileSync(path.join(output, 'roadmap.html'), buildRoadmapPage(), 'utf8');
 
 // Build search index from the reader HTML files already copied to dist
 const searchIndex = buildSearchIndex(output, { includePublicDiscovery: true });
@@ -490,5 +493,5 @@ console.log(`READER_SITE_BUILD_SUMMARY=${JSON.stringify({
   canonical_sources: CANONICAL_SOURCES.length,
   public_research_files: PUBLIC_RESEARCH_FILES.length,
   search_entries: searchIndex.length,
-  total_files: allFiles.length + 5,
+  total_files: allFiles.length + 6,
 })}`);

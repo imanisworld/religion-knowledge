@@ -4638,12 +4638,16 @@
     "claim_type": "direct_textual",
     "status": "verified_with_qualification",
     "confidence": "high",
-    "last_verified": "2026-10-20",
-    "reviewer": "Internal assistant source check; external independent review pending",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
     "public_locations": [
       {
         "file": "research/illness-explanations/index.md",
         "anchor": "#2-ancient-texts-what-is-actually-attributed-to-whom"
+      },
+      {
+        "file": "illness-explanations.html",
+        "anchor": "#illness-2"
       }
     ],
     "primary_sources": [
@@ -4659,7 +4663,30 @@
         "stance": "qualifies"
       }
     ],
-    "notes": "Staged source draft; not on public site. Text still makes a theological claim. Pre-review 2026-10-20 (internal, not independent): Greek manuscripts are unpunctuated; downgraded from verified because the purpose clause's attachment is disputed. Cross-review 2026-10-20 (owner-posted ChatGPT cross-model review, PR #213 review 5590548738; AI review, not outside specialist review): Purpose-clause wording refined; traditional punctuation remains prominent; ancient manuscript punctuation not collated."
+    "notes": "Staged source draft; not on public site. Text still makes a theological claim. Pre-review 2026-10-20 (internal, not independent): Greek manuscripts are unpunctuated; downgraded from verified because the purpose clause's attachment is disputed. Cross-review 2026-10-20 (owner-posted ChatGPT cross-model review, PR #213 review 5590548738; AI review, not outside specialist review): Purpose-clause wording refined; traditional punctuation remains prominent; ancient manuscript punctuation not collated.\n2026-12-04 bounded citation follow-up: NRSVue John 9:1–3 and Poirier's explicitly proposed alternative punctuation of 9:3–4. No manuscript collation or consensus assessment; Poirier pp. 113 and 115 inspected, not entire work. Earlier staged-publication note is historical; the reader was integrated before this pass. Status and confidence retained.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "NRSVue John 9:1–3 and Poirier's explicitly proposed alternative punctuation of 9:3–4.",
+      "limitations": "No manuscript collation or consensus assessment; Poirier pp. 113 and 115 inspected, not entire work.",
+      "competing_views": "NRSVue retains conventional punctuation; Poirier argues for a different sentence boundary rather than establishing the original punctuation.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "NRSVue John 9:1–3, question and conventional punctuation"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Poirier 2006 pp. 113 and 115; alternative sentence boundary and response to objections"
+        }
+      ]
+    }
   },
   {
     "claim_id": "IL-JOB-001",
@@ -4690,24 +4717,32 @@
     "claim_type": "direct_textual",
     "status": "verified_with_qualification",
     "confidence": "high",
-    "last_verified": "2026-10-20",
-    "reviewer": "Internal assistant source check; external independent review pending",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
     "public_locations": [
       {
         "file": "research/illness-explanations/index.md",
         "anchor": "#2-ancient-texts-what-is-actually-attributed-to-whom"
+      },
+      {
+        "file": "illness-explanations.html",
+        "anchor": "#illness-2"
       }
     ],
     "primary_sources": [
       {
         "source": "Sirach 38, NABRE",
         "locator": "38:1–15 https://bible.usccb.org/bible/sirach/38"
+      },
+      {
+        "source": "Sirach 38:15, NRSVue",
+        "locator": "Verse and Hebrew/Greek footnote https://www.biblegateway.com/passage/?search=Sirach+38%3A15&version=NRSVUE"
       }
     ],
     "secondary_sources": [
       {
         "citation": "USCCB, Introduction to the Wisdom of Ben Sira",
-        "locator": "Composition c. 180 BCE https://bible.usccb.org/bible/sirach/0",
+        "locator": "Early second century BCE; finished by c. 175 BCE https://bible.usccb.org/bible/sirach/0",
         "stance": "discusses"
       },
       {
@@ -4716,7 +4751,44 @@
         "stance": "qualifies"
       }
     ],
-    "notes": "Staged source draft; not on public site. Coexistence of prayer, remedies, physicians, repentance. Pre-review 2026-10-20 (internal, not independent): Downgraded from verified: the Greek is more negative toward the physician than Hebrew Ms B, including at v. 15. The exact v. 15 wording in each tradition has not been checked. Cross-review 2026-10-20 (owner-posted ChatGPT cross-model review, PR #213 review 5590548738; AI review, not outside specialist review): Reviewer reports the NRSVue v. 15 footnote identifies the main text as Hebrew and gives the Greek alternative; Zapff 2011 p. 356 discusses the harsher Greek. Footnote wording not independently retrieved here; Greek rendered as a paraphrase. Zapff's preference for the Hebrew is a scholarly judgment, not an established original."
+    "notes": "Staged source draft; not on public site. Coexistence of prayer, remedies, physicians, repentance. Pre-review 2026-10-20 (internal, not independent): Downgraded from verified: the Greek is more negative toward the physician than Hebrew Ms B, including at v. 15. The exact v. 15 wording in each tradition has not been checked. Cross-review 2026-10-20 (owner-posted ChatGPT cross-model review, PR #213 review 5590548738; AI review, not outside specialist review): Reviewer reports the NRSVue v. 15 footnote identifies the main text as Hebrew and gives the Greek alternative; Zapff 2011 p. 356 discusses the harsher Greek. Footnote wording not independently retrieved here; Greek rendered as a paraphrase. Zapff's preference for the Hebrew is a scholarly judgment, not an established original.\n2026-12-04 bounded citation follow-up: English NABRE 38:1–15, NRSVue 38:15 footnote, USCCB introduction and Zapff's explicitly attributed textual comparison. No Hebrew/Greek manuscript collation; Zapff pp. 356 and 367 only; completion c.175 BCE is USCCB's approximate dating, not an exact date. Earlier staged-publication note is historical; the reader was integrated before this pass. Status and confidence retained.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "English NABRE 38:1–15, NRSVue 38:15 footnote, USCCB introduction and Zapff's explicitly attributed textual comparison.",
+      "limitations": "No Hebrew/Greek manuscript collation; Zapff pp. 356 and 367 only; completion c.175 BCE is USCCB's approximate dating, not an exact date.",
+      "competing_views": "NRSVue footnote reports Hebrew and Greek alternatives; Zapff prefers Hebrew Ms B as nearer the original, a scholarly judgment rather than established original wording.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "NABRE Sirach 38:1–15; medical care, prayer and repentance"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "NRSVue 38:15 main reading and footnote reporting the Greek alternative"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": false,
+          "checked_scope": "Introduction paragraph on Hebrew composition and approximate completion by 175 BCE; date context, not verse wording"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Zapff p. 367 summary and p. 356 discussion of Hebrew Ms B and Greek v. 15"
+        }
+      ]
+    }
   },
   {
     "claim_id": "IL-HIPMED-001",
@@ -4838,12 +4910,16 @@
     "claim_type": "historical_interpretation",
     "status": "verified_with_qualification",
     "confidence": "medium",
-    "last_verified": "2026-10-20",
-    "reviewer": "Internal assistant source check; external independent review pending",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
     "public_locations": [
       {
         "file": "research/illness-explanations/index.md",
         "anchor": "#4-ritual-impurity-is-a-separate-category"
+      },
+      {
+        "file": "illness-explanations.html",
+        "anchor": "#illness-4"
       }
     ],
     "primary_sources": [
@@ -4860,11 +4936,41 @@
       },
       {
         "citation": "Samson O. Olanisebe, Laws of Tzara'at in Leviticus 13–14 and Medical Leprosy Compared, Jewish Bible Quarterly 42.2 (2014), pp. 121–127",
-        "locator": "Abstract https://www.jewishbible.org/articles/laws-of-tzaraat-in-leviticus-13-14-and-medical-leprosy/",
+        "locator": "Section Tzara’at and Leprosy https://www.jewishbible.org/articles/laws-of-tzaraat-in-leviticus-13-14-and-medical-leprosy/",
         "stance": "supports"
       }
     ],
-    "notes": "Staged source draft; not on public site. The taxonomy and contagion interpretation remain open to source review."
+    "notes": "Staged source draft; not on public site. The taxonomy and contagion interpretation remain open to source review.\n2026-12-04 bounded citation follow-up: Leviticus 13–14 in English and Olanisebe's explicit textual comparison of the biblical category and Hansen's disease. No independent Hebrew or medical diagnostic study; Olanisebe's medical/historical causal claims are not adopted. Feder article header/summary accessed; relevant full section not confirmed in this pass. Earlier staged-publication note is historical; the reader was integrated before this pass. Status and confidence retained.",
+    "evidence_review": {
+      "attribution": "scholarly_interpretation",
+      "scope": "Leviticus 13–14 in English and Olanisebe's explicit textual comparison of the biblical category and Hansen's disease.",
+      "limitations": "No independent Hebrew or medical diagnostic study; Olanisebe's medical/historical causal claims are not adopted. Feder article header/summary accessed; relevant full section not confirmed in this pass.",
+      "competing_views": "Traditional translation as leprosy and competing medical/quarantine interpretations do not establish a single modern diagnosis; ritual context remains relevant.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "NRSVue Leviticus 13–14, ritual assessment and separation"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "abstract",
+          "supports_claim": false,
+          "checked_scope": "Article heading and summary; full relevant section not independently confirmed in this pass"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Journal HTML, Tzara’at and Leprosy section; textual/ritual distinction only"
+        }
+      ]
+    }
   },
   {
     "claim_id": "IL-SNOW-001",
@@ -8382,6 +8488,366 @@
           "access": "passage",
           "supports_claim": true,
           "checked_scope": "About NRSVue, revision history"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "MN-JER-001",
+    "claim_text": "Jeremiah 21:8–10 offers survival to those who surrender; Jeremiah 27:6–11 calls for temporary submission to Babylon and anticipates its dominance ending.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Jeremiah 21:8–10, NRSVue",
+        "locator": "https://www.biblegateway.com/passage/?search=Jeremiah+21%3A8-10&version=NRSVUE"
+      },
+      {
+        "source": "Jeremiah 27:6–11, NABRE",
+        "locator": "https://bible.usccb.org/bible/jeremiah/27"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded translated-text review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s3-2"
+      }
+    ],
+    "notes": "English translations read; no Hebrew collation or historical verification of fulfillment.",
+    "counterargument": "The sequence in these passages does not establish that every statement in Jeremiah is mutually consistent.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Received English passages, conditional survival and succession of events.",
+      "limitations": "English translations read; no Hebrew collation or historical verification of fulfillment.",
+      "competing_views": "The sequence in these passages does not establish that every statement in Jeremiah is mutually consistent.",
+      "reviewer": "AI-assisted bounded translated-text review; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Jeremiah 21:8–10, NRSVue; https://www.biblegateway.com/passage/?search=Jeremiah+21%3A8-10&version=NRSVUE"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Jeremiah 27:6–11, NABRE; https://bible.usccb.org/bible/jeremiah/27"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "MN-JER-002",
+    "claim_text": "Jeremiah 31:31–34 addresses Israel and Judah in a covenant-renewal promise, and Hebrews 8:6–13 quotes that passage in its argument for Jesus as mediator.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Jeremiah 31:31–34, NABRE",
+        "locator": "https://bible.usccb.org/bible/jeremiah/31"
+      },
+      {
+        "source": "Hebrews 8:6–13, NABRE",
+        "locator": "https://bible.usccb.org/bible/hebrews/8"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded translated-text review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s3-2"
+      }
+    ],
+    "notes": "No original-language collation or independent dating study; chronology carries forward the existing Observations §12.2 audit.",
+    "counterargument": "The presence of a quotation establishes textual reuse, not the theological validity of its application or the date of all later doctrines.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Named recipients and explicit later quotation in the received English passages.",
+      "limitations": "No original-language collation or independent dating study; chronology carries forward the existing Observations §12.2 audit.",
+      "competing_views": "The presence of a quotation establishes textual reuse, not the theological validity of its application or the date of all later doctrines.",
+      "reviewer": "AI-assisted bounded translated-text review; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Jeremiah 31:31–34, NABRE; https://bible.usccb.org/bible/jeremiah/31"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Hebrews 8:6–13, NABRE; https://bible.usccb.org/bible/hebrews/8"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "MN-MIC-001",
+    "claim_text": "Micah 6:6–8 contrasts escalating offerings with justice, kindness and humility before God.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Micah 6:1–8, NRSVue",
+        "locator": "https://www.biblegateway.com/passage/?search=Micah+6%3A1-8%2CAmos+5%3A14-24&version=NRSVUE"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded translated-text review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s3-6"
+      }
+    ],
+    "notes": "English passage read; no full scholarly monographs, Hebrew collation or consensus survey performed.",
+    "counterargument": "Interpreters debate the wider relationship to ritual law; ethical emphasis alone does not prove abolition of the entire ritual system.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Literary contrast in the received English passage.",
+      "limitations": "English passage read; no full scholarly monographs, Hebrew collation or consensus survey performed.",
+      "competing_views": "Interpreters debate the wider relationship to ritual law; ethical emphasis alone does not prove abolition of the entire ritual system.",
+      "reviewer": "AI-assisted bounded translated-text review; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Micah 6:1–8, NRSVue; https://www.biblegateway.com/passage/?search=Micah+6%3A1-8%2CAmos+5%3A14-24&version=NRSVUE"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "MN-LUK23-001",
+    "claim_text": "Luke 23:15 reports Herod's assessment in Pilate's speech; verses 6–12 do not record Herod independently declaring Jesus innocent.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Luke 23:6–15, NABRE",
+        "locator": "https://bible.usccb.org/bible/luke/23"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s6-3"
+      }
+    ],
+    "notes": "No historical trial reconstruction or Greek collation.",
+    "counterargument": "The narrative's presentation of Herod does not establish an independently verified historical verdict.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Received English trial narrative",
+      "limitations": "No historical trial reconstruction or Greek collation.",
+      "competing_views": "The narrative's presentation of Herod does not establish an independently verified historical verdict.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Luke 23:6–15, NABRE; https://bible.usccb.org/bible/luke/23"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "MN-PAULDATE-001",
+    "claim_text": "The generally accepted Pauline letters precede the canonical Gospels in the conventional composition chronology.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Dale B. Martin, Yale RLST 152, lecture 2 transcript",
+        "locator": "https://openmedia.yale.edu/projects/iphone/departments/rlst/rlst152/transcript02.html; opening discussion",
+        "stance": "supports"
+      },
+      {
+        "citation": "The Canonization of the New Testament, BYU Religious Studies Center (2023)",
+        "locator": "https://rsc.byu.edu/vol-24-no-1-2023/canonization-new-testament; Letters of Paul and Four Gospels sections",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s7"
+      }
+    ],
+    "notes": "No individual dating or original witness collation; early oral or written Gospel traditions may predate extant Gospels.",
+    "counterargument": "Exact dating of particular letters and Gospel compositions remains debated; reading order is not chronology.",
+    "evidence_review": {
+      "attribution": "historical_reconstruction",
+      "scope": "Conventional ordering in two accessible educational treatments",
+      "limitations": "No individual dating or original witness collation; early oral or written Gospel traditions may predate extant Gospels.",
+      "competing_views": "Exact dating of particular letters and Gospel compositions remains debated; reading order is not chronology.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "https://openmedia.yale.edu/projects/iphone/departments/rlst/rlst152/transcript02.html; opening discussion"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "https://rsc.byu.edu/vol-24-no-1-2023/canonization-new-testament; Letters of Paul and Four Gospels sections"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "MN-ACTS15-001",
+    "claim_text": "Acts 15:19–29 names four requirements for Gentile believers in the received English text, including restrictions concerning idols, blood, strangled animals and sexual conduct.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Acts 15:19–29, NABRE",
+        "locator": "https://bible.usccb.org/bible/acts/15"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s9-2"
+      },
+      {
+        "file": "master-notes.html",
+        "anchor": "#s9-3"
+      }
+    ],
+    "notes": "No Greek variant collation, historical enforcement or universal institutional-separation date established.",
+    "counterargument": "Translation and textual variants may affect formulation; the received text is not proof of universal historical practice.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "James's proposal and the letter as transmitted in NABRE",
+      "limitations": "No Greek variant collation, historical enforcement or universal institutional-separation date established.",
+      "competing_views": "Translation and textual variants may affect formulation; the received text is not proof of universal historical practice.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Acts 15:19–29, NABRE; https://bible.usccb.org/bible/acts/15"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "MN-GAL2-001",
+    "claim_text": "Galatians 2:6–10 reports that Jerusalem leaders added nothing to Paul's presentation and asked him to remember the poor.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Galatians 2:6–10, NABRE",
+        "locator": "https://bible.usccb.org/bible/galatians/2"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s9-3"
+      }
+    ],
+    "notes": "No independent meeting identification or original-language collation.",
+    "counterargument": "Acts 15 differs in focus; an event-level contradiction requires evaluating whether accounts concern the same meeting and obligations.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Paul's report in the received English passage",
+      "limitations": "No independent meeting identification or original-language collation.",
+      "competing_views": "Acts 15 differs in focus; an event-level contradiction requires evaluating whether accounts concern the same meeting and obligations.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Galatians 2:6–10, NABRE; https://bible.usccb.org/bible/galatians/2"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "MN-GAL328-001",
+    "claim_text": "Tolmie's 2014 review reports published challenges by Martin and Lategan to a pre-Pauline origin of Galatians 3:28.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "D. Francois Tolmie, Tendencies in the interpretation of Galatians 3:28 since 1990, Acta Theologica (2014)",
+        "locator": "https://www.scielo.org.za/j/at/a/FJmL6p4KYbnHtxxcYDrGLHg/?lang=en; §3 Origin",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s9-5-4"
+      }
+    ],
+    "notes": "Original papers and pre-Pauline formula hypothesis not independently adjudicated.",
+    "counterargument": "A pre-Pauline baptismal formula remains an influential proposal; origin and later social practice are distinct.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "The review's report of competing positions",
+      "limitations": "Original papers and pre-Pauline formula hypothesis not independently adjudicated.",
+      "competing_views": "A pre-Pauline baptismal formula remains an influential proposal; origin and later social practice are distinct.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "https://www.scielo.org.za/j/at/a/FJmL6p4KYbnHtxxcYDrGLHg/?lang=en; §3 Origin"
         }
       ]
     }
