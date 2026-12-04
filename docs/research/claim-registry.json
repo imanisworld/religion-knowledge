@@ -9595,5 +9595,171 @@
         }
       ]
     }
+  },
+  {
+    "claim_id": "HF-SERAPEUM-002",
+    "claim_text": "Ammianus Marcellinus 22.16.12–13 says the Serapeum had invaluable libraries and that 700,000 Ptolemaic books burned in the Alexandrine war under Caesar; Socrates Scholasticus, Ecclesiastical History 5.16, reports Theophilus's destruction of the Serapeum without mentioning books or a library.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Ammianus Marcellinus, Res Gestae 22.16.12–13",
+        "locator": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ammian/22*.html (Loeb 1940 translation)"
+      },
+      {
+        "source": "Socrates Scholasticus, Ecclesiastical History 5.16",
+        "locator": "https://www.newadvent.org/fathers/26015.htm (NPNF translation), whole chapter"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Gjert Vestrheim, The Destruction of the Alexandrian Library, Eos 103.2 (2016)",
+        "locator": "https://eos.ptf.edu.pl/index.php/eos/article/view/203; abstract",
+        "stance": "discusses"
+      }
+    ],
+    "counterargument": "Ammianus's wording does not settle whether a library still existed in the Serapeum in his own day; the 2022 Klio article cited in HF-SERAPEUM-001 argues for a collection destroyed with the temple. Silence in Socrates is not proof of absence.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s10"
+      }
+    ],
+    "notes": "English translations read; Latin and Greek texts and other witnesses (Rufinus, Eunapius, Aphthonius) not checked; Vestrheim full article not read.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "What two ancient accounts say about the Serapeum and libraries",
+      "limitations": "Translations only; other ancient witnesses and the full Vestrheim and Klio articles not read.",
+      "competing_views": "Vestrheim (abstract) rejects a Serapeum library; the Klio 2022 article (abstract, prior batch) argues for one destroyed in 391.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "22.16.12–13"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Book 5 ch. 16 complete"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "abstract",
+          "supports_claim": false,
+          "checked_scope": "Abstract only"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-XMAS-002",
+    "claim_text": "The Roman Chronography of 354 lists 25 December as the birth of Christ in Bethlehem in its martyrs' commemorations and as N(atalis) Invicti with 30 races in its civic calendar.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Chronography of 354, Depositio Martyrum",
+        "locator": "https://www.tertullian.org/fathers/chronography_of_354_12_depositions_martyrs.htm (after MGH Chronica Minora I, pp. 71–72)"
+      },
+      {
+        "source": "Chronography of 354, calendar for December",
+        "locator": "https://www.tertullian.org/fathers/chronography_of_354_06_calendar.htm"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Co-occurrence in one calendar does not show which observance influenced the other; 'Invicti' is read as Sol Invictus by convention, the word 'Sol' is not in the entry.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s10"
+      }
+    ],
+    "notes": "Online transcription of the MGH text; manuscript tradition and dating of individual lists not checked.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Two 25 December entries in the Chronography of 354",
+      "limitations": "Online transcription; compilation history and dates of the component lists not reviewed.",
+      "competing_views": "Calculation and religious-influence hypotheses both remain (HF-XMAS-001).",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Depositio Martyrum opening entry"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "December calendar table"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-CRUSADE4-001",
+    "claim_text": "Geoffrey of Villehardouin records the Zara agreement over the debt to Venice and the appeal of the Byzantine prince Alexius; Innocent III rebuked his legate and condemned the crusaders' violence in Constantinople.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Geoffrey of Villehardouin, Memoirs or Chronicle of the Fourth Crusade",
+        "locator": "https://sourcebooks.fordham.edu/basis/villehardouin.asp (Marzials translation); Zara agreement and Alexius episodes"
+      },
+      {
+        "source": "Innocent III, letter to Peter, cardinal priest of St Marcellus",
+        "locator": "https://sourcebooks.fordham.edu/source/1204innocent.asp (adapted from Brundage)"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Villehardouin was a participant and leader, not an independent observer; the Innocent III text is an abridged adaptation and his later acceptance of the Latin empire is noted by the sourcebook editor.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s10"
+      }
+    ],
+    "notes": "English translations from the Internet Medieval Sourcebook; Old French and Latin originals, the letter's date and register number not checked. Byzantine accounts (Niketas Choniates) not read.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "What two Western primary sources report about the Fourth Crusade's diversion and aftermath",
+      "limitations": "Translations and an abridged adaptation; Choniates and Robert de Clari not read.",
+      "competing_views": "Modern interpretations of the diversion's causes were not reviewed in this batch.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Zara agreement and Alexius episodes"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Full adapted letter"
+        }
+      ]
+    }
   }
 ]
