@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import { withReadingPreferences } from '../scripts/public-reader-ui.mjs';
 
 const pages = ['prophecy-audit.html','gender-over-time.html','patterns-synthesis.html',
   'translation-evidence.html','personal-belief-history.html'];
@@ -82,4 +83,53 @@ test('single-panel Law references retain bounded table pagination without redund
  assert.match(page,/routeScoped:true,allowSingle:true/);
  assert.match(js,/sections\.length < 2 && !opts\.allowSingle/);
  assert.match(js,/if \(sections\.length > 1\) \{/);
+});
+
+
+test('built public library pages share a UI shell and shared navigation control tokens', () => {
+  const shell = fs.readFileSync('site-shell.css','utf8');
+  const chapter = fs.readFileSync('reader-chapters.css','utf8');
+  const specialist = fs.readFileSync('research-page-nav.css','utf8');
+  for (const token of ['rk-control-height','rk-control-radius','rk-focus-width','rk-control-padding']) {
+    assert.ok(shell.includes('--'+token+':'), 'Missing shared token '+token);
+    for (const css of [chapter,specialist]) assert.ok(css.includes('var(--'+token+')'), 'Renderer bypasses '+token);
+  }
+  const pages = fs.readdirSync(folder).filter(name=>name.endsWith('.html'));
+  assert.ok(pages.length >= 23, 'Public library inventory unexpectedly small');
+  for (const page of pages) {
+    const html = fs.readFileSync(path.join(folder,page),'utf8');
+    assert.match(html, /<link\b[^>]*href=["']site-shell\.css["'][^>]*>/i, page);
+    assert.match(html, /<body\b[^>]*class=["'][^"']*\brk-with-sitebar\b/i, page);
+  }
+  const logic = fs.readFileSync('research-page-nav.js','utf8');
+  assert.match(logic, /nav\.append\(title, previous, select, next, status\)/);
+  assert.match(logic, /← Previous/);
+  assert.match(logic, /Next →/);
+});
+
+
+test('every built library page inherits the shared reading settings script', () => {
+  const script = fs.readFileSync('reading-preferences.js','utf8');
+  assert.ok(fs.existsSync(path.join(folder,'reading-preferences.js')));
+  for (const page of fs.readdirSync(folder).filter(name=>name.endsWith('.html'))) {
+    const html = fs.readFileSync(path.join(folder,page),'utf8');
+    assert.equal((html.match(/<script src="reading-preferences\.js"><\/script>/g)||[]).length,1,page);
+  }
+  for (const id of ['text','spacing','width']) assert.ok(script.includes("id:'"+id+"'"));
+  assert.match(script, /localStorage\.setItem\(key, JSON\.stringify\(state\)\)/);
+  assert.match(script, /dialog\.showModal\(\)/);
+  const shell=fs.readFileSync('site-shell.css','utf8');
+  assert.match(shell, /data-rk-text="larger"/);
+  assert.match(shell, /data-rk-spacing="wide"/);
+  assert.match(shell, /data-rk-width="narrow"/);
+});
+
+
+test('shared public UI enhancement is idempotent and rejects duplicate or malformed pages', () => {
+  const page='<html><body><main>Example</main></body></html>';
+  const enhanced=withReadingPreferences(page);
+  assert.equal(withReadingPreferences(enhanced),enhanced);
+  assert.equal(enhanced,'<html><body><main>Example</main><script src="reading-preferences.js"></script>\n</body></html>');
+  assert.throws(()=>withReadingPreferences('<html>'),/body terminator/);
+  assert.throws(()=>withReadingPreferences(enhanced.replace('</body>','<script src="reading-preferences.js"></script></body>')),/Duplicate/);
 });

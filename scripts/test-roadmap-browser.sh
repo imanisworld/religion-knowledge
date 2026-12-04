@@ -15,6 +15,7 @@ import sys
 root=Path('dist/reader-site').resolve()
 tmp=Path(sys.argv[1])
 (tmp/'site-shell.css').symlink_to(root/'site-shell.css')
+(tmp/'reading-preferences.js').symlink_to(root/'reading-preferences.js')
 probe=r"""<script>
 setTimeout(()=>{
  try {
@@ -28,7 +29,18 @@ setTimeout(()=>{
   theme.click();
   link.focus();
   const focus=document.activeElement===link&&getComputedStyle(link).outlineStyle!=='none';
-  const checks={width:document.documentElement.scrollWidth<=innerWidth+2,
+  const trigger=document.getElementById('rk-reading-settings');
+  trigger.click();
+  const dialog=document.querySelector('.rk-reading-dialog');
+  const size=document.getElementById('rk-reading-text');
+  const originalSize=parseFloat(getComputedStyle(first.querySelector('p')).fontSize);
+  size.value='larger';size.dispatchEvent(new Event('change',{bubbles:true}));
+  const adjusted=dialog.open&&parseFloat(getComputedStyle(first.querySelector('p')).fontSize)>originalSize;
+  dialog.querySelector('button:first-child').click();
+  const reset=document.body.dataset.rkText==='standard'&&size.value==='standard';
+  dialog.querySelector('button:last-child').click();
+  const closed=!dialog.open;
+  const checks={adjusted,reset,closed,width:document.documentElement.scrollWidth<=innerWidth+2,
     text:parseFloat(getComputedStyle(first.querySelector('p')).fontSize)>=14,
     status:document.querySelectorAll('.roadmap section').length===4,
     touch:link.getBoundingClientRect().height>=43,

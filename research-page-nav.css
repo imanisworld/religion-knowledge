@@ -3,14 +3,14 @@
 .rk-topic-pager {
   display:flex;
   flex-wrap:wrap;
-  gap:.55rem;
+  gap:var(--rk-control-gap);
   align-items:center;
   width:100%;
   min-width:0;
   margin:1rem 0;
   padding:.75rem;
   border:1px solid var(--rule,var(--line,#d9cfd3));
-  border-radius:10px;
+  border-radius:var(--rk-panel-radius);
   background:var(--paper,#fff);
   color:var(--ink,#241b1e);
   scroll-margin-top:5rem;
@@ -20,9 +20,10 @@
   min-width:0;
   flex:1 1 180px;
   max-width:100%;
-  padding:.52rem .62rem;
+  min-height:var(--rk-control-height);
+  padding:var(--rk-control-padding);
   border:1px solid var(--rule,var(--line,#d9cfd3));
-  border-radius:7px;
+  border-radius:var(--rk-control-radius);
   background:var(--ground,var(--paper,#fff));
   color:var(--ink,#241b1e);
   font:inherit;
@@ -30,17 +31,17 @@
   text-overflow:ellipsis;
 }
 .rk-topic-pager button {
-  min-height:39px;
+  min-height:var(--rk-control-height);
   border:1px solid var(--rule,var(--line,#d9cfd3));
-  border-radius:7px;
-  padding:.45rem .75rem;
+  border-radius:var(--rk-control-radius);
+  padding:var(--rk-control-padding);
   background:var(--ground,var(--paper,#fff));
   color:var(--ink,#241b1e);
-  font:600 .87rem/1.2 system-ui,sans-serif;
+  font:var(--rk-control-font);
   cursor:pointer;
 }
 .rk-topic-pager button:disabled {opacity:.45;cursor:default}
-.rk-topic-pager :is(button,select):focus-visible {outline:2px solid var(--accent,#8b3a4a);outline-offset:2px}
+.rk-topic-pager :is(button,select):focus-visible {outline:var(--rk-focus-width) solid var(--accent,var(--rk-accent));outline-offset:2px}
 .rk-pager-status {font-size:.8rem;color:var(--ink2,var(--muted,#62565a));white-space:nowrap}
 .rk-topic-footer {margin-top:1.3rem}
 .rk-topic-footer label {display:none}
@@ -71,3 +72,37 @@
   .rk-topic-pager .rk-pager-status {flex:1 1 100%;text-align:center}
 }
 @media(prefers-reduced-motion:reduce){.rk-topic-pager{scroll-behavior:auto}}
+
+
+/* Match the core reader's visual order; secondary/nested controls stay inline
+   to avoid stacking sticky bars in case- and table-heavy research pages. */
+.rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) {
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr) auto;
+}
+.rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) label {
+  grid-column:1/3;grid-row:1;min-width:0;
+}
+.rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) .rk-pager-status {
+  grid-column:3;grid-row:1;white-space:normal;text-align:right;
+}
+.rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) select {
+  grid-column:2;grid-row:2;width:100%;
+}
+.rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) button:first-of-type {grid-column:1;grid-row:2}
+.rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) button:last-of-type {grid-column:3;grid-row:2}
+.rk-topic-pager.rk-topic-footer {display:flex;justify-content:space-between}
+.rk-topic-pager select[hidden] {display:none!important}
+@media(max-width:420px) {
+  .rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) label {grid-column:1}
+  .rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) .rk-pager-status {grid-column:2}
+  .rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) select {grid-column:1/-1;grid-row:2}
+  .rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) button:first-of-type {grid-column:1;grid-row:3}
+  .rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) button:last-of-type {grid-column:2;grid-row:3}
+}
+
+.rk-disclosure-paginated > details.chapter[hidden] {display:none!important}
+.rk-disclosure-paginated > details.chapter.rk-active-topic {scroll-margin-top:calc(var(--rk-nav-h,56px) + .5rem)}
+/* The illness reader retains its native disclosures as the no-script fallback. */
+.rk-disclosure-paginated > .rk-topic-pager {max-width:100%}

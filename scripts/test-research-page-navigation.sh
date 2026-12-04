@@ -51,6 +51,27 @@ setTimeout(() => {
 for name in pages:
     src=Path(name+'.html').read_text()
     Path(name+'.pager-smoke.html').write_text(src.replace('</body>',probe+'\n</body>'))
+illness=r'''<script>
+setTimeout(() => {
+  try {
+    const root=document.getElementById('chapters');
+    const panels=[...root.querySelectorAll(':scope > details.chapter')];
+    const select=root.querySelector('.rk-topic-pager select');
+    const first=panels.length===9&&!!select&&panels.filter(p=>!p.hidden&&p.open).length===1;
+    select.value='1';select.dispatchEvent(new Event('change'));
+    const moved=!panels[1].hidden&&panels[1].open&&location.hash==='#illness-2';
+    location.hash='#illness-9';window.dispatchEvent(new Event('hashchange'));
+    const hash=!panels[8].hidden&&panels[8].open&&panels.filter(p=>!p.hidden).length===1;
+    const footer=root.querySelector(':scope > .rk-topic-footer');
+    footer.querySelector('button:first-of-type').click();
+    const back=!panels[7].hidden&&panels[7].open&&location.hash==='#illness-8';
+    document.body.dataset.researchPagerSmoke=first&&moved&&hash&&back?'pass':'fail';
+    document.body.dataset.researchPagerDetail=JSON.stringify({first,moved,hash,back});
+  } catch(e) {document.body.dataset.researchPagerSmoke='fail';document.body.dataset.researchPagerDetail=String(e)}
+},100);
+</script>'''
+src=Path('illness-explanations.html').read_text()
+Path('illness-explanations.pager-smoke.html').write_text(src.replace('</body>',illness+'\n</body>'))
 law=r'''<script>
 setTimeout(() => {
   try {
@@ -84,7 +105,7 @@ for attempt in {1..40}; do
   if curl -fsS http://127.0.0.1:8897/history.html >/dev/null 2>&1; then break;fi
   sleep .2
 done
-for page in prophecy-audit gender-over-time patterns-synthesis translation-evidence personal-belief-history religion-law; do
+for page in prophecy-audit gender-over-time patterns-synthesis translation-evidence personal-belief-history religion-law illness-explanations; do
   for size in 1280,800 390,844; do
     output="/tmp/rk-special-$page-$size.html"
     "$BROWSER" --headless --no-sandbox --disable-gpu --hide-scrollbars \

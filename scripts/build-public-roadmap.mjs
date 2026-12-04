@@ -1,5 +1,6 @@
 // Generate one public-safe status page from a deliberately curated manifest.
 import { readFileSync } from 'node:fs';
+import { withReadingPreferences } from './public-reader-ui.mjs';
 const statuses = [
   ['released','Recently released','Improvements confirmed in a public release.'],
   ['in-development','In development','Work underway; changes may not yet be available on the public site.'],
@@ -44,7 +45,7 @@ export function buildRoadmapPage(data=JSON.parse(readFileSync('docs/ui/public-ro
       '<p>'+escape(row.summary)+'</p><a class="research-link" href="'+escape(row.href)+'">Read current research: '+escape(row.title)+'</a></li>').join('');
     return '<section aria-labelledby="'+id+'-heading" data-status="'+id+'"><h2 id="'+id+'-heading">'+label+'</h2><p class="section-description">'+description+'</p><ul class="entries">'+items+'</ul></section>';
   }).join('');
-  return '<!doctype html><html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+
+  return withReadingPreferences('<!doctype html><html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+
     '<title>Research Roadmap &amp; Updates | Religion Knowledge</title><link rel="stylesheet" href="site-shell.css">'+
     '<style>*{box-sizing:border-box}html{scroll-padding-top:calc(var(--rk-nav-h,56px) + 1rem)}body{margin:0;background:var(--ground);color:var(--ink);font:1rem/1.65 var(--rk-body)}'+
     'main{max-width:960px;margin:auto;padding:3rem clamp(1rem,4vw,2rem) 4rem}h1,h2,h3{font-family:var(--rk-display);line-height:1.18;font-weight:600}h1{font-size:clamp(2.1rem,5vw,3.7rem);margin:.5rem 0 1rem}h2{font-size:1.65rem;margin:0 0 .45rem}h3{font-size:1.25rem;margin:0 0 .4rem}p{margin:.4rem 0 .75rem}'+
@@ -56,5 +57,5 @@ export function buildRoadmapPage(data=JSON.parse(readFileSync('docs/ui/public-ro
     '<body class="rk-with-sitebar"><a class="skip" href="#main">Skip to research updates</a><header class="rk-sitebar"><div class="rk-sitebar-inner"><a class="rk-brand" href="index.html">Religion Knowledge<small>Research library</small></a><nav class="rk-global-nav" aria-label="Site navigation"><a href="index.html">Library</a><a href="history.html">History</a><a href="religion-law.html">Religion &amp; Law</a><a href="search.html">Search</a></nav><button class="rk-site-control" id="roadmap-theme" type="button" aria-label="Toggle theme">Theme</button></div></header>'+
     '<main id="main"><p><a href="index.html">← Research library</a></p><h1>Public Research Roadmap &amp; Updates</h1><p class="intro">See what has been released, what is being worked on, and which topics need more source review. Links open the research available in this library; descriptions of future work do not establish research findings.</p><p class="updated">Status last reviewed <time datetime="'+escape(data.lastReviewed)+'">'+escape(dateLabel(data.lastReviewed))+'</time></p>'+
     '<nav class="jump" aria-label="Research status">'+statuses.filter(([id])=>data.entries.some(r=>r.status===id)).map(([id,label])=>'<a href="#'+id+'-heading">'+label+'</a>').join('')+'</nav><div class="roadmap">'+sections+'</div><p class="intro">Research status describes the work, not the accuracy of every individual claim. See <a href="method-reference.html">research methods and evidence limits</a>.</p></main>'+
-    '<script>document.getElementById("roadmap-theme").addEventListener("click",()=>{const d=document.documentElement;d.dataset.theme=d.dataset.theme==="dark"?"light":"dark";try{localStorage.setItem("religion-knowledge-theme",d.dataset.theme)}catch(e){}})</script></body></html>';
+    '<script>document.getElementById("roadmap-theme").addEventListener("click",()=>{const d=document.documentElement;d.dataset.theme=d.dataset.theme==="dark"?"light":"dark";try{localStorage.setItem("religion-knowledge-theme",d.dataset.theme)}catch(e){}})</script></body></html>');
 }

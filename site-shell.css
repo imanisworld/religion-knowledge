@@ -14,6 +14,14 @@
   --rk-display:"Newsreader",Georgia,serif;
   --rk-body:"Atkinson Hyperlegible Next",system-ui,sans-serif;
   --rk-mono:"Atkinson Hyperlegible Mono",ui-monospace,monospace;
+  /* Shared reading controls: all public renderer families inherit these. */
+  --rk-control-radius:7px;
+  --rk-panel-radius:8px;
+  --rk-control-height:44px;
+  --rk-control-gap:.45rem;
+  --rk-control-padding:.4rem .65rem;
+  --rk-control-font:600 .88rem/1.3 var(--rk-body);
+  --rk-focus-width:3px;
 }
 .rk-sitebar{
   position:sticky;top:0;z-index:100;
@@ -54,12 +62,12 @@
 /* A softer charcoal palette for the whole public library. Retain the user's
    selected mode while ensuring secondary text and controls remain readable. */
 :root[data-theme=dark] .rk-with-sitebar{
-  --ground:#25262A;--paper:#32343A;--ink:#FBFBFD;--ink2:#E4E6EB;--ink3:#C5C9D2;
-  --rule:#888D98;--accent:#FFC0CF;--accent-soft:#493740;
+  --ground:#262A30;--paper:#373D44;--ink:#F7F9FC;--ink2:#E4E9ED;--ink3:#C6CFD8;
+  --rule:#88949F;--accent:#FFD0D8;--accent-soft:#45383D;
 }
 :root[data-theme=dark] .rk-sitebar{
-  --rk-ground:#25262A;--rk-paper:#32343A;--rk-ink:#FBFBFD;--rk-ink2:#E4E6EB;
-  --rk-ink3:#C5C9D2;--rk-rule:#888D98;--rk-accent:#FFC0CF;--rk-accent-strong:#FFC0CF;--rk-soft:#493740;
+  --rk-ground:#262A30;--rk-paper:#373D44;--rk-ink:#F7F9FC;--rk-ink2:#E4E9ED;
+  --rk-ink3:#C6CFD8;--rk-rule:#88949F;--rk-accent:#FFD0D8;--rk-accent-strong:#FFD0D8;--rk-soft:#45383D;
 }
 .rk-reader-page #rail{top:var(--rk-nav-h);bottom:0}
 .rk-reader-page #progress{top:var(--rk-nav-h)}
@@ -631,4 +639,114 @@ body.rk-reader-page{font-size:18px;line-height:1.65}
   .rk-global-nav{scrollbar-width:thin}
   .rk-global-nav::-webkit-scrollbar{display:block;height:4px}
   .rk-global-nav a,.rk-site-control{font-size:.85rem;min-height:32px}
+}
+
+
+/* Shared pager primitives. Individual renderers own placement and routing,
+   never separate visual tokens. Scope to pagers; evidence colors are intact. */
+:is(.reader-section-nav,.reader-section-footer,.rk-topic-pager) {
+  border-radius:var(--rk-panel-radius);
+}
+:is(.reader-section-nav,.reader-section-footer,.rk-topic-pager) :is(button,select) {
+  min-height:var(--rk-control-height);
+  border-radius:var(--rk-control-radius);
+  font:var(--rk-control-font);
+  padding:var(--rk-control-padding);
+}
+:is(.reader-section-nav,.reader-section-footer,.rk-topic-pager) :is(button,select):focus-visible {
+  outline:var(--rk-focus-width) solid var(--accent,var(--rk-accent));
+  outline-offset:2px;
+}
+
+
+/* Opt-in reading preferences; do not resize navigation, evidence badges or tables. */
+.rk-with-sitebar[data-rk-text="large"] main :is(p,li,dd,blockquote) {font-size:1.25rem}
+.rk-with-sitebar[data-rk-text="larger"] main :is(p,li,dd,blockquote) {font-size:1.5rem}
+.rk-with-sitebar[data-rk-spacing="relaxed"] main :is(p,li,dd,blockquote) {line-height:1.85}
+.rk-with-sitebar[data-rk-spacing="wide"] main :is(p,li,dd,blockquote) {line-height:2.1}
+.rk-reader-page[data-rk-width="narrow"] {--measure:34rem}
+.rk-reader-page[data-rk-width="wide"] {--measure:52rem}
+.rk-with-sitebar[data-rk-width="narrow"] main :is(section,article) :is(p,blockquote,ul,ol):not(td *) {max-width:54ch}
+.rk-with-sitebar[data-rk-width="wide"] main :is(section,article) :is(p,blockquote,ul,ol):not(td *) {max-width:85ch}
+.rk-reading-settings-bar {display:flex;justify-content:flex-end;margin:0 0 .55rem}
+.rk-reading-trigger,.rk-reading-dialog :is(button,select) {
+  min-height:var(--rk-control-height);
+  border:1px solid var(--rule);
+  border-radius:var(--rk-control-radius);
+  padding:var(--rk-control-padding);
+  background:var(--paper);
+  color:var(--ink);
+  font:var(--rk-control-font);
+  cursor:pointer;
+}
+.rk-reading-dialog {
+  box-sizing:border-box;width:min(26rem,calc(100% - 2rem));max-height:calc(100dvh - 2rem);
+  overflow:auto;background:var(--paper);color:var(--ink);
+  border:1px solid var(--rule);border-radius:var(--rk-panel-radius);
+  padding:1.2rem;box-shadow:0 12px 45px rgba(0,0,0,.3);
+}
+.rk-reading-dialog::backdrop {background:rgba(0,0,0,.5)}
+.rk-reading-dialog h2 {margin:0 0 1rem;font:600 1.4rem/1.2 var(--rk-display);padding:0;border:0}
+.rk-reading-dialog label {display:grid;gap:.3rem;margin-bottom:.85rem;font:600 .9rem/1.3 var(--rk-body)}
+.rk-reading-dialog select {width:100%;background:var(--ground)}
+.rk-reading-actions {display:flex;justify-content:space-between;gap:.65rem;margin-top:1rem}
+.rk-reading-actions button:last-child {background:var(--ink);color:var(--paper)}
+:is(.rk-reading-trigger,.rk-reading-dialog :is(button,select)):focus-visible {
+  outline:var(--rk-focus-width) solid var(--accent);outline-offset:2px
+}
+
+/* Keep the reader menu out of the passage and breadcrumb at every width. */
+.rk-reader-page .rk-sitebar-inner > #menu {
+  position:static;flex:none;width:44px;height:44px;padding:0;
+  margin:0;align-items:center;justify-content:center;
+  color:var(--rk-ink);background:var(--rk-paper);
+  border:1px solid var(--rk-rule);border-radius:var(--rk-control-radius);
+}
+.rk-reader-page .rk-sitebar-inner > #menu:focus-visible {
+  outline:var(--rk-focus-width) solid var(--rk-accent);outline-offset:2px
+}
+@media(max-width:1080px) {
+  .rk-reader-page .rk-sitebar-inner > #menu {display:grid!important;place-items:center}
+  html.focus-reading .rk-reader-page .rk-sitebar-inner > #menu {display:none!important}
+}
+@media(max-width:720px) {
+  .rk-sitebar-inner.rk-has-reader-menu {grid-template-columns:auto minmax(0,1fr) auto}
+  .rk-has-reader-menu > #menu {grid-column:1;grid-row:1}
+  .rk-has-reader-menu > .rk-brand {grid-column:2;grid-row:1;overflow-wrap:anywhere}
+  .rk-has-reader-menu > .rk-site-control {grid-column:3;grid-row:1}
+  .rk-has-reader-menu > .rk-global-nav {grid-column:1/-1}
+  html.focus-reading .rk-has-reader-menu {grid-template-columns:minmax(0,1fr) auto}
+  html.focus-reading .rk-has-reader-menu > .rk-brand {grid-column:1}
+  html.focus-reading .rk-has-reader-menu > .rk-site-control {grid-column:2}
+}
+.rk-reader-page #tools > #cf-btn {
+  position:static;flex:none;min-height:var(--rk-control-height);
+  padding:var(--rk-control-padding);font:var(--rk-control-font);
+  color:var(--ink);background:var(--paper);border:1px solid var(--rule);
+  border-radius:var(--rk-control-radius);box-shadow:none;transform:none
+}
+.rk-reader-page #tools > #cf-btn:focus-visible {
+  outline:var(--rk-focus-width) solid var(--accent);outline-offset:2px
+}
+
+/* Narrow readers no longer need space for the former floating menu.
+   Wrap visible tools instead of clipping actions in a horizontal strip. */
+@media(max-width:899px) {
+  html.reader-paginated body.rk-reader-page main > #tools {
+    flex-wrap:wrap;overflow:visible;margin-inline:0;padding:.45rem 0;
+    gap:var(--rk-control-gap);justify-content:flex-start;align-items:center;
+  }
+  html.reader-paginated body.rk-reader-page #tools #focusbtn {margin-left:0}
+  html.reader-paginated body.rk-reader-page #tools > :is(button,details) {
+    max-width:100%;flex:0 1 auto;
+  }
+}
+.rk-search-page main > #cf-btn {
+  position:static;display:inline-flex;margin:1rem 0;min-height:var(--rk-control-height);
+  padding:var(--rk-control-padding);font:var(--rk-control-font);
+  color:var(--ink);background:var(--paper);border:1px solid var(--rule);
+  border-radius:var(--rk-control-radius);box-shadow:none;transform:none;
+}
+.rk-search-page main > #cf-btn:focus-visible {
+  outline:var(--rk-focus-width) solid var(--accent);outline-offset:2px;
 }
