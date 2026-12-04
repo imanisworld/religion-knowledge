@@ -18,6 +18,8 @@
 
 **Preliminary Corinthians scholarship handoff:** The existing Pauline ethics task now includes 1 Corinthians 1–14 evidence-matrix work and the tongues comparison (1 Corinthians 14 versus Acts 2), including the owner's Hebrew hypothesis, ecstatic speech, other known languages, and theological readings. Preliminary textual observations and named book/lecture/psychiatry leads are recorded in TODO.md for source-level verification. No ancient speech samples establish the precise phenomenon; Epiphanius attribution, reported modern studies, page references and representative theological commentaries remain to be checked. The prior chat survey does not establish consensus or source certification. Continue from existing research, keeping source evidence, theological premises and owner reflections distinct. No public content or claim status changed.
 
+**Chapter 15 reading handoff (4 Dec 2026):** Added comparative resurrection and immortality research to the existing Corinthians queue, including Greek and Jewish precedents, Paul's conditional resurrection argument, transformed bodies and named scholarly leads (Endsjø, Cook, Wright). Bibliographic and passage verification remains pending; distinguish distinct ancient concepts and avoid inferring direct borrowing from parallels. Reuse the prophecy and chronology work. No public content or claim-status changes.
+
 ---
 
 ## Research accuracy audit checkpoint — 4 December 2026 (US Eastern)
