@@ -22,6 +22,8 @@
 
 **2 Corinthians reading handoff (4 Dec 2026):** Added cross-scriptural comparisons (Paul versus earlier Jewish texts and Gospel Jesus traditions; other NT versus Hebrew Bible) and an epistemology research task on belief, knowledge, trust, conviction and responsibility for unbelief. Begin with Exodus 34 and 2 Corinthians 3–4, including supersessionism and authority scholarship, then extend within existing Study Notes/Law & Covenant/Prophecy Audit work. Plato, Teresa Morgan and doxastic voluntarism scholarship are starting leads; compare strong competing historical and theological interpretations. Distinguish direct textual conflicts from context-dependent differences and later harmonizations, and distinguish direct choice of belief from indirect influence. No new findings promoted or public content changed; carry forward both queue additions during concurrent reconciliation.
 
+**2 Corinthians 5 reading handoff (4 Dec 2026):** Reading completed through chapter 5; next reading begins at 2 Corinthians 6. Added afterlife and present-life priorities, heavenly dwelling/intermediate-state debates, reconciliation and continuing reception to the existing apocalyptic research queue. Verify primary texts, named competing scholarship and modern survey evidence; distinguish the owner's cultural-immortality observation from historical claims about Paul's intentions. No public content or claim status changed. Preserve during concurrent reconciliation.
+
 ---
 
 ## Research accuracy audit checkpoint — 4 December 2026 (US Eastern)
