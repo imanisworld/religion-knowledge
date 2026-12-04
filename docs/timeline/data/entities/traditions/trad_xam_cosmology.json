@@ -9,7 +9,7 @@
     "Southern Africa"
   ],
   "dating": {
-    "dating_summary": "Recorded 1870s-1880s from named /Xam informants (‡‡Kabbo, Dia!kwain, /A!kunta, /Han≠kass'o) by Wilhelm Bleek and Lucy Lloyd; the oral antecedents of this specific recorded content have no independently verified time-depth estimate by any named scholar — resist importing rock-art-age or population-genetic-age figures into a claim about this narrative content's age.",
+    "dating_summary": "The Bleek and Lloyd archive catalogues named ǀXam contributors and specific dated nineteenth-century narrative records. These dates concern recorded witnesses rather than oral origins; historical context and community permissions constrain interpretation.",
     "earliest_archaeological_evidence": {
       "range": null,
       "note": "No rock art panel has been securely, independently identified as depicting the Kaggen-eland narrative specifically (see trad claim on the shamanistic-interpretation dispute)."
@@ -20,7 +20,7 @@
         "latest": 1884,
         "precision": "DECADE"
       },
-      "note": "Bleek and Lloyd notebooks, Cape Town, 1870s-1884; first major published selection Specimens of Bushman Folklore, 1911."
+      "note": "Digital archive metadata records ||kabbo's September 1871 telling and |hanǂkass'o's March–April 1878 telling. These are checked dated examples, not established earliest records."
     },
     "surviving_manuscript_date": {
       "range": {
@@ -28,7 +28,7 @@
         "latest": 1884,
         "precision": "DECADE"
       },
-      "note": "Roughly 13,000-15,000 pages of notebooks/transcriptions/drawings, now held across UCT, Iziko South African Museum, and the National Library of South Africa; UNESCO Memory of the World Register, 1997."
+      "note": "The digital archive catalogues 140 |xam notebooks and includes dated 1871 and 1878 records. Original folio images not inspected; broad prior 1870–1884 range remains a working collection-context estimate."
     },
     "estimated_composition": {
       "range": null,
@@ -37,7 +37,7 @@
     },
     "tradition_internal_claim": {
       "range": null,
-      "note": "Narratives are framed as accounts of a mythic \"Early Race\" (ambiguous human-animal beings) — an internal mythological time-frame, not a historical founding-date claim."
+      "note": "Archive descriptions identify narratives concerning |kaggen and the eland and celestial bodies. Specific retellings omitted; dates of recorded tellings do not date narrated events."
     },
     "estimated_oral_origin": {
       "range": null,
@@ -46,5 +46,29 @@
     }
   },
   "relationships": [],
-  "notes": "/Kaggen (Mantis), shapeshifting trickster-creator, morally ambiguous; the eland-creation narrative and the \"Girl of the Early Race who made the stars\" (Milky Way) narrative are both directly attested in the Bleek-Lloyd corpus. Extensive menarcheal-seclusion cosmology (girl equated with potency of new moon and !Khwa the Rain) documented by Roger Hewitt, Structure, Meaning and Ritual in the Narratives of the Southern San (1986). Distinct from Ju/'hoansi tradition below — do not merge."
+  "notes": "Distinguish ǀXam archival witnesses from Ju/’hoansi practices. Catalogued oral contributions are not exhaustive beliefs; original pages, recording conditions and descendant/community permissions require review. No claim of extinction of spiritual knowledge or current uniform beliefs.",
+  "source_links": [
+    {
+      "label": "University of Cape Town, Digital Bleek and Lloyd, Lucy Lloyd |xam notebooks, story 207",
+      "url": "https://digitalbleeklloyd.uct.ac.za/metadata/stories/Lucy_Lloyd__xam_notebooks/story_207/index.html",
+      "supports": "Archive metadata, contributor, summary and date directly read; original notebook folios not inspected. Date applies to recording; no retelling or oral-origin claim."
+    },
+    {
+      "label": "University of Cape Town, Digital Bleek and Lloyd, Lucy Lloyd |xam notebooks, story 624",
+      "url": "https://digitalbleeklloyd.uct.ac.za/metadata/stories/Lucy_Lloyd__xam_notebooks/story_624/index.html",
+      "supports": "Archive metadata and summary directly read. Named version and date only; original folios not inspected. Do not assume identical narratives, common founding date or permission to reproduce content."
+    }
+  ],
+  "public_profile_facts": [
+    {
+      "statement": "The Digital Bleek and Lloyd archive catalogues a ǀXam account concerning |kaggen and the creation of an eland, contributed by ||kabbo and recorded in September 1871.",
+      "source_url": "https://digitalbleeklloyd.uct.ac.za/metadata/stories/Lucy_Lloyd__xam_notebooks/story_207/index.html",
+      "evidence_scope": "Archive metadata, contributor, summary and date directly read; original notebook folios not inspected. Date applies to recording; no retelling or oral-origin claim."
+    },
+    {
+      "statement": "The archive catalogues another account concerning the Mantis, eland and Moon contributed by |hanǂkass'o, recorded from March 21 to April 5, 1878.",
+      "source_url": "https://digitalbleeklloyd.uct.ac.za/metadata/stories/Lucy_Lloyd__xam_notebooks/story_624/index.html",
+      "evidence_scope": "Archive metadata and summary directly read. Named version and date only; original folios not inspected. Do not assume identical narratives, common founding date or permission to reproduce content."
+    }
+  ]
 }

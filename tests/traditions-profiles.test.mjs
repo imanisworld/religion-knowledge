@@ -35,7 +35,7 @@ test('dating fields describe types of evidence and never create fake founding da
   assert.match(html, /Estimated oral antecedents/);
   assert.match(html, /Tradition-internal account/);
   assert.match(html, /Date not established/);
-  assert.match(html, /A source-specific summary of beliefs and practices has not yet been independently checked/);
+  assert.doesNotMatch(html, /A source-specific summary of beliefs and practices has not yet been independently checked/);
   assert.match(html, /A full source-checked account of ceremonies and continuity remains/);
   assert.match(html, /Open supporting source ↗/);
   assert.match(html, /relationship requires its own evidence review/);
@@ -134,4 +134,22 @@ test('Group 11 preserves community-specific scope and provenance', () => {
   const row=byId.get(claim.public_locations.find(l=>l.file==='traditions.html').anchor.slice(1));
   assert.ok(row.public_profile_facts.some(f=>f.statement===claim.claim_text && f.evidence_scope.length>50 && row.source_links.some(s=>s.url===f.source_url)));
  }
+});
+
+
+test('all 27 profiles now have bounded source-linked evidence; registry provenance is preserved', () => {
+ const registry=JSON.parse(fs.readFileSync('docs/research/claim-registry.json','utf8'));
+ assert.equal(profiles.length,27);
+ for (const row of profiles) {
+  assert.ok(row.public_profile_facts?.length>=1, 'Missing scoped facts: '+row.id);
+  for(const f of row.public_profile_facts) assert.ok(f.evidence_scope.length>50 && row.source_links.some(s=>s.url===f.source_url), row.id);
+ }
+ const byId=new Map(profiles.map(p=>[p.id,p]));
+ for(const claim of registry.filter(c=>c.claim_id.startsWith('TRAD-'))) {
+  const loc=claim.public_locations.find(l=>l.file==='traditions.html');
+  assert.ok(loc,claim.claim_id);
+  assert.ok(byId.get(loc.anchor.slice(1)).public_profile_facts.some(f=>f.statement===claim.claim_text),claim.claim_id);
+ }
+ for (const id of ["trad_anangu_tjukurpa","trad_arrernte_altyerre","trad_warlpiri_jukurrpa","trad_tiwi_pukumani","trad_yolngu_wangarr","trad_tasmanian_aboriginal_religion","trad_dine_bahane","trad_juhoansi_trance_healing"]) assert.equal(byId.get(id).dating.earliest_written_attestation.range,null);
+ assert.equal(byId.get('trad_tiwi_pukumani').dating.estimated_oral_origin.range,null);
 });

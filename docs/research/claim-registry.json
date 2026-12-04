@@ -6753,5 +6753,427 @@
       }
     ],
     "notes": "Full collection page directly opened, resolving prior page-access gap. Broad public description only; no object images, sacred figures or ceremonial schedules reproduced. Collection dates cannot date origins. See batch 11; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-ANANGU-001",
+    "claim_text": "The jointly managed park’s public Aṉangu account describes Tjukurpa as traditional law guiding relationships with other people, ancestors, plants, animals and the land.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Parks Australia, Uluṟu–Kata Tjuṯa National Park, Tjukurpa",
+        "locator": "Tjukurpa law and spirituality; Kinship and passing down of Tjukurpa"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_anangu_tjukurpa"
+      }
+    ],
+    "notes": "Directly read public self-description, law and spirituality and kinship sections. Does not date origin or authorize retelling individual accounts. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-ANANGU-002",
+    "claim_text": "Parks Australia’s cultural guidance says knowledge is transmitted according to custodial rights and expressly asks visitors not to reproduce or retell Tjukurpa stories.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Parks Australia, Uluṟu–Kata Tjuṯa National Park, Stories",
+        "locator": "Stories and responsibility; ICIP notice"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_anangu_tjukurpa"
+      }
+    ],
+    "notes": "Directly read explicit Indigenous cultural and intellectual property notice and responsibility section. Public access is not permission for reuse. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-ARR-001",
+    "claim_text": "The Eastern Arrernte Healthy Country Plan explains Altyerre as the source of traditional law, customs, language and ceremonies, and associates them with the health of people and Country.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Central Land Council / Eastern Arrernte traditional owners, Areme Ikngerre-ipenhe, Plan for the Ltyentye Apurte Rangers region",
+        "locator": "Printed p.16, Altyerre"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_arrernte_altyerre"
+      }
+    ],
+    "notes": "PDF extracted text inspected, printed p.16; screenshot requests failed, so page images not checked. Community planning account, not an origin-date estimate or permission for restricted knowledge. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-ARR-002",
+    "claim_text": "The same plan describes Anpernirrentye as connecting people, kinship, land, language and culture, with well-being dependent on sustaining these relationships.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Central Land Council / Eastern Arrernte traditional owners, Areme Ikngerre-ipenhe, Plan for the Ltyentye Apurte Rangers region",
+        "locator": "Printed pp.16–17, Anpernirrentye; Figure 5"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_arrernte_altyerre"
+      }
+    ],
+    "notes": "PDF text inspected, printed pp.16–17; page images unavailable. Scoped to Eastern Arrernte country and this plan. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-WARL-001",
+    "claim_text": "Warlukurlangu Artists describes Jukurrpa paintings as expressing relationships with Country and the responsibilities of custodians, with artistic styles continuing to evolve.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Warlukurlangu Artists Aboriginal Corporation, About",
+        "locator": "History of the art centre, paragraphs on Jukurrpa"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_warlpiri_jukurrpa"
+      }
+    ],
+    "notes": "Community arts centre history directly read; public description of artistic responsibilities, not authorization to copy designs or retell stories. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-WARL-002",
+    "claim_text": "Georgia Curran’s 2019 study argues that settlement and filmed performances have changed the social purposes and presentation of Warlpiri fire ceremonies in Yuendumu.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Georgia Curran, Waiting for Jardiwanpa, Oceania 89 (2019), 20–35",
+        "locator": "Abstract; DOI 10.1002/ocea.5211",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_warlpiri_jukurrpa"
+      }
+    ],
+    "notes": "Publisher abstract directly read; full article not read. Scholarly interpretation scoped to Yuendumu, no ceremonial procedures reproduced. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-TIWI-001",
+    "claim_text": "The Ngaruwanajirri arts centre describes Pukumani as a funeral ceremony allowing families to express grief and the deceased’s spirit to find rest.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Ngaruwanajirri, Tiwi Culture and Ceremonies",
+        "locator": "Pukumani section"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_tiwi_pukumani"
+      }
+    ],
+    "notes": "Public community arts account directly read, Pukumani section. Documents stated religious purpose; no ritual instructions or founding date. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-TIWI-002",
+    "claim_text": "Ngaruwanajirri also reports that carved memorial poles continue to be made for public commissions and gallery exhibitions.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Ngaruwanajirri, Tiwi Culture and Ceremonies",
+        "locator": "Pukumani section, discussion of contemporary production"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_tiwi_pukumani"
+      }
+    ],
+    "notes": "Public arts account directly read. Contemporary commission practices do not establish unchanged funerary use, universal adherence or the age of the tradition. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-YOLNGU-001",
+    "claim_text": "The National Museum of Australia’s Yalangbara exhibition describes Yolŋu art as expressing social identity, ancestral law and rights to land, with distinct clan patterns.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "National Museum of Australia, Yalangbara: Art and meaning",
+        "locator": "Political meanings",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_yolngu_wangarr"
+      }
+    ],
+    "notes": "Directly read Political meanings section, including a named community artist's explanation. Scope: exhibition context, no claim that every clan follows identical practices or permission to copy designs. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-YOLNGU-002",
+    "claim_text": "The same exhibition attributes the spiritual significance of the shimmering appearance of certain paintings to ancestral power associated with wangarr.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "National Museum of Australia, Yalangbara: Art and meaning",
+        "locator": "Painting and aesthetics",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_yolngu_wangarr"
+      }
+    ],
+    "notes": "Directly read Painting and aesthetics section; curatorial interpretation citing Morphy. No ritual instructions, specific patterns or claim of supernatural efficacy. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-PALAWA-001",
+    "claim_text": "The Tasmanian Aboriginal Centre’s Palawa Country Statement places Country at the centre of spiritual and cultural life and describes a reciprocal obligation to care for it.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Tasmanian Aboriginal Centre, Palawa Country Statement",
+        "locator": "Statement, paragraphs on Country and responsibility"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_tasmanian_aboriginal_religion"
+      }
+    ],
+    "notes": "Official community self-description directly read. Establishes contemporary public spiritual framing; no independently dated origin or universal individual adherence inferred. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-PALAWA-002",
+    "claim_text": "The Tasmanian Aboriginal Centre describes its Palawa-led Junior Ranger program as sharing cultural knowledge across generations and strengthening young people’s responsibilities to Country.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Tasmanian Aboriginal Centre, muylatina milaythina Junior Ranger Program",
+        "locator": "Program description"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_tasmanian_aboriginal_religion"
+      }
+    ],
+    "notes": "Directly read community program description; documents organized intergenerational cultural learning, not population-wide religious adherence or unchanged practice. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-DINE-001",
+    "claim_text": "The Navajo Nation’s published Fundamental Laws recognize elders and medicine people as teachers of traditional values and call for preservation of spiritual healing, prayer and respect for different religious beliefs.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Judicial Branch of the Navajo Nation, The Fundamental Laws of the Diné",
+        "locator": "Diné bi beenahaz'áanii, provisions G–J"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_dine_bahane"
+      }
+    ],
+    "notes": "Official public legal text directly read; provisions articulate community governance and rights, not the beliefs of all individuals or an ancient origin date. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-DINE-002",
+    "claim_text": "The Tribal Justice account of the Navajo Nation Peacemaking Program describes its aim as resolving conflicts through harmony, respect, responsibility and consensus.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Tribal Justice, Navajo Nation Peacemaking Program",
+        "locator": "Program history and aims",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_dine_bahane"
+      }
+    ],
+    "notes": "Public program account directly read; documents a modern institutional application of traditional values, not a claim of uniform practice or ancient chronology. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-JUHOAN-001",
+    "claim_text": "Hillary and Bradford Keeney describe Ju/’hoan healing dance as a public communal setting for spiritual expression, social reunion, conflict resolution and healing.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Hillary Keeney and Bradford Keeney, Dancing in two worlds, Dance, Movement & Spiritualities 6 (2020), 7–25",
+        "locator": "Abstract; DOI 10.1386/dmas_00002_1",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_juhoansi_trance_healing"
+      }
+    ],
+    "notes": "Publisher abstract directly read; based on reported field interviews and experience. Full paper unchecked. Attributed healing role does not demonstrate clinical efficacy or date the institution. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-JUHOAN-002",
+    "claim_text": "The University of North Carolina Greensboro’s Peaceful Societies summary describes healing dances as supporting social cohesion as well as addressing individual illness.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "UNC Greensboro, Peaceful Societies: Ju/’hoansi",
+        "locator": "Social Practices, Social Benefits",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_juhoansi_trance_healing"
+      }
+    ],
+    "notes": "Directly read Social Practices section; secondary educational summary. Underlying ethnographies not checked and present prevalence unknown. No efficacy or population-wide gender statistics inferred. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-XAM-001",
+    "claim_text": "The Digital Bleek and Lloyd archive catalogues a ǀXam account concerning |kaggen and the creation of an eland, contributed by ||kabbo and recorded in September 1871.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "University of Cape Town, Digital Bleek and Lloyd, Lucy Lloyd |xam notebooks, story 207",
+        "locator": "Story 207, Book II-4, metadata and comments",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_xam_cosmology"
+      }
+    ],
+    "notes": "Archive metadata, contributor, summary and date directly read; original notebook folios not inspected. Date applies to recording; no retelling or oral-origin claim. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-XAM-002",
+    "claim_text": "The archive catalogues another account concerning the Mantis, eland and Moon contributed by |hanǂkass'o, recorded from March 21 to April 5, 1878.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "University of Cape Town, Digital Bleek and Lloyd, Lucy Lloyd |xam notebooks, story 624",
+        "locator": "Story 624, Book VIII-6, pp.6506–6595½; metadata",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_xam_cosmology"
+      }
+    ],
+    "notes": "Archive metadata and summary directly read. Named version and date only; original folios not inspected. Do not assume identical narratives, common founding date or permission to reproduce content. See relevant batch 12–14; independent/community review pending."
   }
 ]

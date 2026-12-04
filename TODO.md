@@ -1,6 +1,6 @@
 # Repository To-Do — verified working queue
 
-**Checkpoint:** 20 October 2026 (US Eastern) · [Status](STATUS.md) · Canonical branch: `main`
+**Checkpoint:** 4 December 2026 (US Eastern; prior baseline preserved) · [Status](STATUS.md) · Canonical branch: `main`
 
 This lists **work still open**, not a request to reopen deployed fixes. Review the current `main` before each branch; respect the general research consolidation freeze and the narrow, separately authorized releases. GitHub workflow success does **not** substitute for manual visual review or historical source verification.
 
@@ -14,13 +14,15 @@ Owner requested completion of existing research before new expansion. Continue [
 - [x] Add source-provenance and uncertainty regression tests; timeline and governance workflows passed on integration commit `edceaee2`.
 - [x] All three workflows passed on `39f087a`; release source recheck found and corrected the Pardee translation locator (p. 65). Exact checks and limitations recorded in module status.
 - [ ] Recheck CI on new corrected head, independent/release review, source-access exceptions and human visual acceptance before merge/deploy.
-- [x] Inventory remaining 24 existing profiles in eight groups; see module status. Groups 07–11 draft integrated; next group 12: Anangu Tjukurpa, Arrernte Altyerre, Warlpiri Jukurrpa.
+- [x] Inventory remaining 24 existing profiles in eight groups; see module status. Groups 07–14 draft integrated; all 27 records have scoped evidence.
 - [x] Group 07: integrate seven qualified Aksum/Kongo findings with original staged records unchanged; exact source/remaining gaps recorded in batch 07. Verify new CI and review before release.
 - [x] Group 08: nine scoped Kongo/Antonian/Ifá findings and registry entries integrated; date semantics corrected. See batch 08; fresh CI and release gates pending.
 - [x] Group 09: integrate nine qualified Fon/Shona/Yahwism findings; preserve source gaps and prior drafts. See batch 09; fresh CI pending.
 - [x] Group 10: nine scoped findings integrated; Group 09 all CI passed; latest main TODO carried forward. See batch 10.
 - [x] Group 11: nine scoped findings integrated; Group 10 all CI passed; concurrent website work reconciled. See batch 11; protect community knowledge boundaries.
-- [ ] Complete finite evidence batches and track each field's disposition (supported, corrected, disputed, blocked, not applicable). Recover existing #196 comparison grids in parallel if originals accessible; compare scoped findings instead of creating another overlapping reader.
+- [x] Groups 12–14: integrate 18 scoped findings for final nine profiles, preserve community boundaries and reconcile merged #268 registry corrections by ID. Group 11 CI passed. See batches 12–14.
+- [x] Initial source-specific coverage across all 27 existing profiles (76 findings, 73 added registry entries). No new module or relationship edges.
+- [ ] Consolidated release audit: check current-main reconciliation, exact registry-to-profile provenance, remaining unsupported wording and date fields, source-access/permission gaps, final integrated CI and review/visual acceptance. Recover original #196 grids where accessible; no duplicate reader or invented chronology.
 - [ ] After every batch, update the module status, relevant root status/TODO and issue/PR handoff. Report checked vs discovered sources, precise gaps, commit/PR and integration state; do not erase earlier decisions or duplicate work in another branch. Check live main and existing PRs before edits.
 
 ## Research accuracy audit — carry-forward queue (4 December 2026)
