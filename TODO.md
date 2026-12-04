@@ -20,6 +20,7 @@ Completed audit passes (do not restart the same review):
 - [x] Pass 06 — targeted Method & Reference and mirrored Study Notes methodology: [#277](https://github.com/imanisworld/religion-knowledge/issues/277).
 - [x] Pass 07 — targeted Sources & Primary Texts review: [#279](https://github.com/imanisworld/religion-knowledge/issues/279). Corrections pending; source limits retained.
 - [x] Pass 08 — targeted Translations review: [#282](https://github.com/imanisworld/religion-knowledge/issues/282). Corrections pending; existing ledger and owner preferences preserved.
+- [ ] Pass 09 — opening Study Notes review recorded in [#285](https://github.com/imanisworld/religion-knowledge/issues/285); partial only (§§0–1). Preserve historical wording and owner reflections, carry forward earlier date corrections, qualify ha-satan, review original scholarly locators, continue §2 onward.
 
 Remaining work (not yet corrected or certified):
 
@@ -36,7 +37,7 @@ Remaining work (not yet corrected or certified):
 - [x] Batch 05 readers and Search recovered/hash-verified (12 of 812 Search entries updated); all four new registry claim locations checked; governance passed on `b021483b`. Reconciled 2 Corinthians 5 handoff on current main `a6f2604a`.
 - [x] Batch 05 #281: both exact-head workflows passed on `74be5c23`; merged at `fea8e485`. Registry 172; 2,024 normalized records, zero warnings, 108 review-required. Live verification remains separate.
 - [x] Batch 06 [#283](https://github.com/imanisworld/religion-knowledge/pull/283): Translations.md source edits and four bounded registry entries (176 candidate) committed at `c4552eea`. Existing ledger and NRSVue preference preserved; full-text/original-language limitations recorded.
-- [ ] Finish #283: retarget main after reconciliation, regenerate reader/Search/normalized data, check registry and ledger anchors, inspect final diff, pass both exact-head workflows and merge; independently verify deployment. Do not repeat source edits.
+- [ ] Finish #283: now retargeted to main; regenerate reader/Search/normalized data, check registry and ledger anchors, inspect final diff, pass both exact-head workflows and merge; independently verify deployment. Do not repeat source edits.
 
 - [ ] Implement bounded corrections from #258–#260, #263 and #266, reconciling overlapping claims across source Markdown and registry; preserve existing attribution and source uncertainty. Verify sources at the level required by research governance before changing claim status. Rebuild affected reader/search/app artifacts as applicable and pass CI through a PR. Track implementation separately from audit completion; do not close issues on issue creation or search-only evidence.
 - [ ] Finish remaining specific source gates listed in #260, #263 and #266; carry forward the already merged Lev 19:18–19 correction and complete the remaining source-supported fixes before expanding the audit backlog. Coordinate with website audit AUD-013/014/016; preserve concurrent work. Continue remaining chronology and targeted Method & Reference checks. Do not repeat the eight completed targeted passes or the completed Cited Persons triage of 171 unresolved entries.
