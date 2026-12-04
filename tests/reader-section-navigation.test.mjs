@@ -124,3 +124,13 @@ test('reader UI selects exactly one TOC destination and exposes mobile sticky na
   assert.match(stylesheet, /padding-bottom:calc\(6rem \+ env\(safe-area-inset-bottom\)\)/);
   assert.match(stylesheet, /grid-template-columns:auto minmax\(0,1fr\) auto/);
 });
+
+
+test('audit actions are progressively disclosed but reading focus stays immediate', () => {
+  assert.match(scripts, /menu\.className = 'reader-audit-menu'/);
+  assert.match(scripts, /menu\.append\(auditSummary, actions\)/);
+  assert.match(scripts, /auditButtons\.forEach\(button => actions\.append\(button\)\)/);
+  assert.match(scripts, /'Audit tools'/);
+  assert.match(stylesheet, /\.reader-audit-menu > summary:focus-visible/);
+  assert.match(stylesheet, /#tools #focusbtn/);
+});
