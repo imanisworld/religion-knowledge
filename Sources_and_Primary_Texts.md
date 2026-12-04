@@ -30,7 +30,7 @@ These are the hard anchors. They are physical objects with dates, and they are n
 
 **What it says.** Mostly a victory account over the Libyans. <cite index="54-1">The last three of its 28 lines deal with a separate campaign in Canaan, and a majority of scholars translate a set of hieroglyphs in line 27 as "Israel."</cite> The line claims Israel is laid waste and his seed is not.
 
-**What it establishes.** <cite index="54-1">It is the earliest textual reference to Israel and the only one from ancient Egypt.</cite> Crucially, the hieroglyphic determiner marks Israel as a *people*, not a city-state or territory — a group without a fixed place, on the ground in Canaan by 1208 BCE.
+**What it establishes.** The stele is the earliest widely accepted extrabiblical reference to Israel. The determinative classifies Israel as a people, rather than as a city-state; it does not establish a nomadic population ([Biblical Archaeology Review, Merneptah Stela](https://library.biblicalarchaeology.org/sidebar/the-merneptah-stela-israel-enters-history/)). An earlier reading of the fragmentary Berlin pedestal remains disputed ([van der Veen, Theis and Görg, 2010](https://egyptianexpedition.org/articles/israel-in-canaan-long-before-pharaoh-merenptah-a-fresh-look-at-berlin-statue-pedestal-relief-21687/)).
 
 **What it does not establish.** Nothing about an exodus, a conquest, or a covenant. An Egyptian king says he defeated a people called Israel. That is the whole content.
 
@@ -56,7 +56,7 @@ These are the hard anchors. They are physical objects with dates, and they are n
 
 **What it says.** An Aramaean king (probably Hazael of Damascus) claims victory over the king of Israel and the king of the "House of David."
 
-**What it establishes.** That within roughly 150 years of David's supposed reign, a neighbouring hostile kingdom identified the southern dynasty by his name. This ended the serious minimalist argument that David was wholly legendary.
+**What it establishes.** The ninth-century inscription records a neighboring Aramaean kingdom's reference to the House of David ([Jewish Museum exhibition](https://thejewishmuseum.org/exhibitions/tel-dan-stele/)). This is evidence for an externally recognized dynasty; the inscription does not independently establish David's biography.
 
 **What it does not establish.** Anything about the *scale* of his kingdom — which is where the actual scholarly fight is. See Historical Framework §2.3.
 
@@ -130,11 +130,11 @@ These are the hard anchors. They are physical objects with dates, and they are n
 
 **What it says.** Reporting Nero's scapegoating of Christians for the fire of Rome, Tacitus explains who they were: Christus, from whom the name derives, suffered the extreme penalty under Pontius Pilate during Tiberius's reign, and the movement spread from Judea to Rome.
 
-**Why it carries weight.** <cite index="28-1">Modern scholarship treats the reference as independent and hostile to Christianity, which strengthens its evidentiary value.</cite> Tacitus regards the movement as a destructive superstition. Hostile witnesses do not fabricate origin stories for groups they despise.
+**Why it carries weight.** Tacitus provides a non-Christian Roman account hostile to the movement ([Annals 15.44, text and commentary](https://dcc.dickinson.edu/tacitus-annals/15-44)). The independence of the information underlying that account is a separate question.
 
-**What it establishes.** A man executed under Pilate, a movement named for him, spread to Rome by the 60s. Solid.
+**What it reports.** Tacitus attributes the movement's origin to Christus's execution under Pilate and describes its presence in Rome during Nero's reign. The passage is historical evidence relevant to these claims.
 
-**What it does not.** Tacitus is writing ~85 years later and may be reporting what Christians in Rome said about themselves. It confirms what was believed by the early second century, not what happened in 30 CE. And note the honest limitation raised from the skeptic side: he is not an infallible source and the passage was transmitted by Christian scribes.
+**Source limitation.** Tacitus wrote in the early second century and does not identify the source of the execution detail. Christian reports or other information could underlie it. The account is not contemporary eyewitness testimony; it contributes to historical reconstruction without independently establishing every detail.
 
 ### 3.2 Pliny the Younger, *Letters* 10.96 — c. 112 CE
 

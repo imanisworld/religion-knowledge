@@ -57,9 +57,9 @@
   },
   {
     "claim_id": "MR-MERNEPTAH-001",
-    "claim_text": "The Merneptah Stele (c. 1208 BCE) is the first extrabiblical mention of Israel, as a people not a place.",
+    "claim_text": "The Merneptah Stele (c. 1208 BCE) is the earliest widely accepted extrabiblical reference to Israel, classified as a people.",
     "claim_type": "historical_date_event",
-    "status": "verified",
+    "status": "verified_with_qualification",
     "confidence": "high",
     "primary_sources": [
       {
@@ -77,17 +77,43 @@
         "citation": "Frank J. Yurco, '3,200-Year-Old Picture of Israelites Found in Egypt,' Biblical Archaeology Review 16(5) 1990",
         "locator": "pp. 20–38",
         "stance": "supports"
+      },
+      {
+        "citation": "Peter van der Veen, Christoffer Theis and Manfred Görg, Israel in Canaan (Long) Before Pharaoh Merenptah? A Fresh Look at Berlin Statue Pedestal Relief 21687, JAEI 2(4), 2010",
+        "locator": "Journal landing page abstract; https://egyptianexpedition.org/articles/israel-in-canaan-long-before-pharaoh-merenptah-a-fresh-look-at-berlin-statue-pedestal-relief-21687/",
+        "stance": "qualifies"
       }
     ],
-    "last_verified": "2026-09-26",
-    "reviewer": "audit-2026-09-26",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
     "public_locations": [
       {
         "file": "Method_and_Reference.md",
-        "anchor": "#5-1-before-and-during-the-kingdoms"
+        "anchor": "#51-before-and-during-the-kingdoms"
+      },
+      {
+        "file": "method-reference.html",
+        "anchor": "#s5-1"
+      },
+      {
+        "file": "Historical_Framework.md",
+        "anchor": "#21-bronze-age-and-the-emergence-of-israel"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s2-1"
+      },
+      {
+        "file": "Sources_and_Primary_Texts.md",
+        "anchor": "#11-the-merneptah-stele--c-1208-bce"
+      },
+      {
+        "file": "sources.html",
+        "anchor": "#s1-1"
       }
     ],
-    "notes": "The determinative sign on 'Israel' in the stele marks it as a people/ethnic group rather than a territory, which is the basis for the 'people not a place' distinction. This is the scholarly consensus reading."
+    "notes": "The determinative sign on 'Israel' in the stele marks it as a people/ethnic group rather than a territory, which is the basis for the 'people not a place' distinction. This is the scholarly consensus reading. Pass 01 #258: distinction between people and city-state does not itself establish nomadism; older book pages and original inscription not independently reread. Journal landing-page abstract checked.",
+    "counterargument": "The fragmentary Berlin pedestal has a proposed earlier reading as Israel, which is disputed."
   },
   {
     "claim_id": "MR-SENNACHERIB-001",
@@ -5334,5 +5360,143 @@
       }
     ],
     "notes": "Pass 02 #259; translated texts of 311 and 313 checked; distinguish legal permission, later expanded protection, and actual enforcement."
+  },
+  {
+    "claim_id": "HF-TELDAN-001",
+    "claim_text": "The ninth-century Tel Dan inscription records an external Aramaean reference to the House of David.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Tel Dan Stele, ninth century BCE",
+        "locator": "Jewish Museum exhibition description and inscription summary; https://thejewishmuseum.org/exhibitions/tel-dan-stele/"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "Historical_Framework.md",
+        "anchor": "#23-a-live-scholarly-question-how-big-was-davids-kingdom"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s2-3"
+      },
+      {
+        "file": "Sources_and_Primary_Texts.md",
+        "anchor": "#13-the-tel-dan-stele--c-840-bce"
+      },
+      {
+        "file": "sources.html",
+        "anchor": "#s1-3"
+      }
+    ],
+    "notes": "#259: museum exhibit opened; original Aramaic inscription not independently examined.",
+    "counterargument": "External recognition is not evidence of self-description or independent verification of David's biography."
+  },
+  {
+    "claim_id": "HF-TACITUS-001",
+    "claim_text": "Tacitus's Annals 15.44 reports Christus's execution under Pilate without identifying the source of that information.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Tacitus, Annals 15.44",
+        "locator": "Dickinson College Commentaries Latin text and commentary; https://dcc.dickinson.edu/tacitus-annals/15-44"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "Historical_Framework.md",
+        "anchor": "#3-sources-outside-the-new-testament"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s3"
+      },
+      {
+        "file": "Sources_and_Primary_Texts.md",
+        "anchor": "#31-tacitus-annals-1544--c-115-ce"
+      },
+      {
+        "file": "sources.html",
+        "anchor": "#s3-1"
+      }
+    ],
+    "notes": "#260: text and commentary checked; no original manuscript inspection.",
+    "counterargument": "Non-Christian authorship and hostility do not establish the independence of his source."
+  },
+  {
+    "claim_id": "HF-MSS-001",
+    "claim_text": "A 2023 chapter reported 6,014 assigned Gregory-Aland identifiers for Greek New Testament manuscripts.",
+    "claim_type": "manuscript_textual_critical",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Tommy Wasserman, Manuscripts and the Making of the New Testament, in Bruce W. Longenecker and David E. Wilhite (eds.), The Cambridge History of Ancient Christianity (Cambridge University Press, 2023), pp. 419–442",
+        "locator": "Accessible chapter summary, DOI 10.1017/9781108620420.023",
+        "stance": "supports"
+      },
+      {
+        "citation": "Institute for New Testament Textual Research, The Coherence-Based Genealogical Method",
+        "locator": "https://www.uni-muenster.de/INTF/en/forschung/cbgm/index.html; accessed 2026-12-04",
+        "stance": "qualifies"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "Historical_Framework.md",
+        "anchor": "#4-manuscripts-and-transmission"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s4"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s10"
+      }
+    ],
+    "notes": "#260: publisher chapter summary checked, full chapter not read. Dated count, not a current inventory.",
+    "counterargument": "Assigned identifiers are not identical to extant physical witnesses or independent lines of transmission; the INTF describes approximately 5,700 extant manuscripts."
+  },
+  {
+    "claim_id": "HF-EUSEBIUS-001",
+    "claim_text": "Eusebius discusses accepted and disputed scriptural writings in the early-fourth-century Church History III.25.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Eusebius, Church History III.25; VI.25",
+        "locator": "https://www.newadvent.org/fathers/250103.htm and https://www.newadvent.org/fathers/250106.htm"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "Historical_Framework.md",
+        "anchor": "#5-how-the-canon-was-actually-formed"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s5"
+      }
+    ],
+    "notes": "#260: translated primary text opened; no independent Greek edition review.",
+    "counterargument": "Origen's earlier discussions survive in part through Eusebius's quotations; classifications varied by writer and book."
   }
 ]
