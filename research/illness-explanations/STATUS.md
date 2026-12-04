@@ -87,3 +87,8 @@ The illness reader is merged into `main` with Library/Search/navigation registra
 - `Bible_Deep_Dive_Master_Notes.md` §9.6.5: Deuteronomy 28 covenant curses.
 
 The core files above have **not** been changed in PR #213. They are conceptual pointers for eventual integration.
+
+
+## December field-parity checkpoint
+
+**Illness field parity — #245 (4 Dec 2026):** Review on dev `a588c05c`: six evidence cards, 18 body fields, six card URLs, 13 registry claims and nine Search title/anchor pairs matched at recorded wording scope. 20 shared external URLs; four registry-only citation leads remain (Poirier, USCCB Sirach introduction, Zapff, Olanisebe). See [field disposition](FIELD-PARITY.md) for source limits and formatting follow-up. Added regression tests; no public content or evidence-status changes. Fresh CI/integration pending. Do not repeat unchanged parity review.

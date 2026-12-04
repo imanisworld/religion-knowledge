@@ -47,3 +47,88 @@ test('illness module is registered in library, build, and Search', () => {
   assert.ok(readFileSync('comparisons.html', 'utf8').includes('illness-explanations.html#illness-2'));
   assert.ok(html.includes('@media(max-width:730px)') && html.includes('grid-template-columns:1fr'));
 });
+
+
+const parityText = s => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"')
+  .replace(/&#39;|&apos;/g, "'").replace(/<[^>]*>/g, '')
+  .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*\x60]/g, '')
+  .replace(/\s+/g, ' ').trim();
+
+test('all six illness evidence cards retain source fields and links', () => {
+  const rows = source.split('\n').filter(line => /^\| \[/.test(line))
+    .map(line => line.split('|').slice(1, -1).map(cell => cell.trim()));
+  const cards = [...html.matchAll(/<article class="evidence-card">([\s\S]*?)<\/article>/g)];
+  assert.equal(rows.length, 6);
+  assert.equal(cards.length, rows.length);
+  for (let i = 0; i < rows.length; i++) {
+    const [title, ...fields] = rows[i], card = cards[i][1];
+    assert.equal(parityText(card.match(/<h3>(.*?)<\/h3>/)[1]), parityText(title));
+    assert.equal(card.match(/href="([^"]+)"/)[1].replace(/&amp;/g, '&'),
+      title.match(/\]\(([^)]+)\)/)[1]);
+    assert.deepEqual([...card.matchAll(/<dt>(.*?)<\/dt>/g)].map(m => m[1]),
+      ['What the source says', 'What this establishes', 'What it does not establish']);
+    assert.deepEqual([...card.matchAll(/<dd>([\s\S]*?)<\/dd>/g)].map(m => parityText(m[1])),
+      fields.map(parityText));
+  }
+});
+
+test('all thirteen illness claims remain in mapped source and reader sections', () => {
+  const sourceSections = [...source.matchAll(/^## (\d+)\. (.+)$/gm)];
+  const readerSections = [...html.matchAll(/<h2 id="illness-(\d+)">([^<]+)<\/h2>/g)];
+  const ids = claims.filter(x => x.claim_id.startsWith('IL-'));
+  assert.equal(ids.length, 13);
+  for (const claim of ids) {
+    const loc = claim.public_locations.find(x => x.file === 'research/illness-explanations/index.md');
+    assert.ok(loc, claim.claim_id);
+    const section = Number(loc.anchor.match(/^#(\d+)-/)[1]);
+    const i = section - 1;
+    assert.equal(Number(sourceSections[i][1]), section);
+    assert.equal(Number(readerSections[i][1]), section);
+    let expected = claim.claim_text;
+    if (claim.claim_id === 'IL-JOHN-001') expected = expected.replace(/done\.$/, 'done (Poirier 2006).');
+    if (claim.claim_id === 'IL-SIRACH-001') expected = expected.replace(/punishment\.$/,
+      'punishment; the Greek is generally harsher toward physicians (Zapff 2011).');
+    if (claim.claim_id === 'IL-MARI-001') expected = expected.replace('Yitzhaq Feder (2019)',
+      'Yitzhaq Feder [CRITICAL], “Tum’ah: Ritual Impurity or Fear of Contagious Disease?” (2019; updated 2026),');
+    if (claim.claim_id === 'IL-TZARAAT-001') {
+      expected = expected.replace('The biblical category ṣāraʿat', 'The biblical category');
+    }
+    const mdPart = source.slice(sourceSections[i].index, sourceSections[i + 1]?.index ?? source.length);
+    const htmlPart = html.slice(readerSections[i].index, readerSections[i + 1]?.index ?? html.length);
+    if (claim.claim_id === 'IL-TZARAAT-001') {
+      assert.ok(parityText(mdPart).includes('ṣāraʿat') && parityText(htmlPart).includes('ṣāraʿat'));
+    }
+    assert.ok(parityText(mdPart).includes(parityText(expected)), claim.claim_id + ' research wording');
+    assert.ok(parityText(htmlPart).includes(parityText(expected)), claim.claim_id + ' reader wording');
+  }
+});
+
+test('illness citation coverage, evidence limits and discovery cannot silently regress', () => {
+  const mdLinks = new Set([...source.matchAll(/\]\((https?:\/\/[^)]+)\)/g)].map(m => m[1]));
+  const htmlLinks = new Set([...html.matchAll(/href="(https?:\/\/[^"]+)"/g)].map(m => m[1].replace(/&amp;/g, '&')));
+  assert.deepEqual([...htmlLinks].sort(), [...mdLinks].sort());
+  // Existing omissions documented in FIELD-PARITY.md. Adding them is allowed;
+  // any newly missing citation requires review.
+  const documentedOmissions = new Set([
+    'https://www.bsw.org/filologia-neotestamentaria/vol-19-2006/day-and-night-and-the-sabbath-controversy-of-john-9/381/',
+    'https://bible.usccb.org/bible/sirach/0',
+    'https://www.bsw.org/biblica/vol-92-2011/sir-38-1-15-als-beispiel-der-verknuepfung-von-tradition-und-innovation-bei-jesus-sirach/473/article-p367.html',
+    'https://www.jewishbible.org/articles/laws-of-tzaraat-in-leviticus-13-14-and-medical-leprosy/'
+  ]);
+  for (const claim of claims.filter(x => x.claim_id.startsWith('IL-'))) {
+    for (const item of [...claim.primary_sources, ...claim.secondary_sources]) {
+      for (const [url] of item.locator.matchAll(/https?:\/\/[^\s<>"')\]]+/g)) {
+        assert.ok(htmlLinks.has(url) || documentedOmissions.has(url), claim.claim_id + ' citation ' + url);
+      }
+    }
+  }
+  for (const phrase of [
+    'same English translation', 'paraphrase', 'Abstract-level check only',
+    'The primary Mari tablets were not examined.',
+    'This survey has not undergone an outside specialist review.'
+  ]) assert.ok(parityText(html).includes(phrase), phrase);
+  const headings = [...html.matchAll(/<h2 id="(illness-\d+)">([^<]+)<\/h2>/g)];
+  const search = JSON.parse(readFileSync('search-index.json', 'utf8')).filter(x => x.doc === 'Illness Explanations');
+  assert.deepEqual(search.map(x => [x.url, x.title]),
+    headings.map(m => ['illness-explanations.html#' + m[1], m[2]]));
+});
