@@ -195,6 +195,13 @@
       "reviewedOn": "2026-12-04"
     },
     {
+      "url": "https://www.mesoweb.org/publications/Christenson/PV-Literal.pdf",
+      "status": "independent-access",
+      "evidence": "https://www.mesoweb.org/publications/Christenson/PV-Literal.pdf#page=171",
+      "reason": "New host returned automated 404 in run 47404004589; independently reopened exact publisher PDF and inspected p.171 on 2026-12-04. Preserve correct host and exact locator; automated access failure is not a broken citation.",
+      "reviewedOn": "2026-12-04"
+    },
+    {
       "url": "https://www.nashvillescene.com/news/coverstory/four-more-years-of-bill-lee/article_b8c419f8-6f67-11ed-8b0c-b3d45aca24ab.html",
       "status": "independent-access",
       "evidence": "https://www.nashvillescene.com/news/coverstory/four-more-years-of-bill-lee/article_b8c419f8-6f67-11ed-8b0c-b3d45aca24ab.html",
@@ -216,6 +223,6 @@
       "reviewedOn": "2026-12-04"
     }
   ],
-  "lastReviewedRevision": "428b02c990462df69ac1e9521ca18d3e5cd08d41",
-  "lastReviewedRun": "https://github.com/imanisworld/religion-knowledge/actions/runs/47400939678"
+  "lastReviewedRevision": "ac80a799eb3b94c0cc868174d60b4d3880c1c66b",
+  "lastReviewedRun": "https://github.com/imanisworld/religion-knowledge/actions/runs/47404004589"
 }

@@ -11,7 +11,7 @@ on:
     paths:
       - 'docs/timeline/**'
       - '.github/workflows/validate-timeline.yml'
-      - '.node-version'
+      - '.nvmrc'
   pull_request:
     branches:
       - main
@@ -19,7 +19,7 @@ on:
     paths:
       - 'docs/timeline/**'
       - '.github/workflows/validate-timeline.yml'
-      - '.node-version'
+      - '.nvmrc'
 
 permissions:
   contents: read
@@ -37,7 +37,7 @@ jobs:
       - name: Set up supported Node.js LTS
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version-file: '.node-version'
+          node-version-file: '.nvmrc'
           check-latest: true
       - name: Show runtime
         run: node --version

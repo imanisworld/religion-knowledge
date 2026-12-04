@@ -2,8 +2,6 @@
 
 Instructions for Claude Code working in this repo. Read this before touching anything.
 
-Follow the shared cross-agent rules in `AGENTS.md` and the single maintenance standard in `docs/DEV_INTEGRATION.md`. The current dev integration policy supersedes older references to direct-main feature merges.
-
 ## What this is
 
 A long-running critical study of the Bible and religious belief systems, approached historically and analytically rather than devotionally. The research corpus has nine cross-linked Markdown/reference-reader pairs. Eight canonical sources feed the app dataset; `Cited_Persons.md` is intentionally excluded while its entries remain under review.
@@ -83,24 +81,15 @@ with sync_playwright() as p:
 
 ### 1. The scholarly survey method
 
-For any contested biblical or historical claim:
-
-1. Name the scholars and publications. Never "some scholars argue." Author, title, journal, year.
-2. Label the camp in square brackets: `[CRITICAL]`, `[CONSERVATIVE-EVANGELICAL]`, `[NEO-DOCUMENTARIAN]`, `[JEWISH CRITICAL]`, `[MINIMALIST]`, etc. Position is context, not disqualification.
-3. Verify by web search. Do not rely on recall. Recall produces confident summaries of positions that do not exist. This has already caused real errors here.
-4. Give the strongest case for every side, including the traditional one.
-5. State a conclusion with reasoning. A survey that refuses to land is not an answer.
-6. Correct overreach openly, then stop hedging.
+Follow the corrected canonical method in [Method & Reference §1](Method_and_Reference.md#1-scholarly-survey-method-mirrored-from-study-notes-11) and the [research change checklist](docs/research/RESEARCH_CHANGE_TEMPLATE.md). Record actual access, exact source/edition/locator and limits; search is discovery, not verification. Assess disciplinary context where supported, give competing views appropriate to evidence, distinguish dates and actual source dependence, and apply the same evidence standard to critical and religious claims. Unresolved evidence is a legitimate conclusion. Do not infer an author's motives or identity from a rendering, affiliation or conclusion.
 
 ### 2. Attribution markers
 
-Three markers, rendered as coloured chips by the build:
+- `⟨DOCUMENTED⟩` — attributed source claim, not certification of its truth.
+- `⟨INFERENCE⟩` — project reasoning, with evidence and assumptions stated separately.
+- `⟨YOURS⟩` — recorded owner observation; never infer authorship from mixed legacy prose.
 
-- `⟨DOCUMENTED⟩` — named scholar, named publication
-- `⟨INFERENCE⟩` — Claude's reasoning on documented facts, not published by anyone
-- `⟨YOURS⟩` — the owner's own observation
-
-Every analytical leap gets `⟨INFERENCE⟩`. If you write "the mechanism worth naming" or "what this actually demonstrates," that is inference and must be marked. Add a short parenthetical saying which part is documented and which is not.
+For new/changed registry entries use the evidence contract described in the research README. Keep source-access and status distinct; record incomplete or conflicting evidence rather than promoting it. Preserve archived claims and corrections; update every linked current location.
 
 ### 3. Audit format — never overwrite, always append
 

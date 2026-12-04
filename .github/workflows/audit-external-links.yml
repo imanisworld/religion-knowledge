@@ -15,7 +15,7 @@ on:
       - 'docs/research/traditions/**'
       - 'package-lock.json'
       - 'package.json'
-      - '.node-version'
+      - '.nvmrc'
       - 'scripts/build-*.mjs'
       - 'scripts/audit-site-quality.py'
       - '.github/workflows/audit-external-links.yml'
@@ -38,7 +38,7 @@ jobs:
           ref: ${{ github.event_name == 'push' && github.sha || 'dev' }}
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version-file: '.node-version'
+          node-version-file: '.nvmrc'
           check-latest: true
           cache: npm
       - run: npm ci
