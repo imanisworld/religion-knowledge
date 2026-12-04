@@ -4,6 +4,16 @@
 
 This lists **work still open**, not a request to reopen deployed fixes. Review the current `main` before each branch; respect the general research consolidation freeze and the narrow, separately authorized releases. GitHub workflow success does **not** substitute for manual visual review or historical source verification.
 
+## Active completion track — Religions & Traditions (4 December 2026)
+
+Owner requested completion of existing research before new expansion. Continue [draft PR #257](https://github.com/imanisworld/religion-knowledge/pull/257); see [batch register and exact source gaps](research/traditions/RESEARCH_STATUS.md). This track does not cancel the separate UI and other research queues below.
+
+- [x] Record batches 01–05: comparison calibration; Bosman source locators and editions; Rattray/Opoku/Platvoet disagreement; K'iche' translated maize passage, object-specific evidence and documented modern research; Ugaritic dating alternatives and KTU 1.6 III.
+- [ ] Next: source-check Ugaritic divine-council and ritual texts with exact KTU/RS identifiers and passages. Retain disagreement on dating; distinguish myth from practice. Do not repeat the completed KTU 1.6 and dating work absent specific contrary evidence.
+- [ ] Carry forward supported changes into the existing three canonical tradition records after review; record blocked/contested fields explicitly. Regenerate existing profile reader and related derived outputs, validate claim provenance, run tests and current-main reconciliation, verify desktop/mobile and links, obtain applicable owner/review approval before merge/deploy.
+- [ ] Inventory remaining 24 profiles, complete finite evidence batches and track each field's disposition (supported, corrected, disputed, blocked, not applicable). Recover existing #196 comparison grids in parallel if originals accessible; compare scoped findings instead of creating another overlapping reader.
+- [ ] After every batch, update the module status, relevant root status/TODO and issue/PR handoff. Report checked vs discovered sources, precise gaps, commit/PR and integration state; do not erase earlier decisions or duplicate work in another branch. Check live main and existing PRs before edits.
+
 ## Priority 1 — close remaining *review* of implemented Gender Over Time UI
 
 **Already implemented, not a fresh build queue:** [PR #210](https://github.com/imanisworld/religion-knowledge/pull/210) improved fonts/table readability across the website; [PR #235](https://github.com/imanisworld/religion-knowledge/pull/235) added section-by-section and case-by-case pagination for Gender Over Time and related research pages; [PR #248](https://github.com/imanisworld/religion-knowledge/pull/248) delivered accessible, neutral light/dark colors, larger case text and clear evidence labels and was deployed. The owner thought the UI work was already done, which these merges confirm. The status incorrectly duplicated this work as an unimplemented redesign in PR #254.
