@@ -239,3 +239,6 @@ See [detailed findings, evidence and acceptance criteria](docs/ui/website-audit-
 
 
 - [ ] [#286](https://github.com/imanisworld/religion-knowledge/issues/286) first control candidate: run integrated Node/governance/corpus tests, review baseline and in-flight claim migrations, then complete linked correction tests, changed-prose coverage and independent bias/release review. Do not close audit based on metadata gate alone.
+
+
+- [ ] #286/#288: reconcile current dev, run full CI including metadata, changed-root-review and correction fixtures; finish #283 integration and specialized runtime alignment. Verify dependency update activation and branch protection at release; preserve #285 Study Notes and independent review gates.

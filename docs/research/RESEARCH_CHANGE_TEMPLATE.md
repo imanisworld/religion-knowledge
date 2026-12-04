@@ -6,6 +6,9 @@ Use this checklist for any pull request that adds, modifies, or removes a factua
 
 ## Claim Summary
 
+Include one line per changed root research file: `Research review: Historical_Framework.md | HF-LEV19-001` (comma-separated IDs as needed). For a change without factual assertions give the reason: `Research review: translation-evidence.html | no-claim: repaired keyboard focus without changing evidence`.
+
+
 - **What claim is being added or changed?** (exact wording)
 - **Which file(s) are affected?** (Markdown source + any generated HTML)
 - **Is the search index (`search-index.json`) rebuilt by this change?**
@@ -32,6 +35,7 @@ Use this checklist for any pull request that adds, modifies, or removes a factua
 - **Secondary source(s):** (full citation + page range + stance: supports / qualifies / contradicts)
 - **Actual source access:** for each cited source record access category, exact checked scope, whether it supports this bounded statement, and remaining limitations. Metadata and search excerpts are leads, not verified support. An abstract can support a qualified report of its own argument, not the unread full work.
 - **Attribution:** documented source report, textual observation, historical reconstruction, scholarly interpretation, tradition position, project inference or owner's reflection. Do not guess authorship. Apply equivalent evidence standards to religious and critical claims.
+- **Source currency:** check relevant current scholarship, edition changes and publisher corrections/retractions where available; record what changed and what was accessible.
 - **Competing views and uncertainty:** record the strongest relevant evidence and open questions; unresolved is an acceptable result.
 
 ---
