@@ -28,6 +28,8 @@ Write for curious readers who may know nothing about the Bible, ancient history,
 
 Use [docs/DEV_INTEGRATION.md](docs/DEV_INTEGRATION.md) for future updates. Use the registry helper and unified regeneration, exact revision artifacts, and current dev ancestry. Preserve review gates and other agents' work.
 
+**Review carry-forward:** maintain `docs/ui/site-quality-review.json` for exact editorial IDs and external URLs. Report prior dispositions alongside current findings; do not suppress new failures or certify source support based on reachability. A changed editorial fingerprint requires review; retained quotations and owner wording need not be rewritten. Preserve historical source citations until exact replacements are established.
+
 ## Current website audit / agent carry-forward (4 Dec 2026)
 
 Before opening a new branch or changing public content, read [STATUS.md](STATUS.md), [TODO.md](TODO.md) and [the December website audit](docs/ui/website-audit-20261204.md), then check current dev, production main, and related active PRs. Continue the existing queue rather than repeating completed baseline scans, research triage, or merged UI changes. Update the three tracking records with every material change, including exact commit/PR, what was implemented, validation evidence, blockers and remaining work. Never label a draft, CI pass or prior deployment as current visual acceptance.

@@ -8084,6 +8084,90 @@
     "notes": "Africanews report dated 1 December 2026 and Ethiopian News Agency report dated 30 November 2022 directly read. Documents later Ethiopian Orthodox worship at the ancient city, not identical fourth-century practice, an unbroken institutional history, attendance estimates or the historical truth of Ark and Acts traditions. Distinguish contemporary reporting from specialist research. See COMPLETION_REVIEW.md, targeted continuity pass. No new relationship edge or full-profile release approval."
   },
   {
+    "claim_id": "RL-TX2106-001",
+    "claim_text": "The reviewed 1973 Texas Penal Code revision materials document codewide professional negotiations, but do not establish why §21.06's same-sex-only offense was retained. The provision-specific enactment motive remains unresolved; the historical religious background of sodomy laws does not by itself prove religious causation of this provision.",
+    "claim_type": "causation_influence",
+    "status": "needs_qualification",
+    "confidence": "contested",
+    "primary_sources": [
+      {
+        "source": "Texas Legislative Reference Library, Penal Code legislative trail",
+        "locator": "S.B. 34, 63rd Leg. (1973) bill-file notes and codewide three-association agreement; does not establish §21.06-specific motive; https://lrl.texas.gov/collections/PenalCodeTrail.cfm"
+      },
+      {
+        "source": "Texas Legislative Reference Library, Penal Code revision timeline",
+        "locator": "1965 State Bar committee, Page Keeton, MPC foundation, HB 419 (1971), SB 34 (1973); https://lrl.texas.gov/collections/PenalCodeTimeline.cfm"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "AMA Journal of Ethics, \"Decriminalization of Sodomy in the United States\" (Nov. 2014)",
+        "locator": "https://journalofethics.ama-assn.org/article/decriminalization-sodomy-united-states/2014-11",
+        "stance": "supports (Texas among states that decriminalized only opposite-sex sodomy; religious protest against decriminalization noted nationally)"
+      },
+      {
+        "citation": "Ross, Jecoa L., UTEP MA thesis (2016), unpublished, not peer-reviewed",
+        "locator": "https://scholarworks.utep.edu/cgi/viewcontent.cgi?article=1741&context=open_etd",
+        "stance": "supports with qualification (textual lineage from 1943 statute; term religiously rooted)"
+      }
+    ],
+    "counterargument": "The introduced version and Senate committee report of S.B. 34 were missing from the reviewed file; HB 514 hearings and other provision-specific records need examination. Neither the presence nor the absence of religious advocacy for §21.06's retention has been established.",
+    "last_verified": "2026-10-20",
+    "reviewer": "religion-law-closeout-2026-10-20",
+    "public_locations": [
+      {
+        "file": "research/religion-law/us-states/texas.md",
+        "anchor": "#historical-causation-of-2106"
+      },
+      {
+        "file": "research/religion-law/records/pending-causation/us-tx-penal-21-06.json",
+        "anchor": "US-TX-PENAL-21-06"
+      }
+    ]
+  },
+  {
+    "claim_id": "RL-ME3203-001",
+    "claim_text": "Maine's 1959 Sunday motor-vehicle sales ban (S.P. 381 / L.D. 1107, now 17 M.R.S. §3203) was requested by the Maine Automobile Dealers Association mainly for competitive and business reasons, with explicit Lord's Day framing in the House debate. Verdict: mixed, industry-driven.",
+    "claim_type": "causation_influence",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Maine Legislative Record, Senate, May 5, 1959",
+        "locator": "pp. 1363–1365 (Sens. Dow and Hillman); https://lldc.mainelegislature.org/Open/LegRec/_99/Senate/LegRec_1959-05-05_SP_p1359-1367.pdf"
+      },
+      {
+        "source": "Maine Legislative Record, House, May 6, 1959",
+        "locator": "p. 1420 (Mr. Good of Sebago; Rep. Dumais; 77% questionnaire; 9–1 committee vote); https://lldc.mainelegislature.org/Open/LegRec/_99/House/LegRec_1959-05-06_HP_p1419-1453.pdf"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Kittery Motorcycle, Inc. v. Rowe, 201 F. Supp. 2d 189 (D. Me. 2002)",
+        "locator": "Review of 1959 legislative record (not re-fetched 2026-10-20; source blocked automated access)",
+        "stance": "supports (dealers principally concerned with competitive effects)"
+      },
+      {
+        "citation": "17 M.R.S. ch. 105, subch. 1 \"Holy Days\" and §3201 Lord's Day definition",
+        "locator": "https://legislature.maine.gov/legis/statutes/17/title17ch105sec0.html",
+        "stance": "qualifies (religious statutory architecture)"
+      }
+    ],
+    "counterargument": "The dealers themselves described the request as permission to observe the Lord's Day, and the rule sits in the Holy Days subchapter, so the religious framing may have been more than rhetorical; conversely, opponents called the bill discriminatory protectionism.",
+    "last_verified": "2026-10-20",
+    "reviewer": "religion-law-closeout-2026-10-20",
+    "public_locations": [
+      {
+        "file": "research/religion-law/us-states/maine.md",
+        "anchor": "#17-mrs-3203--sunday-motor-vehicle-sales"
+      },
+      {
+        "file": "research/religion-law/records/us-state-starter.json",
+        "anchor": "US-ME-17-3203"
+      }
+    ]
+  },
+  {
     "claim_id": "TR-ESV-001",
     "claim_text": "Crossway withdrew its ESV permanent-text policy on 28 September 2016.",
     "claim_type": "historical_date_event",
@@ -8109,7 +8193,23 @@
       }
     ],
     "notes": "Publisher statement opened; verifies policy reversal.",
-    "counterargument": "Policy reversal does not establish immediate changes to all readings or what motivated individual committee decisions."
+    "counterargument": "Policy reversal does not establish immediate changes to all readings or what motivated individual committee decisions.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Publisher's dated reversal of policy",
+      "limitations": "Does not establish immediate wording revisions or motivations.",
+      "competing_views": "Policy reversal does not establish immediate changes to all readings or what motivated individual committee decisions.",
+      "reviewer": "AI-assisted bounded source check; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "28 September 2016 publisher statement withdrawing permanent-text decision"
+        }
+      ]
+    }
   },
   {
     "claim_id": "TR-ESV-002",
@@ -8137,7 +8237,23 @@
       }
     ],
     "notes": "Publisher announcement and comparison consulted; no physical print-edition inventory.",
-    "counterargument": "The announced phased rollout does not establish the wording of every copy; stated linguistic reasons are distinct from inferred motives."
+    "counterargument": "The announced phased rollout does not establish the wording of every copy; stated linguistic reasons are distinct from inferred motives.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Publisher announcement of wording revisions",
+      "limitations": "No physical edition inventory; motives beyond stated reasons remain open.",
+      "competing_views": "The announced phased rollout does not establish the wording of every copy; stated linguistic reasons are distinct from inferred motives.",
+      "reviewer": "AI-assisted bounded source check; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "2025 update, Two Notable Changes, Genesis 3:16 and 4:7 comparison"
+        }
+      ]
+    }
   },
   {
     "claim_id": "TR-JUNIA-001",
@@ -8167,7 +8283,30 @@
       }
     ],
     "notes": "Publisher abstracts and reported competing conclusions consulted; no full corpus of Greek examples examined.",
-    "counterargument": "The feminine name, syntactic interpretation and scope of apostle are separate questions; the competing interpretations need not have equal support."
+    "counterargument": "The feminine name, syntactic interpretation and scope of apostle are separate questions; the competing interpretations need not have equal support.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Report of competing interpretations in two published abstracts only",
+      "limitations": "Both Cambridge abstracts opened; full articles and underlying Greek corpus not independently reviewed.",
+      "competing_views": "The feminine name, syntactic interpretation and scope of apostle are separate questions; the competing interpretations need not have equal support.",
+      "reviewer": "AI-assisted bounded source check; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "abstract",
+          "supports_claim": true,
+          "checked_scope": "Burer and Wallace, 2001, publisher abstract's conclusion"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "abstract",
+          "supports_claim": true,
+          "checked_scope": "Belleville, 2005, publisher abstract's conclusion"
+        }
+      ]
+    }
   },
   {
     "claim_id": "TR-NRSVUE-001",
@@ -8199,6 +8338,29 @@
       }
     ],
     "notes": "Publisher description and preface opened.",
-    "counterargument": "Commissioning history does not establish majority academic usage or accuracy of every rendering."
+    "counterargument": "Commissioning history does not establish majority academic usage or accuracy of every rendering.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Commissioning and revision history as reported in publisher preface and description",
+      "limitations": "Does not establish academic usage or every rendering's accuracy.",
+      "competing_views": "Commissioning history does not establish majority academic usage or accuracy of every rendering.",
+      "reviewer": "AI-assisted bounded source check; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "edition_preface",
+          "supports_claim": true,
+          "checked_scope": "Process of the Revision, commissioning description"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "About NRSVue, revision history"
+        }
+      ]
+    }
   }
 ]

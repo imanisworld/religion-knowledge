@@ -206,11 +206,36 @@ def verify(url):
         return {"result":"unverified","chain":chain,"reason":type(exc).__name__+": "+str(exc)[:180]}
 
 
+def attach_review_register(report, filename):
+    """Keep historical dispositions visible; new or changed findings are unreviewed."""
+    data=json.loads(filename.read_text(encoding="utf-8"))
+    if data.get("schemaVersion")!=1:
+        raise ValueError("Unsupported QA review register")
+    def keyed(rows,key):
+        result={}
+        for row in rows:
+            if row[key] in result or not row.get("reason") or not row.get("reviewedOn"):
+                raise ValueError("Invalid or duplicate QA disposition: "+str(row.get(key)))
+            result[row[key]]=row
+        return result
+    editorial=keyed(data["editorial"],"id")
+    links=keyed(data["links"],"url")
+    for finding in report["editorial"]:
+        finding["review"]=editorial.get(finding["id"],{"status":"unreviewed"})
+    for result in report.get("network",[]):
+        if result["url"] in links:
+            result["priorReview"]=links[result["url"]]
+    report["editorialReviewCounts"]={status:sum(f["review"]["status"]==status for f in report["editorial"]) for status in sorted({f["review"]["status"] for f in report["editorial"]})}
+    # Keep prior link review informational: a later network failure is still reported.
+    return report
+
+
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("--root",default="dist/reader-site",type=Path)
     p.add_argument("--output",default="dist/site-quality.json",type=Path)
     p.add_argument("--baseline",type=Path,help="optional previous inventory for new editorial IDs")
+    p.add_argument("--review-register",type=Path,default=Path("docs/ui/site-quality-review.json"))
     p.add_argument("--network",action="store_true",help="trusted dev checkout only; no claim verification")
     p.add_argument("--start",type=int,default=0)
     p.add_argument("--limit",type=int,default=300,help="0 means all remaining URLs")
@@ -242,6 +267,8 @@ def main():
                 if len(results)%50==0:
                     save_progress()
         save_progress()
+    if args.review_register.exists():
+        attach_review_register(report,args.review_register)
     args.output.parent.mkdir(parents=True,exist_ok=True)
     args.output.write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     print("SITE_QUALITY_SUMMARY="+json.dumps({"files":report["files"],"editorialCandidates":len(report["editorial"]),"externalCitationURLs":len(report["links"]),"networkCoverage":report.get("networkCoverage"),"networkResults":{v:sum(x["result"]==v for x in report.get("network",[])) for v in sorted({x["result"] for x in report.get("network",[])})}}))
