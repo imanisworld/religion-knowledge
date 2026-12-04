@@ -64,6 +64,25 @@
   const locationLabel = document.querySelector('#reader-current');
   const hereLabel = document.querySelector('#here');
   const filters = Array.from(document.querySelectorAll('.filt'));
+
+  // Audit controls support research review, but should not occupy the default
+  // reading workspace. Keep the existing buttons and their event handlers.
+  const auditToolbar = document.querySelector('#tools');
+  const auditButtons = auditToolbar
+    ? Array.from(auditToolbar.querySelectorAll('#toggleAudits, .filt')) : [];
+  let auditSummary = null;
+  if (auditToolbar && auditButtons.length) {
+    const menu = document.createElement('details');
+    menu.className = 'reader-audit-menu';
+    auditSummary = document.createElement('summary');
+    auditSummary.textContent = 'Audit tools';
+    const actions = document.createElement('div');
+    actions.className = 'reader-audit-actions';
+    menu.append(auditSummary, actions);
+    auditButtons[0].before(menu);
+    auditButtons.forEach(button => actions.append(button));
+    auditToolbar.querySelector('.reader-tool-label')?.remove();
+  }
   let active = 0;
   let query = '';
   let auditStatus = '';
@@ -273,6 +292,12 @@
       const next = auditStatus === button.dataset.st ? '' : button.dataset.st;
       auditStatus = next;
       filters.forEach(b => b.classList.toggle('on', b.dataset.st === next && !!next));
+      if (auditSummary) {
+        const activeButton = filters.find(b => b.classList.contains('on'));
+        auditSummary.textContent = activeButton
+          ? 'Audit tools · ' + activeButton.textContent.replace('⚑', '').trim()
+          : 'Audit tools';
+      }
       if (auditStatus) {
         sections.forEach(section => section.querySelectorAll('.audit').forEach(audit => {
           audit.open = audit.dataset.status === auditStatus;
