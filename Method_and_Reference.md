@@ -98,7 +98,7 @@ All section numbers below refer to Observations (`Field_Guide_Conversation_Refer
 | c. 1208 BCE | Merneptah Stele — earliest widely accepted extrabiblical mention of Israel, marked as a people; earlier Berlin pedestal reading disputed (Historical Framework §2.1) |
 | c. 1200–1000 | Highland settlement in Canaan — gradual settlement and material continuity are prominent interpretations; see Historical Framework §2.1 |
 | c. 1000 | Traditional date for David; Tel Dan inscription attests the House of David in the ninth century; earlier kingdom's scale disputed |
-| c. 840 | Tel Dan Stele ("House of David") and Mesha Stele (earliest extrabiblical YHWH) |
+| c. 840 | Tel Dan Stele ("House of David") and Mesha Stele (early explicit extrabiblical reference to YHWH; earlier Egyptian Yhwʒ identification requires interpretation, Sources §1.2) |
 | 722 | Assyria destroys the northern kingdom |
 | 701 | Sennacherib campaigns against Judah — well corroborated by Assyrian inscriptions and biblical accounts; details differ ([Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism)) |
 | c. 622 | Josiah's reform; "book of the law" found in the Temple |
