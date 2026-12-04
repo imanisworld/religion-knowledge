@@ -9389,5 +9389,211 @@
         }
       ]
     }
+  },
+  {
+    "claim_id": "HF-THESSALONICA-001",
+    "claim_text": "Theodosian Code 16.1.2, dated 27 February 380 and addressed to the people of Constantinople, requires the faith associated with Damasus of Rome and Peter of Alexandria, defined as one deity of Father, Son and Holy Spirit, and labels others heretics.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Codex Theodosianus 16.1.2 (Cunctos populos)",
+        "locator": "https://droitromain.univ-grenoble-alpes.fr/Constitutiones/CTh16.html; 16.1.2 pr. and 1, date clause"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "The edition's text and date clause were read online; the critical edition apparatus was not checked. Whether the law was originally a local Constantinopolitan measure or an empire-wide establishment of religion is an interpretive question not settled by this text.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s8"
+      }
+    ],
+    "notes": "Latin text read directly at the Grenoble Droit romain site; no modern scholarly interpretation of the edict's scope was read in this batch.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Wording, addressee and date of CTh 16.1.2",
+      "limitations": "Online Latin text only; critical edition apparatus and the scholarly debate on scope (e.g. local versus empire-wide) not reviewed.",
+      "competing_views": "Characterizing the edict as making Nicene Christianity the state religion is a common summary; its original scope is debated and not adjudicated here.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Full text of CTh 16.1.2 including date clause"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-THEOCODE-001",
+    "claim_text": "Theodosian Code 16.10.10 (24 February 391), 16.10.11 (16 June 391) and 16.10.12 (8 November 392) prohibit pagan sacrifice and temple cult; 16.10.12 extends the prohibition to private household rites.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Codex Theodosianus 16.10.10–12",
+        "locator": "https://droitromain.univ-grenoble-alpes.fr/Constitutiones/CTh16.html; date clauses and 16.10.12 pr., 1–2"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "St Andrews Encyclopaedia of Theology, Christianity and Graeco-Roman Paganism",
+        "locator": "https://www.saet.ac.uk/Christianity/ChristianityandGraecoRomanPaganism; discussion of Theodosius and uneven enforcement",
+        "stance": "qualifies"
+      }
+    ],
+    "counterargument": "Legislation is not evidence of uniform enforcement or of the end of pagan worship.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s8"
+      }
+    ],
+    "notes": "Latin text read directly; translations are the project's own, and the critical edition apparatus was not checked.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Dates and prohibitions of CTh 16.10.10–12",
+      "limitations": "Online Latin text; no critical apparatus; enforcement not established by legislation.",
+      "competing_views": "Enforcement and persistence of worship varied by region (St Andrews entry).",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Texts and date clauses of 16.10.10, 16.10.11 (date clause) and 16.10.12"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": false,
+          "checked_scope": "Previously opened in batch 03; qualifies enforcement, not the dates"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-APOSTLEDEATH-001",
+    "claim_text": "Early texts report particular deaths: 1 Clement 5 for Peter and Paul, Acts 12:2 for James the brother of John, John 21:18–19 as a foretelling of Peter's death, and Josephus Antiquities 20.200 for the stoning of James the brother of Jesus.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "1 Clement 5",
+        "locator": "https://www.newadvent.org/fathers/1010.htm; ch. 5 (Roberts–Donaldson translation)"
+      },
+      {
+        "source": "Acts 12:1–3",
+        "locator": "https://www.biblegateway.com/passage/?search=Acts+12%3A1-3&version=NRSVUE"
+      },
+      {
+        "source": "John 21:18–19",
+        "locator": "https://bible.usccb.org/bible/john/21"
+      },
+      {
+        "source": "Josephus, Antiquities 20.200",
+        "locator": "https://penelope.uchicago.edu/Josephus/ant-20.html; book 20 ch. 9 §1 (Whiston translation)"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "The texts report deaths; they do not describe an offer to recant or the content of claimed eyewitness experience. 1 Clement's date is debated, and the translation's 'suffered martyrdom' renders a Greek verb meaning to bear witness. John 21 is a narrative prediction, not an independent death record.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s10"
+      }
+    ],
+    "notes": "English translations read; Greek texts and later martyrdom traditions for other apostles not checked.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "What four early passages report about specific deaths",
+      "limitations": "English translations only; Greek wording of 1 Clement 5 and textual history of Antiquities 20.200 not collated; dates of composition not adjudicated.",
+      "competing_views": "Apologetic arguments treat these as evidence of sincere eyewitness testimony; critical readers question dating, genre and what the deaths show about belief content. The project's reading of what the texts omit is marked as inference.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "1 Clement ch. 5"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Acts 12:1–3"
+        },
+        {
+          "kind": "primary",
+          "index": 2,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "John 21:15–23"
+        },
+        {
+          "kind": "primary",
+          "index": 3,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Antiquities book 20 ch. 9 §1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-PROSLAVERY-001",
+    "claim_text": "Thornton Stringfellow's 1850 Brief Examination of Scripture Testimony on the Institution of Slavery argues for slavery from Genesis 9:25–27, Genesis 16, Exodus 12:44, Leviticus 25:44–46, Ephesians and Colossians household instructions, 1 Timothy 6:1, Titus 2 and Philemon.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Thornton Stringfellow, A Brief Examination of Scripture Testimony on the Institution of Slavery (Washington: Congressional Globe Office, 1850)",
+        "locator": "https://archive.org/details/briefexamination00stri; Library of Congress copy, OCR text"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "One author's argument does not represent all proslavery Christians, and opposing Christian readings of the same passages existed.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s10"
+      }
+    ],
+    "notes": "Located the cited passages in the OCR text of the Library of Congress copy; page numbers not recorded because the OCR text is unpaginated.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Scripture passages cited in one 1850 proslavery essay",
+      "limitations": "OCR text of one digitized copy; page locators and the essay's publication history (Religious Herald original) not checked.",
+      "competing_views": "Abolitionist Christians read the same and other passages differently; see the Library of Congress exhibit cited in HF-ABOLITION-001.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "Searched full OCR text for each cited passage"
+        }
+      ]
+    }
   }
 ]
