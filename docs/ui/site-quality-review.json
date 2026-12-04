@@ -221,8 +221,15 @@
       "evidence": "https://wyoleg.gov/Legislators/2026/H/2070",
       "reason": "Official legislator profile located. Did not verify religion/organization fields; preserve original API citation until legal workstream resolves.",
       "reviewedOn": "2026-12-04"
+    },
+    {
+      "url": "https://ago.vermont.gov/",
+      "status": "alternate-lead",
+      "evidence": "https://sos.vermont.gov/vsara/research/executive-branch/state-officers/attorneys-general",
+      "reason": "2026-12-04 link audit returned 404; direct retrieval of original and alternate failed. Independently indexed official Secretary of State chronology lists Charity Clark from 2023, current term ending January 2027; indexed official AG statement dated 2026-09-21 also identifies her in office. Applies only to the office_source in Vermont's dated 2026-10-20 snapshot; preserve original URL pending direct replacement review. No affiliation inferred.",
+      "reviewedOn": "2026-12-04"
     }
   ],
-  "lastReviewedRevision": "ac80a799eb3b94c0cc868174d60b4d3880c1c66b",
-  "lastReviewedRun": "https://github.com/imanisworld/religion-knowledge/actions/runs/47404004589"
+  "lastReviewedRevision": "521e2243dee0ee211790a462e0ce8c7d87f2015c",
+  "lastReviewedRun": "https://github.com/imanisworld/religion-knowledge/actions/runs/47448578989"
 }

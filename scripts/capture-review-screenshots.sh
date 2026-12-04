@@ -16,6 +16,8 @@ pid=""
 cleanup(){ [[ -z "$pid" ]] || kill "$pid" 2>/dev/null || true; rm -rf "$tmp"; }
 trap cleanup EXIT
 mkdir -p "$out" "$tmp/site"
+# Never carry old screenshots into a new capture matrix.
+rm -f -- "$out"/*.png "$out/capture-plan.json" "$out/release.json"
 cp -a "$root/." "$tmp/site/"
 cp "$root/release.json" "$out/release.json"
 python3 - "$tmp/site" "$mode" "$out" <<'PY'
@@ -68,9 +70,7 @@ while IFS='|' read -r page theme size file route; do
       tail -20 "$tmp/$label.log" >&2; exit 1;
     }
   test -s "$out/$file"
-  # Uniform blank captures were 2.7–5.3 KB; reject suspiciously small
-  # screenshots, while retaining human inspection for partial blank areas.
-  [[ "$(wc -c < "$out/$file")" -ge 10000 ]] || { echo "Suspiciously small visual capture: $file" >&2; exit 1; }
   count=$((count+1))
 done <"$tmp/plan"
+node scripts/verify-visual-captures.mjs "$out"
 echo "VISUAL_REVIEW_CAPTURED=$count ($mode; human acceptance required)"
