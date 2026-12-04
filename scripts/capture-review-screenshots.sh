@@ -1,8 +1,10 @@
 #!/usr/bin/env bash
-# Sample the already-built site for human review; no second framework or build.
+# Capture the built site for human review; no second framework or build.
 set -euo pipefail
 root="$PWD/dist/reader-site"
 out="$PWD/dist/visual-review"
+mode="${1:-sample}"
+[[ "$mode" == sample || "$mode" == --full ]] || { echo "Usage: $0 [--full]" >&2; exit 2; }
 test -s "$root/release.json"
 browser=""
 for cmd in google-chrome google-chrome-stable chromium chromium-browser; do
@@ -16,11 +18,14 @@ trap cleanup EXIT
 mkdir -p "$out" "$tmp/site"
 cp -a "$root/." "$tmp/site/"
 cp "$root/release.json" "$out/release.json"
-python3 - "$tmp/site" <<'PY'
+python3 - "$tmp/site" "$mode" "$out" <<'PY'
 import json, re, sys
 from pathlib import Path
-root=Path(sys.argv[1])
-for page in ("index", "master-notes", "search", "catalog", "traditions", "religion-law"):
+root, mode, out=Path(sys.argv[1]), sys.argv[2], Path(sys.argv[3])
+pages=sorted(p.stem for p in root.glob("*.html")) if mode=="--full" else ["index","master-notes","search","catalog","traditions","religion-law"]
+routes={"master-notes":"#s3", "search":"?q=Akan","traditions":"#trad_akan_traditional_religion","catalog":"#catalog-dty_baal_hadad","religion-law":"#doc=federal","illness-explanations":"#illness-2"}
+samples=[]
+for page in pages:
     original=(root/(page+".html")).read_text(encoding="utf-8")
     for theme in ("light","dark"):
         seed=("<script>try{localStorage.setItem('religion-knowledge-theme-default-v2','1');"
@@ -29,6 +34,13 @@ for page in ("index", "master-notes", "search", "catalog", "traditions", "religi
         rendered,n=re.subn(r"<head(?:\s[^>]*)?>",lambda m:m.group()+seed,original,count=1,flags=re.I)
         if n!=1: raise RuntimeError("Missing head: "+page)
         (root/(page+"-visual-"+theme+".html")).write_text(rendered,encoding="utf-8")
+        for view,size in (("desktop","1280,900"),("mobile","390,844")):
+            if mode!="--full" and page!="master-notes" and (view,theme) not in (("desktop","light"),("mobile","dark")): continue
+            samples.append({"page":page,"theme":theme,"view":view,"size":size,
+                "route":routes.get(page,""),"file":f"{page}-{view}-{theme}.png"})
+(out/"capture-plan.json").write_text(json.dumps({"mode":mode,"samples":samples},indent=2)+"\n")
+for x in samples:
+    print("|".join(x[k] for k in ("page","theme","size","file","route")))
 PY
 python3 -m http.server 8794 --bind 127.0.0.1 --directory "$tmp/site" >"$tmp/server.log" 2>&1 &
 pid=$!
@@ -37,45 +49,23 @@ for i in {1..40}; do
   sleep .2
 done
 curl -fsS http://127.0.0.1:8794/release.json >/dev/null
-# Representative desktop/light and mobile/dark samples; existing browser tests
-# exercise navigation and themes. Screenshots do not certify accessibility.
-for page in index master-notes search catalog traditions religion-law; do
-  for view in desktop mobile; do
-    if [[ "$view" == desktop ]]; then size="1280,900"; theme="light"; else size="390,844"; theme="dark"; fi
-    label="$page-$view-$theme"
-    route=""
-    case "$page" in
-      search) route='?q=Akan';;
-      traditions) route='#trad_akan_traditional_religion';;
-      catalog) route='#catalog-dty_baal_hadad';;
-      religion-law) route='#doc=federal';;
-    esac
-    timeout --kill-after=3s 20s "$browser" --headless --no-sandbox --disable-gpu \
-      --no-first-run --disable-background-networking --hide-scrollbars \
-      --user-data-dir="$tmp/profile-$label" --window-size="$size" \
-      --virtual-time-budget=4200 --screenshot="$out/$label.png" \
-      "http://127.0.0.1:8794/$page-visual-$theme.html$route" >"$tmp/$label.log" 2>&1 || {
-        tail -20 "$tmp/$label.log" >&2; exit 1;
-      }
-    test -s "$out/$label.png"
-  done
-done
-# The focused reader needs all four viewport/theme combinations. Preserve the
-# 12 baseline samples; add the two missing Study Notes variants for UI review.
-for view in desktop mobile; do
-  if [[ "$view" == desktop ]]; then
-    size="1280,900"; theme="dark"
-  else
-    size="390,844"; theme="light"
-  fi
-  label="master-notes-$view-$theme"
+python3 - "$out/capture-plan.json" <<'PY' >"$tmp/plan"
+import json,sys
+for x in json.load(open(sys.argv[1]))["samples"]:
+    print("|".join(x[k] for k in ("page","theme","size","file","route")))
+PY
+count=0
+while IFS='|' read -r page theme size file route; do
+  label="${file%.png}"
   timeout --kill-after=3s 20s "$browser" --headless --no-sandbox --disable-gpu \
     --no-first-run --disable-background-networking --hide-scrollbars \
+    --host-resolver-rules='MAP fonts.googleapis.com ~NOTFOUND, MAP fonts.gstatic.com ~NOTFOUND' \
     --user-data-dir="$tmp/profile-$label" --window-size="$size" \
-    --virtual-time-budget=4200 --screenshot="$out/$label.png" \
-    "http://127.0.0.1:8794/master-notes-visual-$theme.html" >"$tmp/$label.log" 2>&1 || {
+    --virtual-time-budget=4200 --screenshot="$out/$file" \
+    "http://127.0.0.1:8794/$page-visual-$theme.html$route" >"$tmp/$label.log" 2>&1 || {
       tail -20 "$tmp/$label.log" >&2; exit 1;
     }
-  test -s "$out/$label.png"
-done
-echo "VISUAL_REVIEW_CAPTURED=14 (sample only; human acceptance required)"
+  test -s "$out/$file"
+  count=$((count+1))
+done <"$tmp/plan"
+echo "VISUAL_REVIEW_CAPTURED=$count ($mode; human acceptance required)"
