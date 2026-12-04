@@ -1,5 +1,7 @@
 # Repository Status
 
+**Prophecy field parity — #245 / #293 (4 Dec 2026):** Reviewed all 65 historical cases (650 content fields, 287 reference pairs) and 141 Christian readings; zero substantive discrepancies. Two permanent parity tests; no public content or registry changes. Prior candidate `f0d768e6` passed [preflight](https://github.com/imanisworld/religion-knowledge/actions/runs/47430157031), [governance](https://github.com/imanisworld/religion-knowledge/actions/runs/47430157022) and [corpus](https://github.com/imanisworld/religion-knowledge/actions/runs/47430157014). Reconciled to dev `989a9ee1`; preserve concurrent changes and require fresh exact-head checks before integration. Do not repeat unchanged parity review. #293 and #284 track integration/ownership. The 122 framework-level reading source checks, 54 broader case-source checks, visual/independent review and production gates remain open.
+
 **Production branch:** `main` · **Integration branch:** `dev`  
 **Authoritative deployment config:** `wrangler.jsonc` (supersedes `wrangler.toml` — see note below)  
 **Last content audit:** 2026-09-26  

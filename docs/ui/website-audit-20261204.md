@@ -1,5 +1,7 @@
 # Website audit — 4 December 2026
 
+**Prophecy field parity — #245 / #293 (4 Dec 2026):** Reviewed all 65 historical cases (650 content fields, 287 reference pairs) and 141 Christian readings; zero substantive discrepancies. Two permanent parity tests; no public content or registry changes. Prior candidate `f0d768e6` passed [preflight](https://github.com/imanisworld/religion-knowledge/actions/runs/47430157031), [governance](https://github.com/imanisworld/religion-knowledge/actions/runs/47430157022) and [corpus](https://github.com/imanisworld/religion-knowledge/actions/runs/47430157014). Reconciled to dev `989a9ee1`; preserve concurrent changes and require fresh exact-head checks before integration. Do not repeat unchanged parity review. #293 and #284 track integration/ownership. The 122 framework-level reading source checks, 54 broader case-source checks, visual/independent review and production gates remain open.
+
 **Baseline:** [`58a4907`](https://github.com/imanisworld/religion-knowledge/commit/58a4907069079d1ea544992d02eda22357eacb93) (canonical main at inspection).
 **Scope:** editorial, public presentation, information architecture and link coverage. This is a documentation handoff, not a source-level approval, implementation, live deployment or visual sign-off. The accuracy/bias workstream owns passage-level factual and interpretive adjudication.
 
