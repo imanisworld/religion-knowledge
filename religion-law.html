@@ -672,8 +672,8 @@ function renderComparison(){
 }
 function paginateLawReference(){
   const content=$('#content');
-  if(content.querySelectorAll('.reference-dashboard > section.reference-panel').length>=2)
-    window.ResearchPageNav.attach(content,{selector:'.reference-dashboard > section.reference-panel',routeScoped:true});
+  if(content.querySelector('.reference-dashboard > section.reference-panel'))
+    window.ResearchPageNav.attach(content,{selector:'.reference-dashboard > section.reference-panel',routeScoped:true,allowSingle:true});
   else window.ResearchPageNav.attachHeadings(content,{routeScoped:true});
 }
 let routeSequence=0;
