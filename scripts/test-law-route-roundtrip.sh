@@ -71,7 +71,8 @@ for _ in {1..40}; do
 done
 [[ "$ready" -eq 1 ]] || { echo 'Test server unavailable' >&2;exit 1; }
 for size in 1280,800 390,844; do
-  "$BROWSER" --headless --no-sandbox --disable-gpu --hide-scrollbars \
+  timeout --kill-after=5s 30s "$BROWSER" --headless --no-sandbox --disable-gpu --hide-scrollbars \
+    --no-first-run --disable-background-networking --host-resolver-rules='MAP fonts.googleapis.com ~NOTFOUND, MAP fonts.gstatic.com ~NOTFOUND' \
     --user-data-dir="$tmp/profile-$size" --window-size="$size" --virtual-time-budget=18000 \
     --dump-dom 'http://127.0.0.1:8773/religion-law.html#policy-overview' >"$tmp/dom-$size.html" 2>"$tmp/chrome-$size.log"
   if ! grep -Fq 'data-law-route-smoke="pass"' "$tmp/dom-$size.html"; then

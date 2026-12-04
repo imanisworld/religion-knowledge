@@ -249,9 +249,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_5dde4c6fb43699785ac9",
-    "text": "What it establishes. <cite index=\"54-1\">It is the earliest textual reference to Israel and the only one from ancient Egypt.</cite> Crucially, the hieroglyphic determiner marks Israel as a people, not a city-state or territory — a group without a fixed place, on the ground in Canaan by 1208 BCE.",
-    "raw_text": "**What it establishes.** <cite index=\"54-1\">It is the earliest textual reference to Israel and the only one from ancient Egypt.</cite> Crucially, the hieroglyphic determiner marks Israel as a *people*, not a city-state or territory — a group without a fixed place, on the ground in Canaan by 1208 BCE.",
+    "id": "rk_40ec9d449eb1c5f8be90",
+    "text": "What it establishes. The stele is the earliest widely accepted extrabiblical reference to Israel. The determinative classifies Israel as a people, rather than as a city-state; it does not establish a nomadic population ([Biblical Archaeology Review, Merneptah Stela](https://library.biblicalarchaeology.org/sidebar/the-merneptah-stela-israel-enters-history/)). An earlier reading of the fragmentary Berlin pedestal remains disputed ([van der Veen, Theis and Görg, 2010](https://egyptianexpedition.org/articles/israel-in-canaan-long-before-pharaoh-merenptah-a-fresh-look-at-berlin-statue-pedestal-relief-21687/)).",
+    "raw_text": "**What it establishes.** The stele is the earliest widely accepted extrabiblical reference to Israel. The determinative classifies Israel as a people, rather than as a city-state; it does not establish a nomadic population ([Biblical Archaeology Review, Merneptah Stela](https://library.biblicalarchaeology.org/sidebar/the-merneptah-stela-israel-enters-history/)). An earlier reading of the fragmentary Berlin pedestal remains disputed ([van der Veen, Theis and Görg, 2010](https://egyptianexpedition.org/articles/israel-in-canaan-long-before-pharaoh-merenptah-a-fresh-look-at-berlin-statue-pedestal-relief-21687/)).",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -601,9 +601,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_c8582ca2a7f3226a5d8d",
-    "text": "What it establishes. That within roughly 150 years of David's supposed reign, a neighbouring hostile kingdom identified the southern dynasty by his name. This ended the serious minimalist argument that David was wholly legendary.",
-    "raw_text": "**What it establishes.** That within roughly 150 years of David's supposed reign, a neighbouring hostile kingdom identified the southern dynasty by his name. This ended the serious minimalist argument that David was wholly legendary.",
+    "id": "rk_8e70c3eafc69da07eb2a",
+    "text": "What it establishes. The ninth-century inscription records a neighboring Aramaean kingdom's reference to the House of David ([Jewish Museum exhibition](https://thejewishmuseum.org/exhibitions/tel-dan-stele/)). This is evidence for an externally recognized dynasty; the inscription does not independently establish David's biography.",
+    "raw_text": "**What it establishes.** The ninth-century inscription records a neighboring Aramaean kingdom's reference to the House of David ([Jewish Museum exhibition](https://thejewishmuseum.org/exhibitions/tel-dan-stele/)). This is evidence for an externally recognized dynasty; the inscription does not independently establish David's biography.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1497,9 +1497,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_7843f87efb1ea9dae185",
-    "text": "Why it carries weight. <cite index=\"28-1\">Modern scholarship treats the reference as independent and hostile to Christianity, which strengthens its evidentiary value.</cite> Tacitus regards the movement as a destructive superstition. Hostile witnesses do not fabricate origin stories for groups they despise.",
-    "raw_text": "**Why it carries weight.** <cite index=\"28-1\">Modern scholarship treats the reference as independent and hostile to Christianity, which strengthens its evidentiary value.</cite> Tacitus regards the movement as a destructive superstition. Hostile witnesses do not fabricate origin stories for groups they despise.",
+    "id": "rk_4d091dc41ff79ee0df11",
+    "text": "Why it carries weight. Tacitus provides a non-Christian Roman account hostile to the movement ([Annals 15.44, text and commentary](https://dcc.dickinson.edu/tacitus-annals/15-44)). The independence of the information underlying that account is a separate question.",
+    "raw_text": "**Why it carries weight.** Tacitus provides a non-Christian Roman account hostile to the movement ([Annals 15.44, text and commentary](https://dcc.dickinson.edu/tacitus-annals/15-44)). The independence of the information underlying that account is a separate question.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1529,9 +1529,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_3baaa82cabf31c9d5ae9",
-    "text": "What it establishes. A man executed under Pilate, a movement named for him, spread to Rome by the 60s. Solid.",
-    "raw_text": "**What it establishes.** A man executed under Pilate, a movement named for him, spread to Rome by the 60s. Solid.",
+    "id": "rk_0abc48c43040696096a0",
+    "text": "What it reports. Tacitus attributes the movement's origin to Christus's execution under Pilate and describes its presence in Rome during Nero's reign. The passage is historical evidence relevant to these claims.",
+    "raw_text": "**What it reports.** Tacitus attributes the movement's origin to Christus's execution under Pilate and describes its presence in Rome during Nero's reign. The passage is historical evidence relevant to these claims.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1561,9 +1561,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_2eed402cbe841c006b2c",
-    "text": "What it does not. Tacitus is writing ~85 years later and may be reporting what Christians in Rome said about themselves. It confirms what was believed by the early second century, not what happened in 30 CE. And note the honest limitation raised from the skeptic side: he is not an infallible source and the passage was transmitted by Christian scribes.",
-    "raw_text": "**What it does not.** Tacitus is writing ~85 years later and may be reporting what Christians in Rome said about themselves. It confirms what was believed by the early second century, not what happened in 30 CE. And note the honest limitation raised from the skeptic side: he is not an infallible source and the passage was transmitted by Christian scribes.",
+    "id": "rk_65ecee372345a141f25d",
+    "text": "Source limitation. Tacitus wrote in the early second century and does not identify the source of the execution detail. Christian reports or other information could underlie it. The account is not contemporary eyewitness testimony; it contributes to historical reconstruction without independently establishing every detail.",
+    "raw_text": "**Source limitation.** Tacitus wrote in the early second century and does not identify the source of the execution detail. Christian reports or other information could underlie it. The account is not contemporary eyewitness testimony; it contributes to historical reconstruction without independently establishing every detail.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
