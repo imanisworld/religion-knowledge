@@ -105,9 +105,6 @@ for theme in light dark; do
       exit 1
     fi
     echo "PASS theme=$theme size=$size"
-    timeout --kill-after=3s 30s "$BROWSER" --headless --no-sandbox --disable-gpu --hide-scrollbars \
-      --window-size="$size" --virtual-time-budget=3300 \
-      --screenshot="gender-visual-screenshots/${filename}.png" "$url" \
-      >/dev/null 2>"$TMP/${filename}.png.log"
+    timeout --kill-after=3s 30s node scripts/capture-browser-view.mjs "$BROWSER" "$url" "$size" "gender-visual-screenshots/${filename}.png" "#faafafine h3" 1
   done
 done

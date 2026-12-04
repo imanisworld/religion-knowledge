@@ -50,13 +50,13 @@ for page in index master-notes search catalog traditions religion-law; do
       catalog) route='#catalog-dty_baal_hadad';;
       religion-law) route='#doc=federal';;
     esac
-    timeout --kill-after=3s 20s "$browser" --headless --no-sandbox --disable-gpu \
-      --no-first-run --disable-background-networking --hide-scrollbars \
-      --user-data-dir="$tmp/profile-$label" --window-size="$size" \
-      --virtual-time-budget=4200 --screenshot="$out/$label.png" \
-      "http://127.0.0.1:8794/$page-visual-$theme.html$route" >"$tmp/$label.log" 2>&1 || {
-        tail -20 "$tmp/$label.log" >&2; exit 1;
-      }
+    selector=body
+    case "$page" in
+      catalog) selector='#catalog-dty_baal_hadad';;
+      traditions) selector='#trad_akan_traditional_religion';;
+      search) selector='#results a.rcard';;
+    esac
+    timeout --kill-after=3s 30s node scripts/capture-browser-view.mjs "$browser" "http://127.0.0.1:8794/$page-visual-$theme.html$route" "$size" "$out/$label.png" "$selector"
     test -s "$out/$label.png"
   done
 done

@@ -9,6 +9,8 @@ on:
       - 'research-page-nav.css'
       - 'research-page-nav.js'
       - 'scripts/test-gender-reading-browser.sh'
+      - 'scripts/capture-browser-view.mjs'
+      - '.nvmrc'
       - '.github/workflows/validate-gender-ui.yml'
   push:
     branches: [main, dev]
@@ -18,6 +20,8 @@ on:
       - 'research-page-nav.css'
       - 'research-page-nav.js'
       - 'scripts/test-gender-reading-browser.sh'
+      - 'scripts/capture-browser-view.mjs'
+      - '.nvmrc'
       - '.github/workflows/validate-gender-ui.yml'
 
 permissions:
@@ -31,6 +35,10 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          check-latest: true
       - name: Test desktop and phone in light and dark
         run: bash scripts/test-gender-reading-browser.sh
       - name: Preserve screenshots for human review
