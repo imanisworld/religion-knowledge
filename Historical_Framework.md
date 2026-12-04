@@ -73,7 +73,7 @@ Use this timeline to place texts and events in sequence. Dates before roughly 90
 | c. 840 BCE | **Tel Dan Stele** — Aramaic inscription referring to the "House of David" | Firm — the inscription exists |
 | c. 840 BCE | **Mesha Stele** — Moabite king records war with Israel; names YHWH | Firm |
 | 722 BCE | Assyria destroys the northern kingdom of Israel; deportations | Firm — Assyrian annals + biblical |
-| 701 BCE | **Sennacherib besieges Jerusalem** | Firm — Sennacherib's Prism, Lachish reliefs, 2 Kings 18–19 |
+| 701 BCE | **Sennacherib campaigns against Judah and confines Hezekiah in Jerusalem** | Well corroborated — Sennacherib's Prism, Lachish reliefs, 2 Kings 18–19; details differ |
 | c. 622 BCE | Josiah's reform; "book of the law" found in the Temple | Biblical only |
 | 597 BCE | First Babylonian deportation | Firm — Babylonian Chronicles |
 | 586 BCE | Jerusalem falls; First Temple destroyed | Firm |
@@ -93,7 +93,7 @@ Use this timeline to place texts and events in sequence. Dates before roughly 90
 
 **CORRECTED:** *The Cyrus Cylinder is contextual evidence for Persian-period restoration rhetoric. It is not confirmation of Ezra, and it says nothing about Judeans.*
 
-**The 701 BCE case is worth knowing cold.** It is the best example of independent convergence in the Hebrew Bible. Sennacherib's own annals describe shutting Hezekiah up "like a bird in a cage" — and conspicuously do not claim to have taken Jerusalem. 2 Kings says the siege lifted. Two hostile sources, one event, compatible accounts, different explanations. This is what real historical corroboration looks like, and it is rare.
+**The 701 BCE campaign against Judah is a well-corroborated historical event.** Sennacherib's annals describe confining Hezekiah in Jerusalem, without explicitly describing a siege of the city or claiming its capture. [Israel Museum, Sennacherib Prism](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism). [2 Kings 18](https://bible.usccb.org/bible/2kings/18) describes tribute; [2 Kings 19](https://bible.usccb.org/bible/2kings/19) attributes Jerusalem's deliverance to divine intervention. The accounts corroborate the campaign but differ in details and explanation.
 
 **Give this evidence its full weight.** It is a useful example of following the evidence even when it complicates a preferred conclusion.
 
@@ -155,7 +155,8 @@ This period supplies the often-missing context between Malachi and Matthew, when
 | **70 CE** | **Jerusalem sacked, Second Temple destroyed** | Firm — Josephus, Arch of Titus |
 | c. 70–100 CE | Gospels written | Standard critical dating |
 | 132–135 CE | Bar Kokhba revolt; Jews barred from Jerusalem | Firm |
-| 313 CE | Edict of Milan — Christianity legalized | Firm |
+| 311 CE | Galerius permits Christian worship under conditions | Documented — Lactantius, *On the Deaths of the Persecutors* 34–35 |
+| 313 CE | Milan agreement — Constantine and Licinius extend religious toleration | Documented — Lactantius 48; see §8 |
 | 325 CE | **Council of Nicaea** | Firm — see §7 |
 | 380 CE | Edict of Thessalonica — Christianity becomes the state religion under Theodosius | Firm |
 | 393 / 397 CE | Councils of Hippo and Carthage list canonical books | Firm |
@@ -295,7 +296,7 @@ The popular claim that Nicaea created the biblical canon is false, and the corre
 
 **What Nicaea (325 CE) actually did:** its key purpose was resolving the Arian controversy over the status of Jesus as God the Son in relation to God the Father, producing the Nicene Creed that became the basis for later Christological formulations. It also set a common date for Easter and issued disciplinary canons.
 
-**What it did not do:** the council did not vote on or even discuss the biblical canon — which books counted as scripture, which were useful but not scriptural, and which were heretical. There is not a shred of evidence that the canon was raised at Nicaea at all.
+**Biblical canon:** the surviving records do not establish that the council selected or fixed the biblical books. Eusebius records agreement on matters of faith and Easter observance (*Life of Constantine* III.14–19, [translation](https://www.newadvent.org/fathers/25023.htm)). For the canon question specifically, see [Roukema and Heikens, 2025](https://doi.org/10.1080/21692327.2025.2564797).
 
 **Where the myth comes from:** a late-ninth-century Greek manuscript, the *Synodicon Vetus*, claims that at Nicaea the canonical books were miraculously separated from the spurious ones by being placed on an altar, with the inspired works found on top after prayer. That account was later picked up by Voltaire in the eighteenth century and reached mass culture through *The Da Vinci Code*.
 
@@ -309,7 +310,8 @@ The documented history is more useful than the myth.
 
 ## 8. Christianity and the Roman Empire
 
-- **313 CE** — Edict of Milan legalizes Christianity. It does not make it the state religion.
+- **311 CE** — Galerius permits Christian assemblies under conditions.
+- **313 CE** — Constantine and Licinius extend religious toleration to Christians and others, including restoration of Christian property. [Lactantius, *On the Deaths of the Persecutors* 34–35, 48 (translation)](https://sourcebooks.fordham.edu/source/edict-milan.asp). This does not establish a state religion.
 - **325 CE** — Nicaea.
 - **380 CE** — Edict of Thessalonica under Theodosius makes Nicene Christianity the state religion.
 - **391–392 CE** — Theodosius bans public pagan sacrifice; temples close.
@@ -368,7 +370,7 @@ This is honest, opens a path to better sources, and prevents an uncertain claim 
 
 **The principle underneath** ⟨INFERENCE⟩**:** one confidently stated wrong fact can distort an entire discussion. This is the same lesson as the audit log in the Study Notes, applied in real time.
 
-**A textual question that requires no historical claim:** Leviticus 19 puts "love your neighbor as yourself" nine verses from "don't wear wool and linen together," with identical divine attribution. Nothing in the text marks the boundary. Every later scheme for sorting them comes from outside the text.
+**A textual question:** [Leviticus 19:18–19](https://bible.usccb.org/bible/leviticus/19) places neighbor-love immediately before a prohibition on mixed-material clothing. [Deuteronomy 22:11](https://bible.usccb.org/bible/deuteronomy/22) specifically names wool and linen. Leviticus 19 does not explicitly classify these adjacent commands using the later moral, ceremonial and civil categories. ⟨INFERENCE⟩ Readers who distinguish their continuing applicability should explain the interpretive criteria.
 
 ## 12. The Patristic Era — Church Fathers, Church Mothers, and the Councils
 
@@ -382,7 +384,7 @@ Across the major early Christian writers — men and women, across the centuries
 |---|---|---|---|---|
 | 1st–2nd c. | Christianity separating from Judaism; local, sporadic persecution (see §8); no fixed NT canon yet | Clement of Rome, Ignatius of Antioch, Polycarp, Justin Martyr | Jesus, resurrection, baptism, church unity | Authority, relation to Judaism, martyrdom |
 | 3rd c. | Expansion under continued sporadic persecution, empire-wide under Decius (250); theological schools develop | Origen, Tertullian, Cyprian, Perpetua (martyred Carthage, 7 March 203) | Scripture, Christ, church, salvation | Allegory vs. literal reading, free will, rebaptism of heretics, restoration after apostasy |
-| 4th c. | Legalized (313), then state religion (380); emperors convene councils to settle doctrine | Athanasius, Basil the Great, Gregory of Nazianzus, Gregory of Nyssa, Macrina the Younger, Syncletica | Christianity now needs formal, empire-wide doctrine | The Trinity, Jesus' full divinity (Arius vs. Athanasius — see §7), asceticism |
+| 4th c. | Toleration (311, extended 313), then imperial establishment of Nicene Christianity (380); emperors convene councils to settle doctrine | Athanasius, Basil the Great, Gregory of Nazianzus, Gregory of Nyssa, Macrina the Younger, Syncletica | Christianity now needs formal, empire-wide doctrine | The Trinity, Jesus' full divinity (Arius vs. Athanasius — see §7), asceticism |
 | 5th c. | Institutionally dominant in the Roman world; Christological formula fought over and formalized | Augustine, Jerome, Cyril of Alexandria, Leo the Great, Melania the Elder, Paula | Nicene Christianity as baseline | Original sin, grace, predestination, Christ's two natures (Chalcedon, 451), authority (papal vs. conciliar) |
 | 6th–8th c. | East and West diverge institutionally; Byzantine Christianity consolidates, then fractures again over Christ's will | Gregory the Great, Maximus the Confessor, John of Damascus | Inherited Nicene/Chalcedonian Christianity | Monothelitism (one will vs. two in Christ — see below), papal authority, then icons |
 | 1054 | East–West Schism | — | Sacramental, apostolic Christianity | Papal authority, the *Filioque*, jurisdiction |

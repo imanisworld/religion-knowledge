@@ -1,14 +1,18 @@
 [
   {
     "claim_id": "MR-NICAEA-001",
-    "claim_text": "Nicaea (325) was about the Arian controversy and the Nicene Creed — NOT the canon.",
+    "claim_text": "Nicaea — Arian controversy, creed, Easter and discipline; surviving evidence does not establish a decision on the biblical canon.",
     "claim_type": "historical_date_event",
-    "status": "verified",
+    "status": "verified_with_qualification",
     "confidence": "high",
     "primary_sources": [
       {
         "source": "Eusebius of Caesarea, Vita Constantini",
         "locator": "Book III, chapters 4–24"
+      },
+      {
+        "source": "Eusebius, Life of Constantine, translated text",
+        "locator": "III.14–19; https://www.newadvent.org/fathers/25023.htm"
       }
     ],
     "secondary_sources": [
@@ -21,22 +25,35 @@
         "citation": "Frances Young, From Nicaea to Chalcedon (Baker Academic, 2nd ed. 2010)",
         "locator": "pp. 1–30",
         "stance": "supports"
+      },
+      {
+        "citation": "Riemer Roukema and Christoph B. Heikens, The first Nicene Council and the New Testament canon: In search of the origin of an invented tradition and its consequences for the Church’s spirituality, International Journal of Philosophy and Theology 86(2–4), 218–237 (2025)",
+        "locator": "Abstract and bibliographic metadata read at https://pure.pthu.nl/en/publications/the-first-nicene-council-and-the-new-testament-canon-in-search-of/ ; DOI 10.1080/21692327.2025.2564797; full article not read",
+        "stance": "supports"
       }
     ],
-    "counterargument": "Popular skeptic accounts claim Constantine assembled the council to select or suppress scriptures. No primary source supports this; the council's agenda was exclusively Christological and disciplinary.",
-    "last_verified": "2026-09-26",
-    "reviewer": "audit-2026-09-26",
+    "counterargument": "The claim that the council selected or suppressed scriptures lacks support in surviving conciliar evidence. Eusebius III.14–19 explicitly records Easter observance, so the agenda was not exclusively Christological and disciplinary.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted audit 2026-12-04 (bounded source check; not specialist review)",
     "public_locations": [
       {
         "file": "Method_and_Reference.md",
-        "anchor": "#5-4-how-the-church-and-the-canon-formed"
+        "anchor": "#54-how-the-church-and-the-canon-formed"
       },
       {
         "file": "method-reference.html",
-        "anchor": "#canon"
+        "anchor": "#s5-4"
+      },
+      {
+        "file": "Historical_Framework.md",
+        "anchor": "#7-constantine-and-nicaea--what-the-evidence-shows"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s7"
       }
     ],
-    "notes": "This is the single most commonly encountered popular misconception in this corpus's subject area. Flagged in Method §2 reference table as explicitly false."
+    "notes": "Pass 01 #258, translation of Eusebius III.14–19 checked; Roukema and Heikens (2025): university research portal abstract and bibliographic metadata checked; full article not read. Existing Chadwick and Young page citations retained from prior audit, not reread in this pass."
   },
   {
     "claim_id": "MR-MERNEPTAH-001",
@@ -74,7 +91,7 @@
   },
   {
     "claim_id": "MR-SENNACHERIB-001",
-    "claim_text": "Sennacherib's siege of Jerusalem (701 BCE) is the best-corroborated event in the Hebrew Bible.",
+    "claim_text": "The 701 BCE campaign against Judah is well corroborated.",
     "claim_type": "historical_date_event",
     "status": "verified_with_qualification",
     "confidence": "high",
@@ -93,29 +110,62 @@
         "citation": "William Hallo and K. Lawson Younger, eds., The Context of Scripture, vol. 2 (Brill, 2000)",
         "locator": "pp. 302–303",
         "stance": "supports"
+      },
+      {
+        "citation": "Israel Museum, Special Display: The Assyrian Campaign in Judah as told in the Sennacherib Prism",
+        "locator": "Exhibit text; https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism",
+        "stance": "qualifies"
       }
     ],
-    "counterargument": "'Best-corroborated' is a comparative claim. The Assyrian and biblical accounts diverge on outcome — Sennacherib claims tribute and withdrawal; the Bible records an angel destroying the army. The event's occurrence is corroborated; its outcome is contested between sources.",
-    "last_verified": "2026-09-26",
-    "reviewer": "audit-2026-09-26",
+    "counterargument": "The prism describes Hezekiah's confinement, not an explicit siege of Jerusalem. The biblical and Assyrian accounts differ in details and explanation; corroboration of the campaign does not verify the miraculous explanation. No comparative ranking has been established.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted audit 2026-12-04 (bounded source check; not specialist review)",
     "public_locations": [
       {
         "file": "Method_and_Reference.md",
-        "anchor": "#5-1-before-and-during-the-kingdoms"
+        "anchor": "#51-before-and-during-the-kingdoms"
+      },
+      {
+        "file": "method-reference.html",
+        "anchor": "#s5-1"
+      },
+      {
+        "file": "Historical_Framework.md",
+        "anchor": "#22-monarchy-assyria-babylon"
+      },
+      {
+        "file": "Sources_and_Primary_Texts.md",
+        "anchor": "#14-the-sennacherib-prism--691-bce"
+      },
+      {
+        "file": "sources.html",
+        "anchor": "#s1-4"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s2-2"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#2-2a-correction-the-cyrus-cylinder"
       }
     ],
-    "notes": "Qualification added: corroboration is for the event, not the outcome. The 'best-corroborated' framing is defensible but should include this distinction in the public text."
+    "notes": "Pass 01 #258; Israel Museum exhibit and translated 2 Kings 18–19 checked. Existing scholarly book page citations not reread. Original Akkadian edition remains unverified."
   },
   {
     "claim_id": "MR-PAULLETTERS-001",
-    "claim_text": "Paul's undisputed letters (c. 50–60 CE) are the earliest Christian writings that survive and contain no birth narrative, no empty tomb, no biography.",
+    "claim_text": "The undisputed letters contain no birth narrative, continuous biography or explicit account of the discovery of an empty tomb.",
     "claim_type": "historical_date_event",
-    "status": "verified",
+    "status": "verified_with_qualification",
     "confidence": "high",
     "primary_sources": [
       {
         "source": "1 Thessalonians, Galatians, 1–2 Corinthians, Romans, Philippians, Philemon",
         "locator": "Full texts; see also 1 Corinthians 15:3–8 for the resurrection tradition"
+      },
+      {
+        "source": "1 Corinthians 15:3–8, NRSVUE",
+        "locator": "https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A3-8&version=NRSVUE"
       }
     ],
     "secondary_sources": [
@@ -130,15 +180,20 @@
         "stance": "supports"
       }
     ],
-    "last_verified": "2026-09-26",
-    "reviewer": "audit-2026-09-26",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted audit 2026-12-04 (bounded source check; not specialist review)",
     "public_locations": [
       {
         "file": "Method_and_Reference.md",
-        "anchor": "#5-3-jesus-and-the-new-testament"
+        "anchor": "#57-source-gaps--key-intervals-to-remember"
+      },
+      {
+        "file": "method-reference.html",
+        "anchor": "#s5-7"
       }
     ],
-    "notes": "The absence of birth narrative and empty tomb in Paul is a factual observation about Paul's surviving letters, not a theological claim. 1 Cor 15:3–8 does reference resurrection appearances, which should not be conflated with the empty-tomb narratives of the Gospels."
+    "notes": "Pass 01 #258; NRSVUE 1 Cor 15:3–8 checked. Full undisputed-letter corpus and previously cited Brown/Ehrman page ranges were not reread. Existing dating retained in timeline; no upgraded confidence.",
+    "counterargument": "1 Corinthians 15:3–8 reports burial, resurrection and appearances. Absence of a narrative does not establish absence of belief."
   },
   {
     "claim_id": "RL-SUNDAY-001",
@@ -5189,6 +5244,96 @@
     "notes": "Qualification: Briggs's subject is Joshua and Ai, not the Numbers census as such; the earlier Cited Persons wording (\"applied the eleph proposal to Numbers\") was narrowed. Read through the ABR web reprint, not the printed volume. Status held at unreviewed under the five-entry follow-up gate (docs/research/cited-persons-five-entry-followup-20261020.md), which requires a verified edition before upgrading; the text was read only in a web copy. Publication and pp. 157-196 confirmed by Dozeman, Currents in Biblical Research (2017) bibliography (https://journals.sagepub.com/doi/full/10.1177/1476993X16661918); printed text not read. Print check 20 Oct 2026: no scan or full-text copy of Beyond the Jordan (2005) was found in the Internet Archive; the chapter text remains unread in print.",
     "last_verified": "2026-10-20",
     "reviewer": "audit-2026-10-20"
+  },
+  {
+    "claim_id": "HF-LEV19-001",
+    "claim_text": "Leviticus 19:18–19 places neighbor-love immediately before a prohibition on mixed-material clothing.",
+    "claim_type": "direct_textual",
+    "status": "verified",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Leviticus 19:18–19, NABRE",
+        "locator": "https://bible.usccb.org/bible/leviticus/19"
+      },
+      {
+        "source": "Deuteronomy 22:11, NABRE",
+        "locator": "https://bible.usccb.org/bible/deuteronomy/22"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted audit 2026-12-04",
+    "public_locations": [
+      {
+        "file": "Historical_Framework.md",
+        "anchor": "#11-handling-uncertainty-in-reading-and-conversation"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s11"
+      },
+      {
+        "file": "The_Other_Side.md",
+        "anchor": "#24-a-useful-interpretive-question"
+      },
+      {
+        "file": "other-side.html",
+        "anchor": "#s2-4"
+      }
+    ],
+    "notes": "Pass 05 #266; direct verse adjacency checked in translation. This is a textual observation, not a conclusion about theology or the continuing applicability of the law."
+  },
+  {
+    "claim_id": "HF-TOLERATION-001",
+    "claim_text": "311 CE — Galerius permits Christian assemblies under conditions.",
+    "claim_type": "historical_date_event",
+    "status": "verified",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Lactantius, On the Deaths of the Persecutors 34–35, 48, translated in Fordham Internet Medieval Sourcebook",
+        "locator": "https://sourcebooks.fordham.edu/source/edict-milan.asp"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted audit 2026-12-04",
+    "public_locations": [
+      {
+        "file": "Historical_Framework.md",
+        "anchor": "#8-christianity-and-the-roman-empire"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s8"
+      },
+      {
+        "file": "Method_and_Reference.md",
+        "anchor": "#54-how-the-church-and-the-canon-formed"
+      },
+      {
+        "file": "method-reference.html",
+        "anchor": "#s5-4"
+      },
+      {
+        "file": "Historical_Framework.md",
+        "anchor": "#25-roman-judea-into-the-christian-era"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s2-5"
+      },
+      {
+        "file": "Historical_Framework.md",
+        "anchor": "#122-chronological-table"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s12-2"
+      }
+    ],
+    "notes": "Pass 02 #259; translated texts of 311 and 313 checked; distinguish legal permission, later expanded protection, and actual enforcement."
   },
   {
     "claim_id": "TRAD-AKAN-001",

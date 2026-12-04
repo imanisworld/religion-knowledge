@@ -128,10 +128,10 @@ Follow-ups, in order:
 
 1. *Does your rule ever produce a conclusion you don't like?* A hermeneutic that always vindicates prior belief is not reading the text.
 2. *Which passages does it commit you to reading literally, that you'd rather not?*
-3. *Where's the boundary?* Leviticus 19 puts "love your neighbor as yourself" nine verses from "don't wear wool and linen together," with identical divine attribution. Which verse is the line, and what marks it?
+3. *Where's the boundary?* [Leviticus 19:18–19](https://bible.usccb.org/bible/leviticus/19) places neighbor-love immediately before a prohibition on mixed-material clothing; [Deuteronomy 22:11](https://bible.usccb.org/bible/deuteronomy/22) specifically names wool and linen. What interpretive criteria distinguish their applicability?
 4. *Would that rule have been available to a first-century reader?*
 
-Question 3 has no answer. Aquinas's categories are not in the text, and no verse announces its own tier.
+⟨INFERENCE⟩ Aquinas's later threefold classification is not explicitly stated in Leviticus 19. A response may appeal to other textual or theological criteria; those criteria and their application can be evaluated.
 
 ### 2.5 What this does and does not prove
 
