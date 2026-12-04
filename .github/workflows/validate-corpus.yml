@@ -140,6 +140,19 @@ jobs:
           node --test tests/color-contrast.test.mjs
           node --test tests/public-links.test.mjs
 
+      - name: Audit rendered editorial candidates and every Search destination
+        run: |
+          python3 scripts/test-site-quality.py
+          python3 scripts/audit-site-quality.py
+          node --test tests/search-destinations.test.mjs
+      - name: Preserve site quality inventory for dev review
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-quality-inventory
+          path: dist/site-quality.json
+          if-no-files-found: error
+          retention-days: 14
+
       - name: Check homepage and navigation reading order
         run: node --test tests/library-order.test.mjs
 
