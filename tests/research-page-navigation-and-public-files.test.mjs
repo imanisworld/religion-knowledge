@@ -83,3 +83,25 @@ test('single-panel Law references retain bounded table pagination without redund
  assert.match(js,/sections\.length < 2 && !opts\.allowSingle/);
  assert.match(js,/if \(sections\.length > 1\) \{/);
 });
+
+
+test('built public library pages share a UI shell and shared navigation control tokens', () => {
+  const shell = fs.readFileSync('site-shell.css','utf8');
+  const chapter = fs.readFileSync('reader-chapters.css','utf8');
+  const specialist = fs.readFileSync('research-page-nav.css','utf8');
+  for (const token of ['rk-control-height','rk-control-radius','rk-focus-width','rk-control-padding']) {
+    assert.ok(shell.includes('--'+token+':'), 'Missing shared token '+token);
+    for (const css of [chapter,specialist]) assert.ok(css.includes('var(--'+token+')'), 'Renderer bypasses '+token);
+  }
+  const pages = fs.readdirSync(folder).filter(name=>name.endsWith('.html'));
+  assert.ok(pages.length >= 23, 'Public library inventory unexpectedly small');
+  for (const page of pages) {
+    const html = fs.readFileSync(path.join(folder,page),'utf8');
+    assert.match(html, /<link\b[^>]*href=["']site-shell\.css["'][^>]*>/i, page);
+    assert.match(html, /<body\b[^>]*class=["'][^"']*\brk-with-sitebar\b/i, page);
+  }
+  const logic = fs.readFileSync('research-page-nav.js','utf8');
+  assert.match(logic, /nav\.append\(title, previous, select, next, status\)/);
+  assert.match(logic, /← Previous/);
+  assert.match(logic, /Next →/);
+});
