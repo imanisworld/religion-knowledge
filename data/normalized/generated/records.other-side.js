@@ -1496,9 +1496,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_bb5f7707fc1c3ac98fb1",
-    "text": "1. Does your rule ever produce a conclusion you don't like? A hermeneutic that always vindicates prior belief is not reading the text.\n2. Which passages does it commit you to reading literally, that you'd rather not?\n3. Where's the boundary? Leviticus 19 puts \"love your neighbor as yourself\" nine verses from \"don't wear wool and linen together,\" with identical divine attribution. Which verse is the line, and what marks it?\n4. Would that rule have been available to a first-century reader?",
-    "raw_text": "1. *Does your rule ever produce a conclusion you don't like?* A hermeneutic that always vindicates prior belief is not reading the text.\n2. *Which passages does it commit you to reading literally, that you'd rather not?*\n3. *Where's the boundary?* Leviticus 19 puts \"love your neighbor as yourself\" nine verses from \"don't wear wool and linen together,\" with identical divine attribution. Which verse is the line, and what marks it?\n4. *Would that rule have been available to a first-century reader?*",
+    "id": "rk_3a66b23ad62aa4e10066",
+    "text": "1. Does your rule ever produce a conclusion you don't like? A hermeneutic that always vindicates prior belief is not reading the text.\n2. Which passages does it commit you to reading literally, that you'd rather not?\n3. Where's the boundary? [Leviticus 19:18–19](https://bible.usccb.org/bible/leviticus/19) places neighbor-love immediately before a prohibition on mixed-material clothing; [Deuteronomy 22:11](https://bible.usccb.org/bible/deuteronomy/22) specifically names wool and linen. What interpretive criteria distinguish their applicability?\n4. Would that rule have been available to a first-century reader?",
+    "raw_text": "1. *Does your rule ever produce a conclusion you don't like?* A hermeneutic that always vindicates prior belief is not reading the text.\n2. *Which passages does it commit you to reading literally, that you'd rather not?*\n3. *Where's the boundary?* [Leviticus 19:18–19](https://bible.usccb.org/bible/leviticus/19) places neighbor-love immediately before a prohibition on mixed-material clothing; [Deuteronomy 22:11](https://bible.usccb.org/bible/deuteronomy/22) specifically names wool and linen. What interpretive criteria distinguish their applicability?\n4. *Would that rule have been available to a first-century reader?*",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1528,11 +1528,11 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_91f9b8bc20a4448c2426",
-    "text": "Question 3 has no answer. Aquinas's categories are not in the text, and no verse announces its own tier.",
-    "raw_text": "Question 3 has no answer. Aquinas's categories are not in the text, and no verse announces its own tier.",
+    "id": "rk_c37e39ff52e4b567acae",
+    "text": "Aquinas's later threefold classification is not explicitly stated in Leviticus 19. A response may appeal to other textual or theological criteria; those criteria and their application can be evaluated.",
+    "raw_text": "⟨INFERENCE⟩ Aquinas's later threefold classification is not explicitly stated in Leviticus 19. A response may appeal to other textual or theological criteria; those criteria and their application can be evaluated.",
     "provenance_type": "CLAUDE",
-    "representation_type": "SUMMARY",
+    "representation_type": "INFERENCE",
     "speaker": "Claude",
     "topics": [
       "The Strongest Case",
@@ -1551,10 +1551,10 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "related_ids": [],
     "tags": [],
     "citation": null,
-    "attribution_confidence": "DOCUMENT_DEFAULT",
+    "attribution_confidence": "PROVEN",
     "attribution_evidence": {
-      "method": "document_provenance",
-      "value": "The Strongest Case provenance explicitly states: Written by Claude; rankings/judgments are Claude's where marked."
+      "method": "explicit_marker",
+      "value": "⟨INFERENCE⟩"
     },
     "review_required": false,
     "parser_version": "1.2.0"

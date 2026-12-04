@@ -46,25 +46,25 @@
       "source_file": "Historical_Framework.md",
       "file": "records.history.js",
       "records": 139,
-      "size_bytes": 251932
+      "size_bytes": 254042
     },
     {
       "source_file": "Method_and_Reference.md",
       "file": "records.method-reference.js",
       "records": 62,
-      "size_bytes": 117598
+      "size_bytes": 119184
     },
     {
       "source_file": "Sources_and_Primary_Texts.md",
       "file": "records.sources.js",
       "records": 71,
-      "size_bytes": 112874
+      "size_bytes": 113335
     },
     {
       "source_file": "The_Other_Side.md",
       "file": "records.other-side.js",
       "records": 57,
-      "size_bytes": 94051
+      "size_bytes": 94393
     },
     {
       "source_file": "Translations.md",

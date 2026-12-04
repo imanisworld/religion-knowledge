@@ -16,7 +16,8 @@ Completed audit passes (do not restart the same review):
 
 Remaining work (not yet corrected or certified):
 
-- [ ] Continue [draft #268](https://github.com/imanisworld/religion-knowledge/pull/268): source/registry edits and four CI-generated HTML readers prepared. Preserve concurrent website fixes. Search index recovered and hash-verified (10 of 812 entries changed); regenerate normalized chunks/manifest, review diffs, run full CI and merge only after gates. No public research correction yet.
+- [x] Batch 01 candidate (#268): canonical source/registry, four readers, Search index (10 of 812 entries changed) and four normalized chunks plus manifest recovered and committed. All generated artifacts hash-verified against CI. 2,029 normalized records, zero generator warnings; 108 remain review-required. Candidate only, not merged.
+- [ ] Finish [draft #268](https://github.com/imanisworld/religion-knowledge/pull/268): run full integrated CI, inspect final diff and source/registry consistency, preserve concurrent changes, merge only after gates. Record release/deployment separately. Do not repeat completed generation.
 
 - [ ] Implement bounded corrections from #258–#260, #263 and #266, reconciling overlapping claims across source Markdown and registry; preserve existing attribution and source uncertainty. Verify sources at the level required by research governance before changing claim status. Rebuild affected reader/search/app artifacts as applicable and pass CI through a PR. Track implementation separately from audit completion; do not close issues on issue creation or search-only evidence.
 - [ ] Finish remaining specific source gates listed in #260, #263 and #266; prioritize implementing already supported fixes, including the direct Lev 19:18–19 error, before expanding the audit backlog. Coordinate with website audit AUD-013/014/016; preserve concurrent work. Continue remaining chronology and targeted Method & Reference checks. Do not repeat the five completed targeted passes or the completed Cited Persons triage of 171 unresolved entries.
@@ -59,6 +60,8 @@ See [detailed findings, evidence and acceptance criteria](docs/ui/website-audit-
 [UI implementation and feedback record](docs/ui/gender-over-time-followup.md).
 
 ## Priority 1B — post-deployment website spot-check
+
+- [ ] **Public Research Roadmap & Updates page:** Build a public-facing overview of planned research, active work, source/correction review, and recently released updates. Maintain a public-safe curated status manifest reconciled with TODO.md, STATUS.md and topic-specific records; do not expose internal files or private notes. Show last verified update, plain-language scope/status and links to released research; distinguish planned work from approved publication and merged changes from confirmed deployment. No speculative deadlines or unverified conclusions. Integrate with public navigation, mobile/light/dark accessibility and link regression checks; review public exposure and current-main CI before release. This queue item does not authorize publication of unreleased research.
 
 - [x] Deploy compact document switching, Cited Persons alphabet paging and specialist bounded navigation: merged [PR #230](https://github.com/imanisworld/religion-knowledge/pull/230) and [PR #235](https://github.com/imanisworld/religion-knowledge/pull/235). Phone/laptop browser checks passed.
 - [x] Exclude internal review, status and staging documents from the production research file bundle while preserving source data needed by readers (PR #235).
