@@ -5845,5 +5845,133 @@
     ],
     "notes": "Exhibit consulted; not a comprehensive cross-national history of abolition.",
     "counterargument": "Do not equate US abolition with worldwide abolition, assign all abolition to one religion, or infer an individual's motive without evidence."
+  },
+  {
+    "claim_id": "MR-TERTULLIAN-001",
+    "claim_text": "Tertullian's Against Praxeas, chapter 2, distinguishes Father, Son and Spirit in a pre-Nicene formulation.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Tertullian, Against Praxeas, chapter 2",
+        "locator": "English translation https://www.newadvent.org/fathers/0317.htm"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Stanford Encyclopedia of Philosophy, History of Trinitarian Doctrines",
+        "locator": "https://plato.stanford.edu/entries/trinity/trinity-history.html; accessible discussion",
+        "stance": "qualifies"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "Method_and_Reference.md",
+        "anchor": "#6-four-levels-of-a-claim--text-interpretation-history-doctrine"
+      },
+      {
+        "file": "method-reference.html",
+        "anchor": "#s6"
+      }
+    ],
+    "notes": "Translated excerpt consulted; Latin critical edition not independently checked.",
+    "counterargument": "Pre-Nicene language does not establish identity with later creedal formulations or uniform early Christian belief."
+  },
+  {
+    "claim_id": "MR-CONCEPTION-001",
+    "claim_text": "Matthew 1:18–25 and Luke 1:26–38 attribute Jesus's conception to divine action.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Matthew 1:18–25",
+        "locator": "NABRE https://bible.usccb.org/bible/matthew/1"
+      },
+      {
+        "source": "Luke 1:26–38",
+        "locator": "NABRE https://bible.usccb.org/bible/luke/1"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "Method_and_Reference.md",
+        "anchor": "#61-supernatural-conception-claims--what-historical-and-scientific-method-can-establish"
+      },
+      {
+        "file": "method-reference.html",
+        "anchor": "#s6-1"
+      }
+    ],
+    "notes": "English translation consulted; no Greek manuscript collation.",
+    "counterargument": "A textual report is not independent verification of its supernatural explanation or biological mechanism."
+  },
+  {
+    "claim_id": "MR-WASON-001",
+    "claim_text": "Wason's 1960 paper reports difficulty in hypothesis testing among subjects who reached two or more incorrect conclusions.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "P. C. Wason, On the failure to eliminate hypotheses in a conceptual task (1960), 12(3), 129–140",
+        "locator": "DOI 10.1080/17470216008416717; publisher abstract"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "J. Klayman and Y.-W. Ha, Confirmation, disconfirmation, and information in hypothesis testing (1987)",
+        "locator": "DOI 10.1037/0033-295X.94.2.211; abstract",
+        "stance": "qualifies"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "Method_and_Reference.md",
+        "anchor": "#73-confirmation-bias-and-motivated-reasoning-are-two-different-failures-not-one"
+      },
+      {
+        "file": "method-reference.html",
+        "anchor": "#s7-3"
+      }
+    ],
+    "notes": "Bounded claim about what the study reports; abstracts checked, full experiments not independently assessed.",
+    "counterargument": "Positive tests may be informative under some conditions; no individual diagnosis or unverified frequency claimed."
+  },
+  {
+    "claim_id": "MR-KUNDA-001",
+    "claim_text": "Kunda's 1990 review argues that motivation can influence reasoning, constrained by the ability to construct plausible justifications.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Z. Kunda, The case for motivated reasoning (1990), Psychological Bulletin 108(3), 480–498",
+        "locator": "Abstract https://pubmed.ncbi.nlm.nih.gov/2270237/; DOI 10.1037/0033-2909.108.3.480"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "Method_and_Reference.md",
+        "anchor": "#73-confirmation-bias-and-motivated-reasoning-are-two-different-failures-not-one"
+      },
+      {
+        "file": "method-reference.html",
+        "anchor": "#s7-3"
+      }
+    ],
+    "notes": "Bounded report of the review's argument; full review not independently reread.",
+    "counterargument": "Does not establish any specific person's motivation or cognitive process."
   }
 ]
