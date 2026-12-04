@@ -1,5 +1,29 @@
 # Religions & Traditions — research and publication status
-Last updated: 20 October 2026
+Last updated: 4 December 2026 (draft research checkpoint; canonical baseline 20 October 2026)
+
+## Active checkpoint — 4 December 2026
+
+**Working branch:** `research/tradition-evidence-batch-20261204`, [draft PR #257](https://github.com/imanisworld/religion-knowledge/pull/257). **Canonical publication counts remain 27 records, 3 narrowly source-linked profiles, 24 without checked public source-specific summaries.** Five research notes exist on this draft; no canonical profile upgrades, site deployment or whole-profile completion have occurred. October baseline below is retained for provenance. Batch notes record prior assistant source checks, not independent specialist approval.
+
+### Batch register (resume here; do not restart)
+
+[Batch 01](2026-12-04-teachings-evidence-batch-01.md) · [Batch 02](2026-12-04-teachings-evidence-batch-02.md) · [Batch 03](2026-12-04-teachings-evidence-batch-03.md) · [Batch 04](2026-12-04-teachings-evidence-batch-04.md) · [Batch 05](2026-12-04-teachings-evidence-batch-05.md)
+
+| Batch | Recorded work to preserve | Remaining bounded work |
+|---|---|---|
+| 01 | Comparison framework and textual calibration (Pauline, Buddhist, Quranic passages); K'iche' creation and colonial recording context | No complete religion-wide profiles or universal conclusion; verify manuscript and historical layers |
+| 02 | Bosman English OCR pp.155–156; Christenson literal translation p.171; Met object 313262 caution; Louvre AO 16636 and KTU 1.6 III translation | Bosman facsimile; specific Maya iconographic continuity; Ugaritic ritual evidence |
+| 03 | Van Dantzig 1703 attribution versus catalogued 1704 Dutch edition; Platvoet creator-conception thesis and exact page locators; Smith–Pitard fourteenth/late-thirteenth-century alternatives | 1703 title page and original Bosman pages; retain unresolved scribal dating |
+| 04 | Rattray 1923 pp.139–143 OCR and explicitly competing Ellis/Rattray/Opoku/Platvoet positions; Opoku via Platvoet only | Original Bosman 1704 pp.137–138 / 1705 pp.146–147; Rattray image and 1927 p.154; Opoku 1978 p.19; pre-contact and modern practice. Access blocked or unresolved; no repeat broad searches |
+| 05 | Princeton 2008-350; Hudson museum object interpretations; Coe pp.167/178; Newberry copy-date distinctions; Molesky-Poz publisher-level ethnographic evidence; 2026 facsimile access | Individual manuscript folios; exact lost-original date; full ethnography and community-specific evidence; distinguish material culture, interpretation and belief |
+
+### Next actions in order
+1. Ugaritic: check ritual texts and exact divine-council passages, other KTU 1.1–1.5 as relevant. Keep existing KTU 1.6 finding, broad artifact date and disputed scribal chronology. Do not redo verified transmission edges without contrary evidence.
+2. Integrate reviewed, bounded findings for these three existing IDs: `trad_akan_traditional_religion`, `trad_kiche_maya_religion`, `trad_late_bronze_canaanite_religion`. Preserve Akan null earliest attestation for the full tripartite system; distinguish Opoku's indirect attribution from direct verification. Narrow Maya continuity claims to identified motifs and objects, preserve copy-date uncertainty, and distinguish cultural access from religious adherence. Keep Ugaritic literary and ritual evidence separate. Unknown/disputed fields may remain explicitly qualified; no invented resolution.
+3. Reconcile with current main and concurrent agents before changing records; preserve unrelated changes. Regenerate the existing profile reader and relevant derived data, validate provenance and tests, review actual browser behavior and applicable publication approval. Update status after integration, merge and deployment separately. Do not claim a gate passed without checking it.
+4. Inventory the remaining 24 canonical IDs and work in batches of three. Recover previously drafted #196 grids where available; don't rebuild duplicate modules or substitute a new chronology for lost provenance. Compare traditions independently by historical context, original teachings, purposes where ascertainable, change, modern interpretations/practice and actual overlaps/differences. Do not impose a salvation framework on every tradition.
+
+**Handoff rule:** at the end of each batch record the file/commit/PR, exact checks and limitations, next action and integration state here and in the relevant root/issue tracking. Reopen completed source work only for new evidence, a detected mistake or a specifically listed source gap. Drafts are research leads, not canonical public evidence. Preserve the consolidation freeze and unrelated UI work. 
 
 ## Scope
 The public Traditions index contains **27 canonical records** in `docs/timeline/data/entities/traditions/`. The new one-at-a-time historical reader is generated from those records in `scripts/build-traditions-profiles.mjs` to `traditions.html`. The existing `catalog.html#traditions` remains an index and links to each profile.
@@ -19,7 +43,7 @@ The public Traditions index contains **27 canonical records** in `docs/timeline/
 5. Record relationships as links to research dossiers; possible common features are not established borrowing or cultural fusion.
 6. Preserve unknowns and explicit evidence limits rather than manufacturing dates for sorting, maps, or public displays.
 
-## Next source-audit queue
+## October baseline source-audit queue (superseded for these three by the active checkpoint above)
 - Check the precise Bosman primary passage and later Rattray/Danquah interpretations against printed pages and Akan scholarship; retain the missing-date status until passage-level proof is obtained.
 - Check manuscript dating, catalog records and selected `Popol Vuh` textual passages against the actual preserved copy; separate nineteenth/twentieth-century editorial reconstructions from manuscript features.
 - Verify specific Ugaritic tablet passages (e.g. KTU 1.1–1.6) and claims about links to early Israelite religion independently, including alternative scholarly interpretations.
@@ -28,4 +52,4 @@ The public Traditions index contains **27 canonical records** in `docs/timeline/
 ## Publication verification
 The site deployment pipeline now includes `tests/traditions-profiles.test.mjs`, generated-page link validation, and `scripts/test-traditions-browser.sh` at 1280×800 and 390×844. Checks passing mean **UI behavior and code validity**, not full source-verification of 27 traditions.
 
-Tracking: [issue #220](https://github.com/imanisworld/religion-knowledge/issues/220) (profiles), [issue #196](https://github.com/imanisworld/religion-knowledge/issues/196) (original comparison grids). Publication branch: `feat/traditions-evidence-profiles-20261020`.
+Tracking: [issue #220](https://github.com/imanisworld/religion-knowledge/issues/220) (profiles), [issue #196](https://github.com/imanisworld/religion-knowledge/issues/196) (original comparison grids). October publication branch: `feat/traditions-evidence-profiles-20261020`; current working research: PR #257.
