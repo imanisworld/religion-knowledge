@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import { withReadingPreferences } from '../scripts/public-reader-ui.mjs';
 
 const pages = ['prophecy-audit.html','gender-over-time.html','patterns-synthesis.html',
   'translation-evidence.html','personal-belief-history.html'];
@@ -121,4 +122,14 @@ test('every built library page inherits the shared reading settings script', () 
   assert.match(shell, /data-rk-text="larger"/);
   assert.match(shell, /data-rk-spacing="wide"/);
   assert.match(shell, /data-rk-width="narrow"/);
+});
+
+
+test('shared public UI enhancement is idempotent and rejects duplicate or malformed pages', () => {
+  const page='<html><body><main>Example</main></body></html>';
+  const enhanced=withReadingPreferences(page);
+  assert.equal(withReadingPreferences(enhanced),enhanced);
+  assert.equal(enhanced,'<html><body><main>Example</main><script src="reading-preferences.js"></script>\n</body></html>');
+  assert.throws(()=>withReadingPreferences('<html>'),/body terminator/);
+  assert.throws(()=>withReadingPreferences(enhanced.replace('</body>','<script src="reading-preferences.js"></script></body>')),/Duplicate/);
 });

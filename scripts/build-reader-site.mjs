@@ -5,6 +5,7 @@ import { buildSearchIndex } from './build-search-index.mjs';
 import { buildPublicCatalog } from './build-public-catalog.mjs';
 import { buildTraditionsPage } from './build-traditions-profiles.mjs';
 import { buildRoadmapPage } from './build-public-roadmap.mjs';
+import { withReadingPreferences } from './public-reader-ui.mjs';
 
 const RESEARCH_READERS = [
   ['master-notes.html', 'Study Notes', 'The full study — audits, corrections, and the reading in progress.'],
@@ -489,8 +490,7 @@ for (const file of fs.readdirSync(output).filter(name => name.endsWith('.html'))
     throw new Error('Public page missing shared library UI: ' + file);
   }
   // A single built-site enhancement is inherited by old and new pages alike.
-  if (!/<\/body>/i.test(html)) throw new Error('Public page missing body terminator: ' + file);
-  fs.writeFileSync(path.join(output, file), html.replace(/<\/body>/i, '<script src="reading-preferences.js"></script>\n</body>'), 'utf8');
+  fs.writeFileSync(path.join(output, file), withReadingPreferences(html), 'utf8');
 }
 
 // Build search index from the reader HTML files already copied to dist
