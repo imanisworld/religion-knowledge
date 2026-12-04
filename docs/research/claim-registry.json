@@ -8745,5 +8745,285 @@
         }
       ]
     }
+  },
+  {
+    "claim_id": "MN-AMOS5-001",
+    "claim_text": "Amos 5:7–24 condemns oppression and corruption, rejects the addressed worship, and foregrounds justice and righteousness.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Amos 5:7–24, NABRE",
+        "locator": "https://bible.usccb.org/bible/amos/5"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s3-4"
+      }
+    ],
+    "notes": "No Hebrew collation or ranking among prophets.",
+    "counterargument": "The passage's critique does not alone establish abolition of the entire ritual system.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Received English text",
+      "limitations": "No Hebrew collation or ranking among prophets.",
+      "competing_views": "The passage's critique does not alone establish abolition of the entire ritual system.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Amos 5:7–24, NABRE; https://bible.usccb.org/bible/amos/5"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "MN-JONAH-001",
+    "claim_text": "Jonah 3:5–10 and 4:1–11 narrate Nineveh's repentance, withdrawal of threatened punishment, Jonah's anger and God's concern for the city.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Jonah 3:5–10, NABRE",
+        "locator": "https://bible.usccb.org/bible/jonah/3"
+      },
+      {
+        "source": "Jonah 4:1–11, NABRE",
+        "locator": "https://bible.usccb.org/bible/jonah/4"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s3-5"
+      }
+    ],
+    "notes": "No independent historical verification, genre/date adjudication or universalism ranking.",
+    "counterargument": "The narrative can be interpreted in different ways; concern for Nineveh does not settle all questions about the book's theology.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Narrative in the received English translation",
+      "limitations": "No independent historical verification, genre/date adjudication or universalism ranking.",
+      "competing_views": "The narrative can be interpreted in different ways; concern for Nineveh does not settle all questions about the book's theology.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Jonah 3:5–10, NABRE; https://bible.usccb.org/bible/jonah/3"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Jonah 4:1–11, NABRE; https://bible.usccb.org/bible/jonah/4"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "MN-JOHNEXP-001",
+    "claim_text": "Reinhartz (2018) recounts her rejection of Martyn's community-expulsion hypothesis; de Boer (2020) retains a version of it and Cirafesi (2023) proposes an assembly-politics framework.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Adele Reinhartz, Reflections on My Journey with John (2018)",
+        "locator": "https://www.ancientjewreview.com/read/2018/2/24/reflections-on-my-journey-with-john-a-retrospective-from-adele-reinhartz; discussion of revised hypothesis",
+        "stance": "supports"
+      },
+      {
+        "citation": "Martinus C. de Boer, Expulsion from the Synagogue, NTS 66 (2020), 367–391",
+        "locator": "https://doi.org/10.1017/S0028688519000535; publisher abstract",
+        "stance": "supports"
+      },
+      {
+        "citation": "Wally V. Cirafesi, Rethinking John and the Synagogue, JBL 142 (2023), 677–697",
+        "locator": "https://portal.research.lu.se/en/publications/rethinking-john-and-the-synagogue-in-light-of-expulsion-from-publ/; repository abstract, DOI 10.15699/jbl.1424.2023.7",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s8"
+      },
+      {
+        "file": "master-notes.html",
+        "anchor": "#s8-5"
+      }
+    ],
+    "notes": "Neither journal article in full nor Reinhartz's monograph reviewed; no reconstruction adjudicated.",
+    "counterargument": "Martyn's model remains influential and competing alternatives are not automatically superior.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Reports of named scholarly positions only",
+      "limitations": "Neither journal article in full nor Reinhartz's monograph reviewed; no reconstruction adjudicated.",
+      "competing_views": "Martyn's model remains influential and competing alternatives are not automatically superior.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "https://www.ancientjewreview.com/read/2018/2/24/reflections-on-my-journey-with-john-a-retrospective-from-adele-reinhartz; discussion of revised hypothesis"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "abstract",
+          "supports_claim": true,
+          "checked_scope": "https://doi.org/10.1017/S0028688519000535; publisher abstract"
+        },
+        {
+          "kind": "secondary",
+          "index": 2,
+          "access": "abstract",
+          "supports_claim": true,
+          "checked_scope": "https://portal.research.lu.se/en/publications/rethinking-john-and-the-synagogue-in-light-of-expulsion-from-publ/; repository abstract, DOI 10.15699/jbl.1424.2023.7"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "MN-JOHN10-001",
+    "claim_text": "John 10:1–6 uses shepherd and sheepfold imagery and identifies it as figurative speech in NABRE.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "John 10:1–6, NABRE",
+        "locator": "https://bible.usccb.org/bible/john/10"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s8-1"
+      }
+    ],
+    "notes": "No Greek collation or complete Gospel genre survey.",
+    "counterargument": "Whether to classify it as a parable depends on genre definition.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Received English discourse",
+      "limitations": "No Greek collation or complete Gospel genre survey.",
+      "competing_views": "Whether to classify it as a parable depends on genre definition.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "John 10:1–6, NABRE; https://bible.usccb.org/bible/john/10"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "MN-JOHN5-001",
+    "claim_text": "John 5:24–25 describes present eternal life while 5:28–29 describes a future resurrection and judgment.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "John 5:24–29, NABRE",
+        "locator": "https://bible.usccb.org/bible/john/5"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s8-6"
+      }
+    ],
+    "notes": "No Greek collation or historical determination of the causes of Johannine theology.",
+    "counterargument": "Interpretations of present and future eschatology differ; the passage does not establish the historical causal role of delay.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Received English passage",
+      "limitations": "No Greek collation or historical determination of the causes of Johannine theology.",
+      "competing_views": "Interpretations of present and future eschatology differ; the passage does not establish the historical causal role of delay.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "John 5:24–29, NABRE; https://bible.usccb.org/bible/john/5"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "MN-DEUT30-001",
+    "claim_text": "Deuteronomy 30:1–6 envisages return after dispersion, restoration, compassion and circumcision of the heart.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Deuteronomy 30:1–6, NABRE",
+        "locator": "https://bible.usccb.org/bible/deuteronomy/30"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s9-6-5"
+      }
+    ],
+    "notes": "No Hebrew collation, composition dating or proof of historical fulfillment.",
+    "counterargument": "Literary restoration language does not resolve the date of composition or all covenant interpretations.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Received English covenant passage",
+      "limitations": "No Hebrew collation, composition dating or proof of historical fulfillment.",
+      "competing_views": "Literary restoration language does not resolve the date of composition or all covenant interpretations.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Deuteronomy 30:1–6, NABRE; https://bible.usccb.org/bible/deuteronomy/30"
+        }
+      ]
+    }
   }
 ]
