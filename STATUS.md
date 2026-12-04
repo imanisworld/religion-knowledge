@@ -26,6 +26,8 @@
 
 ## Website audit checkpoint — 4 December 2026 (US Eastern)
 
+**Pilot follow-up — 4 Dec 2026:** #262 merged at `6f46c226`; #265 retargeted to main, still draft. Candidate adds explicit `correctionStatus` for §12.4, visible Search result label independent of snippet truncation, direct section-anchor navigation without global highlight jumps, and dedicated regression CI step. This is scoped to the mapped section; ordinary results retain their current behavior. Targeted source/index consistency checked. Full generation, CI and rendered browser confirmation remain gates. No new historical claims, audit deletions, or publication-status changes. Do not expand the pilot before these gates.
+
 **Implementation candidate (4 Dec 2026):** AUD-013/014 bounded pilot for Observations §12.4 on branch `audit/corrected-first-pilot-20261204`, stacked on reconciled handoff #262. The reader generator applies an explicit section mapping: current disputed interpretation first, superseded wording in a closed historical disclosure, existing dated audit unchanged. Search uses only that current summary with a flag. Canonical Markdown and normalized app data unchanged. Generated reader/index prepared deterministically from the baseline with matching transformation; regression tests added. Full Node CI, browser testing and review still required; no merge/deploy/visual verification. Other sections and multiple-audit mappings remain open. Do not generalize blindly or restart this pilot.
 
 **Read first:** [Website audit and agent handoff](docs/ui/website-audit-20261204.md). Baseline `58a4907`; documentation of completed inspection and open defects only. This supplements the October checkpoint below and does not invalidate prior deployed fixes or change research approval status.

@@ -86,6 +86,7 @@ function extractSections(html, filename, docTitle) {
       title: h.title,
       text: text.slice(0, 600),
       flag: current !== null,
+      ...(current !== null ? { correctionStatus: 'current-disputed' } : {}),
     });
   }
   return entries;

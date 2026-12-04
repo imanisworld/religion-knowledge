@@ -36,3 +36,15 @@ test('mapping fails closed on a missing or changed source and leaves other files
   assert.equal(applyCurrentConclusions('field-guide.html',original),html);
   assert.throws(()=>applyCurrentConclusions('field-guide.html',original.replace('Specific deadlines. Both passed without fulfillment.','Changed original claim.')),/source changed/);
 });
+
+
+test('corrected Search results display explicit evidence status and retain the exact section link', () => {
+  const entries = JSON.parse(fs.readFileSync('search-index.json','utf8'));
+  const corrected = entries.filter(e => e.correctionStatus);
+  assert.deepEqual(corrected.map(e => [e.url,e.correctionStatus]), [['field-guide.html#s12-4','current-disputed']]);
+  const searchPage = fs.readFileSync('search.html','utf8');
+  assert.ok(searchPage.includes("rec.correctionStatus === 'current-disputed'"));
+  assert.ok(searchPage.includes('Audit correction · disputed interpretation'));
+  assert.ok(searchPage.includes('const destUrl = hlParam && !rec.correctionStatus'));
+  assert.ok(searchPage.includes('rec.flag ?'));
+});
