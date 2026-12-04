@@ -8,7 +8,7 @@
     "Horn of Africa/Aksum"
   ],
   "dating": {
-    "dating_summary": "A hard external terminus ante quem of 356 CE (Constantius II's letter, preserved in Athanasius) confirms Ezana was reigning and Christian by that date; the precise conversion year within the preceding ~15-20-year window (mid-330s-340s CE) remains disputed, not fixed.",
+    "dating_summary": "Fourth-century royal inscriptions explicitly invoke Christian language, and the letter preserved by Athanasius documents churches and episcopal authority. The exact conversion year and spread beyond the court remain unresolved.",
     "earliest_archaeological_evidence": {
       "range": null,
       "note": "Ezana's coinage transitions from disc-and-crescent to an explicit cross — one of the earliest states anywhere to place a Christian symbol on its own coinage. Whether the numismatic transition was abrupt or gradual (transitional hybrid issues) is itself disputed across the sources found in this research pass and was not resolved to academic-source confidence."
@@ -19,15 +19,11 @@
         "latest": 357,
         "precision": "YEAR"
       },
-      "note": "Emperor Constantius II's letter to \"Aizanas and Sazanas\" (Ezana and co-ruler Saizana), preserved in Athanasius, Apologia ad Constantium (c. 356/357 CE), demanding Frumentius be sent to Alexandria for re-examination — independently confirms Ezana reigning and Christian by this date."
+      "note": "The historical dating of Constantius II’s letter is conventionally placed around 356–357 CE; A. K. Irvine and Sergew Hable-Selassie give 356. Athanasius, Apologia ad Constantium §31, explicitly names the addressees and churches, but the section itself does not date the letter or establish the ruler’s conversion year."
     },
     "surviving_manuscript_date": {
-      "range": {
-        "earliest": 402,
-        "latest": 403,
-        "precision": "YEAR"
-      },
-      "note": "Rufinus of Aquileia, continuation of Eusebius's Ecclesiastical History (Books 10-11), written c. 402-403 CE, states he heard the Frumentius account directly from Aedesius, Frumentius's companion, whom he met at Tyre — one source-remove from an eyewitness, within roughly 60-70 years of the events."
+      "range": null,
+      "note": "The c.402–403 CE date previously entered here refers to the estimated composition of Rufinus’s continuation of Ecclesiastical History, not the physical date of a surviving manuscript. Manuscript witness dating and Rufinus’s account remain unchecked in this batch."
     },
     "estimated_composition": {
       "range": null,
@@ -58,5 +54,54 @@
       "claim_id": "claim_aksum_state_adoption"
     }
   ],
-  "notes": "This entity covers only the 4th-century conversion moment, not the later development of the distinctive Ethiopian Orthodox Tewahedo Church (a separate, much larger topic outside this batch's scope). No strong academic source was found directly tracing continuity from the pagan Mahrem/Astar/Beher-Meder complex into later Ethiopian Christian liturgy/theology — do not assert such continuity. The church's distinctive Old-Testament-inflected practices (dual Sabbath, dietary law, circumcision, Ark theology) are generally attributed by scholarship (Bowersock, The Throne of Adulis, Oxford UP 2013) to separate Judaic/South Arabian cultural contact, not to pagan-Aksumite continuity."
+  "notes": "The historical focus of this entity remains the fourth-century conversion period. Binyam and Krebs (2024), pp.16–19, interpret differences in royal inscription language as audience-sensitive religious statecraft. Private motives, pace of conversion and exact chronology remain uncertain. Later Ethiopian Orthodox worship at Aksum is separately documented in the cited 2022 and 2026 reports. Direct descent of a particular liturgical practice from the ancient Mahrem/Astar/Beher-Meder complex has not been established here. The previous Bowersock citation concerning Judaic/South Arabian contact and later practices remains a research lead; the relevant passages and competing interpretations were not checked in this pass. No claim about the historical location of the Ark or an apostolic founding date.",
+  "source_links": [
+    {
+      "label": "Athanasius, Apologia ad Constantium §31 (English translation)",
+      "url": "https://www.newadvent.org/fathers/2813.htm",
+      "supports": "Section 31 read directly in English translation, confirming the prior staged dossier. Original language and manuscript tradition remain unchecked. The letter documents ecclesiastical institutions and a demand, not compliance or an exact conversion date."
+    },
+    {
+      "label": "Binyam and Krebs, “Ethiopia” and the World, 330–1500 CE (2024)",
+      "url": "https://www.academia.edu/119002798/_Ethiopia_and_the_World_330_1500_CE",
+      "supports": "Online scholarly transcription and translation read at pp.18–19; original inscription and critical edition not independently inspected. This is explicit royal Christian language, not proof of universal conversion."
+    },
+    {
+      "label": "Metropolitan Museum of Art, Foundations of Aksumite Civilization and Its Christian Legacy (2000)",
+      "url": "https://www.metmuseum.org/essays/foundations-of-aksumite-civilization-and-its-christian-legacy-1st-7th-century",
+      "supports": "Curatorial essay read directly. The two staged British Museum object pages were inaccessible, and no specific anonymous coin is attributed to Ezana. The timing and pace of the coin transition remain uncertain."
+    },
+    {
+      "label": "Africanews, report on Aksum Orthodox festival (1 December 2026)",
+      "url": "https://www.africanews.com/amp/2026/12/01/in-shadow-of-war-thousands-gather-in-ethiopias-axum-for-orthodox-festival/",
+      "supports": "Africanews report dated 1 December 2026 and Ethiopian News Agency report dated 30 November 2022 directly read. Documents later Ethiopian Orthodox worship at the ancient city, not identical fourth-century practice, an unbroken institutional history, attendance estimates or the historical truth of Ark and Acts traditions. Distinguish contemporary reporting from specialist research."
+    },
+    {
+      "label": "Ethiopian News Agency, Axum Tsion Mariam annual feast (30 November 2022)",
+      "url": "https://www.ena.et/web/eng/w/en_40708",
+      "supports": "Directly read dated report about the Orthodox feast in Aksum; contemporary event, not evidence for its ancient origin."
+    }
+  ],
+  "public_profile_facts": [
+    {
+      "statement": "Athanasius preserves a letter from Constantius to the Aksumite rulers Aezanes and Sazanes referring to their churches and requiring Bishop Frumentius to submit to episcopal examination in Egypt.",
+      "source_url": "https://www.newadvent.org/fathers/2813.htm",
+      "evidence_scope": "Section 31 read directly in English translation, confirming the prior staged dossier. Original language and manuscript tradition remain unchecked. The letter documents ecclesiastical institutions and a demand, not compliance or an exact conversion date."
+    },
+    {
+      "statement": "The Greek royal inscription RIÉ 271 invokes the Father, Son and Holy Spirit, attributes the kingdom’s preservation to faith in Christ, and identifies Ezana as Christ’s servant.",
+      "source_url": "https://www.academia.edu/119002798/_Ethiopia_and_the_World_330_1500_CE",
+      "evidence_scope": "Online scholarly transcription and translation read at pp.18–19; original inscription and critical edition not independently inspected. This is explicit royal Christian language, not proof of universal conversion."
+    },
+    {
+      "statement": "The Metropolitan Museum of Art describes the replacement of disc-and-crescent imagery on Ezana’s coins by the Christian cross.",
+      "source_url": "https://www.metmuseum.org/essays/foundations-of-aksumite-civilization-and-its-christian-legacy-1st-7th-century",
+      "evidence_scope": "Curatorial essay read directly. The two staged British Museum object pages were inaccessible, and no specific anonymous coin is attributed to Ezana. The timing and pace of the coin transition remain uncertain."
+    },
+    {
+      "statement": "Reporting in 2022 and 2026 documents Ethiopian Orthodox Christians celebrating the feast of Saint Mary of Zion in Aksum, in northern Ethiopia.",
+      "source_url": "https://www.africanews.com/amp/2026/12/01/in-shadow-of-war-thousands-gather-in-ethiopias-axum-for-orthodox-festival/",
+      "evidence_scope": "Africanews report dated 1 December 2026 and Ethiopian News Agency report dated 30 November 2022 directly read. Documents later Ethiopian Orthodox worship at the ancient city, not identical fourth-century practice, an unbroken institutional history, attendance estimates or the historical truth of Ark and Acts traditions. Distinguish contemporary reporting from specialist research."
+    }
+  ]
 }

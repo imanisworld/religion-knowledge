@@ -9,18 +9,14 @@
     "Australia"
   ],
   "dating": {
-    "dating_summary": "Regional human occupation of Arnhem Land (Madjedbebe, contested ~65,000 BP) is evidence about the region, not about any specific Yolŋu ceremonial content; the earliest outsider documentation of Yolŋu religious practice specifically is Lloyd Warner's 1926-29 fieldwork, published 1937; the tradition's own internal claim is explicitly atemporal (Wangarr is not \"in the past\" in a linear sense); no independently verified oral-transmission-depth estimate exists for this tradition's specific narrative content.",
+    "dating_summary": "Public museum documentation of Yolŋu art connects ancestral law, identity, Country and spiritual meaning. Earlier regional occupation dates and particular oral teachings have different evidence bases.",
     "earliest_archaeological_evidence": {
       "range": null,
       "note": "Madjedbebe rock shelter optical dating: Clarkson et al., \"Human occupation of northern Australia by 65,000 years ago,\" Nature 547 (2017): 306-310, proposes ~65,000 BP; contested on sediment-taphonomy grounds against earlier ~50,000-60,000 BP thermoluminescence dates (Roberts, Jones & Smith, 1990). DISPUTED, and in any case this dates regional human presence, NOT any specific Yolŋu ceremony or narrative — do not conflate."
     },
     "earliest_written_attestation": {
-      "range": {
-        "earliest": 1937,
-        "latest": 1937,
-        "precision": "YEAR"
-      },
-      "note": "W. Lloyd Warner, A Black Civilization: A Social Study of an Australian Tribe (New York: Harper, 1937), from fieldwork 1926-29 (under Warner's \"Murngin\" terminology, now superseded)."
+      "range": null,
+      "note": "Warner 1937 publication and later ethnography are leads; no verified first religious passage."
     },
     "surviving_manuscript_date": {
       "range": null,
@@ -33,7 +29,7 @@
     },
     "tradition_internal_claim": {
       "range": null,
-      "note": "Wangarr denotes both the ancestral beings and an ancestral era that is not confined to \"the past\" but continues to structure the present — internally resists linear-date framing by its own logic."
+      "note": "The National Museum of Australia attributes spiritual meanings of art to ancestral beings (wangarr) in its Yalangbara exhibition. Specific clan narratives and designs not reproduced."
     },
     "estimated_oral_origin": {
       "range": null,
@@ -42,5 +38,24 @@
     }
   },
   "relationships": [],
-  "notes": "Structuring principle: Dhuwa and Yirritja, exogamous patrilineal moieties dividing the entire cosmos (clans, languages, land, water, celestial phenomena) — nothing is moiety-neutral. Terms: Wangarr (ancestral beings/era), märr (spiritual power in land, a Yolŋu analogue to Pacific \"mana\" — Bentley James, in Strings of Connectedness, ANU Press, 2015), madayin (customary law, used in the Milirrpum judgment). Note on Stanner's \"The Dreaming\": his foundational essay (Australian Signpost, ed. Hungerford, Melbourne: F.W. Cheshire, 1956, pp. 51-65 — not 1953/Traditional Aboriginal Society as sometimes cited) drew on his own Murinbata (Daly River) fieldwork, NOT Yolŋu material — the \"Dreaming\" gloss now conventionally applied to Wangarr is a later interpretive overlay from a different region's ethnography, not an original Yolŋu-sourced concept. See claim_jukurrpa_terminology_and_dreaming_gloss_critique for the general critique of this gloss."
+  "notes": "The Yalangbara exhibition includes named community voices and curatorial interpretation. Earlier moiety and terminology details remain separately checkable leads. No restricted artwork, stories or designs reproduced.",
+  "source_links": [
+    {
+      "label": "National Museum of Australia, Yalangbara: Art and meaning",
+      "url": "https://www.nma.gov.au/exhibitions/yalangbara/art-meaning",
+      "supports": "Directly read Political meanings section, including a named community artist's explanation. Scope: exhibition context, no claim that every clan follows identical practices or permission to copy designs."
+    }
+  ],
+  "public_profile_facts": [
+    {
+      "statement": "The National Museum of Australia’s Yalangbara exhibition describes Yolŋu art as expressing social identity, ancestral law and rights to land, with distinct clan patterns.",
+      "source_url": "https://www.nma.gov.au/exhibitions/yalangbara/art-meaning",
+      "evidence_scope": "Directly read Political meanings section, including a named community artist's explanation. Scope: exhibition context, no claim that every clan follows identical practices or permission to copy designs."
+    },
+    {
+      "statement": "The same exhibition attributes the spiritual significance of the shimmering appearance of certain paintings to ancestral power associated with wangarr.",
+      "source_url": "https://www.nma.gov.au/exhibitions/yalangbara/art-meaning",
+      "evidence_scope": "Directly read Painting and aesthetics section; curatorial interpretation citing Morphy. No ritual instructions, specific patterns or claim of supernatural efficacy."
+    }
+  ]
 }

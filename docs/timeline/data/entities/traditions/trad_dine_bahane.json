@@ -9,30 +9,18 @@
     "North America"
   ],
   "dating": {
-    "dating_summary": "A living oral/ceremonial tradition with no fixed composition date; outsider documentation begins with 17th-century Spanish colonial political references (1626) and matures into substantive religious ethnography only in the late 19th century (Washington Matthews, 1897), followed by 20th-century academic codification. The tradition's own internal framing is cyclical, organized around sequential world-emergence, not linear historical composition. Archaeological anchor for the culture bearing the tradition: earliest confidently-dated Navajo presence in Dinétah, c. 1450-1525 CE.",
+    "dating_summary": "Diné public legal and cultural sources describe spiritual values, elders' responsibilities and the restoration of harmony as living principles. Specific emergence narratives have no independently established origin date.",
     "earliest_archaeological_evidence": {
-      "range": {
-        "earliest": 1450,
-        "latest": 1525,
-        "precision": "CENTURY"
-      },
-      "note": "Confirmed Navajo material presence (forked-stick hogans) in Dinétah, dendrochronologically dated (Ronald H. Towner, Defending Dinétah, University of Utah Press, 2003). This dates the people, not directly the religious content; sandpainting-related ceremonial objects appear in the archaeological record at Pueblo/Navajo shared cache sites only after 1680 contact."
+      "range": null,
+      "note": "Diné settlement archaeology is cultural context; no specific first evidence of this religious complex checked."
     },
     "earliest_written_attestation": {
-      "range": {
-        "earliest": 1626,
-        "latest": 1897,
-        "precision": "CENTURY"
-      },
-      "note": "Spanish colonial references to \"Apaches de Nabaju\" begin 1626 (Fray Gerónimo de Zárate Salmerón) — ethnic/political references, not religious ethnography. The earliest substantive outsider religious/ceremonial ethnography is Washington Matthews, Navaho Legends (American Folklore Society, 1897), containing \"The Navaho Origin Legend,\" from his 1880s-1890s fieldwork."
+      "range": null,
+      "note": "1626 Spanish references concern people, not necessarily religion; Matthews 1897 is a later research lead, not a checked earliest specific attestation."
     },
     "surviving_manuscript_date": {
-      "range": {
-        "earliest": 1897,
-        "latest": 1979,
-        "precision": "CENTURY"
-      },
-      "note": "Washington Matthews, Navaho Legends (1897); Father Berard Haile recorded numerous chantway texts across the early-to-mid 20th century; Gladys A. Reichard, Navaho Religion: A Study of Symbolism, 2 vols. (Bollingen Series/Pantheon Books, 1950). Paul G. Zolbrod's Diné Bahaneʼ: The Navajo Creation Story (University of New Mexico Press, 1984) is a literary re-rendering built on Matthews's 1897 material, not an independent primary source."
+      "range": null,
+      "note": "Matthews, Haile, Reichard and Zolbrod publication dates are not surviving manuscript dates; individual witnesses and permissions unchecked."
     },
     "estimated_composition": {
       "range": null,
@@ -41,14 +29,38 @@
     },
     "tradition_internal_claim": {
       "range": null,
-      "note": "The emergence narrative frames time through a sequence of prior worlds (commonly four, though tellings vary) ascended through due to disorder in each, arriving at the present \"Glittering World.\" Navajo cosmological time is characterized by specialists (Sam Gill) as fundamentally cyclical/recurrent rather than linear — ritual reenacts and renews cosmogonic events rather than treating them as closed past events."
+      "note": "Public Diné Fundamental Law refers to spiritual teachings and the Holy People. Specific sacred emergence stories are not reproduced; variation, dates and permission require separate checks."
     },
     "estimated_oral_origin": {
       "range": null,
-      "method": "No independent method (linguistic paleography, motif-comparison chronology) was located to date the oral tradition's origin separately from the ethnic migration date (c. 1450-1525) — any dating of the narrative's own origin collapses into dating Diné presence in Dinétah generally, since the narrative is tied to specific Dinétah geography.",
+      "method": "Unknown; settlement and migration dates cannot establish oral origin.",
       "confidence": "UNKNOWN"
     }
   },
   "relationships": [],
-  "notes": "Category tag \"animism + mixed\" rather than a forced polytheism/monotheism label: scholarship (Sam Gill, Gladys Reichard) frames the tradition as an integrated cosmological-ritual system oriented around restoring hózhǫ́ (harmony/balance) via a complex pantheon of Holy People (Diyin Dinéʼé), resisting a straightforward Greco-Roman-style \"polytheism\" label. Migration/arrival timing of the Diné into the Southwest is itself genuinely contested — see claim_dine_migration_dating."
+  "notes": "Public Diné legal account and Peacemaking description document values and current institutional expressions. Earlier specific narrative and theological claims require source/community review; no restricted details reproduced.",
+  "source_links": [
+    {
+      "label": "Judicial Branch of the Navajo Nation, The Fundamental Laws of the Diné",
+      "url": "https://courts.navajo-nsn.gov/dine.htm",
+      "supports": "Official public legal text directly read; provisions articulate community governance and rights, not the beliefs of all individuals or an ancient origin date."
+    },
+    {
+      "label": "Tribal Justice, Navajo Nation Peacemaking Program",
+      "url": "https://tribaljustice.org/places/traditional-practices/navajo-nation-peacemaking-program/",
+      "supports": "Public program account directly read; documents a modern institutional application of traditional values, not a claim of uniform practice or ancient chronology."
+    }
+  ],
+  "public_profile_facts": [
+    {
+      "statement": "The Navajo Nation’s published Fundamental Laws recognize elders and medicine people as teachers of traditional values and call for preservation of spiritual healing, prayer and respect for different religious beliefs.",
+      "source_url": "https://courts.navajo-nsn.gov/dine.htm",
+      "evidence_scope": "Official public legal text directly read; provisions articulate community governance and rights, not the beliefs of all individuals or an ancient origin date."
+    },
+    {
+      "statement": "The Tribal Justice account of the Navajo Nation Peacemaking Program describes its aim as resolving conflicts through harmony, respect, responsibility and consensus.",
+      "source_url": "https://tribaljustice.org/places/traditional-practices/navajo-nation-peacemaking-program/",
+      "evidence_scope": "Public program account directly read; documents a modern institutional application of traditional values, not a claim of uniform practice or ancient chronology."
+    }
+  ]
 }

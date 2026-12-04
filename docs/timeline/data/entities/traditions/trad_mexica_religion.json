@@ -9,14 +9,10 @@
     "Mesoamerica"
   ],
   "dating": {
-    "dating_summary": "A tradition with genuinely deep Mesoamerican-regional roots (Teotihuacan/Toltec, extending back over a millennium) fused with a much younger, politically-engineered Mexica state cult (imperial Huitzilopochtli elevation, mid-15th century) known to us almost entirely through post-conquest, missionary-mediated ethnography (Sahagún) and at least one disputed-date pictorial manuscript (Codex Borbonicus).",
+    "dating_summary": "Mexica state ritual is documented at Tenochtitlan's Templo Mayor and in later colonial-era records produced with Nahua contributors. Earlier regional traditions and later historical interpretations require distinct evidence. The origin date of the full religious system remains unresolved.",
     "earliest_archaeological_evidence": {
-      "range": {
-        "earliest": -200,
-        "latest": 1521,
-        "precision": "MILLENNIUM"
-      },
-      "note": "The broader Mesoamerican religious substrate (feathered-serpent iconography, rain-deity worship, ballgame-cosmology) traces to Teotihuacan (Classic period, pre-900 CE) and was transmitted via the Toltecs to the Mexica, who explicitly claimed Toltec/Teotihuacan cultural inheritance as a legitimacy strategy. The earliest clearly Mexica-specific cultic evidence is the Templo Mayor's first construction phase at the city's 1325 founding (no surviving physical remains; second, stone-built phase pre-dates 1428)."
+      "range": null,
+      "note": "INAH assigns specific funerary urns to Templo Mayor Stage II, approximately 1390 CE, and offering 41 to Stage IV-b, approximately 1470. These are dates of identified archaeological contexts, not the first Mexica ritual or the origin of broader Mesoamerican religion."
     },
     "earliest_written_attestation": {
       "range": null,
@@ -24,28 +20,20 @@
     },
     "surviving_manuscript_date": {
       "range": {
-        "earliest": 1545,
-        "latest": 1585,
-        "precision": "CENTURY"
+        "earliest": 1577,
+        "latest": 1577,
+        "precision": "YEAR"
       },
-      "note": "The dominant surviving primary source is Bernardino de Sahagún's Florentine Codex (Historia General de las Cosas de Nueva España, compiled 1545-1585, principal redaction 1575-1577) — Spanish-Franciscan-mediated ethnography via structured interviews with Nahua elder informants decades after conquest, explicitly framed by Sahagún as an aid to evangelization. A genuine collaborative indigenous-authored source, but not a neutral pre-contact document."
+      "note": "Getty's scholarly account identifies the extant Florentine Codex as completed in 1577 by Sahagún and Indigenous authors and artists. Specific religious folios were not directly examined in this batch; the earlier Codex Borbonicus date remains unresolved."
     },
     "estimated_composition": {
-      "range": {
-        "earliest": 1350,
-        "latest": 1487,
-        "precision": "CENTURY"
-      },
-      "method": "Core mythic/ritual complex (Huitzilopochtli cult, tzompantli practice, calendar rites) estimated by archaeology to have crystallized in Tenochtitlan by the mid-to-late 14th-15th century, with the imperial-patron elevation of Huitzilopochtli specifically datable to the Tlacaelel-era reforms (mid-15th century).",
+      "range": null,
+      "method": "Specific alleged reform dates and an origin date for the whole religious system require separately verified evidence.",
       "disputed": true
     },
     "tradition_internal_claim": {
-      "range": {
-        "earliest": 1111,
-        "latest": 1111,
-        "precision": "YEAR"
-      },
-      "note": "Mexica origin narratives (Aztlán departure, Huitzilopochtli-directed migration, the eagle-on-cactus omen at Tenochtitlan's founding) are preserved only in post-conquest sources and place the Aztlán departure conventionally at c. 1111 CE in later chronicles. This internal claim cannot be independently verified pre-conquest and was itself reshaped by Tlacaelel's documented mid-15th-century historical revisionism (credited, with moderate confidence, with ordering the burning of earlier codices to rewrite Mexica origin history for imperial ideology) — materially undermining the internal claim as reliable early-dating evidence."
+      "range": null,
+      "note": "Earlier notes cite a conventional 1111 CE Aztlán departure date in later chronicles; exact chronicle and passage unverified. Migration accounts and Tlacaelel historical-reform interpretation require separate source checks."
     },
     "estimated_oral_origin": {
       "range": null,
@@ -54,5 +42,34 @@
     }
   },
   "relationships": [],
-  "notes": "Category tags: polytheism is the standard classification (Huitzilopochtli/war-sun, Tlaloc/rain, Tezcatlipoca/night-fate, Quetzalcoatl/wind-knowledge, etc.), but specialists also document an elite/priestly monistic-philosophical layer (the concept of teotl, a diffuse sacred force, and the god-title Ometeotl/Tloque Nahuaque) approaching philosophical pantheism among educated elites/priests, coexisting with popular polytheism among commoners — both tags included; \"monotheism\" is explicitly rejected as a fringe/apologetic-adjacent claim not supported by mainstream Mesoamericanist consensus. The imperial-cult elevation of Huitzilopochtli functions as a practical henotheism in state-ritual context specifically, without denying other gods' existence. Contemporary Nahua communities today (millions of speakers, direct linguistic/cultural though not political descendants of the Mexica) maintain living syncretic religious practice (Catholic-plus-pre-Hispanic ritual elements, e.g. Huasteca-region paper-cutting ritual specialists with genuine apprenticeship-gated restricted knowledge) — this is modern lived Nahua practice, genealogically and cosmologically connected but discontinuous with the destroyed 1521 imperial state cult, and should not be treated as either a purely dead tradition or a direct 1:1 continuation."
+  "notes": "Templo Mayor and colonial manuscript findings are source-specific. Earlier claims about pantheism, teotl, Ometeotl, elite/commoner beliefs, Toltec transmission, imperial reforms and modern Nahua practices remain research leads. No population-wide classification or direct continuity established. Do not reproduce restricted ritual knowledge.",
+  "source_links": [
+    {
+      "label": "Eduardo Matos Moctezuma, The Templo Mayor Museum, INAH, adapted from Obras maestras del Templo Mayor (2005)",
+      "url": "https://lugares.inah.gob.mx/en/node/5284",
+      "supports": "Museum exhibition text directly read, opening and Tlaloc sections; the named temple's cults do not represent every household or community."
+    },
+    {
+      "label": "Kim N. Richter, Alicia Maria Houtrouw and Joshua Fitzgerald, Competing Narratives on the Conquest of Mexico and the Fall of the Aztec Empire, Getty (2020; updated 2023)",
+      "url": "https://www.getty.edu/news/competing-narratives-about-the-conquest-of-mexico-and-the-fall-of-the-aztec-empire/",
+      "supports": "Directly read scholarly overview and manuscript attribution; individual religious folios not examined, LOC access blocked and digital interface did not return folio text. Colonial context and Indigenous collaboration preserved."
+    }
+  ],
+  "public_profile_facts": [
+    {
+      "statement": "INAH describes the Templo Mayor’s two shrines as dedicated to Huitzilopochtli, associated with warfare, and Tlaloc, associated with rain and sustenance.",
+      "source_url": "https://lugares.inah.gob.mx/en/node/5284",
+      "evidence_scope": "Museum exhibition text directly read, opening and Tlaloc sections; the named temple's cults do not represent every household or community."
+    },
+    {
+      "statement": "INAH assigns funerary urns to Templo Mayor Stage II (approximately 1390 CE) and offering 41 near the Tlaloc shrine to Stage IV-b (approximately 1470 CE).",
+      "source_url": "https://lugares.inah.gob.mx/en/node/5284",
+      "evidence_scope": "Exhibition text directly read, both dated contexts. Original excavation catalogues and object accession details not examined. Phase dates cannot establish a founding date."
+    },
+    {
+      "statement": "Getty researchers identify the Florentine Codex, completed in 1577, as a bilingual manuscript compiled by Bernardino de Sahagún and Indigenous Nahua authors and artists.",
+      "source_url": "https://www.getty.edu/news/competing-narratives-about-the-conquest-of-mexico-and-the-fall-of-the-aztec-empire/",
+      "evidence_scope": "Directly read scholarly overview and manuscript attribution; individual religious folios not examined, LOC access blocked and digital interface did not return folio text. Colonial context and Indigenous collaboration preserved."
+    }
+  ]
 }

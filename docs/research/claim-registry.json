@@ -6094,6 +6094,1996 @@
     "counterargument": "Inclusion in a manuscript collection does not alone establish universal canonical acceptance."
   },
   {
+    "claim_id": "TRAD-AKAN-001",
+    "claim_text": "Van Dantzig identifies a 1703 Dutch edition of Bosman’s account behind the English translation of 1705; surviving Dutch copies are also catalogued under 1704.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "A. van Dantzig, English Bosman and Dutch Bosman: A Comparison of Texts, History in Africa 2 (1975), 185–216",
+        "locator": "publisher extract and edition attribution, doi:10.2307/3171472",
+        "stance": "supports"
+      },
+      {
+        "citation": "Biodiversity Heritage Library, Bosman, Nauwkeurige beschryving (Utrecht, 1704)",
+        "locator": "catalogue item 122555",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_akan_traditional_religion"
+      }
+    ],
+    "notes": "Bibliographic distinction in batch 03; 1703 title page and original religious passages remain unchecked. The existing University of Ghana van Dantzig link documents the edition attribution. No founding date or earliest attestation of the full system follows. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+  },
+  {
+    "claim_id": "TRAD-AKAN-002",
+    "claim_text": "Rattray (1923, pp. 139–143) rejected Ellis’s claim that the Akan supreme-being conception was borrowed from Europeans and discussed Nyame and the abosom.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "R. S. Rattray, Ashanti (Clarendon Press, 1923)",
+        "locator": "pp. 139–143",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_akan_traditional_religion"
+      }
+    ],
+    "notes": "Digitized OCR examined in batch 04; printed page images unavailable. This establishes Rattray’s position; the historical age of the conception remains disputed. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+  },
+  {
+    "claim_id": "TRAD-AKAN-003",
+    "claim_text": "Platvoet (2012) argues that the creator attribute of Nyame developed through Muslim and Christian contact, while Asare Opoku (1978) treats the creator conception as fundamental to Akan belief.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Jan G. Platvoet, Nyame ne Aberewa, Ghana Bulletin of Theology 4 (2012), 41–68",
+        "locator": "p. 66, n. 92; author revision PDF p. 16",
+        "stance": "supports"
+      },
+      {
+        "citation": "Kofi Asare Opoku, West African Traditional Religion (1978)",
+        "locator": "p. 19, as quoted by Platvoet",
+        "stance": "contradicts"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_akan_traditional_religion"
+      }
+    ],
+    "notes": "Platvoet’s page image checked. Opoku’s position is cited through Platvoet; his original book was not independently read. The origin of the creator conception remains disputed. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval.",
+    "counterargument": "Opoku regards the creator conception as fundamental; Rattray rejects a recent imported supreme-being conception. Evidence of contact does not establish the origin of the specific attribute."
+  },
+  {
+    "claim_id": "TRAD-MAYA-001",
+    "claim_text": "The Popol Vuh describes the first human ancestors as formed from yellow and white maize.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Popol Vuh, Allen J. Christenson, literal translation and transcription (2004; electronic 2007)",
+        "locator": "p. 171, lines 4920–4940"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_kiche_maya_religion"
+      }
+    ],
+    "notes": "K’iche’ text and English translation, p. 171, lines 4920–4940, page image checked. Narrative teaching; earliest oral date and original manuscript folio remain unresolved. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+  },
+  {
+    "claim_id": "TRAD-MAYA-002",
+    "claim_text": "Princeton University Art Museum dates vessel 2008-350 to 600–800 CE and identifies its imagery as a Hero Twin defeating the underworld deity Pawatun.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Princeton University Art Museum, object 2008-350",
+        "locator": "Object catalogue and More Context"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Princeton University Art Museum, Uk’ib (drinking vessel), collection record",
+        "locator": "2008-350, curatorial description",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_kiche_maya_religion"
+      }
+    ],
+    "notes": "Museum object record and curatorial interpretation checked. The object does not date the complete colonial K’iche’ text. Coe’s revised identifications and the Met’s caution about changes in motifs are documented in batch 05. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+  },
+  {
+    "claim_id": "TRAD-MAYA-003",
+    "claim_text": "Jean Molesky-Poz’s 2006 study of Guatemalan Maya spirituality draws on interviews with ritual-calendar keepers and describes sacred geography, sacred time and ceremonial practice.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Jean Molesky-Poz, Contemporary Maya Spirituality: The Ancient Ways Are Not Lost (University of Texas Press, 2006)",
+        "locator": "publisher description and contents, chapters 1, 3–6",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_kiche_maya_religion"
+      }
+    ],
+    "notes": "Publisher description and contents checked; full ethnographic chapters not independently read. The study concerns particular practitioners and does not measure present-day prevalence. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+  },
+  {
+    "claim_id": "TRAD-MAYA-004",
+    "claim_text": "The Smithsonian describes the colonial-era recording of the Popol Vuh as preserving ancestral narratives and genealogies relevant to K’iche’ land rights.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Smithsonian National Museum of the American Indian, Creation Story of the Maya",
+        "locator": "opening contextual discussion",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_kiche_maya_religion"
+      }
+    ],
+    "notes": "Institutional contextual interpretation checked in batch 01. It concerns the recording of this particular text, not the original purpose of all Maya religion. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+  },
+  {
+    "claim_id": "TRAD-UGARIT-001",
+    "claim_text": "The Louvre dates Ugaritic Baal Cycle tablet fragment AO 16636 (KTU 1.6) to 1400–1200 BCE.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Louvre AO 16636, RS 5.155 and RS 2.[009]",
+        "locator": "Catalogue, dates and bibliography KTU3 1.6"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_late_bronze_canaanite_religion"
+      }
+    ],
+    "notes": "Museum catalogue, object identifiers, material date and excavation location checked. Date of surviving tablet fragment; composition and origin remain distinct. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+  },
+  {
+    "claim_id": "TRAD-UGARIT-002",
+    "claim_text": "In Smith’s translation of KTU 1.2 I 19–28, gods assemble in council, and Baal challenges their reaction to the envoys of Yamm.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "KTU 1.2 I",
+        "locator": "lines 19–28, Smith translation"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Mark S. Smith, The Ugaritic Baal Cycle, vol. I (Brill, 1994)",
+        "locator": "pp. 266–267",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_late_bronze_canaanite_religion"
+      }
+    ],
+    "notes": "Batch 06 inspected a digitized transcription; printed page images unavailable. Literary account of divine authority, not evidence of ritual performance. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+  },
+  {
+    "claim_id": "TRAD-UGARIT-003",
+    "claim_text": "Pardee interprets ritual text RS 1.002 (KTU 1.40) as addressing communal relationships, expiation of wrongdoing and uprightness.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "RS 1.002 (KTU 1.40)",
+        "locator": "section IV, lines 18′–25′, Pardee translation"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Dennis Pardee, Ritual and Cult at Ugarit (SBL, 2002)",
+        "locator": "text 22, pp. 77–82, especially 78–79",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_late_bronze_canaanite_religion"
+      }
+    ],
+    "notes": "Pardee's text, pp. 77–82, reopened through the publisher PDF in the release check; pp. 78–79 support his three-part interpretation. Page-image retrieval failed; some passages are reconstructed. No identity with biblical atonement or historical borrowing follows. See batches 06 and release review in research/traditions/RESEARCH_STATUS.md. Draft integration; independent specialist approval pending."
+  },
+  {
+    "claim_id": "TRAD-UGARIT-004",
+    "claim_text": "In Pardee’s translation, RS 1.003 (KTU 1.41) prescribes calendar-based royal offerings and related ritual actions.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "RS 1.003 (KTU 1.41)",
+        "locator": "lines 48–53, parallel RS 18.056"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Dennis Pardee, Ritual and Cult at Ugarit (SBL, 2002)",
+        "locator": "text 15, pp. 56–57 introduction; pp. 63–65 translation, especially p. 65 (lines 48–53)",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_late_bronze_canaanite_religion"
+      }
+    ],
+    "notes": "Publisher PDF translated text, pp. 63–65, especially p. 65, RS 1.003 lines 48–53, rechecked. The linked publisher edition identifies the book. Page-image retrieval failed. Ritual prescriptions do not establish performance frequency or uniform practice; festival interpretation remains qualified. Release-review correction: batch 06 cited the introductory pages rather than the exact translation page. Original audit preserved. Independent specialist approval pending."
+  },
+  {
+    "claim_id": "TRAD-UGARIT-005",
+    "claim_text": "In KTU 1.6 III, El interprets a dream of agricultural abundance as a sign that Baal has returned to life.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "KTU 1.6 III",
+        "locator": "lines 4–21; Kim translation"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Koowon Kim, When Even the Gods do not Know: Dream Divination in KTU 1.6 iii",
+        "locator": "pp. 47–48",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, batches 01–06; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_late_bronze_canaanite_religion"
+      }
+    ],
+    "notes": "Kim’s translated passage and interpretation inspected in batch 02, pp. 47–48. Some lines are lost or reconstructed. This establishes a literary motif, not an annual resurrection rite or a universal religious objective. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+  },
+  {
+    "claim_id": "TRAD-AKSUMP-001",
+    "claim_text": "In the translations of RIÉ 185 and RIÉ 270 by Binyam and Krebs, Ezana identifies himself as the son of the invincible deity Mahrem, rendered as Ares in Greek.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "RIÉ 185 (DAE 7); RIÉ 270 (DAE 4)",
+        "locator": "opening titulary, as transcribed and translated by Binyam and Krebs"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Yonatan Binyam and Verena Krebs, “Ethiopia” and the World, 330–1500 CE (Cambridge University Press, 2024)",
+        "locator": "pp. 14–15; doi:10.1017/9781009106115",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 07; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_aksumite_paganism"
+      }
+    ],
+    "notes": "Scholarly transcription and translated opening of the royal inscriptions read in online text, pp. 14–15; original stone and critical edition not independently inspected. Royal language documents a specific claim to divine affiliation. See research/traditions/2026-12-04-teachings-evidence-batch-07.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-AKSUMP-002",
+    "claim_text": "Binyam and Krebs interpret Ezana’s association with Mahrem as part of royal religious statecraft and caution that the surviving evidence is insufficient to reconstruct the full Aksumite pantheon and cosmology.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Yonatan Binyam and Verena Krebs, “Ethiopia” and the World, 330–1500 CE (Cambridge University Press, 2024)",
+        "locator": "pp. 14–16",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 07; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_aksumite_paganism"
+      }
+    ],
+    "notes": "Authorial interpretation read at pp. 14–16. Political function is attributed to the scholars; the inscription does not establish the private beliefs of the king or the entire population. See research/traditions/2026-12-04-teachings-evidence-batch-07.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-AKSUMC-001",
+    "claim_text": "Athanasius preserves a letter from Constantius to the Aksumite rulers Aezanes and Sazanes referring to their churches and requiring Bishop Frumentius to submit to episcopal examination in Egypt.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Athanasius, Apologia ad Constantium, NPNF English translation",
+        "locator": "§31, letter of Constantius against Frumentius"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 07; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_aksumite_christianity"
+      }
+    ],
+    "notes": "Section 31 read directly in English translation, confirming the prior staged dossier. Original language and manuscript tradition remain unchecked. The letter documents ecclesiastical institutions and a demand, not compliance or an exact conversion date. See research/traditions/2026-12-04-teachings-evidence-batch-07.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-AKSUMC-002",
+    "claim_text": "The Greek royal inscription RIÉ 271 invokes the Father, Son and Holy Spirit, attributes the kingdom’s preservation to faith in Christ, and identifies Ezana as Christ’s servant.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "RIÉ 271",
+        "locator": "opening, as transcribed and translated by Binyam and Krebs"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Yonatan Binyam and Verena Krebs, “Ethiopia” and the World, 330–1500 CE (Cambridge University Press, 2024)",
+        "locator": "pp. 18–19; doi:10.1017/9781009106115",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 07; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_aksumite_christianity"
+      }
+    ],
+    "notes": "Online scholarly transcription and translation read at pp.18–19; original inscription and critical edition not independently inspected. This is explicit royal Christian language, not proof of universal conversion. See research/traditions/2026-12-04-teachings-evidence-batch-07.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-AKSUMC-003",
+    "claim_text": "The Metropolitan Museum of Art describes the replacement of disc-and-crescent imagery on Ezana’s coins by the Christian cross.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Metropolitan Museum of Art, Foundations of Aksumite Civilization and Its Christian Legacy (October 2000)",
+        "locator": "paragraph on fourth-century coinage",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 07; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_aksumite_christianity"
+      }
+    ],
+    "notes": "Curatorial essay read directly. The two staged British Museum object pages were inaccessible, and no specific anonymous coin is attributed to Ezana. The timing and pace of the coin transition remain uncertain. See research/traditions/2026-12-04-teachings-evidence-batch-07.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-KONGOC-001",
+    "claim_text": "Metropolitan Museum curators identify a letter dated June 8, 1517 from Afonso I of Kongo to Manuel I of Portugal requesting Christian devotional objects, including a silver cross and small altarpieces.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Mario Pereira and Kristen Windmuller-Luna, Kongo Christian Art: Cross-Cultural Interaction in the Atlantic World (Metropolitan Museum of Art, 2015)",
+        "locator": "1517 letter discussion and caption; Arquivo Nacional da Torre do Tombo",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 07; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_kongo_christianity"
+      }
+    ],
+    "notes": "Museum essay and archival caption read directly. Original Portuguese letter and transcription not inspected. The request attests royal patronage; delivery of the requested objects remains unestablished. See research/traditions/2026-12-04-teachings-evidence-batch-07.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-KONGOC-002",
+    "claim_text": "The Metropolitan Museum interprets Kongo crucifixes as devotional objects that could also convey authority and protection, relating the Christian cross to the Kongo cosmological diagram dikenga dia Kongo.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Metropolitan Museum of Art, Crucifix, 2025.807.19",
+        "locator": "object catalogue; image unavailable"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Metropolitan Museum of Art, Crucifix, ca. 17th century, accession 2025.807.19",
+        "locator": "object description and interpretation",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 07; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_kongo_christianity"
+      }
+    ],
+    "notes": "Collection description read directly; object image unavailable. The ritual functions and symbolism are attributed curatorial interpretations. They do not establish that every Kongo Christian held identical beliefs or that the symbols had identical origins. See research/traditions/2026-12-04-teachings-evidence-batch-07.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-KONGOT-001",
+    "claim_text": "The Met identifies a Yombe-Kongo Mangaaka power figure, dated approximately 1880–1900, with ritual specialists’ use of spiritual authority in enforcing community law and order.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Mangaaka Power Figure, Metropolitan Museum of Art",
+        "locator": "accession 2008.30, catalogue"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Metropolitan Museum of Art, Mangaaka Power Figure, object 2008.30",
+        "locator": "description; audio transcript 1547",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 08; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_kongo_traditional_religion"
+      }
+    ],
+    "notes": "Object description, metadata and audio transcript featuring Wyatt MacGaffey read directly. A late-nineteenth-century object with attributed function; no pre-contact origin or universal practice established. See research/traditions/2026-12-04-teachings-evidence-batch-08.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-KONGOT-002",
+    "claim_text": "MacGaffey (2022) proposes that Nzambi originally personified death and that bisimbi were associated with life-giving powers; he connects later changes in religious vocabulary with translation into Christianity.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Wyatt MacGaffey, Precolonial Beliefs in God, Nzambi, and Chthonic Beings: Evidence from Kongo Texts, Journal of Religion in Africa 52 (2022), 1–21",
+        "locator": "abstract; DOI 10.1163/15700666-12340224",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 08; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_kongo_traditional_religion"
+      }
+    ],
+    "notes": "Author's published abstract directly read; full article and original indigenous-language manuscripts unavailable. This is an attributed hypothesis about earlier meanings, not an independently established reconstruction. See research/traditions/2026-12-04-teachings-evidence-batch-08.md. Independent specialist review pending.",
+    "counterargument": "Alternative creator interpretation in the existing working record remains to be verified against named scholars and early sources; no conclusion about the original meaning is promoted."
+  },
+  {
+    "claim_id": "TRAD-KONGOT-003",
+    "claim_text": "Dunja Hersak’s 2001 study of Vili and Yombe communities argues that the meaning of nkisi varies by place and period, with uses referring to spirits or material objects.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Dunja Hersak, There are Many Kongo Worlds, Africa 71(4) (2001), 614–640",
+        "locator": "abstract; DOI 10.3366/afr.2001.71.4.614",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 08; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_kongo_traditional_religion"
+      }
+    ],
+    "notes": "Publisher abstract and bibliographic metadata read directly; full ethnographic article not read. This supports local diversity and caution about retrojecting later meanings. See research/traditions/2026-12-04-teachings-evidence-batch-08.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-ANTON-001",
+    "claim_text": "Historian John K. Thornton describes the Antonian movement as a popular effort to end the Kongo civil wars and restore peace.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "John K. Thornton, The Kongolese Saint Anthony: Dona Beatriz Kimpa Vita and the Antonian Movement, 1684–1706 (Cambridge UP, 1998)",
+        "locator": "publisher description; chapter 9, The War for Peace, locator only",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 08; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_antonianism"
+      }
+    ],
+    "notes": "Publisher's book description and contents directly read; chapters and contemporary testimony not accessible. This is Thornton's historical characterization, with no inferred uniform motives among followers. See research/traditions/2026-12-04-teachings-evidence-batch-08.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-ANTON-002",
+    "claim_text": "The Met’s historical account reports that Kimpa Vita began preaching in 1704, placed Christian sacred history in Kongo, called for reunification and was executed in 1706.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Alexander Ives Bortolot, Women Leaders in African History: Dona Beatriz, Kongo Prophet, Met (2003)",
+        "locator": "paragraphs on civil wars, teaching, execution",
+        "stance": "supports"
+      },
+      {
+        "citation": "Carlos Almeida, Christianity and Kongo Visual Culture, Met (2026)",
+        "locator": "paragraphs on Saint Anthony and Kimpa Vita",
+        "stance": "qualifies"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 08; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_antonianism"
+      }
+    ],
+    "notes": "Full curatorial account read and compared with Carlos Almeida's 2026 Met essay. Contemporary missionary testimony and original wording remain unchecked. The essays disagree on the ruler’s name; no ruler asserted in this statement. See research/traditions/2026-12-04-teachings-evidence-batch-08.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-ANTON-003",
+    "claim_text": "The Met’s catalogue of Saint Anthony pendant 1999.295.1 describes the saint’s continued popularity in Kongo after the suppression of Antonianism and identifies a possible association of locally made pendants with the movement.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Metropolitan Museum of Art, pendant 1999.295.1",
+        "locator": "catalogue and object date"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Kristen Windmuller-Luna, Met catalogue essay (2016)",
+        "locator": "object 1999.295.1, discussion of local production and later devotion",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 08; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_antonianism"
+      }
+    ],
+    "notes": "Kristen Windmuller-Luna's 2016 curatorial text and broad 16th–19th-century object date read directly. A possible association is not a secure attribution of this pendant to Kimpa Vita or an uninterrupted institutional history. See research/traditions/2026-12-04-teachings-evidence-batch-08.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-IFA-001",
+    "claim_text": "UNESCO’s description of a 2004 documentary by the Ifa Group of Oyo identifies Ifá as a system of divination in Yoruba and diaspora communities, with trained practitioners interpreting signs to guide important decisions.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "UNESCO Multimedia Archives / Ifa Group of Oyo, Ifa of the Yoruba People of Nigeria (2004)",
+        "locator": "description and publication metadata",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 08; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_ifa_orisa"
+      }
+    ],
+    "notes": "Full public description and documentary metadata directly reread; film itself and individual Odù verses not examined. Contemporary documentation; no founding date or universal practice inferred. See research/traditions/2026-12-04-teachings-evidence-batch-08.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-IFA-002",
+    "claim_text": "UNESCO’s Osun-Osogbo Sacred Grove record describes regular worship, an annual festival and twentieth-century sculptures that renewed the site’s cultural and religious significance.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "UNESCO World Heritage Centre, Osun-Osogbo Sacred Grove (inscribed 2005)",
+        "locator": "Brief synthesis and criteria ii, iii, vi",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 08; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_ifa_orisa"
+      }
+    ],
+    "notes": "Brief synthesis and criteria ii, iii and vi directly read. This documents a particular sacred landscape and living tradition at the time of the heritage description; no origin date, current population estimate or uniform practice established. See research/traditions/2026-12-04-teachings-evidence-batch-08.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-IFA-003",
+    "claim_text": "The Met catalogues a Yoruba terracotta horse head from Ilé-Ifẹ̀, loan number L.2026.23.1, dated to the twelfth through fifteenth centuries.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Yoruba horse head, Met loan L.2026.23.1",
+        "locator": "catalogue, object date and place"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 08; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_ifa_orisa"
+      }
+    ],
+    "notes": "Object metadata and curator's interpretation of medieval Ilé-Ifẹ̀ royal artistic context read directly; no object-specific evidence for Ifá divination or a date of origin follows. See research/traditions/2026-12-04-teachings-evidence-batch-08.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-FON-001",
+    "claim_text": "UNESCO’s Royal Palaces of Abomey record describes royal spirit houses, royal tombs and continuing traditional ceremonies within the historic palace complex.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "UNESCO World Heritage Centre, Royal Palaces of Abomey (323), Authenticity",
+        "locator": "Directly read Authenticity and Brief synthesis; royal chronology 1625–1900 concerns the palace complex. Local royal practice, not a Vodun founding date or uniform Fon observance.",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 09 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_fon_vodun"
+      }
+    ],
+    "notes": "Directly read Authenticity and Brief synthesis; royal chronology 1625–1900 concerns the palace complex. Local royal practice, not a Vodun founding date or uniform Fon observance. See batch 09; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-FON-002",
+    "claim_text": "The Met identifies Fon bocio figure 1984.190, dated late nineteenth to mid-twentieth century, as a protective object of a kind prescribed by ritual specialists.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Met object 1984.190",
+        "locator": "catalogue and transcript 1536"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Met, Bocio with opposing faces (1984.190); Suzanne Preston Blier audio transcript",
+        "locator": "Object metadata, description and Blier transcript directly read; attributed ritual function. Later object date does not establish ancient origin or efficacy.",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 09 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_fon_vodun"
+      }
+    ],
+    "notes": "Object metadata, description and Blier transcript directly read; attributed ritual function. Later object date does not establish ancient origin or efficacy. See batch 09; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-FON-003",
+    "claim_text": "The Met’s catalogue of nineteenth-century royal asen 1979.206.82 describes commemorative altars used for offerings and communication with ancestors in family and royal shrines.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Met object 1979.206.82",
+        "locator": "catalogue, nineteenth century"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Sandro Capo Chichi, Met Royal asen with bird (2025 catalogue essay)",
+        "locator": "Directly read object record and curator interpretation; probable royal attribution is qualified. No claim of identical practices in all periods.",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 09 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_fon_vodun"
+      }
+    ],
+    "notes": "Directly read object record and curator interpretation; probable royal attribution is qualified. No claim of identical practices in all periods. See batch 09; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-SHONA-001",
+    "claim_text": "UNESCO’s Matobo Hills heritage account identifies Mwari worship as a living oracular tradition associated with local sacred sites and ancestral spirits.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "UNESCO World Heritage Centre, Matobo Hills (306), Brief synthesis",
+        "locator": "Directly read heritage description; Iron Age origin is explicitly conditional, and older occupation and rock art do not date this practice. No Great Zimbabwe continuity inference.",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 09 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_shona_religion"
+      }
+    ],
+    "notes": "Directly read heritage description; Iron Age origin is explicitly conditional, and older occupation and rock art do not date this practice. No Great Zimbabwe continuity inference. See batch 09; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-SHONA-002",
+    "claim_text": "Musekiwa’s 2025 account describes Shona oral traditions in which Mwari creates life and spirit mediums petition for rain, fertility and communal guidance.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Takudzwa Musekiwa, Shona Oral Traditions and the Quest for Cognitive Justice, Public Humanities 1 (2025), e135",
+        "locator": "Directly read Shona oralities section and methodology: personal experience, community conversations and literature review. Situated modern interpretation, not independently dated ancient belief or population survey.",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 09 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_shona_religion"
+      }
+    ],
+    "notes": "Directly read Shona oralities section and methodology: personal experience, community conversations and literature review. Situated modern interpretation, not independently dated ancient belief or population survey. See batch 09; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-SHONA-003",
+    "claim_text": "Musekiwa describes the bira ceremony as a setting for communication with ancestral spirits through music, dance and mediumship.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Takudzwa Musekiwa, Shona Oral Traditions and the Quest for Cognitive Justice, Public Humanities 1 (2025), e135",
+        "locator": "Directly read Shona oralities section, with reference to Berliner (1993); Berliner original not checked. No universal adherence, origin date or restricted ritual instructions inferred.",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 09 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_shona_religion"
+      }
+    ],
+    "notes": "Directly read Shona oralities section, with reference to Berliner (1993); Berliner original not checked. No universal adherence, origin date or restricted ritual instructions inferred. See batch 09; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-YAHW-001",
+    "claim_text": "Kuntillet Ajrud inscriptions 3.1 and 3.6, dated in the scholarly account to the late ninth and early eighth centuries BCE, invoke Yahweh associated with Samaria and Teman alongside asherah.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Kuntillet Ajrud pithoi A and B",
+        "locator": "KA 3.1, 3.6, translations reproduced in section 3"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Jeremy Smoak and William Schniedewind, Religion at Kuntillet ʿAjrud, Religions 10(3), 211 (2019)",
+        "locator": "Sections 3–4 directly read; translated pithos inscriptions and dating from the authors citing excavation report Aḥituv et al. 2012 pp.87,95. Original report and artifact images unchecked; inscription dates do not establish earliest Yahweh worship.",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 09 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_early_israelite_yahwism"
+      }
+    ],
+    "notes": "Sections 3–4 directly read; translated pithos inscriptions and dating from the authors citing excavation report Aḥituv et al. 2012 pp.87,95. Original report and artifact images unchecked; inscription dates do not establish earliest Yahweh worship. See batch 09; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-YAHW-002",
+    "claim_text": "Smoak and Schniedewind discuss competing interpretations of asherah at Kuntillet Ajrud, including a goddess associated with Yahweh, a cult object, or a shrine.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Jeremy Smoak and William Schniedewind, Religion at Kuntillet ʿAjrud, Religions 10(3), 211 (2019)",
+        "locator": "Section 4 directly read; authors note grammatical and contextual uncertainty and describe named competing positions. No definitive consort identification or uniform Israelite theology asserted.",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 09 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_early_israelite_yahwism"
+      }
+    ],
+    "notes": "Section 4 directly read; authors note grammatical and contextual uncertainty and describe named competing positions. No definitive consort identification or uniform Israelite theology asserted. See batch 09; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-YAHW-003",
+    "claim_text": "The Israel Museum dates two silver plaques containing a form of the priestly blessing to the late seventh or early sixth century BCE.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Ketef Hinnom silver plaques",
+        "locator": "Israel Museum exhibition description, 2009"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Israel Museum, I Will Lift Up Mine Eyes: Prayer in Judaism, Christianity and Islam (2009)",
+        "locator": "Exhibition description directly read; Smoak and Schniedewind section 3 compare Ketef Hinnom and Kuntillet Ajrud formulas. No date assigned to the compilation of Numbers or the entire Torah.",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 09 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_early_israelite_yahwism"
+      }
+    ],
+    "notes": "Exhibition description directly read; Smoak and Schniedewind section 3 compare Ketef Hinnom and Kuntillet Ajrud formulas. No date assigned to the compilation of Numbers or the entire Torah. See batch 09; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-MEXICA-001",
+    "claim_text": "INAH describes the Templo Mayor’s two shrines as dedicated to Huitzilopochtli, associated with warfare, and Tlaloc, associated with rain and sustenance.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Eduardo Matos Moctezuma, The Templo Mayor Museum, INAH, adapted from Obras maestras del Templo Mayor (2005)",
+        "locator": "Introduction; Huitzilopochtli and Tlaloc galleries",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 10 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_mexica_religion"
+      }
+    ],
+    "notes": "Museum exhibition text directly read, opening and Tlaloc sections; the named temple's cults do not represent every household or community. See batch 10; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-MEXICA-002",
+    "claim_text": "INAH assigns funerary urns to Templo Mayor Stage II (approximately 1390 CE) and offering 41 near the Tlaloc shrine to Stage IV-b (approximately 1470 CE).",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Templo Mayor funerary urns and offering 41",
+        "locator": "INAH exhibition description, Stage II and Stage IV-b"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Eduardo Matos Moctezuma, The Templo Mayor Museum, INAH, adapted from Obras maestras del Templo Mayor (2005)",
+        "locator": "Death gallery and Tlaloc: Water and Life",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 10 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_mexica_religion"
+      }
+    ],
+    "notes": "Exhibition text directly read, both dated contexts. Original excavation catalogues and object accession details not examined. Phase dates cannot establish a founding date. See batch 10; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-MEXICA-003",
+    "claim_text": "Getty researchers identify the Florentine Codex, completed in 1577, as a bilingual manuscript compiled by Bernardino de Sahagún and Indigenous Nahua authors and artists.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Florentine Codex, Mediceo Palatino 218–220",
+        "locator": "Getty account of manuscript production"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Kim N. Richter, Alicia Maria Houtrouw and Joshua Fitzgerald, Competing Narratives on the Conquest of Mexico and the Fall of the Aztec Empire, Getty (2020; updated 2023)",
+        "locator": "A Bilingual and Bicultural Manuscript",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 10 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_mexica_religion"
+      }
+    ],
+    "notes": "Directly read scholarly overview and manuscript attribution; individual religious folios not examined, LOC access blocked and digital interface did not return folio text. Colonial context and Indigenous collaboration preserved. See batch 10; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-INCA-001",
+    "claim_text": "The Met dates Inca kero 2004.212 to 1400–1535 CE and describes such vessels as used in ritual drinking to maintain relationships with ancestors, sacred entities and community members.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Met object 2004.212",
+        "locator": "Object Information and curatorial description"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Met, Kero (beaker), accession 2004.212",
+        "locator": "Object 2004.212, description and date",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 10 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_inca_state_religion"
+      }
+    ],
+    "notes": "Directly read catalogue and date, curatorial interpretation citing Cummins (2002), p.39; not a proven use-history of this particular vessel or an earliest date. See batch 10; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-INCA-002",
+    "claim_text": "The Met’s catalogue of figurine 1995.481.5 relates Inca ritual offerings to the Sun and royal authority, while noting that similar figurines occur in contexts without human remains.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Met object 1995.481.5",
+        "locator": "Object Information and curatorial comment"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Met, Female figurine, accession 1995.481.5",
+        "locator": "Description, opening paragraphs; Cieza 1959 pp.190–193; Betanzos 1996 pp.46,132 (citations only)",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 10 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_inca_state_religion"
+      }
+    ],
+    "notes": "Directly read catalogue (1400–1533 CE) and discussion citing Cieza and Betanzos. Proposed ritual association is not a proven excavation context for this object. Underlying editions not read. See batch 10; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-INCA-003",
+    "claim_text": "Johanna Hecht describes colonial-era keros as continuing Inca ceremonial traditions of paired drinking vessels while their imagery and uses changed under Spanish rule.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Johanna Hecht, Colonial Kero Cups, Met (2003)",
+        "locator": "Paragraphs on paired cups, colonial decoration and continuing production",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 10 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_inca_state_religion"
+      }
+    ],
+    "notes": "Directly read essay and discussion of post-conquest production and use; not proof of unchanged practices or current prevalence. See batch 10; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-GUARANI-001",
+    "claim_text": "The Instituto Socioambiental’s Mbyá Guarani account describes communal prayer houses, spiritual leadership and prayers connected to everyday agricultural and family concerns.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Instituto Socioambiental, Indigenous Peoples in Brazil: Guarani Mbya",
+        "locator": "Social organization; House of prayer",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 10 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_guarani_religion"
+      }
+    ],
+    "notes": "Public ethnographic account directly read, House of prayer and social organization; source cites Ladeira (1992). No universal practice, current prevalence or restricted details asserted. See batch 10; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-GUARANI-002",
+    "claim_text": "The same Mbyá account describes agriculture, reciprocity and sacred time as interconnected aspects of community life.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Instituto Socioambiental, Indigenous Peoples in Brazil: Guarani Mbya",
+        "locator": "Productive system",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 10 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_guarani_religion"
+      }
+    ],
+    "notes": "Public description directly read, Productive system and House of prayer. Community-specific account, not a historical origin date or survey of all Guarani peoples. See batch 10; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-GUARANI-003",
+    "claim_text": "Diego Villar and Isabelle Combès trace the scholarly development of the Land Without Evil motif from Curt Nimuendajú’s 1914 account of Apapocúva-Guarani traditions through later generalizations.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Diego Villar and Isabelle Combès, La Tierra Sin Mal. Leyenda de la creación y destrucción de un mito, Tellus 24, 201–225 (journal site 2014; issue 2013)",
+        "locator": "Abstract; publication metadata",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 10 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_guarani_religion"
+      }
+    ],
+    "notes": "Journal abstract and bibliographic record directly read; full article not examined. This is an attributed critique of scholarly synthesis, not a denial of specific communities' beliefs. See batch 10; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-HAUD-001",
+    "claim_text": "The Smithsonian NMAI’s Practice of Peace educational chapter describes the Great Law of Peace as guiding conduct and governance, with clan mothers responsible for community welfare, ceremonies and selection of leaders.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Smithsonian NMAI, Native Knowledge 360, The Practice of Peace, chapter 5",
+        "locator": "Chapter 5, introductory glossary and Great Law paragraphs",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 11 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_haudenosaunee_religion"
+      }
+    ],
+    "notes": "Public chapter and glossary directly reread; institutional summary, not a complete oral recital or evidence of a founding date. See batch 11; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-HAUD-002",
+    "claim_text": "The Onondaga Nation describes the Thanksgiving Address as expressing gratitude to the Creator and natural world and bringing people together at gatherings.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Onondaga Nation, Culture: Giving Thanks",
+        "locator": "Giving Thanks section"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 11 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_haudenosaunee_religion"
+      }
+    ],
+    "notes": "Official community-authored public page directly read; no restricted knowledge or survey of all Haudenosaunee people. See batch 11; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-HAUD-003",
+    "claim_text": "The Onondaga Nation describes Faith Keepers’ responsibilities for ceremonies and connects thanksgiving and seasonal observances with duties to care for the earth.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Onondaga Nation, Ceremonies",
+        "locator": "Opening paragraphs on responsibilities and Faith Keepers"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 11 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_haudenosaunee_religion"
+      }
+    ],
+    "notes": "Official public self-description directly read; no generalization to every nation or date for origin of ceremonies. See batch 11; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-LAKOTA-001",
+    "claim_text": "Smithsonian NMAI publishes a White Buffalo Calf Woman account attributed to John Lame Deer in 1967, connecting the sacred pipe with prayer and responsibilities to the people.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Smithsonian NMAI, Oceti Sakowin Homelands",
+        "locator": "White Buffalo Calf Woman story and 1967 attribution",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 11 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_lakota_religion"
+      }
+    ],
+    "notes": "Named narrator and dated public version directly reread. The recording date does not date the sacred narrative; underlying edition and permissions not separately checked. See batch 11; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-LAKOTA-002",
+    "claim_text": "The National Park Service identifies the Pipestone quarries as sacred to many Indigenous nations and lists the Oglala Lakota Nation among 23 nations consulted about the site.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "National Park Service, Pipestone National Monument: Affiliated Tribal Nations (updated July 6, 2026)",
+        "locator": "Opening description and list of consulting nations",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 11 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_lakota_religion"
+      }
+    ],
+    "notes": "Public page directly read, including participating nations. Multi-nation sacred landscape and present consultation; no exclusive ownership or founding date. See batch 11; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-LAKOTA-003",
+    "claim_text": "In September 2019, the National Park Service announced an end to pipe sales at Pipestone’s visitor center after consultation with affiliated tribal nations, citing differing views and the sacred significance of the pipes.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "National Park Service, Pipe Sales to End at Pipestone National Monument Visitor Center (September 12, 2019)",
+        "locator": "September 12, 2019 release, paragraphs 2–6",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 11 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_lakota_religion"
+      }
+    ],
+    "notes": "Archived announcement directly read, including tribal representatives' statements. Documents a policy decision, not subsequent implementation, unanimous agreement or exclusively Lakota practice. See batch 11; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-HOPI-001",
+    "claim_text": "The Hopi Cultural Preservation Office describes oral traditional knowledge as teaching human origins and how to live today, with meanings that deepen as understanding develops.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Hopi Tribe, Hopi Cultural Preservation Office",
+        "locator": "Traditional Knowledge; Multi-level learning"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 11 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_hopi_religion"
+      }
+    ],
+    "notes": "Official tribal page directly read. Public self-description; individual sacred accounts omitted. See batch 11; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-HOPI-002",
+    "claim_text": "The Hopi Cultural Preservation Office documents concerns about unauthorized publication and recording of sacred knowledge and explains the importance of protecting ceremonial practice.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Hopi Tribe, Hopi Cultural Preservation Office",
+        "locator": "Intellectual Property Rights"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 11 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_hopi_religion"
+      }
+    ],
+    "notes": "Official tribal page directly read, Intellectual Property Rights section. Distinguishes intended audiences and permission; no claim of permission for external reuse. See batch 11; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-HOPI-003",
+    "claim_text": "The Heard Museum describes katsina carvings given as expressions of wishes for well-being, as well as carvings made for sale; its collection includes late nineteenth-century examples and later changing artistic styles.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Heard Museum, Hopi Katsina Dolls",
+        "locator": "Introductory paragraphs and changes in carving styles",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 11 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_hopi_religion"
+      }
+    ],
+    "notes": "Full collection page directly opened, resolving prior page-access gap. Broad public description only; no object images, sacred figures or ceremonial schedules reproduced. Collection dates cannot date origins. See batch 11; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-ANANGU-001",
+    "claim_text": "The jointly managed park’s public Aṉangu account describes Tjukurpa as traditional law guiding relationships with other people, ancestors, plants, animals and the land.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Parks Australia, Uluṟu–Kata Tjuṯa National Park, Tjukurpa",
+        "locator": "Tjukurpa law and spirituality; Kinship and passing down of Tjukurpa"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_anangu_tjukurpa"
+      }
+    ],
+    "notes": "Directly read public self-description, law and spirituality and kinship sections. Does not date origin or authorize retelling individual accounts. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-ANANGU-002",
+    "claim_text": "Parks Australia’s cultural guidance says knowledge is transmitted according to custodial rights and expressly asks visitors not to reproduce or retell Tjukurpa stories.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Parks Australia, Uluṟu–Kata Tjuṯa National Park, Stories",
+        "locator": "Stories and responsibility; ICIP notice"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_anangu_tjukurpa"
+      }
+    ],
+    "notes": "Directly read explicit Indigenous cultural and intellectual property notice and responsibility section. Public access is not permission for reuse. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-ARR-001",
+    "claim_text": "The Eastern Arrernte Healthy Country Plan explains Altyerre as the source of traditional law, customs, language and ceremonies, and associates them with the health of people and Country.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Central Land Council / Eastern Arrernte traditional owners, Areme Ikngerre-ipenhe, Plan for the Ltyentye Apurte Rangers region",
+        "locator": "Printed p.16, Altyerre"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_arrernte_altyerre"
+      }
+    ],
+    "notes": "PDF extracted text inspected, printed p.16; screenshot requests failed, so page images not checked. Community planning account, not an origin-date estimate or permission for restricted knowledge. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-ARR-002",
+    "claim_text": "The same plan describes Anpernirrentye as connecting people, kinship, land, language and culture, with well-being dependent on sustaining these relationships.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Central Land Council / Eastern Arrernte traditional owners, Areme Ikngerre-ipenhe, Plan for the Ltyentye Apurte Rangers region",
+        "locator": "Printed pp.16–17, Anpernirrentye; Figure 5"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_arrernte_altyerre"
+      }
+    ],
+    "notes": "PDF text inspected, printed pp.16–17; page images unavailable. Scoped to Eastern Arrernte country and this plan. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-WARL-001",
+    "claim_text": "Warlukurlangu Artists describes Jukurrpa paintings as expressing relationships with Country and the responsibilities of custodians, with artistic styles continuing to evolve.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Warlukurlangu Artists Aboriginal Corporation, About",
+        "locator": "History of the art centre, paragraphs on Jukurrpa"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_warlpiri_jukurrpa"
+      }
+    ],
+    "notes": "Community arts centre history directly read; public description of artistic responsibilities, not authorization to copy designs or retell stories. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-WARL-002",
+    "claim_text": "Georgia Curran’s 2019 study argues that settlement and filmed performances have changed the social purposes and presentation of Warlpiri fire ceremonies in Yuendumu.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Georgia Curran, Waiting for Jardiwanpa, Oceania 89 (2019), 20–35",
+        "locator": "Abstract; DOI 10.1002/ocea.5211",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_warlpiri_jukurrpa"
+      }
+    ],
+    "notes": "Publisher abstract directly read; full article not read. Scholarly interpretation scoped to Yuendumu, no ceremonial procedures reproduced. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-TIWI-001",
+    "claim_text": "The Ngaruwanajirri arts centre describes Pukumani as a funeral ceremony allowing families to express grief and the deceased’s spirit to find rest.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Ngaruwanajirri, Tiwi Culture and Ceremonies",
+        "locator": "Pukumani section"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_tiwi_pukumani"
+      }
+    ],
+    "notes": "Public community arts account directly read, Pukumani section. Documents stated religious purpose; no ritual instructions or founding date. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-TIWI-002",
+    "claim_text": "Ngaruwanajirri also reports that carved memorial poles continue to be made for public commissions and gallery exhibitions.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Ngaruwanajirri, Tiwi Culture and Ceremonies",
+        "locator": "Pukumani section, discussion of contemporary production"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_tiwi_pukumani"
+      }
+    ],
+    "notes": "Public arts account directly read. Contemporary commission practices do not establish unchanged funerary use, universal adherence or the age of the tradition. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-YOLNGU-001",
+    "claim_text": "The National Museum of Australia’s Yalangbara exhibition describes Yolŋu art as expressing social identity, ancestral law and rights to land, with distinct clan patterns.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "National Museum of Australia, Yalangbara: Art and meaning",
+        "locator": "Political meanings",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_yolngu_wangarr"
+      }
+    ],
+    "notes": "Directly read Political meanings section, including a named community artist's explanation. Scope: exhibition context, no claim that every clan follows identical practices or permission to copy designs. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-YOLNGU-002",
+    "claim_text": "The same exhibition attributes the spiritual significance of the shimmering appearance of certain paintings to ancestral power associated with wangarr.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "National Museum of Australia, Yalangbara: Art and meaning",
+        "locator": "Painting and aesthetics",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_yolngu_wangarr"
+      }
+    ],
+    "notes": "Directly read Painting and aesthetics section; curatorial interpretation citing Morphy. No ritual instructions, specific patterns or claim of supernatural efficacy. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-PALAWA-001",
+    "claim_text": "The Tasmanian Aboriginal Centre’s Palawa Country Statement places Country at the centre of spiritual and cultural life and describes a reciprocal obligation to care for it.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Tasmanian Aboriginal Centre, Palawa Country Statement",
+        "locator": "Statement, paragraphs on Country and responsibility"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_tasmanian_aboriginal_religion"
+      }
+    ],
+    "notes": "Official community self-description directly read. Establishes contemporary public spiritual framing; no independently dated origin or universal individual adherence inferred. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-PALAWA-002",
+    "claim_text": "The Tasmanian Aboriginal Centre describes its Palawa-led Junior Ranger program as sharing cultural knowledge across generations and strengthening young people’s responsibilities to Country.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Tasmanian Aboriginal Centre, muylatina milaythina Junior Ranger Program",
+        "locator": "Program description"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_tasmanian_aboriginal_religion"
+      }
+    ],
+    "notes": "Directly read community program description; documents organized intergenerational cultural learning, not population-wide religious adherence or unchanged practice. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-DINE-001",
+    "claim_text": "The Navajo Nation’s published Fundamental Laws recognize elders and medicine people as teachers of traditional values and call for preservation of spiritual healing, prayer and respect for different religious beliefs.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Judicial Branch of the Navajo Nation, The Fundamental Laws of the Diné",
+        "locator": "Diné bi beenahaz'áanii, provisions G–J"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_dine_bahane"
+      }
+    ],
+    "notes": "Official public legal text directly read; provisions articulate community governance and rights, not the beliefs of all individuals or an ancient origin date. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-DINE-002",
+    "claim_text": "The Tribal Justice account of the Navajo Nation Peacemaking Program describes its aim as resolving conflicts through harmony, respect, responsibility and consensus.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Tribal Justice, Navajo Nation Peacemaking Program",
+        "locator": "Program history and aims",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_dine_bahane"
+      }
+    ],
+    "notes": "Public program account directly read; documents a modern institutional application of traditional values, not a claim of uniform practice or ancient chronology. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-JUHOAN-001",
+    "claim_text": "Hillary and Bradford Keeney describe Ju/’hoan healing dance as a public communal setting for spiritual expression, social reunion, conflict resolution and healing.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Hillary Keeney and Bradford Keeney, Dancing in two worlds, Dance, Movement & Spiritualities 6 (2020), 7–25",
+        "locator": "Abstract; DOI 10.1386/dmas_00002_1",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_juhoansi_trance_healing"
+      }
+    ],
+    "notes": "Publisher abstract directly read; based on reported field interviews and experience. Full paper unchecked. Attributed healing role does not demonstrate clinical efficacy or date the institution. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-JUHOAN-002",
+    "claim_text": "The University of North Carolina Greensboro’s Peaceful Societies summary describes healing dances as supporting social cohesion as well as addressing individual illness.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "UNC Greensboro, Peaceful Societies: Ju/’hoansi",
+        "locator": "Social Practices, Social Benefits",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_juhoansi_trance_healing"
+      }
+    ],
+    "notes": "Directly read Social Practices section; secondary educational summary. Underlying ethnographies not checked and present prevalence unknown. No efficacy or population-wide gender statistics inferred. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-XAM-001",
+    "claim_text": "The Digital Bleek and Lloyd archive catalogues a ǀXam account concerning |kaggen and the creation of an eland, contributed by ||kabbo and recorded in September 1871.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "University of Cape Town, Digital Bleek and Lloyd, Lucy Lloyd |xam notebooks, story 207",
+        "locator": "Story 207, Book II-4, metadata and comments",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_xam_cosmology"
+      }
+    ],
+    "notes": "Archive metadata, contributor, summary and date directly read; original notebook folios not inspected. Date applies to recording; no retelling or oral-origin claim. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-XAM-002",
+    "claim_text": "The archive catalogues another account concerning the Mantis, eland and Moon contributed by |hanǂkass'o, recorded from March 21 to April 5, 1878.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "University of Cape Town, Digital Bleek and Lloyd, Lucy Lloyd |xam notebooks, story 624",
+        "locator": "Story 624, Book VIII-6, pp.6506–6595½; metadata",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, groups 12–14; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_xam_cosmology"
+      }
+    ],
+    "notes": "Archive metadata and summary directly read. Named version and date only; original folios not inspected. Do not assume identical narratives, common founding date or permission to reproduce content. See relevant batch 12–14; independent/community review pending."
+  },
+  {
+    "claim_id": "TRAD-AKAN-004",
+    "claim_type": "historical_interpretation",
+    "confidence": "medium",
+    "secondary_sources": [
+      {
+        "citation": "Clifford Owusu-Gyamfi, What Did Captain Robert Sutherland Rattray Say about the Akan Concept of Sunsum?, Ghana Journal of Religion and Theology 11 (1–2), pp. 3–28 (issue 2021, published 2022), DOI 10.4314/gjrt.v11i1-2.2",
+        "locator": "Abstract and publication metadata, accessible article copy: https://www.researchgate.net/publication/362920376_What_Did_Captain_Robert_Sutherland_Rattray_Say_about_the_Akan_Concept_of_Sunsum",
+        "stance": "supports"
+      }
+    ],
+    "claim_text": "A 2022 scholarly article describes sunsum as a central Akan spiritual concept and critically examines how R. S. Rattray, a colonial official and ethnographer, represented it.",
+    "status": "verified_with_qualification",
+    "primary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source recheck; independent review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_akan_traditional_religion"
+      }
+    ],
+    "notes": "Owusu-Gyamfi’s scholarly abstract and bibliographic metadata checked in the accessible article copy (volume 11, issue dated 2021; published August 2022). Journal endpoints were inaccessible. This is not a primary Akan ritual text and does not verify the complete Nyame/abosom/asamanfo system or its origin date. Exact legacy statement registered after source recheck; no whole-profile or publication approval."
+  },
+  {
+    "claim_id": "TRAD-MAYA-005",
+    "claim_type": "manuscript_textual_critical",
+    "confidence": "high",
+    "secondary_sources": [
+      {
+        "citation": "Newberry Library, Popol Vuh research guide",
+        "locator": "What is the Popol Vuh? — https://www.newberry.org/collection/research-guide/popol-vuh",
+        "stance": "supports"
+      }
+    ],
+    "claim_text": "The Newberry Library identifies the Popol Vuh as a K’iche’ Maya account of creation, origins and spiritual history; its surviving copy presents K’iche’ text alongside Spanish translation.",
+    "status": "verified_with_qualification",
+    "primary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source recheck; independent review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_kiche_maya_religion"
+      }
+    ],
+    "notes": "Verified against the manuscript custodian’s research guide. This describes the surviving text and cannot date the narrative’s earliest oral form. Exact legacy statement registered after source recheck; no whole-profile or publication approval."
+  },
+  {
+    "claim_id": "TRAD-UGARIT-006",
+    "claim_type": "historical_interpretation",
+    "confidence": "high",
+    "secondary_sources": [
+      {
+        "citation": "University of Göttingen, Edition des ugaritischen poetischen Textkorpus",
+        "locator": "Texte — KTU 1.1–6: Das Baˁlu-Epos, https://eupt.uni-goettingen.de/Korpus.html",
+        "stance": "supports"
+      }
+    ],
+    "claim_text": "The Göttingen critical corpus lists the Baal Cycle tablets as KTU 1.1–1.6, a directly identifiable group of Ugaritic mythological texts.",
+    "status": "verified_with_qualification",
+    "primary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source recheck; independent review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_late_bronze_canaanite_religion"
+      }
+    ],
+    "notes": "Verified at corpus inventory level. Further passage-level checks are required for specific interpretations or claims of borrowing by other traditions. Exact legacy statement registered after source recheck; no whole-profile or publication approval."
+  },
+  {
+    "claim_id": "TRAD-AKAN-005",
+    "claim_text": "Genevieve Nrenzah’s 2015 ethnographic thesis describes two Ghanaian shrines whose leaders identify their practices with Akan religious traditions and analyzes changes in their activities in a competitive religious environment.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Genevieve Nrenzah, Modernizing Indigenous Priesthood and Revitalizing Old Shrines: Current Developments on Ghana’s Religious Landscape, doctoral thesis, University of Bayreuth (2015), viii + 313 pp.",
+        "locator": "Repository abstract, paragraphs 1–3; published-version record",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted targeted continuity review; independent/community release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_akan_traditional_religion"
+      }
+    ],
+    "notes": "University repository abstract and doctoral thesis metadata directly read; full dissertation and fieldwork chapters not examined. Two cases, not a population survey; the author’s account of competition is an attributed interpretation. No pre-contact origin or uniform continuity inferred. See COMPLETION_REVIEW.md, targeted continuity pass. No new relationship edge or full-profile release approval."
+  },
+  {
+    "claim_id": "TRAD-AKAN-006",
+    "claim_text": "Lauren Coyle Rosen’s 2024 article describes links between a Maryland shrine house and a shrine in Larteh, Ghana, and examines two priestesses’ work in spiritual governance, healing and dispute resolution.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Lauren Coyle Rosen, Copresent jurisdictions: Spirits, theopolitics, and the rise of Akan spirituality in the United States, PoLAR: Political and Legal Anthropology Review 47(1) (2024), 76–87, DOI 10.1111/plar.12568",
+        "locator": "Abstract; published 8 May 2024",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted targeted continuity review; independent/community release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_akan_traditional_religion"
+      }
+    ],
+    "notes": "Publisher abstract and bibliographic metadata directly read; full article not inspected. Collaborative ethnography as described by the author, scoped to the named transnational network. Attributed healing role, not evidence of clinical efficacy, numerical prevalence or unchanged pre-contact practice. See COMPLETION_REVIEW.md, targeted continuity pass. No new relationship edge or full-profile release approval."
+  },
+  {
+    "claim_id": "TRAD-AKSUMC-004",
+    "claim_text": "Reporting in 2022 and 2026 documents Ethiopian Orthodox Christians celebrating the feast of Saint Mary of Zion in Aksum, in northern Ethiopia.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Africanews with Amanuel Gebremedhin, In shadow of war, thousands gather in Ethiopia’s Axum for Orthodox festival (1 December 2026)",
+        "locator": "Report opening and interviews",
+        "stance": "supports"
+      },
+      {
+        "citation": "Ethiopian News Agency, Axum Tsion Mariam Annual Anniversary Colorfully Celebrated (30 November 2022)",
+        "locator": "Opening paragraphs, https://www.ena.et/web/eng/w/en_40708",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted targeted continuity review; independent/community release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_aksumite_christianity"
+      }
+    ],
+    "notes": "Africanews report dated 1 December 2026 and Ethiopian News Agency report dated 30 November 2022 directly read. Documents later Ethiopian Orthodox worship at the ancient city, not identical fourth-century practice, an unbroken institutional history, attendance estimates or the historical truth of Ark and Acts traditions. Distinguish contemporary reporting from specialist research. See COMPLETION_REVIEW.md, targeted continuity pass. No new relationship edge or full-profile release approval."
+  },
+  {
     "claim_id": "TR-ESV-001",
     "claim_text": "Crossway withdrew its ESV permanent-text policy on 28 September 2016.",
     "claim_type": "historical_date_event",

@@ -9,26 +9,18 @@
     "Southern Africa"
   ],
   "dating": {
-    "dating_summary": "The Mwari cult's documented, source-rich history begins with its 17th-18th century Rozvi (Changamire dynasty) association and Matopos/Njelele shrine geography; its presence at Great Zimbabwe specifically (13th-15th c.) during the site's floruit is an inference/extrapolation backward from later evidence, not independently evidenced from the site's own archaeological record — report as contested, not settled.",
+    "dating_summary": "Later oral traditions and documented shrine use at Matobo establish particular forms of Mwari worship. Historical association with Great Zimbabwe and the cult's origin remain unresolved.",
     "earliest_archaeological_evidence": {
       "range": null,
       "note": "No archaeological dating specific to the Njelele shrine site (as distinct from general Matopos-region settlement) was located in this research pass."
     },
     "earliest_written_attestation": {
-      "range": {
-        "earliest": 1570,
-        "latest": 1570,
-        "precision": "YEAR"
-      },
-      "note": "Portuguese-era sources document Mwari as the Mutapa state's tutelary/creator deity from the 16th-17th century (referenced via Portuguese missionary accounts, e.g. Dom Gonçalo da Silveira's 1570 mission); an exact earliest-dated primary citation using the specific term \"Mwari\" was not independently verified in this pass."
+      "range": null,
+      "note": "Portuguese-era accounts are leads; previous 1570 point date was unverified and is removed. No specific earliest dated Mwari passage checked."
     },
     "surviving_manuscript_date": {
-      "range": {
-        "earliest": 1896,
-        "latest": 1970,
-        "precision": "CENTURY"
-      },
-      "note": "Terence Ranger, Revolt in Southern Rhodesia 1896-97 (Heinemann, 1967); M.L. Daneel, The God of the Matopo Hills: An Essay on the Mwari Cult in Rhodesia (Mouton, 1970), based on 1965-67 fieldwork — the foundational modern academic study."
+      "range": null,
+      "note": "Ranger (1967) and Daneel (1970) are scholarly publication dates, not surviving manuscript dates; exact historical witnesses unverified."
     },
     "estimated_composition": {
       "range": null,
@@ -53,5 +45,34 @@
       "claim_id": "claim_mwari_great_zimbabwe_disputed"
     }
   ],
-  "notes": "DISPUTED relationship to Great Zimbabwe/Rozvi state power: Camp 1 (some earlier/popular accounts + the Mbire migration tradition) treats the cult as continuous with or originating at Great Zimbabwe; Innocent Pikirayi (The Zimbabwe Culture, AltaMira Press, 2001) cautions against reading the cult as a mere instrument of state power even in its later Rozvi-era form; David Beach argued documentary/oral linkage between the archaeological site and the cult during the site's 13th-15th c. floruit is weak; Richard Werbner (Kalanga fieldwork) argues the cult historically never was structurally bound to any specific state/polity at all. mhondoro (territorial ancestral spirits, ranked above vadzimu/ordinary family ancestors) mediate between Mwari and the living; see claim_nehanda_does_not_demonstrate for the 1896-97 First Chimurenga case."
+  "notes": "DISPUTED relationship to Great Zimbabwe/Rozvi state power: Camp 1 (some earlier/popular accounts + the Mbire migration tradition) treats the cult as continuous with or originating at Great Zimbabwe; Innocent Pikirayi (The Zimbabwe Culture, AltaMira Press, 2001) cautions against reading the cult as a mere instrument of state power even in its later Rozvi-era form; David Beach argued documentary/oral linkage between the archaeological site and the cult during the site's 13th-15th c. floruit is weak; Richard Werbner (Kalanga fieldwork) argues the cult historically never was structurally bound to any specific state/polity at all. mhondoro (territorial ancestral spirits, ranked above vadzimu/ordinary family ancestors) mediate between Mwari and the living; see claim_nehanda_does_not_demonstrate for the 1896-97 First Chimurenga case. Musekiwa (2025) describes creator beliefs, ancestors and mediumship from a Shona situated perspective. His monotheistic characterization and this project's earlier monolatry tag are different classifications; neither is a universal consensus. Great Zimbabwe linkage remains disputed.",
+  "source_links": [
+    {
+      "label": "UNESCO World Heritage Centre, Matobo Hills (306), Brief synthesis",
+      "url": "https://whc.unesco.org/en/list/306/",
+      "supports": "Directly read heritage description; Iron Age origin is explicitly conditional, and older occupation and rock art do not date this practice. No Great Zimbabwe continuity inference."
+    },
+    {
+      "label": "Takudzwa Musekiwa, Shona Oral Traditions and the Quest for Cognitive Justice, Public Humanities 1 (2025), e135",
+      "url": "https://www.cambridge.org/core/journals/public-humanities/article/shona-oral-traditions-and-the-quest-for-cognitive-justice-what-shona-public-humanities-contribute-to-a-world-in-crisis/473672CB19CDA7DF6B8743E6A5602E8A",
+      "supports": "Directly read Shona oralities section and methodology: personal experience, community conversations and literature review. Situated modern interpretation, not independently dated ancient belief or population survey."
+    }
+  ],
+  "public_profile_facts": [
+    {
+      "statement": "UNESCO’s Matobo Hills heritage account identifies Mwari worship as a living oracular tradition associated with local sacred sites and ancestral spirits.",
+      "source_url": "https://whc.unesco.org/en/list/306/",
+      "evidence_scope": "Directly read heritage description; Iron Age origin is explicitly conditional, and older occupation and rock art do not date this practice. No Great Zimbabwe continuity inference."
+    },
+    {
+      "statement": "Musekiwa’s 2025 account describes Shona oral traditions in which Mwari creates life and spirit mediums petition for rain, fertility and communal guidance.",
+      "source_url": "https://www.cambridge.org/core/journals/public-humanities/article/shona-oral-traditions-and-the-quest-for-cognitive-justice-what-shona-public-humanities-contribute-to-a-world-in-crisis/473672CB19CDA7DF6B8743E6A5602E8A",
+      "evidence_scope": "Directly read Shona oralities section and methodology: personal experience, community conversations and literature review. Situated modern interpretation, not independently dated ancient belief or population survey."
+    },
+    {
+      "statement": "Musekiwa describes the bira ceremony as a setting for communication with ancestral spirits through music, dance and mediumship.",
+      "source_url": "https://www.cambridge.org/core/journals/public-humanities/article/shona-oral-traditions-and-the-quest-for-cognitive-justice-what-shona-public-humanities-contribute-to-a-world-in-crisis/473672CB19CDA7DF6B8743E6A5602E8A",
+      "evidence_scope": "Directly read Shona oralities section, with reference to Berliner (1993); Berliner original not checked. No universal adherence, origin date or restricted ritual instructions inferred."
+    }
+  ]
 }
