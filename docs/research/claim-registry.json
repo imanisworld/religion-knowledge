@@ -5973,5 +5973,124 @@
     ],
     "notes": "Bounded report of the review's argument; full review not independently reread.",
     "counterargument": "Does not establish any specific person's motivation or cognitive process."
+  },
+  {
+    "claim_id": "SRC-MESHA-001",
+    "claim_text": "The received translation of the Mesha Stele names Omri, Israel and vessels of YHWH taken from Nebo.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Mesha Stele, Louvre AO 5066",
+        "locator": "https://collections.louvre.fr/ark:/53355/cl010120339; catalogue"
+      },
+      {
+        "source": "Mesha Stele, translated inscription",
+        "locator": "https://www.livius.org/sources/content/anet/320-the-stela-of-mesha/; paragraphs 3–7"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Daniel E. Fleming, Yahweh before Israel (2020), ch. 2",
+        "locator": "https://www.cambridge.org/core/books/abs/yahweh-before-israel/yhw-of-shasuland/119116DC7806AE299828B5D58EA06539; publisher summary",
+        "stance": "qualifies"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "sources.html",
+        "anchor": "#s1-2"
+      },
+      {
+        "file": "method-reference.html",
+        "anchor": "#s5-1"
+      }
+    ],
+    "notes": "Catalogue and translated inscription opened; no original Moabite/Egyptian collation or full monograph review.",
+    "counterargument": "An early explicit reference does not settle earlier proposed identifications or independently verify divine causation."
+  },
+  {
+    "claim_id": "SRC-PLINY-001",
+    "claim_text": "Pliny's Letters 10.96–97 report an investigation of Christians, including their statements about worship and the governor's interrogation practices.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Pliny, Letters 10.96–97",
+        "locator": "English translation https://www.yorku.ca/pswarney/Texts/pliny-10-96-97.htm"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "sources.html",
+        "anchor": "#s3-2"
+      }
+    ],
+    "notes": "Translation opened; Latin critical edition not independently checked.",
+    "counterargument": "Reported testimony is not necessarily firsthand observation; the governor has administrative interests and expresses his own evaluation."
+  },
+  {
+    "claim_id": "SRC-MARK-001",
+    "claim_text": "Houghton reports the ECM editorial consensus that the earliest attainable text of Mark ends at 16:8.",
+    "claim_type": "manuscript_textual_critical",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "H. A. G. Houghton, Unfinished Business: The Ending of Mark in Two Catena Manuscripts, New Testament Studies (2023)",
+        "locator": "§1 and conclusion; https://www.cambridge.org/core/journals/new-testament-studies/article/unfinished-business-the-ending-of-mark-in-two-catena-manuscripts/549D874ACAA4D63CAD6BC4137214F476",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "sources.html",
+        "anchor": "#s4-1"
+      },
+      {
+        "file": "sources.html",
+        "anchor": "#s4-3"
+      }
+    ],
+    "notes": "Article introduction and conclusion opened. Sinaiticus image/transcription access failed; no independent manuscript collation.",
+    "counterargument": "Earliest attainable reading is distinct from authorial intention or possible loss of an earlier ending."
+  },
+  {
+    "claim_id": "SRC-SINAITICUS-001",
+    "claim_text": "The British Library's catalogue of Codex Sinaiticus lists the Epistle of Barnabas and incomplete Shepherd of Hermas alongside New Testament books.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "British Library, Add MS 43725, ff 200r–347v",
+        "locator": "https://searcharchives.bl.uk/catalog/040-002169730; Scope and Content"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "sources.html",
+        "anchor": "#s4-1"
+      },
+      {
+        "file": "sources.html",
+        "anchor": "#s4-2"
+      }
+    ],
+    "notes": "Catalogue opened; direct manuscript leaves not independently examined.",
+    "counterargument": "Inclusion in a manuscript collection does not alone establish universal canonical acceptance."
   }
 ]
