@@ -64,9 +64,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_5428d43cf5d9b85496da",
-    "text": "Provenance. Written by: Claude, 7 August 2026, verified by search. The ESV case at §4 is documented step by step, including Crossway's own statements. Updated 10 August 2026 for a switch in primary translation from ESV to NRSVue (§6); the new NRSVue-specific claims added at that time were independently re-verified by search, not carried over from the earlier ESV-primary draft.",
-    "raw_text": "> **Provenance.** **Written by:** Claude, 7 August 2026, verified by search. The ESV case at §4 is documented step by step, including Crossway's own statements. Updated 10 August 2026 for a switch in primary translation from ESV to NRSVue (§6); the new NRSVue-specific claims added at that time were independently re-verified by search, not carried over from the earlier ESV-primary draft.",
+    "id": "rk_393cb72a457e01ed6bb5",
+    "text": "Provenance. Original compilation by Claude, 7 August 2026; the author reported search-based checks. The 10 August update recorded the owner's switch to NRSVue. Subsequent targeted audit pass 08 (#282) checks specified publisher statements, English passages and scholarly abstracts. Prior original-language claims and historical citation details are not all independently verified. See STATUS.md and Method & Reference for access and evidence standards.",
+    "raw_text": "> **Provenance.** Original compilation by Claude, 7 August 2026; the author reported search-based checks. The 10 August update recorded the owner's switch to NRSVue. Subsequent targeted audit pass 08 (#282) checks specified publisher statements, English passages and scholarly abstracts. Prior original-language claims and historical citation details are not all independently verified. See STATUS.md and Method & Reference for access and evidence standards.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -124,9 +124,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_f05196d347650f3179f9",
-    "text": "The short version. There is no neutral English Bible. Every translation is a series of decisions made by a committee, and committees have theology. Knowing which committee made which decision is often the entire argument.\n\nYou started on the ESV, then switched to NRSVue. Both stay in this document. The ESV case at §4 is unchanged and still the clearest documented example in this corpus of a translation committee's theology showing up in the English — including the part where they announced a change was permanent forever, then reversed it twice. §6 explains what the switch does and doesn't affect: none of the corpus's audited analytical claims (Isaiah 7:14, Sheol, Ioudaioi, etc.) run through any one English translation — they're built from the Hebrew/Greek and named scholarship. Translation choice only does work at the specific verses logged in §5.",
-    "raw_text": "> **The short version.** There is no neutral English Bible. Every translation is a series of decisions made by a committee, and committees have theology. Knowing which committee made which decision is often the entire argument.\n>\n> **You started on the ESV, then switched to NRSVue.** Both stay in this document. The ESV case at §4 is unchanged and still the clearest documented example in this corpus of a translation committee's theology showing up in the English — including the part where they announced a change was permanent forever, then reversed it twice. §6 explains what the switch does and doesn't affect: none of the corpus's audited analytical claims (Isaiah 7:14, Sheol, Ioudaioi, etc.) run through any one English translation — they're built from the Hebrew/Greek and named scholarship. Translation choice only does work at the specific verses logged in §5.",
+    "id": "rk_01aa97a16f9e866d18c8",
+    "text": "The short version. English Bible translations involve choices about textual witnesses, grammar, vocabulary, style and interpretation. A committee's stated commitments are relevant evidence; attributing a particular decision to those commitments requires a separate argument.\n\nYou started on the ESV, then switched to NRSVue. Both remain useful for comparisons. Section 4 examines documented ESV revisions; §5 identifies specific passages for further study. Prior audit labels do not replace passage-level verification.",
+    "raw_text": "> **The short version.** English Bible translations involve choices about textual witnesses, grammar, vocabulary, style and interpretation. A committee's stated commitments are relevant evidence; attributing a particular decision to those commitments requires a separate argument.\n>\n> **You started on the ESV, then switched to NRSVue.** Both remain useful for comparisons. Section 4 examines documented ESV revisions; §5 identifies specific passages for further study. Prior audit labels do not replace passage-level verification.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -154,9 +154,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_f693379f79f7effaf0d0",
-    "text": "Every translation sits somewhere on one line.",
-    "raw_text": "Every translation sits somewhere on one line.",
+    "id": "rk_8d0b74d923efe4954d34",
+    "text": "Formal and functional equivalence are useful descriptions of translation priorities, rather than a complete one-dimensional ranking of translations.",
+    "raw_text": "Formal and functional equivalence are useful descriptions of translation priorities, rather than a complete one-dimensional ranking of translations.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -185,9 +185,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_6b2f85777cc92b1a313a",
-    "text": "Formal equivalence — \"word for word.\" Follows the Greek and Hebrew sentence structure as closely as English allows. Preserves ambiguity, including ambiguity the translators find awkward. Reads stiffly.\n→ NASB, ESV, RSV, NRSV, KJV, NKJV, LSB",
-    "raw_text": "**Formal equivalence** — \"word for word.\" Follows the Greek and Hebrew sentence structure as closely as English allows. Preserves ambiguity, including ambiguity the translators find awkward. Reads stiffly.\n→ NASB, ESV, RSV, NRSV, KJV, NKJV, LSB",
+    "id": "rk_1ac40c217145e2744410",
+    "text": "Formal equivalence — prioritizes correspondence with source-language wording and structure where feasible. ESV, NASB and NRSV/NRSVue are commonly discussed in this category. Such choices can preserve some ambiguities or create new ones in English.",
+    "raw_text": "**Formal equivalence** — prioritizes correspondence with source-language wording and structure where feasible. ESV, NASB and NRSV/NRSVue are commonly discussed in this category. Such choices can preserve some ambiguities or create new ones in English.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -216,9 +216,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_ff9c894a938b822927a4",
-    "text": "Functional (dynamic) equivalence — \"thought for thought.\" Renders the meaning in natural English. Reads better. Every ambiguity resolved for you is an interpretation you did not get to make.\n→ NIV, NLT, CSB, GNT",
-    "raw_text": "**Functional (dynamic) equivalence** — \"thought for thought.\" Renders the meaning in natural English. Reads better. **Every ambiguity resolved for you is an interpretation you did not get to make.**\n→ NIV, NLT, CSB, GNT",
+    "id": "rk_803a645dea592e04e40f",
+    "text": "Functional equivalence — prioritizes conveying meaning in the receiving language. NIV and NLT illustrate different degrees of this approach. The suitability of individual renderings depends on the source and context.",
+    "raw_text": "**Functional equivalence** — prioritizes conveying meaning in the receiving language. NIV and NLT illustrate different degrees of this approach. The suitability of individual renderings depends on the source and context.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -247,9 +247,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_d7c1fd3f656268ded4c3",
-    "text": "Paraphrase — a restatement, not a translation. Fine for devotion, useless for study.\n→ The Message, The Living Bible, The Passion Translation",
-    "raw_text": "**Paraphrase** — a restatement, not a translation. Fine for devotion, useless for study.\n→ The Message, The Living Bible, The Passion Translation",
+    "id": "rk_9637767fb7dd5e7399b5",
+    "text": "Paraphrase and expansive renderings — works such as The Message and The Living Bible have different aims from closely annotated editions. For lexical or textual arguments, compare a critical edition and translations with transparent notes rather than relying on any one rendering.",
+    "raw_text": "**Paraphrase and expansive renderings** — works such as The Message and The Living Bible have different aims from closely annotated editions. For lexical or textual arguments, compare a critical edition and translations with transparent notes rather than relying on any one rendering.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -278,9 +278,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_bd47700139f5c3ac4aab",
-    "text": "The trap in both directions. Formal equivalence is more literal, not more accurate, and literal can mislead badly when Greek idiom does not map onto English. Functional equivalence is more decided, not looser. Neither philosophy protects against bias — the ESV's most contested rendering (§4) is a formal-equivalence translation making a highly interpretive move.",
-    "raw_text": "**The trap in both directions.** Formal equivalence is more *literal*, not more accurate, and literal can mislead badly when Greek idiom does not map onto English. Functional equivalence is more *decided*, not looser. Neither philosophy protects against bias — the ESV's most contested rendering (§4) is a formal-equivalence translation making a highly interpretive move.",
+    "id": "rk_204e25cd2e9b583549a4",
+    "text": "Evaluation. Compare the specific edition's stated policy, textual basis, treatment of idiom and variant notes. None of these categories by itself guarantees accuracy or establishes bias.",
+    "raw_text": "**Evaluation.** Compare the specific edition's stated policy, textual basis, treatment of idiom and variant notes. None of these categories by itself guarantees accuracy or establishes bias.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -309,9 +309,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_828ee53fc9698fe09f6b",
-    "text": "Before the English, the translators chose which Greek and Hebrew to translate from. This matters more than the philosophy.",
-    "raw_text": "Before the English, the translators chose which Greek and Hebrew to translate from. This matters more than the philosophy.",
+    "id": "rk_5e08f1671fc01fcb4d0c",
+    "text": "Translation also depends on the textual edition chosen and how its variants are evaluated.",
+    "raw_text": "Translation also depends on the textual edition chosen and how its variants are evaluated.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -340,9 +340,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_52eb92d311ce2bb1acc8",
-    "text": "New Testament. Modern translations use the critical text (Nestle-Aland / UBS), reconstructed by comparing all known manuscripts. The KJV and NKJV use the Textus Receptus, a 16th-century edition based on a handful of late medieval manuscripts.",
-    "raw_text": "**New Testament.** Modern translations use the **critical text** (Nestle-Aland / UBS), reconstructed by comparing all known manuscripts. The **KJV and NKJV** use the *Textus Receptus*, a 16th-century edition based on a handful of late medieval manuscripts.",
+    "id": "rk_68931336cf49aeca8626",
+    "text": "New Testament. Many recent translations use critical Greek editions such as Nestle-Aland/UBS. The KJV and NKJV follow forms of the received Greek text; the Textus Receptus is a family of related printed editions. NKJV footnotes may identify variants from critical and Majority Text editions. See Historical Framework §4 for the distinction between surviving witnesses and textual reconstruction.",
+    "raw_text": "**New Testament.** Many recent translations use critical Greek editions such as Nestle-Aland/UBS. The KJV and NKJV follow forms of the received Greek text; the *Textus Receptus* is a family of related printed editions. NKJV footnotes may identify variants from critical and Majority Text editions. See Historical Framework §4 for the distinction between surviving witnesses and textual reconstruction.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -371,9 +371,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_20ee51d53d93b26dfa2b",
-    "text": "This is why verses go missing. The Johannine Comma (1 John 5:7–8), the only explicit Trinity proof text in the Bible, is in the KJV and in no modern translation, because it is absent from every Greek manuscript before the 14th century. Mark 16:9–20 and John 7:53–8:11 are bracketed or footnoted in modern versions. These are additions that were later identified, not deletions. See Sources §4.1; you can look at Codex Sinaiticus yourself.",
-    "raw_text": "This is why verses go missing. The Johannine Comma (1 John 5:7–8), the only explicit Trinity proof text in the Bible, is in the KJV and in no modern translation, because it is absent from every Greek manuscript before the 14th century. Mark 16:9–20 and John 7:53–8:11 are bracketed or footnoted in modern versions. **These are additions that were later identified, not deletions.** See Sources §4.1; you can look at Codex Sinaiticus yourself.",
+    "id": "rk_745ab5c77dcdc39d27e4",
+    "text": "Textual variants. The Johannine Comma (1 John 5:7–8) is included in the KJV and absent from the main text of many critical-text translations; see the existing [Translation Evidence Ledger](translation-evidence.html#johannine-comma). Mark 16:9–20 and John 7:53–8:11 have differing manuscript attestations and editorial treatments. See Sources §4.1 for the earliest attainable text of Mark and the limits of direct Sinaiticus access. Compare dated witnesses and actual edition notes before making claims about additions, omissions or authorial wording.",
+    "raw_text": "**Textual variants.** The Johannine Comma (1 John 5:7–8) is included in the KJV and absent from the main text of many critical-text translations; see the existing [Translation Evidence Ledger](translation-evidence.html#johannine-comma). Mark 16:9–20 and John 7:53–8:11 have differing manuscript attestations and editorial treatments. See Sources §4.1 for the earliest attainable text of Mark and the limits of direct Sinaiticus access. Compare dated witnesses and actual edition notes before making claims about additions, omissions or authorial wording.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -402,9 +402,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_775282b368a0d6d676f4",
-    "text": "Old Testament. Almost all translations use the Masoretic Text. Where the Dead Sea Scrolls or the Septuagint differ, translations vary in how often they follow them. The NRSV emends from the scrolls more readily than the ESV does.",
-    "raw_text": "**Old Testament.** Almost all translations use the Masoretic Text. Where the Dead Sea Scrolls or the Septuagint differ, translations vary in how often they follow them. The NRSV emends from the scrolls more readily than the ESV does.",
+    "id": "rk_d09b19dd441d3703af6d",
+    "text": "Old Testament. Many English translations of the Hebrew Bible use a Masoretic edition as their primary basis while consulting other witnesses, including the Dead Sea Scrolls and Septuagint. Individual editorial decisions vary; compare exact passages and the stated textual basis before ranking how readily a translation adopts variants.",
+    "raw_text": "**Old Testament.** Many English translations of the Hebrew Bible use a Masoretic edition as their primary basis while consulting other witnesses, including the Dead Sea Scrolls and Septuagint. Individual editorial decisions vary; compare exact passages and the stated textual basis before ranking how readily a translation adopts variants.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -433,11 +433,11 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_4f1874a33a63f1b5100e",
-    "text": "NRSVue — the academic standard, and your primary translation now. Commissioned by the National Council of Churches, directed by the Society of Biblical Literature, whose stated aim was translation and review teams \"ecumenical and interfaith in composition\" (Baptist News Global, After 30 Years, the NRSV Gets an Update, 2021). Ecumenical Protestant/Catholic/Orthodox participation is well documented;  the exact scale of Jewish scholarly participation on the Old Testament section is not confirmed here and shouldn't be overstated. Used in most university and seminary settings, and the version most secondary scholarship actually quotes. Gender-inclusive for generic human referents only — adelphoi rendered \"brothers and sisters\" when a mixed group is meant — never for God-language, which both NRSV and NRSVue retain as traditionally masculine (Bruce Metzger, \"To the Reader,\" NRSV preface, 1989/2021). Footnotes textual variants generously. Keep the ESV as your check at the points logged in §5 — where the two disagree, you have found something worth looking into.",
-    "raw_text": "**NRSVue** — the academic standard, and your primary translation now. Commissioned by the National Council of Churches, directed by the Society of Biblical Literature, whose stated aim was translation and review teams \"ecumenical and interfaith in composition\" (Baptist News Global, *After 30 Years, the NRSV Gets an Update*, 2021). Ecumenical Protestant/Catholic/Orthodox participation is well documented; ⟨INFERENCE⟩ the exact scale of Jewish scholarly participation on the Old Testament section is not confirmed here and shouldn't be overstated. Used in most university and seminary settings, and the version most secondary scholarship actually quotes. Gender-inclusive for generic human referents only — *adelphoi* rendered \"brothers and sisters\" when a mixed group is meant — never for God-language, which both NRSV and NRSVue retain as traditionally masculine (Bruce Metzger, \"To the Reader,\" NRSV preface, 1989/2021). Footnotes textual variants generously. **Keep the ESV as your check at the points logged in §5** — where the two disagree, you have found something worth looking into.",
+    "id": "rk_9cfeb2634d7ccacb0bda",
+    "text": "NRSVue — the owner's primary reading translation. The [publisher's description](https://www.friendshippress.org/pages/about-the-nrsvue) and [2021 preface](https://biblia.com/books/nrsvue/article/PREF) identify the National Council of Churches as commissioner and the Society of Biblical Literature as director of the revision. The stated aims include accuracy, readability and inclusive language, with textual-critical and philological updates. A claim about majority usage in universities or an absolute gender-language policy requires separate evidence. Compare individual passages and notes with other editions.",
+    "raw_text": "**NRSVue** — the owner's primary reading translation. The [publisher's description](https://www.friendshippress.org/pages/about-the-nrsvue) and [2021 preface](https://biblia.com/books/nrsvue/article/PREF) identify the National Council of Churches as commissioner and the Society of Biblical Literature as director of the revision. The stated aims include accuracy, readability and inclusive language, with textual-critical and philological updates. A claim about majority usage in universities or an absolute gender-language policy requires separate evidence. Compare individual passages and notes with other editions.",
     "provenance_type": "CLAUDE",
-    "representation_type": "INFERENCE",
+    "representation_type": "SUMMARY",
     "speaker": "Claude",
     "topics": [
       "Translations",
@@ -455,18 +455,18 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "related_ids": [],
     "tags": [],
     "citation": null,
-    "attribution_confidence": "PROVEN",
+    "attribution_confidence": "DOCUMENT_DEFAULT",
     "attribution_evidence": {
-      "method": "explicit_marker",
-      "value": "⟨INFERENCE⟩"
+      "method": "document_provenance",
+      "value": "Translations provenance explicitly states: Written by Claude, verified by search."
     },
     "review_required": false,
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_dd24fd29664367e7b707",
-    "text": "NET Bible — free online, and the single most useful study tool in existence: over 60,000 translators' notes explaining why each choice was made, including the arguments they rejected. It shows you the decision instead of handing you the result.",
-    "raw_text": "**NET Bible** — free online, and the single most useful study tool in existence: over 60,000 translators' notes explaining *why* each choice was made, including the arguments they rejected. It shows you the decision instead of handing you the result.",
+    "id": "rk_5414d99e32c1ac4edc2b",
+    "text": "NET Bible — provides translation and textual notes online; useful for seeing the translators' stated reasons and evaluating their evidence. See the competing lexical judgments in its notes on 1 Corinthians 6:9 (§5).",
+    "raw_text": "**NET Bible** — provides translation and textual notes online; useful for seeing the translators' stated reasons and evaluating their evidence. See the competing lexical judgments in its notes on 1 Corinthians 6:9 (§5).",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -526,9 +526,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_51c7100a827e44efc1aa",
-    "text": "KJV — not for accuracy. Read it for cultural literacy, because it is the version everyone quotes, and to see what the Textus Receptus looked like.",
-    "raw_text": "**KJV** — not for accuracy. Read it for cultural literacy, because it is the version everyone quotes, and to see what the *Textus Receptus* looked like.",
+    "id": "rk_476cc3f51e960c0e8200",
+    "text": "KJV — useful for historical reception and comparison with the received-text tradition. Evaluate individual readings in light of its textual basis, historical English and translation choices rather than making a blanket accuracy judgment.",
+    "raw_text": "**KJV** — useful for historical reception and comparison with the received-text tradition. Evaluate individual readings in light of its textual basis, historical English and translation choices rather than making a blanket accuracy judgment.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -557,9 +557,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_1f0b236476927580a564",
-    "text": "JPS Tanakh — the Jewish translation of the Hebrew Bible. Essential for the Old Testament, because it is made by people with no interest in making the text point toward Jesus. Isaiah 7:14 and Isaiah 53 read very differently, and not because anyone is cheating.",
-    "raw_text": "**JPS Tanakh** — the Jewish translation of the Hebrew Bible. Essential for the Old Testament, because it is made by people with no interest in making the text point toward Jesus. Isaiah 7:14 and Isaiah 53 read very differently, and not because anyone is cheating.",
+    "id": "rk_3488b13e8a664d9844ee",
+    "text": "JPS Tanakh — useful for comparing Jewish translation and interpretive traditions with Christian editions. Identify the exact JPS edition; its renderings also require evaluation of linguistic and editorial choices.",
+    "raw_text": "**JPS Tanakh** — useful for comparing Jewish translation and interpretive traditions with Christian editions. Identify the exact JPS edition; its renderings also require evaluation of linguistic and editorial choices.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -588,9 +588,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_3d3628f90b5e4c81981e",
-    "text": "Avoid for study: The Passion Translation (one man's expansion, widely rejected by scholars, not a translation), the New World Translation (Jehovah's Witnesses; John 1:1 rendered \"a god\" to fit doctrine), the Amplified (pads verses with every possible meaning at once, letting you pick the one you wanted).",
-    "raw_text": "**Avoid for study:** The Passion Translation (one man's expansion, widely rejected by scholars, not a translation), the New World Translation (Jehovah's Witnesses; John 1:1 rendered \"a god\" to fit doctrine), the Amplified (pads verses with every possible meaning at once, letting you pick the one you wanted).",
+    "id": "rk_7249e125312e9bfb0e00",
+    "text": "Additional comparisons: The Passion Translation, New World Translation and Amplified Bible reflect different stated aims and interpretive approaches. For contested passages, identify the precise edition, compare its source-language basis and notes, and consult independent linguistic and historical scholarship. Do not infer a translator's motives solely from a rendering.",
+    "raw_text": "**Additional comparisons:** The Passion Translation, New World Translation and Amplified Bible reflect different stated aims and interpretive approaches. For contested passages, identify the precise edition, compare its source-language basis and notes, and consult independent linguistic and historical scholarship. Do not infer a translator's motives solely from a rendering.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -619,9 +619,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_a4b31ed43cedf9347ec6",
-    "text": "The clearest documented case in this corpus, kept regardless of which translation is primary.",
-    "raw_text": "The clearest documented case in this corpus, kept regardless of which translation is primary.",
+    "id": "rk_b59dc52d2c19cbb79f70",
+    "text": "An edition-history case with dated publisher documentation. See the [existing Translation Evidence Ledger](translation-evidence.html#genesis-desire).",
+    "raw_text": "An edition-history case with dated publisher documentation. See the [existing Translation Evidence Ledger](translation-evidence.html#genesis-desire).",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -650,9 +650,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_375505edf562340da951",
-    "text": "Background. The ESV (2001, Crossway) is a revision of the RSV, produced by a conservative evangelical committee. It is openly complementarian — the theological position that men and women have different God-ordained roles. The committee had no women on it — historian Kristin Kobes Du Mez (Calvin University; author, Jesus and John Wayne, 2020) reviewed the ESV's published 15-member Oversight Committee and roughly 50-name Review Scholars roster and found no women on either (An Open Letter to the ESV Translation Committee, The Anxious Bench, Patheos, Sept. 2016) [CRITICAL], independently corroborated by Marg Mowczko's separate roster analysis (Female Bible Translators, margmowczko.com).",
-    "raw_text": "**Background.** The ESV (2001, Crossway) is a revision of the RSV, produced by a conservative evangelical committee. It is openly complementarian — the theological position that men and women have different God-ordained roles. The committee had no women on it — historian Kristin Kobes Du Mez (Calvin University; author, *Jesus and John Wayne*, 2020) reviewed the ESV's published 15-member Oversight Committee and roughly 50-name Review Scholars roster and found no women on either (*An Open Letter to the ESV Translation Committee*, The Anxious Bench, Patheos, Sept. 2016) [CRITICAL], independently corroborated by Marg Mowczko's separate roster analysis (*Female Bible Translators*, margmowczko.com).",
+    "id": "rk_ef618b3f2a5d46aeee8f",
+    "text": "Background. The ESV is a revision of the RSV published by Crossway. Kristin Kobes Du Mez's 2016 critique (An Open Letter to the ESV Translation Committee, Anxious Bench) and Marg Mowczko's roster analysis are leads for evaluating committee composition and theological context. The historical rosters have not been independently rechecked in this audit.",
+    "raw_text": "**Background.** The ESV is a revision of the RSV published by Crossway. Kristin Kobes Du Mez's 2016 critique (*An Open Letter to the ESV Translation Committee*, Anxious Bench) and Marg Mowczko's roster analysis are leads for evaluating committee composition and theological context. The historical rosters have not been independently rechecked in this audit.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -681,9 +681,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_26d1bb50496f17f957bc",
-    "text": "Genesis 3:16 — the full arc, and it is remarkable.",
-    "raw_text": "**Genesis 3:16 — the full arc, and it is remarkable.**",
+    "id": "rk_03095f1cd89483f14dd1",
+    "text": "Genesis 3:16 and 4:7 — documented editorial sequence.",
+    "raw_text": "**Genesis 3:16 and 4:7 — documented editorial sequence.**",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -712,9 +712,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_1e7118994b43ac9b73e3",
-    "text": "2001 ESV: \"Your desire shall be for your husband, and he shall rule over you.\" The traditional rendering, shared with the RSV, NASB, and NKJV.\n2016 ESV: changed to \"Your desire shall be contrary to your husband, but he shall rule over you.\" The woman's desire becomes a desire to usurp; the man's rule becomes the corrective.\nThe Hebrew problem. The preposition is 'el. As one Old Testament professor put it: <cite index=\"80-1\">'el appears hundreds of times in the Hebrew Bible, but never with the meaning \"contrary to.\"</cite> The related word teshûqâ is the other half of the problem — <cite index=\"84-1\">Macintosh's study of how early translators, the Targum, and the Dead Sea Scrolls understood teshûqâ found that none of them take it to mean \"contrary\" or \"control.\"</cite>\nCrossway then declared the 2016 text permanent — <cite index=\"79-1\">stating in their August 3rd press release that they were establishing the Permanent Text of the ESV Bible, unchanged forever, in perpetuity,</cite> likening it to the settled KJV.\nBacklash. Reversal one. Within weeks <cite index=\"79-1\">Crossway reversed its decision to fix the text, leaving the window for revision open.</cite> <cite index=\"80-1\">Their statement said they had become convinced the decision was a mistake, and apologised.</cite>\nReversal two — and this is the part I did not know until checking. Crossway later changed the translation itself back: <cite index=\"83-1\">the committee changed the 2016 rendering of 'el from \"contrary to\" back to the original 2001 \"for,\" restoring continuity with the RSV, NASB, and NKJV and preserving the range of interpretive options, with alternatives now in a footnote — \"Or to, or toward, or against.\" The conjunction \"but\" was changed to \"and\" in Genesis 3:16 and 4:7 so as not to impose a contrast that is not explicit in the Hebrew.</cite>",
-    "raw_text": "- **2001 ESV:** \"Your desire shall be *for* your husband, and he shall rule over you.\" The traditional rendering, shared with the RSV, NASB, and NKJV.\n- **2016 ESV:** changed to \"Your desire shall be *contrary to* your husband, **but** he shall rule over you.\" The woman's desire becomes a desire to usurp; the man's rule becomes the corrective.\n- **The Hebrew problem.** The preposition is *'el*. As one Old Testament professor put it: <cite index=\"80-1\">'el appears hundreds of times in the Hebrew Bible, but never with the meaning \"contrary to.\"</cite> The related word *teshûqâ* is the other half of the problem — <cite index=\"84-1\">Macintosh's study of how early translators, the Targum, and the Dead Sea Scrolls understood teshûqâ found that none of them take it to mean \"contrary\" or \"control.\"</cite>\n- **Crossway then declared the 2016 text permanent** — <cite index=\"79-1\">stating in their August 3rd press release that they were establishing the Permanent Text of the ESV Bible, unchanged forever, in perpetuity,</cite> likening it to the settled KJV.\n- **Backlash. Reversal one.** Within weeks <cite index=\"79-1\">Crossway reversed its decision to fix the text, leaving the window for revision open.</cite> <cite index=\"80-1\">Their statement said they had become convinced the decision was a mistake, and apologised.</cite>\n- **Reversal two — and this is the part I did not know until checking.** Crossway later changed the translation itself back: <cite index=\"83-1\">the committee changed the 2016 rendering of 'el from \"contrary to\" back to the original 2001 \"for,\" restoring continuity with the RSV, NASB, and NKJV and preserving the range of interpretive options, with alternatives now in a footnote — \"Or to, or toward, or against.\" The conjunction \"but\" was changed to \"and\" in Genesis 3:16 and 4:7 so as not to impose a contrast that is not explicit in the Hebrew.</cite>",
+    "id": "rk_9fe6e23d7efd684c765a",
+    "text": "2001 and 2016 editions: Crossway's later comparison records the change in Genesis 3:16 from desire for the husband to desire contrary to the husband, with a change from and to but.\nAugust 2016: Crossway announced that the 2016 text would remain fixed.\n28 September 2016: Crossway [withdrew the permanence policy](https://www.crossway.org/articles/crossway-statement-on-the-esv-bible-text/), saying the decision had been a mistake. This was a reversal of editorial policy, rather than an immediate reversal of every wording change.\n2025 edition: Crossway's [11 February 2025 announcement](https://www.crossway.org/articles/esv-bible-translation-update/) records a return to for and and in Genesis 3:16 and 4:7. It explains that the revisions preserve interpretive alternatives and avoid imposing a contrast absent from the Hebrew. The publisher planned a phased rollout from spring 2025 through fall 2026; this does not establish that any particular copy has the new text.",
+    "raw_text": "- **2001 and 2016 editions:** Crossway's later comparison records the change in Genesis 3:16 from desire *for* the husband to desire *contrary to* the husband, with a change from *and* to *but*.\n- **August 2016:** Crossway announced that the 2016 text would remain fixed.\n- **28 September 2016:** Crossway [withdrew the permanence policy](https://www.crossway.org/articles/crossway-statement-on-the-esv-bible-text/), saying the decision had been a mistake. This was a reversal of editorial policy, rather than an immediate reversal of every wording change.\n- **2025 edition:** Crossway's [11 February 2025 announcement](https://www.crossway.org/articles/esv-bible-translation-update/) records a return to *for* and *and* in Genesis 3:16 and 4:7. It explains that the revisions preserve interpretive alternatives and avoid imposing a contrast absent from the Hebrew. The publisher planned a phased rollout from spring 2025 through fall 2026; this does not establish that any particular copy has the new text.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -743,9 +743,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_ab10cb6b200849e9eee7",
-    "text": "What this case actually demonstrates.  Not that the ESV is corrupt. Something more useful:",
-    "raw_text": "**What this case actually demonstrates.** ⟨INFERENCE — every step above is documented, including Crossway's own wording; this reading of what it means is Claude's.⟩ Not that the ESV is corrupt. Something more useful:",
+    "id": "rk_608f977501cb6602b5e6",
+    "text": "Interpretive question.  The 2016 wording can invite an adversarial reading of the relationship. The later publisher statement explicitly describes a wider range of possible interpretations. The Hebrew preposition and the noun teshûqâ require separate lexical study; the previously cited Macintosh study and competing arguments have not been independently read in full. The dated policy and text changes are documented; the influence of critics or theological commitments on particular decisions remains a question requiring evidence.",
+    "raw_text": "**Interpretive question.** ⟨INFERENCE⟩ The 2016 wording can invite an adversarial reading of the relationship. The later publisher statement explicitly describes a wider range of possible interpretations. The Hebrew preposition and the noun *teshûqâ* require separate lexical study; the previously cited Macintosh study and competing arguments have not been independently read in full. The dated policy and text changes are documented; the influence of critics or theological commitments on particular decisions remains a question requiring evidence.",
     "provenance_type": "CLAUDE",
     "representation_type": "INFERENCE",
     "speaker": "Claude",
@@ -768,21 +768,21 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "attribution_confidence": "PROVEN",
     "attribution_evidence": {
       "method": "explicit_marker",
-      "value": "⟨INFERENCE — every step above is documented, including Crossway's own wording; this reading of what it means is Claude's.⟩"
+      "value": "⟨INFERENCE⟩"
     },
     "review_required": false,
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_c202f4bb4a4aefbdc1ed",
-    "text": "1. A translation choice was made that fit a theological position and did not fit the Hebrew.\n2. It was declared unchangeable.\n3. Scholarly pressure — including from conservatives — reversed the permanence.\n4. Further pressure reversed the rendering.",
-    "raw_text": "1. A translation choice was made that fit a theological position and did not fit the Hebrew.\n2. It was declared unchangeable.\n3. Scholarly pressure — including from conservatives — reversed the permanence.\n4. Further pressure reversed the rendering.",
+    "id": "rk_92d07706b882296c8b72",
+    "text": "Compare the exact ESV, NRSVue, NIV and JPS editions where applicable. The comparisons below distinguish wording from proposed interpretations.",
+    "raw_text": "Compare the exact ESV, NRSVue, NIV and JPS editions where applicable. The comparisons below distinguish wording from proposed interpretations.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
     "topics": [
       "Translations",
-      "4. The ESV Case — What a Translation Committee's Theology Looks Like in the Text"
+      "5. The Verses Where Translations Diverge"
     ],
     "subtopics": [],
     "record_type": "OBSERVATION",
@@ -790,7 +790,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "position_status": null,
     "original_date": null,
     "source_file": "Translations.md",
-    "source_section": "Translations > 4. The ESV Case — What a Translation Committee's Theology Looks Like in the Text",
+    "source_section": "Translations > 5. The Verses Where Translations Diverge",
     "source_reference": "paragraph:26",
     "parent_id": null,
     "related_ids": [],
@@ -805,15 +805,15 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_d72a0ad02fb134bf0e51",
-    "text": "The text did not change. The committee did. That is the whole argument about translation in one documented episode, and you can cite every step of it.",
-    "raw_text": "**The text did not change. The committee did.** That is the whole argument about translation in one documented episode, and you can cite every step of it.",
+    "id": "rk_a6ef401c7f40ed53a89f",
+    "text": "*Isaiah 7:14 — almah. Compare young woman and virgin renderings, the Hebrew context, the Greek Septuagint and Matthew's later use. Lexical range and contextual reference are different questions; the use of almah, betulah or parthenos* does not settle every contextual or theological issue by itself. Reuse the [Translation Evidence Ledger](translation-evidence.html#isaiah-almah) and Prophecy Audit. Reports of the public burning of RSV copies remain an unverified historical lead here.",
+    "raw_text": "**Isaiah 7:14 — *almah*.** Compare young woman and virgin renderings, the Hebrew context, the Greek Septuagint and Matthew's later use. Lexical range and contextual reference are different questions; the use of *almah*, *betulah* or *parthenos* does not settle every contextual or theological issue by itself. Reuse the [Translation Evidence Ledger](translation-evidence.html#isaiah-almah) and Prophecy Audit. Reports of the public burning of RSV copies remain an unverified historical lead here.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
     "topics": [
       "Translations",
-      "4. The ESV Case — What a Translation Committee's Theology Looks Like in the Text"
+      "5. The Verses Where Translations Diverge"
     ],
     "subtopics": [],
     "record_type": "OBSERVATION",
@@ -821,7 +821,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "position_status": null,
     "original_date": null,
     "source_file": "Translations.md",
-    "source_section": "Translations > 4. The ESV Case — What a Translation Committee's Theology Looks Like in the Text",
+    "source_section": "Translations > 5. The Verses Where Translations Diverge",
     "source_reference": "paragraph:27",
     "parent_id": null,
     "related_ids": [],
@@ -836,15 +836,15 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_d329bd4189ec3f5fe4d3",
-    "text": "Note the honest complication: the critics here were largely other evangelicals and Hebrew specialists, and the system corrected itself. Do not present this as a conspiracy. Present it as evidence that translation is a human editorial process operating under theological pressure — which is the true and stronger claim.",
-    "raw_text": "**Note the honest complication:** the critics here were largely other evangelicals and Hebrew specialists, and the system corrected itself. Do not present this as a conspiracy. Present it as evidence that translation is a human editorial process operating under theological pressure — which is the true and stronger claim.",
+    "id": "rk_ecf24b36af40a922202f",
+    "text": "*1 Corinthians 6:9 — malakoi and arsenokoitai.* The [NRSVue and NET comparison](https://www.biblegateway.com/passage/?search=1+Corinthians+6%3A9&version=NRSVUE%3BNET) shows different renderings of the two Greek terms. NRSVue uses prostitution and illicit-sex language with uncertainty notes; NET's notes discuss passive and active roles, question whether prostitution is necessarily specified, and distinguish behavior from orientation. The possible relationship to the Greek of Leviticus and the terms' contextual reference require competing lexical arguments. The development of Christian interpretation and the history of modern English identity terms are separate historical questions; the exact first-use and coinage claims are not established here.",
+    "raw_text": "**1 Corinthians 6:9 — *malakoi* and *arsenokoitai*.** The [NRSVue and NET comparison](https://www.biblegateway.com/passage/?search=1+Corinthians+6%3A9&version=NRSVUE%3BNET) shows different renderings of the two Greek terms. NRSVue uses prostitution and illicit-sex language with uncertainty notes; NET's notes discuss passive and active roles, question whether prostitution is necessarily specified, and distinguish behavior from orientation. The possible relationship to the Greek of Leviticus and the terms' contextual reference require competing lexical arguments. The development of Christian interpretation and the history of modern English identity terms are separate historical questions; the exact first-use and coinage claims are not established here.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
     "topics": [
       "Translations",
-      "4. The ESV Case — What a Translation Committee's Theology Looks Like in the Text"
+      "5. The Verses Where Translations Diverge"
     ],
     "subtopics": [],
     "record_type": "OBSERVATION",
@@ -852,7 +852,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "position_status": null,
     "original_date": null,
     "source_file": "Translations.md",
-    "source_section": "Translations > 4. The ESV Case — What a Translation Committee's Theology Looks Like in the Text",
+    "source_section": "Translations > 5. The Verses Where Translations Diverge",
     "source_reference": "paragraph:28",
     "parent_id": null,
     "related_ids": [],
@@ -867,9 +867,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_e291c27cf4c740d1806e",
-    "text": "Check these in ESV, NRSVue, NIV, and JPS side by side. This is the highest-value hour you can spend.",
-    "raw_text": "Check these in ESV, NRSVue, NIV, and JPS side by side. This is the highest-value hour you can spend.",
+    "id": "rk_4104e190ed11e922ec69",
+    "text": "Romans 16:7 — Junia. Compare [NRSVue, ESV and KJV](https://www.biblegateway.com/passage/?search=Romans+16%3A7&version=NRSVUE%3BESV%3BKJV). The feminine name, the meaning of episēmoi en tois apostolois, and the scope of the term apostle are separate issues. Michael Burer and Daniel Wallace ([2001, abstract](https://doi.org/10.1017/S0028688501000066)) argue for recognition by the apostles; Linda Belleville ([2005, abstract](https://doi.org/10.1017/S0028688505000135)) argues for inclusion among them based on Greek usage. The abstracts establish competing arguments, not an independent adjudication of their full linguistic evidence or translator intentions.",
+    "raw_text": "**Romans 16:7 — Junia.** Compare [NRSVue, ESV and KJV](https://www.biblegateway.com/passage/?search=Romans+16%3A7&version=NRSVUE%3BESV%3BKJV). The feminine name, the meaning of *episēmoi en tois apostolois*, and the scope of the term apostle are separate issues. Michael Burer and Daniel Wallace ([2001, abstract](https://doi.org/10.1017/S0028688501000066)) argue for recognition by the apostles; Linda Belleville ([2005, abstract](https://doi.org/10.1017/S0028688505000135)) argues for inclusion among them based on Greek usage. The abstracts establish competing arguments, not an independent adjudication of their full linguistic evidence or translator intentions.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -898,9 +898,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_a1639d6a2ea5ace04fff",
-    "text": "*Isaiah 7:14 — almah. \"Virgin\" (ESV, NIV, KJV) vs. \"young woman\" (NRSV, RSV, JPS). The Hebrew almah means a young woman of marriageable age; Hebrew has a specific word for virgin, betulah, and it is not used here. The Septuagint rendered it parthenos*, which does carry \"virgin,\" and Matthew quotes the Greek. When the RSV printed \"young woman\" in 1952, copies were publicly burned. The scholarly reading is not controversial; the theological stakes are.",
-    "raw_text": "**Isaiah 7:14 — *almah*.** \"Virgin\" (ESV, NIV, KJV) vs. \"young woman\" (NRSV, RSV, JPS). The Hebrew *almah* means a young woman of marriageable age; Hebrew has a specific word for virgin, *betulah*, and it is not used here. The Septuagint rendered it *parthenos*, which does carry \"virgin,\" and Matthew quotes the Greek. When the RSV printed \"young woman\" in 1952, copies were publicly burned. **The scholarly reading is not controversial; the theological stakes are.**",
+    "id": "rk_3095bff579111b70fc98",
+    "text": "1 Timothy 3:2. Compare [ESV](https://www.biblegateway.com/passage/?search=1+Timothy+3%3A2&version=ESV) and [NRSVue](https://www.biblegateway.com/passage/?search=1+Timothy+3%3A2&version=NRSVUE). The Greek phrase is conventionally glossed as husband of one wife; questions of idiom, marital fidelity, remarriage and eligibility for oversight require separate analysis of the context and competing scholarship. A rendering alone does not establish the author's full policy on women in office.",
+    "raw_text": "**1 Timothy 3:2.** Compare [ESV](https://www.biblegateway.com/passage/?search=1+Timothy+3%3A2&version=ESV) and [NRSVue](https://www.biblegateway.com/passage/?search=1+Timothy+3%3A2&version=NRSVUE). The Greek phrase is conventionally glossed as husband of one wife; questions of idiom, marital fidelity, remarriage and eligibility for oversight require separate analysis of the context and competing scholarship. A rendering alone does not establish the author's full policy on women in office.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -929,9 +929,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_b2d1a108bdd93b8906e2",
-    "text": "*1 Corinthians 6:9 — malakoi and arsenokoitai. ESV: \"men who practice homosexuality\" (collapsing both words into one). NRSVue (2021 update): \"male prostitutes, men who engage in illicit sex,\" footnoted \"meaning of Gk uncertain\" — a deliberate move away from the older NRSV's \"male prostitutes, sodomites,\" criticized by The Gospel Coalition [CONSERVATIVE-EVANGELICAL] as a step back from clarity rather than toward it, 2021. KJV: \"effeminate\" and \"abusers of themselves with mankind.\" The RSV in 1946 was the first major English Bible to use the word \"homosexuals\" here, and later revised it. Arsenokoitai* is a rare compound, probably coined from the Greek of Leviticus 20:13, and its precise reference is debated — see Study Notes §4. Careful: the popular claim that a 1946 mistranslation single-handedly created Christian opposition to homosexuality overstates it badly. The interpretive tradition long predates 1946. The real point is narrower and defensible: \"homosexual\" is a 19th-century category imported into a text that has no such word.",
-    "raw_text": "**1 Corinthians 6:9 — *malakoi* and *arsenokoitai*.** ESV: \"men who practice homosexuality\" (collapsing both words into one). NRSVue (2021 update): \"male prostitutes, men who engage in illicit sex,\" footnoted \"meaning of Gk uncertain\" — a deliberate move away from the older NRSV's \"male prostitutes, sodomites,\" criticized by The Gospel Coalition [CONSERVATIVE-EVANGELICAL] as a step back from clarity rather than toward it, 2021. KJV: \"effeminate\" and \"abusers of themselves with mankind.\" The RSV in 1946 was the first major English Bible to use the word \"homosexuals\" here, and later revised it. *Arsenokoitai* is a rare compound, probably coined from the Greek of Leviticus 20:13, and its precise reference is debated — see Study Notes §4. **Careful:** the popular claim that a 1946 mistranslation single-handedly created Christian opposition to homosexuality overstates it badly. The interpretive tradition long predates 1946. The real point is narrower and defensible: \"homosexual\" is a 19th-century category imported into a text that has no such word.",
+    "id": "rk_e184283f37380b9433c5",
+    "text": "Philippians 2:6. Compare the renderings grasped and exploited in [Philippians 2:5–11](https://www.biblegateway.com/passage/?search=Philippians+2&version=ESV%3BNRSVUE%3BSBLGNT%3BNIV). Roy W. Hoover's [1971 article, The Harpagmos Enigma](https://www.cambridge.org/core/journals/harvard-theological-review/article/abs/harpagmos-enigma-a-philological-solution/3CBDEE01E149A3BD315168C586ED50D7) is an important philological lead. The full argument, responses and exact translation history remain to be checked. Do not infer mutually exclusive Christologies from this word alone; consider the entire passage and the range of proposed readings.",
+    "raw_text": "**Philippians 2:6.** Compare the renderings grasped and exploited in [Philippians 2:5–11](https://www.biblegateway.com/passage/?search=Philippians+2&version=ESV%3BNRSVUE%3BSBLGNT%3BNIV). Roy W. Hoover's [1971 article, *The Harpagmos Enigma*](https://www.cambridge.org/core/journals/harvard-theological-review/article/abs/harpagmos-enigma-a-philological-solution/3CBDEE01E149A3BD315168C586ED50D7) is an important philological lead. The full argument, responses and exact translation history remain to be checked. Do not infer mutually exclusive Christologies from this word alone; consider the entire passage and the range of proposed readings.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -960,9 +960,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_ccc4d3360b9357fdc9bf",
-    "text": "Romans 16:7 — Junia. \"Well known to the apostles\" (ESV) vs. \"prominent among the apostles\" (NRSV). One preposition decides whether a woman was an apostle. Also worth knowing: for centuries the name was printed as the masculine \"Junias,\" a man who appears nowhere else in Greek literature. Modern editions have restored Junia.",
-    "raw_text": "**Romans 16:7 — Junia.** \"Well known *to* the apostles\" (ESV) vs. \"prominent *among* the apostles\" (NRSV). One preposition decides whether a woman was an apostle. Also worth knowing: for centuries the name was printed as the masculine \"Junias,\" a man who appears nowhere else in Greek literature. Modern editions have restored Junia.",
+    "id": "rk_8be4be406f227d5d027b",
+    "text": "Leviticus 18:22. The [NLT text](https://www.biblegateway.com/passage/?search=Leviticus+18%3A22&version=NLT) uses the modern term homosexuality and immediately specifies conduct involving sex with another man. The wording raises questions about modern terminology and ancient categories; it does not support a claim that the translation describes orientation alone. Compare Hebrew wording, context and independent lexical scholarship.",
+    "raw_text": "**Leviticus 18:22.** The [NLT text](https://www.biblegateway.com/passage/?search=Leviticus+18%3A22&version=NLT) uses the modern term homosexuality and immediately specifies conduct involving sex with another man. The wording raises questions about modern terminology and ancient categories; it does not support a claim that the translation describes orientation alone. Compare Hebrew wording, context and independent lexical scholarship.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -978,99 +978,6 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "source_file": "Translations.md",
     "source_section": "Translations > 5. The Verses Where Translations Diverge",
     "source_reference": "paragraph:32",
-    "parent_id": null,
-    "related_ids": [],
-    "tags": [],
-    "citation": null,
-    "attribution_confidence": "DOCUMENT_DEFAULT",
-    "attribution_evidence": {
-      "method": "document_provenance",
-      "value": "Translations provenance explicitly states: Written by Claude, verified by search."
-    },
-    "review_required": false,
-    "parser_version": "1.2.0"
-  },
-  {
-    "id": "rk_f07afc21b266b4d39a0e",
-    "text": "1 Timothy 3:2 — \"husband of one wife.\" Literal Greek, and it appears to exclude women from oversight. NRSVue: \"married only once,\" which reads it as about remarriage rather than gender. Both are defensible from the Greek. That is the point.",
-    "raw_text": "**1 Timothy 3:2 — \"husband of one wife.\"** Literal Greek, and it appears to exclude women from oversight. NRSVue: \"married only once,\" which reads it as about remarriage rather than gender. Both are defensible from the Greek. That is the point.",
-    "provenance_type": "CLAUDE",
-    "representation_type": "SUMMARY",
-    "speaker": "Claude",
-    "topics": [
-      "Translations",
-      "5. The Verses Where Translations Diverge"
-    ],
-    "subtopics": [],
-    "record_type": "OBSERVATION",
-    "status": null,
-    "position_status": null,
-    "original_date": null,
-    "source_file": "Translations.md",
-    "source_section": "Translations > 5. The Verses Where Translations Diverge",
-    "source_reference": "paragraph:33",
-    "parent_id": null,
-    "related_ids": [],
-    "tags": [],
-    "citation": null,
-    "attribution_confidence": "DOCUMENT_DEFAULT",
-    "attribution_evidence": {
-      "method": "document_provenance",
-      "value": "Translations provenance explicitly states: Written by Claude, verified by search."
-    },
-    "review_required": false,
-    "parser_version": "1.2.0"
-  },
-  {
-    "id": "rk_925814c691c99a0537e8",
-    "text": "Philippians 2:6. Whether Christ did not consider equality with God \"a thing to be grasped\" (something he lacked and might seize) or \"something to be exploited\" (something he had and declined to use). Opposite Christologies, one Greek word, harpagmos. NRSVue's \"exploited\" reading follows R.W. Hoover's philological case that harpagmos means using something already possessed to one's advantage, not seizing something not yet held (The Harpagmos Enigma: A Philological Solution, Harvard Theological Review 64, 1971) — the ESV's older \"a thing to be grasped\" reflects the pre-1971 reading it revised from.",
-    "raw_text": "**Philippians 2:6.** Whether Christ did not consider equality with God \"a thing to be grasped\" (something he lacked and might seize) or \"something to be exploited\" (something he had and declined to use). Opposite Christologies, one Greek word, *harpagmos*. NRSVue's \"exploited\" reading follows R.W. Hoover's philological case that *harpagmos* means using something already possessed to one's advantage, not seizing something not yet held (*The Harpagmos Enigma: A Philological Solution*, *Harvard Theological Review* 64, 1971) — the ESV's older \"a thing to be grasped\" reflects the pre-1971 reading it revised from.",
-    "provenance_type": "CLAUDE",
-    "representation_type": "SUMMARY",
-    "speaker": "Claude",
-    "topics": [
-      "Translations",
-      "5. The Verses Where Translations Diverge"
-    ],
-    "subtopics": [],
-    "record_type": "OBSERVATION",
-    "status": null,
-    "position_status": null,
-    "original_date": null,
-    "source_file": "Translations.md",
-    "source_section": "Translations > 5. The Verses Where Translations Diverge",
-    "source_reference": "paragraph:34",
-    "parent_id": null,
-    "related_ids": [],
-    "tags": [],
-    "citation": null,
-    "attribution_confidence": "DOCUMENT_DEFAULT",
-    "attribution_evidence": {
-      "method": "document_provenance",
-      "value": "Translations provenance explicitly states: Written by Claude, verified by search."
-    },
-    "review_required": false,
-    "parser_version": "1.2.0"
-  },
-  {
-    "id": "rk_8aa944cdcb6890dfc78e",
-    "text": "Leviticus 18:22. NLT: \"Do not practice homosexuality.\" An orientation category the authors could not have held, inserted into the text. Compare ESV and NRSVue, which stay closer to the Hebrew idiom.",
-    "raw_text": "**Leviticus 18:22.** NLT: \"Do not practice homosexuality.\" An orientation category the authors could not have held, inserted into the text. Compare ESV and NRSVue, which stay closer to the Hebrew idiom.",
-    "provenance_type": "CLAUDE",
-    "representation_type": "SUMMARY",
-    "speaker": "Claude",
-    "topics": [
-      "Translations",
-      "5. The Verses Where Translations Diverge"
-    ],
-    "subtopics": [],
-    "record_type": "OBSERVATION",
-    "status": null,
-    "position_status": null,
-    "original_date": null,
-    "source_file": "Translations.md",
-    "source_section": "Translations > 5. The Verses Where Translations Diverge",
-    "source_reference": "paragraph:35",
     "parent_id": null,
     "related_ids": [],
     "tags": [],
@@ -1101,7 +1008,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "original_date": null,
     "source_file": "Translations.md",
     "source_section": "Translations > 5. The Verses Where Translations Diverge",
-    "source_reference": "paragraph:36",
+    "source_reference": "paragraph:33",
     "parent_id": null,
     "related_ids": [],
     "tags": [],
@@ -1115,9 +1022,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_55f261d2418d69adc5cc",
-    "text": "Psalm 22:16. \"They pierced my hands and feet\" (most Christian translations) vs. \"like a lion, my hands and feet\" (JPS). The Hebrew is genuinely difficult and the manuscripts differ. One reading is a crucifixion prophecy; the other is not.",
-    "raw_text": "**Psalm 22:16.** \"They pierced my hands and feet\" (most Christian translations) vs. \"like a lion, my hands and feet\" (JPS). The Hebrew is genuinely difficult and the manuscripts differ. One reading is a crucifixion prophecy; the other is not.",
+    "id": "rk_b62f6448c47a30502be3",
+    "text": "Psalm 22:16. Compare the pierced and like-a-lion readings in their textual witnesses and editions, accounting for differing verse numbering. The variant and its reconstruction are separate from whether a later Christological reading is historically or theologically justified; reuse the Prophecy Audit.",
+    "raw_text": "**Psalm 22:16.** Compare the pierced and like-a-lion readings in their textual witnesses and editions, accounting for differing verse numbering. The variant and its reconstruction are separate from whether a later Christological reading is historically or theologically justified; reuse the Prophecy Audit.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1132,6 +1039,99 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "original_date": null,
     "source_file": "Translations.md",
     "source_section": "Translations > 5. The Verses Where Translations Diverge",
+    "source_reference": "paragraph:34",
+    "parent_id": null,
+    "related_ids": [],
+    "tags": [],
+    "citation": null,
+    "attribution_confidence": "DOCUMENT_DEFAULT",
+    "attribution_evidence": {
+      "method": "document_provenance",
+      "value": "Translations provenance explicitly states: Written by Claude, verified by search."
+    },
+    "review_required": false,
+    "parser_version": "1.2.0"
+  },
+  {
+    "id": "rk_c5590b38552014c08266",
+    "text": "NRSVue is your main read, as recorded on 10 August 2026. Its [preface](https://biblia.com/books/nrsvue/article/PREF) describes continuity with the NRSV's balance of literal and flexible translation, and the updated edition's textual-critical and philological mandate. The choice of reading edition does not establish the accuracy of every rendering.",
+    "raw_text": "**NRSVue is your main read**, as recorded on 10 August 2026. Its [preface](https://biblia.com/books/nrsvue/article/PREF) describes continuity with the NRSV's balance of literal and flexible translation, and the updated edition's textual-critical and philological mandate. The choice of reading edition does not establish the accuracy of every rendering.",
+    "provenance_type": "CLAUDE",
+    "representation_type": "SUMMARY",
+    "speaker": "Claude",
+    "topics": [
+      "Translations",
+      "6. How to Actually Use This"
+    ],
+    "subtopics": [],
+    "record_type": "OBSERVATION",
+    "status": null,
+    "position_status": null,
+    "original_date": null,
+    "source_file": "Translations.md",
+    "source_section": "Translations > 6. How to Actually Use This",
+    "source_reference": "paragraph:35",
+    "parent_id": null,
+    "related_ids": [],
+    "tags": [],
+    "citation": null,
+    "attribution_confidence": "DOCUMENT_DEFAULT",
+    "attribution_evidence": {
+      "method": "document_provenance",
+      "value": "Translations provenance explicitly states: Written by Claude, verified by search."
+    },
+    "review_required": false,
+    "parser_version": "1.2.0"
+  },
+  {
+    "id": "rk_be31eb826f0dda2fe4f2",
+    "text": "Keep the ESV as a comparison, particularly for §5 and the dated Genesis revisions. Record which ESV text edition you are using; differences can arise from textual bases, grammar, vocabulary, style or interpretive judgments.",
+    "raw_text": "**Keep the ESV as a comparison**, particularly for §5 and the dated Genesis revisions. Record which ESV text edition you are using; differences can arise from textual bases, grammar, vocabulary, style or interpretive judgments.",
+    "provenance_type": "CLAUDE",
+    "representation_type": "SUMMARY",
+    "speaker": "Claude",
+    "topics": [
+      "Translations",
+      "6. How to Actually Use This"
+    ],
+    "subtopics": [],
+    "record_type": "OBSERVATION",
+    "status": null,
+    "position_status": null,
+    "original_date": null,
+    "source_file": "Translations.md",
+    "source_section": "Translations > 6. How to Actually Use This",
+    "source_reference": "paragraph:36",
+    "parent_id": null,
+    "related_ids": [],
+    "tags": [],
+    "citation": null,
+    "attribution_confidence": "DOCUMENT_DEFAULT",
+    "attribution_evidence": {
+      "method": "document_provenance",
+      "value": "Translations provenance explicitly states: Written by Claude, verified by search."
+    },
+    "review_required": false,
+    "parser_version": "1.2.0"
+  },
+  {
+    "id": "rk_a1c7234fed12c0b3cd45",
+    "text": "Rechecking remains necessary. Existing audits, Greek/Hebrew references and named scholarly sources provide leads and evidence of varying scope. An edition change does not automatically invalidate the work, but neither does prior review certify every lexical or theological conclusion.",
+    "raw_text": "**Rechecking remains necessary.** Existing audits, Greek/Hebrew references and named scholarly sources provide leads and evidence of varying scope. An edition change does not automatically invalidate the work, but neither does prior review certify every lexical or theological conclusion.",
+    "provenance_type": "CLAUDE",
+    "representation_type": "SUMMARY",
+    "speaker": "Claude",
+    "topics": [
+      "Translations",
+      "6. How to Actually Use This"
+    ],
+    "subtopics": [],
+    "record_type": "OBSERVATION",
+    "status": null,
+    "position_status": null,
+    "original_date": null,
+    "source_file": "Translations.md",
+    "source_section": "Translations > 6. How to Actually Use This",
     "source_reference": "paragraph:37",
     "parent_id": null,
     "related_ids": [],
@@ -1146,9 +1146,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_6df058b271a676051e5c",
-    "text": "NRSVue is now your main read, as of 10 August 2026. Both translations sit on the same side of §1's line — NRSVue's own preface commits to being \"as literal as possible, as free as necessary\" and calls the result \"essentially a literal translation\" (Bruce Metzger, \"To the Reader,\" 1989/2021), not a swing toward dynamic equivalence. The practical reason to switch: NRSVue is what critical scholarship and university religion departments actually cite, so quotations you meet in secondary sources will usually match its phrasing, not the ESV's.",
-    "raw_text": "**NRSVue is now your main read**, as of 10 August 2026. Both translations sit on the same side of §1's line — NRSVue's own preface commits to being \"as literal as possible, as free as necessary\" and calls the result \"essentially a literal translation\" (Bruce Metzger, \"To the Reader,\" 1989/2021), not a swing toward dynamic equivalence. The practical reason to switch: NRSVue is what critical scholarship and university religion departments actually cite, so quotations you meet in secondary sources will usually match its phrasing, not the ESV's.",
+    "id": "rk_57006cb080e6bb9cbbda",
+    "text": "Use the NET Bible for its notes, then check important claims against the cited sources and competing scholarly arguments.",
+    "raw_text": "**Use the NET Bible for its notes**, then check important claims against the cited sources and competing scholarly arguments.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1177,9 +1177,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_c03fc2af5521df2e17d6",
-    "text": "Keep the ESV as your check, specifically at the points already logged in §5 — Genesis 3:16, 1 Corinthians 6:9, Romans 16:7 (Junia), 1 Timothy 3:2, Philippians 2:6. Those are the verses where a committee's theological commitments visibly shape the English. Read them in both; where they diverge, something is happening.",
-    "raw_text": "**Keep the ESV as your check**, specifically at the points already logged in §5 — Genesis 3:16, 1 Corinthians 6:9, Romans 16:7 (Junia), 1 Timothy 3:2, Philippians 2:6. Those are the verses where a committee's theological commitments visibly shape the English. Read them in both; where they diverge, something is happening.",
+    "id": "rk_2637e72309d7cadef502",
+    "text": "Add the JPS for Hebrew Bible comparisons. Compare specific editions and Jewish and Christian readings in their historical contexts, particularly where the Prophecy Audit addresses later Christological interpretations.",
+    "raw_text": "**Add the JPS for Hebrew Bible comparisons.** Compare specific editions and Jewish and Christian readings in their historical contexts, particularly where the Prophecy Audit addresses later Christological interpretations.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1208,9 +1208,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_ea9908825c3cfb0e8cb5",
-    "text": "What doesn't change: every audited claim already in Master Notes and the Field Guide runs on the Hebrew/Greek text and named scholarship — Isaiah 7:14's almah/betulah distinction, the Ioudaioi question, Sheol — not on which English Bible sits on your desk. Switching primaries doesn't require revisiting any of it.",
-    "raw_text": "**What doesn't change:** every audited claim already in Master Notes and the Field Guide runs on the Hebrew/Greek text and named scholarship — Isaiah 7:14's *almah*/*betulah* distinction, the *Ioudaioi* question, Sheol — not on which English Bible sits on your desk. Switching primaries doesn't require revisiting any of it.",
+    "id": "rk_fb495279c4678972391e",
+    "text": "Free comparison resources:\n→ [BibleGateway — parallel translations side by side](https://www.biblegateway.com/) · [NET Bible with translators' notes](https://netbible.org/) · [Sefaria — JPS and Hebrew](https://www.sefaria.org/texts) · [STEP Bible — original languages, word by word](https://www.stepbible.org/)",
+    "raw_text": "**Free comparison resources:**\n→ [BibleGateway — parallel translations side by side](https://www.biblegateway.com/) · [NET Bible with translators' notes](https://netbible.org/) · [Sefaria — JPS and Hebrew](https://www.sefaria.org/texts) · [STEP Bible — original languages, word by word](https://www.stepbible.org/)",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1239,9 +1239,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_a74f39a38c865f13a180",
-    "text": "Use the NET Bible when you want to know why. Its notes show the argument, not just the outcome.",
-    "raw_text": "**Use the NET Bible when you want to know why.** Its notes show the argument, not just the outcome.",
+    "id": "rk_220b152f2643a9f97ae2",
+    "text": "Standing questions: Which edition and passage are being used? What textual witness, translation judgment or interpretive framework explains the difference, and what evidence supports that explanation?",
+    "raw_text": "**Standing questions:** Which edition and passage are being used? What textual witness, translation judgment or interpretive framework explains the difference, and what evidence supports that explanation?",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1250,106 +1250,13 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
       "6. How to Actually Use This"
     ],
     "subtopics": [],
-    "record_type": "OBSERVATION",
-    "status": null,
+    "record_type": "QUESTION",
+    "status": "OPEN",
     "position_status": null,
     "original_date": null,
     "source_file": "Translations.md",
     "source_section": "Translations > 6. How to Actually Use This",
     "source_reference": "paragraph:41",
-    "parent_id": null,
-    "related_ids": [],
-    "tags": [],
-    "citation": null,
-    "attribution_confidence": "DOCUMENT_DEFAULT",
-    "attribution_evidence": {
-      "method": "document_provenance",
-      "value": "Translations provenance explicitly states: Written by Claude, verified by search."
-    },
-    "review_required": false,
-    "parser_version": "1.2.0"
-  },
-  {
-    "id": "rk_2b05fcc170ff157ac8fa",
-    "text": "Add the JPS for the Old Testament. No Christian reading pressure. It is the cleanest way to see how much of the \"Old Testament predicts Jesus\" case depends on translation choices.",
-    "raw_text": "**Add the JPS for the Old Testament.** No Christian reading pressure. It is the cleanest way to see how much of the \"Old Testament predicts Jesus\" case depends on translation choices.",
-    "provenance_type": "CLAUDE",
-    "representation_type": "SUMMARY",
-    "speaker": "Claude",
-    "topics": [
-      "Translations",
-      "6. How to Actually Use This"
-    ],
-    "subtopics": [],
-    "record_type": "OBSERVATION",
-    "status": null,
-    "position_status": null,
-    "original_date": null,
-    "source_file": "Translations.md",
-    "source_section": "Translations > 6. How to Actually Use This",
-    "source_reference": "paragraph:42",
-    "parent_id": null,
-    "related_ids": [],
-    "tags": [],
-    "citation": null,
-    "attribution_confidence": "DOCUMENT_DEFAULT",
-    "attribution_evidence": {
-      "method": "document_provenance",
-      "value": "Translations provenance explicitly states: Written by Claude, verified by search."
-    },
-    "review_required": false,
-    "parser_version": "1.2.0"
-  },
-  {
-    "id": "rk_1de92bf9b3e12e2bfed1",
-    "text": "Free, and enough for all of this:\n→ [BibleGateway — parallel translations side by side](https://www.biblegateway.com/) · [NET Bible with translators' notes](https://netbible.org/) · [Sefaria — JPS and Hebrew](https://www.sefaria.org/texts) · [STEP Bible — original languages, word by word](https://www.stepbible.org/)",
-    "raw_text": "**Free, and enough for all of this:**\n→ [BibleGateway — parallel translations side by side](https://www.biblegateway.com/) · [NET Bible with translators' notes](https://netbible.org/) · [Sefaria — JPS and Hebrew](https://www.sefaria.org/texts) · [STEP Bible — original languages, word by word](https://www.stepbible.org/)",
-    "provenance_type": "CLAUDE",
-    "representation_type": "SUMMARY",
-    "speaker": "Claude",
-    "topics": [
-      "Translations",
-      "6. How to Actually Use This"
-    ],
-    "subtopics": [],
-    "record_type": "OBSERVATION",
-    "status": null,
-    "position_status": null,
-    "original_date": null,
-    "source_file": "Translations.md",
-    "source_section": "Translations > 6. How to Actually Use This",
-    "source_reference": "paragraph:43",
-    "parent_id": null,
-    "related_ids": [],
-    "tags": [],
-    "citation": null,
-    "attribution_confidence": "DOCUMENT_DEFAULT",
-    "attribution_evidence": {
-      "method": "document_provenance",
-      "value": "Translations provenance explicitly states: Written by Claude, verified by search."
-    },
-    "review_required": false,
-    "parser_version": "1.2.0"
-  },
-  {
-    "id": "rk_f687c890d07f05199b71",
-    "text": "The standing question, which works on any verse: Which translation are you using, and what do the others say? It's the fastest way to find out whether a disagreement is about the text or about English.",
-    "raw_text": "**The standing question, which works on any verse:** *Which translation are you using, and what do the others say?* It's the fastest way to find out whether a disagreement is about the text or about English.",
-    "provenance_type": "CLAUDE",
-    "representation_type": "SUMMARY",
-    "speaker": "Claude",
-    "topics": [
-      "Translations",
-      "6. How to Actually Use This"
-    ],
-    "subtopics": [],
-    "record_type": "OBSERVATION",
-    "status": null,
-    "position_status": null,
-    "original_date": null,
-    "source_file": "Translations.md",
-    "source_section": "Translations > 6. How to Actually Use This",
-    "source_reference": "paragraph:44",
     "parent_id": null,
     "related_ids": [],
     "tags": [],
