@@ -10,26 +10,18 @@
     "West Africa"
   ],
   "dating": {
-    "dating_summary": "Aja-Fon migration from Tado is dated by comparative Gbe-language linguistics and oral-tradition triangulation to roughly the 12th-13th century CE; Vodun-type practice is inferred to predate the Dahomey kingdom itself (founded c. 1645) but no scholar-verified specific date was found beyond \"predates the 17th-century kingdom\" — the state-sponsored Mawu-Lisa cult specifically is a datable 1740s political act, not deep antiquity.",
+    "dating_summary": "Dahomey's royal compounds and later Fon ritual objects document particular historical practices. Earlier migration and religious-origin dates remain unresolved; dating a community or kingdom does not date its religious system.",
     "earliest_archaeological_evidence": {
       "range": null,
-      "note": "No durable ritual architecture/inscriptions predate the 17th century; material culture is largely perishable — effectively absent as independent physical dating evidence."
+      "note": "Abomey palace heritage documents royal sacred architecture; no specific pre-17th-century ritual object was verified in this batch."
     },
     "earliest_written_attestation": {
-      "range": {
-        "earliest": 1600,
-        "latest": 1699,
-        "precision": "CENTURY"
-      },
-      "note": "European documentation from 17th-century contact; sustained Dutch/French/British/Danish documentation from the 17th-18th centuries. A specific 1658 Doctrina Christiana citation for early Vodun awareness could not be independently verified in this research pass — flagged, not asserted."
+      "range": null,
+      "note": "Seventeenth-century European documentation and the 1658 Doctrina Christiana are research leads; exact dated passages not verified."
     },
     "surviving_manuscript_date": {
-      "range": {
-        "earliest": 1938,
-        "latest": 1938,
-        "precision": "YEAR"
-      },
-      "note": "Melville J. Herskovits, Dahomey: An Ancient West African Kingdom (J.J. Augustin, 1938), based on 1931 fieldwork — the foundational modern ethnography."
+      "range": null,
+      "note": "Herskovits's 1938 ethnography is a publication date, not a surviving manuscript date; individual manuscripts not verified."
     },
     "estimated_composition": {
       "range": null,
@@ -41,13 +33,9 @@
       "note": "Migration narrative from Tado (Mono River) via Allada to Abomey, tied to the Agassou (leopard-ancestor) foundational myth."
     },
     "estimated_oral_origin": {
-      "range": {
-        "earliest": 1100,
-        "latest": 1300,
-        "precision": "CENTURY"
-      },
-      "method": "Comparative Gbe-language historical linguistics plus oral-tradition triangulation.",
-      "confidence": "MODERATE"
+      "range": null,
+      "method": "Earlier 1100–1300 migration estimate concerns comparative linguistics and oral traditions, not dated Vodun origin; underlying sources remain unchecked.",
+      "confidence": "UNKNOWN"
     }
   },
   "relationships": [
@@ -58,5 +46,39 @@
       "claim_id": "claim_mawu_lisa_hwanjile_import"
     }
   ],
-  "notes": "Nana Buluku (primordial figure who withdrew after birthing the twin deities Mawu/moon-night-female and Lisa/sun-day-male, who fuse into composite Mawu-Lisa) — a deus-otiosus pattern better fitting henotheism than monotheism, since worship in practice centers on the accessible vodun (Sakpata/earth, Sogbo-Xevioso/thunder, Agbe/sea, etc.). No named academic source was found directly adjudicating the monotheism-vs-henotheism classification dispute — flagged as this project's own tag judgment, not a cited scholarly consensus."
+  "notes": "Nana Buluku (primordial figure who withdrew after birthing the twin deities Mawu/moon-night-female and Lisa/sun-day-male, who fuse into composite Mawu-Lisa) — a deus-otiosus pattern better fitting henotheism than monotheism, since worship in practice centers on the accessible vodun (Sakpata/earth, Sogbo-Xevioso/thunder, Agbe/sea, etc.). No named academic source was found directly adjudicating the monotheism-vs-henotheism classification dispute — flagged as this project's own tag judgment, not a cited scholarly consensus. The Mawu-Lisa origin chronology and classifications remain working hypotheses requiring exact source checks. Later object-specific practices are documented below; no uniform theology inferred.",
+  "source_links": [
+    {
+      "label": "UNESCO World Heritage Centre, Royal Palaces of Abomey (323), Authenticity",
+      "url": "https://whc.unesco.org/en/list/323/",
+      "supports": "Directly read Authenticity and Brief synthesis; royal chronology 1625–1900 concerns the palace complex. Local royal practice, not a Vodun founding date or uniform Fon observance."
+    },
+    {
+      "label": "Met, Bocio with opposing faces (1984.190); Suzanne Preston Blier audio transcript",
+      "url": "https://www.metmuseum.org/art/collection/search/314781",
+      "supports": "Object metadata, description and Blier transcript directly read; attributed ritual function. Later object date does not establish ancient origin or efficacy."
+    },
+    {
+      "label": "Sandro Capo Chichi, Met Royal asen with bird (2025 catalogue essay)",
+      "url": "https://www.metmuseum.org/art/collection/search/312286",
+      "supports": "Directly read object record and curator interpretation; probable royal attribution is qualified. No claim of identical practices in all periods."
+    }
+  ],
+  "public_profile_facts": [
+    {
+      "statement": "UNESCO’s Royal Palaces of Abomey record describes royal spirit houses, royal tombs and continuing traditional ceremonies within the historic palace complex.",
+      "source_url": "https://whc.unesco.org/en/list/323/",
+      "evidence_scope": "Directly read Authenticity and Brief synthesis; royal chronology 1625–1900 concerns the palace complex. Local royal practice, not a Vodun founding date or uniform Fon observance."
+    },
+    {
+      "statement": "The Met identifies Fon bocio figure 1984.190, dated late nineteenth to mid-twentieth century, as a protective object of a kind prescribed by ritual specialists.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/314781",
+      "evidence_scope": "Object metadata, description and Blier transcript directly read; attributed ritual function. Later object date does not establish ancient origin or efficacy."
+    },
+    {
+      "statement": "The Met’s catalogue of nineteenth-century royal asen 1979.206.82 describes commemorative altars used for offerings and communication with ancestors in family and royal shrines.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/312286",
+      "evidence_scope": "Directly read object record and curator interpretation; probable royal attribution is qualified. No claim of identical practices in all periods."
+    }
+  ]
 }

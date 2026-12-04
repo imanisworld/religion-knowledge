@@ -10,22 +10,18 @@
     "West Africa"
   ],
   "dating": {
-    "dating_summary": "Ifè was a functioning urban/religious center by 1200-1400 CE and the tradition's own oral corpus (Odù Ifá) locates origin there, but no archaeological find has been named-scholar-confirmed as Ifá divination practice specifically; the earliest substantive written attestation is mid-19th-century missionary/ethnographic (Crowther 1843; Ellis 1894; Johnson 1897/1921); the corpus itself is fundamentally oral, first systematically transcribed by Bascom (1950-51 fieldwork) and Abimbola (from the 1960s-70s) — treat pre-19th-century dating as genuinely open, not a settled figure.",
+    "dating_summary": "Ifá divination is documented in living Yoruba and diaspora communities. Medieval Ilé-Ifẹ̀ material culture provides historical context; the date of origin of this specific divination system remains unknown. Nineteenth-century vocabulary and later oral-text collections are source leads requiring entry-level verification.",
     "earliest_archaeological_evidence": {
       "range": null,
-      "note": "Ilé-Ifè classical period (naturalistic bronze/terracotta art) dated c. 1200-1400 CE (Met Museum); no named excavation report ties a specific dated artifact to Ifá divination practice specifically."
+      "note": "The Met dates Ilé-Ifẹ̀ terracotta horse head L.2026.23.1 to the 12th–15th century. The object supplies medieval cultural context; no dated excavated artifact was verified as specific Ifá divination evidence."
     },
     "earliest_written_attestation": {
-      "range": {
-        "earliest": 1843,
-        "latest": 1843,
-        "precision": "YEAR"
-      },
-      "note": "Samuel Ajayi Crowther, A Vocabulary of the Yoruba Language (London, 1843; expanded ed. with Owen Vidal, 1852) is the earliest identified substantive written source; no confirmed pre-19th-century European account of Ifá/Òrìṣà worship specifically was located."
+      "range": null,
+      "note": "Crowther's Vocabulary of the Yoruba Language was published in 1843; exact Ifá/Òrìṣà entries and any earlier attestations have not been examined. The 1843 publication year is a bibliographic lead, not a checked first attestation."
     },
     "surviving_manuscript_date": {
       "range": null,
-      "note": "No manuscript tradition; oral corpus first systematically transcribed by William Bascom (fieldwork 1950-51) and Wande Abimbola (Ifá Divination Poetry, NOK, 1977)."
+      "note": "The corpus is transmitted orally and recorded in later collections. Bascom and Abimbola are bibliographic leads; priority and dates of specific transcriptions remain unchecked."
     },
     "estimated_composition": {
       "range": null,
@@ -50,5 +46,39 @@
       "claim_id": "claim_ifa_oyo_patronage"
     }
   ],
-  "notes": "Named scholars: Wande Abimbola (Ifá Divination Poetry, NOK 1977) and William Bascom (Ifa Divination: Communication Between Gods and Men in West Africa, Indiana UP, 1969/1991) — the two standard 20th-century academic authorities, both working from live oral recitation."
+  "notes": "Named scholars: Wande Abimbola (Ifá Divination Poetry, NOK 1977) and William Bascom (Ifa Divination: Communication Between Gods and Men in West Africa, Indiana UP, 1969/1991) — the two standard 20th-century academic authorities, both working from live oral recitation. UNESCO's public 2004 documentary description and Osun-Osogbo heritage account document particular contemporary practices and change. Do not generalize across all Yoruba or diaspora communities or infer ancient origin from a heritage designation. No restricted ritual or initiation material reproduced.",
+  "source_links": [
+    {
+      "label": "UNESCO Multimedia Archives, Ifa of the Yoruba People of Nigeria",
+      "url": "https://www.unesco.org/archives/multimedia/document-3742",
+      "supports": "Full public description and documentary metadata directly reread; film itself and individual Odù verses not examined. Contemporary documentation; no founding date or universal practice inferred."
+    },
+    {
+      "label": "UNESCO World Heritage Centre, Osun-Osogbo Sacred Grove (1118)",
+      "url": "https://whc.unesco.org/en/list/1118/",
+      "supports": "Brief synthesis and criteria ii, iii and vi directly read. This documents a particular sacred landscape and living tradition at the time of the heritage description; no origin date, current population estimate or uniform practice established."
+    },
+    {
+      "label": "Met Horse head, L.2026.23.1",
+      "url": "https://www.metmuseum.org/art/collection/search/935750",
+      "supports": "Object metadata and curator's interpretation of medieval Ilé-Ifẹ̀ royal artistic context read directly; no object-specific evidence for Ifá divination or a date of origin follows."
+    }
+  ],
+  "public_profile_facts": [
+    {
+      "statement": "UNESCO’s description of a 2004 documentary by the Ifa Group of Oyo identifies Ifá as a system of divination in Yoruba and diaspora communities, with trained practitioners interpreting signs to guide important decisions.",
+      "source_url": "https://www.unesco.org/archives/multimedia/document-3742",
+      "evidence_scope": "Full public description and documentary metadata directly reread; film itself and individual Odù verses not examined. Contemporary documentation; no founding date or universal practice inferred."
+    },
+    {
+      "statement": "UNESCO’s Osun-Osogbo Sacred Grove record describes regular worship, an annual festival and twentieth-century sculptures that renewed the site’s cultural and religious significance.",
+      "source_url": "https://whc.unesco.org/en/list/1118/",
+      "evidence_scope": "Brief synthesis and criteria ii, iii and vi directly read. This documents a particular sacred landscape and living tradition at the time of the heritage description; no origin date, current population estimate or uniform practice established."
+    },
+    {
+      "statement": "The Met catalogues a Yoruba terracotta horse head from Ilé-Ifẹ̀, loan number L.2026.23.1, dated to the twelfth through fifteenth centuries.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/935750",
+      "evidence_scope": "Object metadata and curator's interpretation of medieval Ilé-Ifẹ̀ royal artistic context read directly; no object-specific evidence for Ifá divination or a date of origin follows."
+    }
+  ]
 }

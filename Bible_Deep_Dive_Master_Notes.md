@@ -983,13 +983,13 @@ Completed: Mark, Matthew, Luke, John, Acts. Currently in: Acts / moving into Pau
 
 Applied to every contested passage from here forward, and retroactively to everything above:
 
-1. **Name the scholars and the publications.** Not "some scholars argue." Author, title, journal, year.
-2. **Label the camp.** Every name is tagged with where they are arguing from — [CRITICAL], [CONSERVATIVE-EVANGELICAL], [NEO-DOCUMENTARIAN], [EUROPEAN SCHOOL], [MINIMALIST], [AFFIRMING], [JEWISH CRITICAL], etc. Position is context, not disqualification. A conservative can be right and a critic can be motivated.
-3. **Verify by search, not memory.** Recall produces confident summaries of positions that do not exist.
-4. **Strongest case for each side, including the traditional one.**
-5. **Documented vs. inferred, marked every time.** "X argues this in journal Y" and "one might infer" are different objects.
-6. **State a conclusion with reasoning.** A survey that refuses to land is not an answer.
-7. **Correct overreach openly.** Then stop hedging.
+1. **Identify the evidence.** Record author, title, edition, date, page or passage, and stable locator. Distinguish what the source says from whether its claim is supported.
+2. **Identify relevant scholarly context.** Where supported, record an author's disciplinary approach and stated commitments. Evaluate their evidence and reasoning independently of affiliation; avoid unsupported labels.
+3. **Locate, read and verify.** Record whether only metadata, an abstract, an excerpt, a passage or the full work was examined. Verify the actual claim against the accessible evidence and disclose remaining access limits. Search results alone do not establish verification.
+4. **Represent relevant competing interpretations.** Apply comparable standards to traditional, critical and other approaches; distinguish the strength and independence of evidence rather than implying equal support.
+5. **Distinguish claim types and attribution.** Mark reported source claims, direct textual observations, historical reconstruction, scholarly disagreement, religious doctrine and project inference or personal reflection. A named citation does not automatically establish accuracy.
+6. **State the conclusion and its evidential limits.** If the evidence does not resolve the question, record the uncertainty and what would help distinguish the alternatives.
+7. **Correct overreach openly.** Preserve the original attribution and dated audit history. Separate a correction, source-verification status, merge, and confirmed deployment.
 
 **Entry format:** AS RECORDED / STATUS / AUDIT / CORRECTED / WHY IT LOOKED RIGHT.
 

@@ -2,13 +2,9 @@ name: Validate Research Governance
 
 on:
   push:
-    branches: [main]
-    paths:
-      - 'docs/research/claim-registry.json'
-      - 'docs/research/claim-registry.schema.json'
-      - 'scripts/validate-claim-registry.mjs'
+    branches: [main, dev]
   pull_request:
-    branches: [main]
+    branches: [main, dev]
 
 jobs:
   validate-claim-registry:

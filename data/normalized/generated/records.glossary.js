@@ -3006,9 +3006,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_c0db448d49146b8f7b71",
-    "text": "Testimonium Flavianum — The passage in Josephus describing Jesus. Partly altered by Christian copyists; how much is disputed.",
-    "raw_text": "**Testimonium Flavianum** — The passage in Josephus describing Jesus. Partly altered by Christian copyists; how much is disputed.",
+    "id": "rk_c568149ee59e6e110f9e",
+    "text": "Testimonium Flavianum — The passage about Jesus in Josephus's Antiquities 18.63–64. Its authenticity and transmission are disputed, including proposals of an authentic core with Christian modifications, greater authenticity, and wholesale later insertion. See Historical Framework §3.",
+    "raw_text": "**Testimonium Flavianum** — The passage about Jesus in Josephus's *Antiquities* 18.63–64. Its authenticity and transmission are disputed, including proposals of an authentic core with Christian modifications, greater authenticity, and wholesale later insertion. See Historical Framework §3.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",

@@ -2,10 +2,10 @@
 
 **Snapshot:** 20 October 2026 (branch-specific; update after release)  
 **Working PR:** [#240 — consolidated Religion & Law](https://github.com/imanisworld/religion-knowledge/pull/240)  
-**Release status:** **DRAFT / SOURCE-GATE HOLD — unmerged, not deployed**  
+**Release status:** **DRAFT / DEV CI PENDING — not deployed; production source gate retained**  
 **Production baseline to preserve:** [#248](https://github.com/imanisworld/religion-knowledge/pull/248), merged into `main` at `2a61696f641c648a3642f49e7a04424253a3b0a4` (Gender Over Time readability).
 
-This checklist tracks the current consolidated candidate. An unchecked source-research item may remain open after an **explicitly approved, qualified first-pass release** only when its limitations are accurately disclosed. A green CI run never grants source approval. `main` is canonical until #240 merges.
+This checklist tracks the current consolidated candidate. An unchecked source-research item may remain open after an **explicitly approved, qualified first-pass release** only when its limitations are accurately disclosed. A green CI run never grants source approval. `main` remains production; `dev` is the shared integration target.
 
 ## Completed in draft #240
 
@@ -24,7 +24,7 @@ This checklist tracks the current consolidated candidate. An unchecked source-re
 - [ ] Record the release decision, scope, reviewer/owner, date and the exact unresolved limitations in [the release-readiness review](reviews/2026-10-20-release-readiness.md). Do not mark unverified historical claims as verified to close the gate.
 - [ ] On the final release candidate, verify the latest `main` ancestry, absence of merge conflicts and preservation of the #248 readability changes. Never deploy a stale branch or overwrite a newer public design.
 - [ ] Confirm **both** `Validate religion corpus` and `Validate Research Governance` are green on the **final head SHA**; check generated Search, page/source visibility and laptop/phone navigation.
-- [ ] Once authorized and green, mark #240 ready and merge it to `main`. Until then keep it draft and unmerged; do not describe draft changes as live.
+- [ ] After current integrated CI, merge compatible candidate to dev for combined review. Production requires separate approved dev-to-main promotion.
 - [ ] Verify the post-merge `main` deployment workflow and, where accessible, the public Religion & Law reader. Do not equate a successful CI result with independently verified public rendering.
 - [ ] After confirmed merge, close superseded drafts **#218, #219, #221, #223, #225** with links to #240. Keep them open for traceability while #240 is unmerged.
 - [ ] After deployment, update canonical [repository status](../../STATUS.md), this file and the [module README](README.md) with the final merge/deploy evidence and any remaining research queue.
@@ -42,3 +42,6 @@ This checklist tracks the current consolidated candidate. An unchecked source-re
 ## Operating rules
 
 Use [the release-readiness evidence review](reviews/2026-10-20-release-readiness.md), [gap-closure queue](gap-closure/README.md), [50-state index](us-states/index.md) and the claim registry for claim-level authority. No additional broad expansion or unsourced public promotion while the existing research consolidation/source gate remains in effect.
+
+
+**Religion & Law dev candidate reconciliation (4 Dec 2026):** #240 reconciled against shared dev `4ce29bb` with the original consolidated stack preserved. Candidate contains 59 state-law records from 16 states; 50 have verified first-pass demographic/officeholder context; 0 remain uncoded. 34 states lack normalized law rows. Texas §21.06 remains outside A–E (provision-specific motive unresolved), Montana historical causation provisional; individual religious affiliations retain dated source scope. Two distinct law claims appended to current registry (253 candidate entries, all 251 existing entries unchanged). Three source files reconciled by nonoverlapping three-way line edits; current route lifecycle and source identity retained. Four Search entries replaced by stable URL/title after verifying dev had not modified those entries; all other entries preserved. Fresh preflight, full corpus/regeneration and governance CI required before dev integration. Source/community, visual and owner review gates remain for production. No status upgrade or production promotion. Do not merge #218/#219/#221/#223/#225 redundantly. #283 remains separate.

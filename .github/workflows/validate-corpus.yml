@@ -4,10 +4,12 @@ on:
   push:
     branches:
       - main
+      - dev
       - chatgpt/mobile-app-v1
   pull_request:
     branches:
       - main
+      - dev
 
 permissions:
   contents: read
@@ -15,7 +17,7 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - name: Checkout exact commit
         uses: actions/checkout@v4
@@ -50,11 +52,17 @@ jobs:
       - name: Validate Religion & Law overview records
         run: npm run validate:religion-law-overview
 
-      - name: Regenerate reader HTML
-        run: npm run build:readers -- --output .
+      - name: Regenerate all derived outputs and check drift
+        run: node scripts/regenerate-derived.mjs --check --artifact-dir "$RUNNER_TEMP/derived-review"
 
-      - name: Verify committed readers match Markdown
-        run: git diff --exit-code -- master-notes.html field-guide.html history.html sources.html other-side.html translations.html method-reference.html glossary.html law-covenant.html
+      - name: Preserve regeneration manifest and patch
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: derived-review-${{ github.sha }}
+          path: ${{ runner.temp }}/derived-review/
+          if-no-files-found: ignore
+          retention-days: 7
 
       - name: Verify Markdown and reader structure are in sync
         run: npm run validate:reader-sync
@@ -62,22 +70,15 @@ jobs:
       - name: Check unresolved public person entries
         run: node --test tests/public-cited-persons-source-gate.test.mjs
 
-      - name: Regenerate cross-document search index
-        run: npm run build:search-index
-
-      - name: Verify committed search index matches readers
-        run: git diff --exit-code -- search-index.json
+      - name: Check corrected-first reader and Search pilot
+        run: |
+          node --test tests/current-conclusions.test.mjs
+          bash scripts/test-current-conclusions-browser.sh
 
       - name: Check public Cited Persons evidence warnings and corrected citations
         run: |
           node --test tests/public-cited-persons-source-gate.test.mjs
           node --test tests/public-cited-persons-bibliography-corrections.test.mjs
-
-      - name: Regenerate normalized record chunks
-        run: npm run generate-records
-
-      - name: Verify committed chunks match parser output
-        run: git diff --exit-code -- data/normalized/generated/
 
       - name: Check generated JavaScript syntax
         run: |
@@ -121,6 +122,9 @@ jobs:
           node --test tests/research-page-navigation-and-public-files.test.mjs
           test -s dist/reader-site/traditions.html
           bash scripts/test-traditions-browser.sh
+          node --test tests/public-discovery-search.test.mjs
+          bash scripts/test-public-discovery-browser.sh
+          bash scripts/test-law-route-roundtrip.sh
           test -s dist/reader-site/catalog.html
           grep -Fq 'id="deities"' dist/reader-site/catalog.html
           grep -Fq 'id="people"' dist/reader-site/catalog.html
@@ -129,6 +133,19 @@ jobs:
         run: |
           node --test tests/color-contrast.test.mjs
           node --test tests/public-links.test.mjs
+
+      - name: Audit rendered editorial candidates and every Search destination
+        run: |
+          python3 scripts/test-site-quality.py
+          python3 scripts/audit-site-quality.py
+          node --test tests/search-destinations.test.mjs
+      - name: Preserve site quality inventory for dev review
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-quality-inventory
+          path: dist/site-quality.json
+          if-no-files-found: error
+          retention-days: 14
 
       - name: Check homepage and navigation reading order
         run: node --test tests/library-order.test.mjs
@@ -139,10 +156,19 @@ jobs:
       - name: Build standalone bundle
         run: npm run build:standalone
 
-      - name: Preserve generated records for private review
+      - name: Preserve generated records for review
         uses: actions/upload-artifact@v4
         with:
           name: normalized-records
           path: data/normalized/generated/
           if-no-files-found: error
           retention-days: 1
+
+      - name: Preserve integrated dev site for review
+        if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/dev' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: dev-reader-site-${{ github.sha }}
+          path: dist/reader-site/
+          if-no-files-found: error
+          retention-days: 7

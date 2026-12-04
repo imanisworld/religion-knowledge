@@ -34,9 +34,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_91f817e41efd40c38cb3",
-    "text": "Companion to: Study Notes · Observations · History · Sources · The Strongest Case · Translations · Glossary\nLast updated: 10 August 2026",
-    "raw_text": "**Companion to:** Study Notes · Observations · History · Sources · The Strongest Case · Translations · Glossary\n**Last updated:** 10 August 2026",
+    "id": "rk_12d20d94441b056c88ca",
+    "text": "Companion to: Study Notes · Observations · History · Sources · The Strongest Case · Translations · Glossary\nLast updated: 4 December 2026",
+    "raw_text": "**Companion to:** Study Notes · Observations · History · Sources · The Strongest Case · Translations · Glossary\n**Last updated:** 4 December 2026",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -64,9 +64,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_90cd0ef0d25cd4d7bdfd",
-    "text": "Provenance. Moved out of Observations (Field_Guide_Conversation_Reference.md) on 10 August 2026. This is methodology and background reference — how claims get verified, where to look things up, a reading timeline — not observations about scripture, so it didn't belong filed alongside them. Content is unchanged from the original; only its location and section numbers moved. Written by: the survey method (§1) and the timeline (§5) are Claude's compilation from named sources, per the original provenance note in Observations.",
-    "raw_text": "> **Provenance.** Moved out of Observations (`Field_Guide_Conversation_Reference.md`) on 10 August 2026. This is methodology and background reference — how claims get verified, where to look things up, a reading timeline — not observations about scripture, so it didn't belong filed alongside them. Content is unchanged from the original; only its location and section numbers moved. **Written by:** the survey method (§1) and the timeline (§5) are Claude's compilation from named sources, per the original provenance note in Observations.",
+    "id": "rk_da8a069f172041f6a991",
+    "text": "Provenance. Moved out of Observations (Field_Guide_Conversation_Reference.md) on 10 August 2026. This is methodology and background reference — how claims get verified, where to look things up, a reading timeline — not observations about scripture, so it didn't belong filed alongside them. At the time of the move, content was retained. Subsequent dated audits and corrections are tracked in the repository's status and research records. Written by: the survey method (§1) and the timeline (§5) are Claude's compilation from named sources, per the original provenance note in Observations.",
+    "raw_text": "> **Provenance.** Moved out of Observations (`Field_Guide_Conversation_Reference.md`) on 10 August 2026. This is methodology and background reference — how claims get verified, where to look things up, a reading timeline — not observations about scripture, so it didn't belong filed alongside them. At the time of the move, content was retained. Subsequent dated audits and corrections are tracked in the repository's status and research records. **Written by:** the survey method (§1) and the timeline (§5) are Claude's compilation from named sources, per the original provenance note in Observations.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -94,9 +94,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_77c4c9288dae7734a4e9",
-    "text": "Who is saying what. Three markers run through all seven other documents:\n\n⟨DOCUMENTED⟩ — a named scholar in a named publication. Checkable. If no name is attached, it is not this.\n⟨INFERENCE⟩ — reasoning built on documented facts but not itself found in any source. Claude's analysis. Defensible, but nobody has published it, and it should never be cited as though someone had.\n⟨YOURS⟩ — your own observation, from reading or live conversation. Recorded because it held up, not because it was agreeable.\n\nThe rule: anything marked ⟨INFERENCE⟩ is Claude reasoning. Treat it exactly as sceptically as you treat everything else here.",
-    "raw_text": "> **Who is saying what.** Three markers run through all seven other documents:\n>\n> - **⟨DOCUMENTED⟩** — a named scholar in a named publication. Checkable. If no name is attached, it is not this.\n> - **⟨INFERENCE⟩** — reasoning built on documented facts but not itself found in any source. Claude's analysis. Defensible, but nobody has published it, and it should never be cited as though someone had.\n> - **⟨YOURS⟩** — your own observation, from reading or live conversation. Recorded because it held up, not because it was agreeable.\n>\n> **The rule:** anything marked ⟨INFERENCE⟩ is Claude reasoning. Treat it exactly as sceptically as you treat everything else here.",
+    "id": "rk_cc0509f4c0b8eca390cd",
+    "text": "Who is saying what. Three markers run through all seven other documents:\n\n⟨DOCUMENTED⟩ — a claim attributed to an identifiable source. Check its locator, access level and evidence; the label alone is not certification.\n⟨INFERENCE⟩ — project reasoning based on cited evidence; evaluate its assumptions and strength separately. Historical attribution to Claude is retained where recorded.\n⟨YOURS⟩ — an observation attributed to the project owner. This is an attribution label, not a verification verdict.\n\nThe rule: preserve the recorded author and distinguish a source's claims, project reasoning and personal observations from the level of verification.",
+    "raw_text": "> **Who is saying what.** Three markers run through all seven other documents:\n>\n> - **⟨DOCUMENTED⟩** — a claim attributed to an identifiable source. Check its locator, access level and evidence; the label alone is not certification.\n> - **⟨INFERENCE⟩** — project reasoning based on cited evidence; evaluate its assumptions and strength separately. Historical attribution to Claude is retained where recorded.\n> - **⟨YOURS⟩** — an observation attributed to the project owner. This is an attribution label, not a verification verdict.\n>\n> **The rule:** preserve the recorded author and distinguish a source's claims, project reasoning and personal observations from the level of verification.",
     "provenance_type": "REVIEW_REQUIRED",
     "representation_type": "VERBATIM",
     "speaker": null,
@@ -155,9 +155,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_60d57addb9f19bbb87ba",
-    "text": "1. Name the scholars and the publications. Not \"some scholars argue.\" Author, title, journal, year.\n2. Label the camp. Every name is tagged with where they are arguing from — [CRITICAL], [CONSERVATIVE-EVANGELICAL], [NEO-DOCUMENTARIAN], [EUROPEAN SCHOOL], [MINIMALIST], [AFFIRMING], [JEWISH CRITICAL], etc. Position is context, not disqualification. A conservative can be right and a critic can be motivated.\n3. Verify by search, not memory. Recall produces confident summaries of positions that do not exist.\n4. Strongest case for each side, including the traditional one.\n5. Documented vs. inferred, marked every time. \"X argues this in journal Y\" and \"one might infer\" are different objects.\n6. State a conclusion with reasoning. A survey that refuses to land is not an answer.\n7. Correct overreach openly. Then stop hedging.",
-    "raw_text": "1. **Name the scholars and the publications.** Not \"some scholars argue.\" Author, title, journal, year.\n2. **Label the camp.** Every name is tagged with where they are arguing from — [CRITICAL], [CONSERVATIVE-EVANGELICAL], [NEO-DOCUMENTARIAN], [EUROPEAN SCHOOL], [MINIMALIST], [AFFIRMING], [JEWISH CRITICAL], etc. Position is context, not disqualification. A conservative can be right and a critic can be motivated.\n3. **Verify by search, not memory.** Recall produces confident summaries of positions that do not exist.\n4. **Strongest case for each side, including the traditional one.**\n5. **Documented vs. inferred, marked every time.** \"X argues this in journal Y\" and \"one might infer\" are different objects.\n6. **State a conclusion with reasoning.** A survey that refuses to land is not an answer.\n7. **Correct overreach openly.** Then stop hedging.",
+    "id": "rk_4de0e7585b0866bf1d92",
+    "text": "1. Identify the evidence. Record author, title, edition, date, page or passage, and stable locator. Distinguish what the source says from whether its claim is supported.\n2. Identify relevant scholarly context. Where supported, record an author's disciplinary approach and stated commitments. Evaluate their evidence and reasoning independently of affiliation; avoid unsupported labels.\n3. Locate, read and verify. Record whether only metadata, an abstract, an excerpt, a passage or the full work was examined. Verify the actual claim against the accessible evidence and disclose remaining access limits. Search results alone do not establish verification.\n4. Represent relevant competing interpretations. Apply comparable standards to traditional, critical and other approaches; distinguish the strength and independence of evidence rather than implying equal support.\n5. Distinguish claim types and attribution. Mark reported source claims, direct textual observations, historical reconstruction, scholarly disagreement, religious doctrine and project inference or personal reflection. A named citation does not automatically establish accuracy.\n6. State the conclusion and its evidential limits. If the evidence does not resolve the question, record the uncertainty and what would help distinguish the alternatives.\n7. Correct overreach openly. Preserve the original attribution and dated audit history. Separate a correction, source-verification status, merge, and confirmed deployment.",
+    "raw_text": "1. **Identify the evidence.** Record author, title, edition, date, page or passage, and stable locator. Distinguish what the source says from whether its claim is supported.\n2. **Identify relevant scholarly context.** Where supported, record an author's disciplinary approach and stated commitments. Evaluate their evidence and reasoning independently of affiliation; avoid unsupported labels.\n3. **Locate, read and verify.** Record whether only metadata, an abstract, an excerpt, a passage or the full work was examined. Verify the actual claim against the accessible evidence and disclose remaining access limits. Search results alone do not establish verification.\n4. **Represent relevant competing interpretations.** Apply comparable standards to traditional, critical and other approaches; distinguish the strength and independence of evidence rather than implying equal support.\n5. **Distinguish claim types and attribution.** Mark reported source claims, direct textual observations, historical reconstruction, scholarly disagreement, religious doctrine and project inference or personal reflection. A named citation does not automatically establish accuracy.\n6. **State the conclusion and its evidential limits.** If the evidence does not resolve the question, record the uncertainty and what would help distinguish the alternatives.\n7. **Correct overreach openly.** Preserve the original attribution and dated audit history. Separate a correction, source-verification status, merge, and confirmed deployment.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -744,9 +744,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_67a0701551e49bc3abff",
-    "text": "Compressed from Historical Framework §2. This version is for grabbing fast, not for reading through. Dates before roughly 900 BCE are approximate; from the Assyrian period on, chronology is firm — anchored to dated eclipses and king lists.",
-    "raw_text": "*Compressed from Historical Framework §2. This version is for grabbing fast, not for reading through. Dates before roughly 900 BCE are approximate; from the Assyrian period on, chronology is firm — anchored to dated eclipses and king lists.*",
+    "id": "rk_8fa095884a32d616025f",
+    "text": "Compressed from Historical Framework §2. Confidence varies by event. Assyrian chronological records provide important anchors, but later dates can also remain disputed. Separate event dates from composition, surviving witnesses and reception.",
+    "raw_text": "*Compressed from Historical Framework §2. Confidence varies by event. Assyrian chronological records provide important anchors, but later dates can also remain disputed. Separate event dates from composition, surviving witnesses and reception.*",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -775,9 +775,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_3b6d4ab7c9776f837d81",
-    "text": "| Date | Event |\n|---|---|\n| c. 1208 BCE | Merneptah Stele — first extrabiblical mention of Israel, as a people not a place |\n| c. 1200–1000 | Highland settlement in Canaan — gradual, no conquest layer |\n| c. 1000 | Traditional date for David — existence firm, scale disputed |\n| c. 840 | Tel Dan Stele (\"House of David\") and Mesha Stele (earliest extrabiblical YHWH) |\n| 722 | Assyria destroys the northern kingdom |\n| 701 | Sennacherib besieges Jerusalem — best-corroborated event in the Hebrew Bible |\n| c. 622 | Josiah's reform; \"book of the law\" found in the Temple |\n| 586 | Jerusalem falls; First Temple destroyed; exile |\n| 539 | Cyrus takes Babylon |\n| c. 516 | Second Temple completed |",
-    "raw_text": "| Date | Event |\n|---|---|\n| c. 1208 BCE | Merneptah Stele — first extrabiblical mention of Israel, as a people not a place |\n| c. 1200–1000 | Highland settlement in Canaan — gradual, no conquest layer |\n| c. 1000 | Traditional date for David — **existence firm, scale disputed** |\n| c. 840 | Tel Dan Stele (\"House of David\") and Mesha Stele (earliest extrabiblical YHWH) |\n| 722 | Assyria destroys the northern kingdom |\n| 701 | Sennacherib besieges Jerusalem — **best-corroborated event in the Hebrew Bible** |\n| c. 622 | Josiah's reform; \"book of the law\" found in the Temple |\n| 586 | Jerusalem falls; First Temple destroyed; exile |\n| 539 | Cyrus takes Babylon |\n| c. 516 | Second Temple completed |",
+    "id": "rk_7e590089c9cab09da1ab",
+    "text": "| Date | Event |\n|---|---|\n| c. 1208 BCE | Merneptah Stele — earliest widely accepted extrabiblical mention of Israel, marked as a people; earlier Berlin pedestal reading disputed (Historical Framework §2.1) |\n| c. 1200–1000 | Highland settlement in Canaan — gradual settlement and material continuity are prominent interpretations; see Historical Framework §2.1 |\n| c. 1000 | Traditional date for David; Tel Dan inscription attests the House of David in the ninth century; earlier kingdom's scale disputed |\n| c. 840 | Tel Dan Stele (\"House of David\") and Mesha Stele (early explicit extrabiblical reference to YHWH; earlier Egyptian Yhwʒ identification requires interpretation, Sources §1.2) |\n| 722 | Assyria destroys the northern kingdom |\n| 701 | Sennacherib campaigns against Judah — well corroborated by Assyrian inscriptions and biblical accounts; details differ ([Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism)) |\n| c. 622 | Josiah's reform; \"book of the law\" found in the Temple |\n| 587/586 | Jerusalem falls; First Temple destroyed; exact year debated (Historical Framework §2.2) |\n| 539 | Cyrus takes Babylon |\n| c. 516 | Second Temple completed |",
+    "raw_text": "| Date | Event |\n|---|---|\n| c. 1208 BCE | Merneptah Stele — earliest widely accepted extrabiblical mention of Israel, marked as a people; earlier Berlin pedestal reading disputed (Historical Framework §2.1) |\n| c. 1200–1000 | Highland settlement in Canaan — gradual settlement and material continuity are prominent interpretations; see Historical Framework §2.1 |\n| c. 1000 | Traditional date for David; Tel Dan inscription attests the House of David in the ninth century; earlier kingdom's scale disputed |\n| c. 840 | Tel Dan Stele (\"House of David\") and Mesha Stele (early explicit extrabiblical reference to YHWH; earlier Egyptian Yhwʒ identification requires interpretation, Sources §1.2) |\n| 722 | Assyria destroys the northern kingdom |\n| 701 | Sennacherib campaigns against Judah — well corroborated by Assyrian inscriptions and biblical accounts; details differ ([Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism)) |\n| c. 622 | Josiah's reform; \"book of the law\" found in the Temple |\n| 587/586 | Jerusalem falls; First Temple destroyed; exact year debated (Historical Framework §2.2) |\n| 539 | Cyrus takes Babylon |\n| c. 516 | Second Temple completed |",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -807,9 +807,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_f468bbcea5a6a297aa5a",
-    "text": "Everything distinctive about first-century Judaism forms here. See Historical Framework §2.4.",
-    "raw_text": "*Everything distinctive about first-century Judaism forms here. See Historical Framework §2.4.*",
+    "id": "rk_452cdd24ca08c8f93d78",
+    "text": "The Second Temple period saw substantial developments in Jewish texts, institutions and practices; earlier antecedents and differing regional traditions matter. See Historical Framework §2.4.",
+    "raw_text": "*The Second Temple period saw substantial developments in Jewish texts, institutions and practices; earlier antecedents and differing regional traditions matter. See Historical Framework §2.4.*",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -839,9 +839,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_8029d102016b93b96dd8",
-    "text": "| Date | Event |\n|---|---|\n| 333–332 BCE | Alexander conquers the Levant; Greek becomes the elite language |\n| c. 250 | Septuagint — Hebrew scriptures translated into Greek |\n| c. 165 | Daniel written — latest book in the Hebrew Bible |\n| 167–160 | Maccabean revolt |\n| 63 | Pompey takes Jerusalem — Rome arrives |\n| 37–4 | Herod the Great; Temple expansion |",
-    "raw_text": "| Date | Event |\n|---|---|\n| 333–332 BCE | Alexander conquers the Levant; Greek becomes the elite language |\n| c. 250 | Septuagint — Hebrew scriptures translated into Greek |\n| c. 165 | **Daniel written** — latest book in the Hebrew Bible |\n| 167–160 | Maccabean revolt |\n| 63 | Pompey takes Jerusalem — Rome arrives |\n| 37–4 | Herod the Great; Temple expansion |",
+    "id": "rk_5dc5294c2b4bc3a085f8",
+    "text": "| Date | Event |\n|---|---|\n| 333–332 BCE | Alexander conquers the Levant; Greek becomes the elite language |\n| third century BCE onward | Septuagint — Greek translation of the Pentateuch, followed by other books (Historical Framework §2.4) |\n| c. 165 | Daniel written — latest book in the Hebrew Bible |\n| 167–160 | Maccabean revolt |\n| 63 | Pompey takes Jerusalem — Rome arrives |\n| 37–4 | Herod the Great; Temple expansion |",
+    "raw_text": "| Date | Event |\n|---|---|\n| 333–332 BCE | Alexander conquers the Levant; Greek becomes the elite language |\n| third century BCE onward | Septuagint — Greek translation of the Pentateuch, followed by other books (Historical Framework §2.4) |\n| c. 165 | **Daniel written** — latest book in the Hebrew Bible |\n| 167–160 | Maccabean revolt |\n| 63 | Pompey takes Jerusalem — Rome arrives |\n| 37–4 | Herod the Great; Temple expansion |",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -935,9 +935,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_832be7d898503d1ffc0d",
-    "text": "| Date | Event |\n|---|---|\n| c. 112 | Pliny the Younger's letter — earliest outside description of Christian worship |\n| c. 115 | Tacitus on Christus executed under Pilate |\n| c. 140 | Marcion's canon — the first known list, declared heretical |\n| c. 180 | Irenaeus argues for exactly four Gospels |\n| 313 | Edict of Milan — Christianity legalised |\n| 325 | Nicaea — Arian controversy and the Nicene Creed. NOT the canon. |\n| 367 | Athanasius's 39th Festal Letter — first surviving list matching the 27-book NT |\n| 380 | Edict of Thessalonica — Christianity becomes the state religion |\n| 393 / 397 | Hippo and Carthage ratify regional canon lists |",
-    "raw_text": "| Date | Event |\n|---|---|\n| c. 112 | Pliny the Younger's letter — earliest outside description of Christian worship |\n| c. 115 | Tacitus on Christus executed under Pilate |\n| c. 140 | Marcion's canon — the first known list, declared heretical |\n| c. 180 | Irenaeus argues for exactly four Gospels |\n| 313 | Edict of Milan — Christianity legalised |\n| **325** | **Nicaea — Arian controversy and the Nicene Creed. NOT the canon.** |\n| 367 | Athanasius's 39th Festal Letter — first surviving list matching the 27-book NT |\n| 380 | Edict of Thessalonica — Christianity becomes the state religion |\n| 393 / 397 | Hippo and Carthage ratify regional canon lists |",
+    "id": "rk_91e19ea70e79b71feaee",
+    "text": "| Date | Event |\n|---|---|\n| c. 112 | Pliny the Younger's letter — earliest outside description of Christian worship |\n| c. 115 | Tacitus on Christus executed under Pilate |\n| c. 140 | Marcion's early defined Christian collection — gospel related to Luke and Pauline letters; textual relationship and influence debated |\n| c. 180 | Irenaeus argues for exactly four Gospels |\n| 311 | Galerius permits Christian worship under conditions |\n| 313 | Constantine and Licinius extend religious toleration ([Lactantius 34–35, 48](https://sourcebooks.fordham.edu/source/edict-milan.asp)) |\n| 325 | Nicaea — Arian controversy, creed, Easter and discipline; surviving evidence does not establish a decision on the biblical canon. ([Eusebius, Life of Constantine III](https://www.newadvent.org/fathers/25023.htm)) |\n| 367 | Athanasius's 39th Festal Letter — first surviving list matching the 27-book NT |\n| 380 | Edict of Thessalonica — Christianity becomes the state religion |\n| 393 / 397 | Hippo and Carthage ratify regional canon lists |",
+    "raw_text": "| Date | Event |\n|---|---|\n| c. 112 | Pliny the Younger's letter — earliest outside description of Christian worship |\n| c. 115 | Tacitus on Christus executed under Pilate |\n| c. 140 | Marcion's early defined Christian collection — gospel related to Luke and Pauline letters; textual relationship and influence debated |\n| c. 180 | Irenaeus argues for exactly four Gospels |\n| 311 | Galerius permits Christian worship under conditions |\n| 313 | Constantine and Licinius extend religious toleration ([Lactantius 34–35, 48](https://sourcebooks.fordham.edu/source/edict-milan.asp)) |\n| **325** | **Nicaea — Arian controversy, creed, Easter and discipline; surviving evidence does not establish a decision on the biblical canon.** ([Eusebius, *Life of Constantine* III](https://www.newadvent.org/fathers/25023.htm)) |\n| 367 | Athanasius's 39th Festal Letter — first surviving list matching the 27-book NT |\n| 380 | Edict of Thessalonica — Christianity becomes the state religion |\n| 393 / 397 | Hippo and Carthage ratify regional canon lists |",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -967,9 +967,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_59da2312f4c1a5d956c0",
-    "text": "| Date | Event |\n|---|---|\n| c. 570–632 | Muhammad |\n| 610 | Traditional date of first revelation |\n| 622 | Hijra — year 1 of the Islamic calendar |\n| c. 650 | Uthmanic recension — standardized Quranic text |\n| 8th–9th c. | Hadith collections and sira biographies written down |",
-    "raw_text": "| Date | Event |\n|---|---|\n| c. 570–632 | Muhammad |\n| 610 | Traditional date of first revelation |\n| 622 | Hijra — year 1 of the Islamic calendar |\n| c. 650 | Uthmanic recension — standardized Quranic text |\n| 8th–9th c. | Hadith collections and *sira* biographies written down |",
+    "id": "rk_712c2bdd37fd9883d40f",
+    "text": "| Date | Event |\n|---|---|\n| c. 570–632 | Muhammad |\n| 610 | Traditional date of first revelation |\n| 622 | Hijra — year 1 of the Islamic calendar |\n| c. 650 | Uthmanic recension dated by later Islamic tradition; early manuscripts support early codification, while details remain debated (Historical Framework §6) |\n| 8th–9th c. | Hadith collections and sira biographies written down |",
+    "raw_text": "| Date | Event |\n|---|---|\n| c. 570–632 | Muhammad |\n| 610 | Traditional date of first revelation |\n| 622 | Hijra — year 1 of the Islamic calendar |\n| c. 650 | Uthmanic recension dated by later Islamic tradition; early manuscripts support early codification, while details remain debated (Historical Framework §6) |\n| 8th–9th c. | Hadith collections and *sira* biographies written down |",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1031,9 +1031,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_53e9cf93e019cc7b333a",
-    "text": "These are the figures to have ready. Every one is a gap between event and writing, which is the single most important number in any source discussion.",
-    "raw_text": "These are the figures to have ready. Every one is a *gap between event and writing*, which is the single most important number in any source discussion.",
+    "id": "rk_448c99beb83c825b18f6",
+    "text": "These approximate intervals distinguish event-to-composition, composition-to-surviving-witness and later transmission. Consider source access, dependence, dating uncertainty, purpose and corroboration alongside elapsed time.",
+    "raw_text": "These approximate intervals distinguish event-to-composition, composition-to-surviving-witness and later transmission. Consider source access, dependence, dating uncertainty, purpose and corroboration alongside elapsed time.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1063,9 +1063,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_0704394fe726268674ec",
-    "text": "~40 years — crucifixion (c. 30) to the first Gospel (c. 70)\n~20 years — crucifixion to Paul's earliest letter (c. 50), which contains no birth narrative, no empty tomb, no biography\n~60–70 years — crucifixion to John\n~85 years — crucifixion to Tacitus\n150+ years — the earliest substantial surviving physical New Testament manuscripts are 2nd–3rd century. No surviving physical witness predates that range; textual criticism can nevertheless compare later witnesses and variants to reconstruct an earlier attainable text, so manuscript date is not a hard limit on textual inference.\n~600 years — the oldest complete Hebrew Bible manuscripts are medieval; the Dead Sea Scrolls close most but not all of that gap\n100–200 years — Muhammad's death (632) to the written sira and hadith\n~1,000 years — Israel's emergence (c. 1200 BCE) to the Torah's likely final shaping (Persian period)",
-    "raw_text": "- **~40 years** — crucifixion (c. 30) to the first Gospel (c. 70)\n- **~20 years** — crucifixion to Paul's earliest letter (c. 50), which contains **no birth narrative, no empty tomb, no biography**\n- **~60–70 years** — crucifixion to John\n- **~85 years** — crucifixion to Tacitus\n- **150+ years** — the earliest substantial surviving physical New Testament manuscripts are 2nd–3rd century. No surviving physical witness predates that range; textual criticism can nevertheless compare later witnesses and variants to reconstruct an earlier attainable text, so manuscript date is not a hard limit on textual inference.\n- **~600 years** — the oldest complete Hebrew Bible manuscripts are medieval; the Dead Sea Scrolls close most but not all of that gap\n- **100–200 years** — Muhammad's death (632) to the written *sira* and hadith\n- **~1,000 years** — Israel's emergence (c. 1200 BCE) to the Torah's likely final shaping (Persian period)",
+    "id": "rk_6edd81c7db93bd2d9bb6",
+    "text": "~40 years — crucifixion (c. 30) to the first Gospel (c. 70)\n~20 years — crucifixion to Paul's earliest surviving letter (c. 50). The undisputed letters contain no birth narrative, continuous biography or explicit account of the discovery of an empty tomb. [1 Corinthians 15:3–8](https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A3-8&version=NRSVUE) reports burial, resurrection and appearances; absence of an explicit discovery narrative does not establish absence of an empty-tomb belief.\n~60–70 years — crucifixion to John\n~85 years — crucifixion to Tacitus\nEarliest surviving New Testament witnesses — early fragmentary and substantial manuscripts date to the second and third centuries, with dating ranges and varying coverage. Distinguish the date of a composition from the date of an extant copy; textual criticism can infer readings earlier than the oldest surviving witness (Historical Framework §4).\nHebrew Bible witnesses — the Dead Sea Scrolls preserve earlier textual witnesses to many books; complete or near-complete medieval Hebrew Bible codices are later. An interval must specify the particular book, textual form and manuscripts being compared.\nEighth–ninth centuries — many major surviving hadith collections and biographies of Muhammad were compiled in this period; earlier traditions, transmission histories and surviving redactions require separate dating (Historical Framework §6).\n~1,000 years — Israel's emergence (c. 1200 BCE) to the Torah's likely final shaping (Persian period)",
+    "raw_text": "- **~40 years** — crucifixion (c. 30) to the first Gospel (c. 70)\n- **~20 years** — crucifixion to Paul's earliest surviving letter (c. 50). The undisputed letters contain no birth narrative, continuous biography or explicit account of the discovery of an empty tomb. [1 Corinthians 15:3–8](https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A3-8&version=NRSVUE) reports burial, resurrection and appearances; absence of an explicit discovery narrative does not establish absence of an empty-tomb belief.\n- **~60–70 years** — crucifixion to John\n- **~85 years** — crucifixion to Tacitus\n- **Earliest surviving New Testament witnesses** — early fragmentary and substantial manuscripts date to the second and third centuries, with dating ranges and varying coverage. Distinguish the date of a composition from the date of an extant copy; textual criticism can infer readings earlier than the oldest surviving witness (Historical Framework §4).\n- **Hebrew Bible witnesses** — the Dead Sea Scrolls preserve earlier textual witnesses to many books; complete or near-complete medieval Hebrew Bible codices are later. An interval must specify the particular book, textual form and manuscripts being compared.\n- **Eighth–ninth centuries** — many major surviving hadith collections and biographies of Muhammad were compiled in this period; earlier traditions, transmission histories and surviving redactions require separate dating (Historical Framework §6).\n- **~1,000 years** — Israel's emergence (c. 1200 BCE) to the Torah's likely final shaping (Persian period)",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1095,9 +1095,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_b0e6c2915d1e5b89fc60",
-    "text": "Reference question: \"How long between the event and the writing?\" Apply it to every source, in every tradition, including the ones you agree with.",
-    "raw_text": "**Reference question:** *\"How long between the event and the writing?\"* Apply it to every source, in every tradition, including the ones you agree with.",
+    "id": "rk_ac184ca28ef8a03e3fbf",
+    "text": "Reference questions: When did the event occur, when was the text composed or redacted, when is it first attested, and what sources could the writer plausibly access? Apply the same questions across traditions. Chronological precedence does not establish literary borrowing.",
+    "raw_text": "**Reference questions:** When did the event occur, when was the text composed or redacted, when is it first attested, and what sources could the writer plausibly access? Apply the same questions across traditions. Chronological precedence does not establish literary borrowing.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1159,9 +1159,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_264cb91c7827af1ced0d",
-    "text": "Stephen Westerholm [EVANGELICAL], Perspectives Old and New on Paul: The Lutheran Paul and His Critics (Eerdmans, 2004) — its history-of-interpretation chapters are widely regarded as the fairest survey of the debate's history available, but the book itself argues for the substantial correctness of the traditional reading. Treat it as the best-informed voice on the traditional side, not a neutral referee.",
-    "raw_text": "Stephen Westerholm [EVANGELICAL], *Perspectives Old and New on Paul: The Lutheran Paul and His Critics* (Eerdmans, 2004) — its history-of-interpretation chapters are widely regarded as the fairest survey of the debate's history available, but the book itself argues for the substantial correctness of the traditional reading. Treat it as the best-informed voice on the traditional side, not a neutral referee.",
+    "id": "rk_9381c4c49c5f1ac2d268",
+    "text": "Stephen Westerholm [EVANGELICAL], Perspectives Old and New on Paul: The Lutheran Paul and His Critics (Eerdmans, 2004) — surveys the debate and argues for the substantial correctness of a traditional reading. Compare his reasoning with other approaches; no comparative ranking of surveys is established here.",
+    "raw_text": "Stephen Westerholm [EVANGELICAL], *Perspectives Old and New on Paul: The Lutheran Paul and His Critics* (Eerdmans, 2004) — surveys the debate and argues for the substantial correctness of a traditional reading. Compare his reasoning with other approaches; no comparative ranking of surveys is established here.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1319,9 +1319,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_d3d8ad38ae19540ca50a",
-    "text": "Most disputes in this corpus collapse when these four questions get separated. Most disputes get invented when they don't.",
-    "raw_text": "Most disputes in this corpus collapse when these four questions get separated. Most disputes get invented when they don't.",
+    "id": "rk_159252323c4507357199",
+    "text": "Separating textual, interpretive, historical and doctrinal questions helps identify what the available evidence can support.",
+    "raw_text": "Separating textual, interpretive, historical and doctrinal questions helps identify what the available evidence can support.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1350,9 +1350,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_1154ead1503a14398e18",
-    "text": "1. TEXT — What does the earliest recoverable text actually say? A manuscript question, answered by textual criticism, not theology.\n2. INTERPRETATION — What conclusions can reasonably be drawn from that text? A hermeneutical question. More than one interpretation can be reasonable from the same text — camp-labeling (§1) applies here, not at TEXT.\n3. HISTORY — When did a particular interpretation first appear in the historical record? A dating question, answered from primary sources, not from how old an idea feels.\n4. DOCTRINE — When did a church or institution formally require that interpretation? An institutional-power question, not a textual or historical one.",
-    "raw_text": "1. **TEXT** — What does the earliest recoverable text actually say? A manuscript question, answered by textual criticism, not theology.\n2. **INTERPRETATION** — What conclusions can reasonably be drawn from that text? A hermeneutical question. More than one interpretation can be reasonable from the same text — camp-labeling (§1) applies here, not at TEXT.\n3. **HISTORY** — When did a particular interpretation first appear in the historical record? A dating question, answered from primary sources, not from how old an idea feels.\n4. **DOCTRINE** — When did a church or institution formally require that interpretation? An institutional-power question, not a textual or historical one.",
+    "id": "rk_ce9a981e7b1b4a81e754",
+    "text": "1. TEXT — What does the attested or earliest recoverable text say? Consult textual criticism, the relevant language, variants and translation choices; distinguish direct attestation from reconstruction.\n2. INTERPRETATION — What conclusions can reasonably be drawn from that text? Evaluate its language, literary and historical context, and competing readings.\n3. HISTORY — What can be established about when and where an interpretation arose or circulated? The earliest surviving attestation establishes a point of evidence, not necessarily the time of origin.\n4. DOCTRINE — What did a particular religious community or institution formally teach or require, and when? Distinguish formulation, reception, enforcement and continuing disagreement.",
+    "raw_text": "1. **TEXT** — What does the attested or earliest recoverable text say? Consult textual criticism, the relevant language, variants and translation choices; distinguish direct attestation from reconstruction.\n2. **INTERPRETATION** — What conclusions can reasonably be drawn from that text? Evaluate its language, literary and historical context, and competing readings.\n3. **HISTORY** — What can be established about when and where an interpretation arose or circulated? The earliest surviving attestation establishes a point of evidence, not necessarily the time of origin.\n4. **DOCTRINE** — What did a particular religious community or institution formally teach or require, and when? Distinguish formulation, reception, enforcement and continuing disagreement.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1381,9 +1381,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_67b1b5662fb7e79d0da7",
-    "text": "Why this matters: the most common move in these debates is arguing at one level while citing evidence from another — using a doctrine's age to argue a text's meaning, or an interpretation's early appearance to argue it was the only one available.",
-    "raw_text": "**Why this matters:** the most common move in these debates is arguing at one level while citing evidence from another — using a doctrine's age to argue a text's meaning, or an interpretation's early appearance to argue it was the only one available.",
+    "id": "rk_f77593a74016253805a6",
+    "text": "Why this matters: evidence for a doctrine's age, the meaning of a text, a historical event and an institution's policy answers different questions. A claim can be supported at one level and overstated at another.",
+    "raw_text": "**Why this matters:** evidence for a doctrine's age, the meaning of a text, a historical event and an institution's policy answers different questions. A claim can be supported at one level and overstated at another.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1443,9 +1443,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_cd7b27ec6c2adaf21706",
-    "text": "TEXT: the word \"Trinity\" appears in no biblical manuscript. Not disputed.\nINTERPRETATION: John 1:1, Philippians 2:6, and similar texts support — not require — a high Christology reading. Other readings of the same texts are defensible.\nHISTORY: proto-trinitarian formulas and \"fully God, fully man\" language appear in 2nd–3rd-century writers (Irenaeus, Tertullian), well before Nicaea, without creedal uniformity.\nDOCTRINE: Nicaea (325) and Chalcedon (451) are when a specific, enforced doctrinal statement exists — not when the idea was invented, but when it became institutionally mandatory, with real consequences for dissent.",
-    "raw_text": "- **TEXT:** the word \"Trinity\" appears in no biblical manuscript. Not disputed.\n- **INTERPRETATION:** John 1:1, Philippians 2:6, and similar texts support — not require — a high Christology reading. Other readings of the same texts are defensible.\n- **HISTORY:** proto-trinitarian formulas and \"fully God, fully man\" language appear in 2nd–3rd-century writers (Irenaeus, Tertullian), well before Nicaea, without creedal uniformity.\n- **DOCTRINE:** Nicaea (325) and Chalcedon (451) are when a specific, enforced doctrinal statement exists — not when the idea was invented, but when it became institutionally mandatory, with real consequences for dissent.",
+    "id": "rk_fc9199b3d9788c241cba",
+    "text": "TEXT: [John 1](https://bible.usccb.org/bible/john/1) and Philippians 2:6–11 contain passages interpreted in debates about Jesus's identity. The later technical vocabulary of Trinitarian doctrine should be distinguished from the wording of these texts.\nINTERPRETATION: These passages are used in arguments for high Christology and Trinitarian readings; their relationship to later creedal formulations is disputed. Examine the passages and competing interpretations separately.\nHISTORY: Tertullian's [Against Praxeas, ch. 2](https://www.newadvent.org/fathers/0317.htm), contains pre-Nicene language distinguishing Father, Son and Spirit. The relationship of early formulations to later Trinitarian theology is a historical question ([Stanford Encyclopedia of Philosophy, History of Trinitarian Doctrines](https://plato.stanford.edu/entries/trinity/trinity-history.html)).\nDOCTRINE: Nicaea (325) addressed the Son's relationship to the Father; Constantinople (381) reaffirmed Nicene faith and addressed disputes including the Holy Spirit; [Chalcedon (451)](https://www.newadvent.org/fathers/3811.htm) formulated Christ's two natures. Distinguish the councils' definitions from the varying histories of their reception and enforcement. See the [Constantinople I documents](https://www.newadvent.org/fathers/3808.htm) and Historical Framework §7.",
+    "raw_text": "- **TEXT:** [John 1](https://bible.usccb.org/bible/john/1) and Philippians 2:6–11 contain passages interpreted in debates about Jesus's identity. The later technical vocabulary of Trinitarian doctrine should be distinguished from the wording of these texts.\n- **INTERPRETATION:** These passages are used in arguments for high Christology and Trinitarian readings; their relationship to later creedal formulations is disputed. Examine the passages and competing interpretations separately.\n- **HISTORY:** Tertullian's [*Against Praxeas*, ch. 2](https://www.newadvent.org/fathers/0317.htm), contains pre-Nicene language distinguishing Father, Son and Spirit. The relationship of early formulations to later Trinitarian theology is a historical question ([Stanford Encyclopedia of Philosophy, History of Trinitarian Doctrines](https://plato.stanford.edu/entries/trinity/trinity-history.html)).\n- **DOCTRINE:** Nicaea (325) addressed the Son's relationship to the Father; Constantinople (381) reaffirmed Nicene faith and addressed disputes including the Holy Spirit; [Chalcedon (451)](https://www.newadvent.org/fathers/3811.htm) formulated Christ's two natures. Distinguish the councils' definitions from the varying histories of their reception and enforcement. See the [Constantinople I documents](https://www.newadvent.org/fathers/3808.htm) and Historical Framework §7.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1536,9 +1536,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_efe43582e2c0534f0468",
-    "text": "Matthew 1:18–25 and Luke 1:26–38 make supernatural conception claims. Historical method can establish that these texts make those claims, compare their literary forms, date and contextualize the sources, and ask what earlier traditions or scriptures they use. Historical method cannot independently observe or reproduce the alleged divine cause.",
-    "raw_text": "⟨DOCUMENTED⟩ Matthew 1:18–25 and Luke 1:26–38 make supernatural conception claims. Historical method can establish that these texts make those claims, compare their literary forms, date and contextualize the sources, and ask what earlier traditions or scriptures they use. Historical method cannot independently observe or reproduce the alleged divine cause.",
+    "id": "rk_ffa7d5d23ba94c75afe7",
+    "text": "[Matthew 1:18–25](https://bible.usccb.org/bible/matthew/1) and [Luke 1:26–38](https://bible.usccb.org/bible/luke/1) attribute Jesus's conception to divine action. Historical method can examine the reports, dates, context, transmission and related evidence. The reports alone do not independently establish the mechanism of conception.",
+    "raw_text": "⟨DOCUMENTED⟩ [Matthew 1:18–25](https://bible.usccb.org/bible/matthew/1) and [Luke 1:26–38](https://bible.usccb.org/bible/luke/1) attribute Jesus's conception to divine action. Historical method can examine the reports, dates, context, transmission and related evidence. The reports alone do not independently establish the mechanism of conception.",
     "provenance_type": "SOURCE",
     "representation_type": "PARAPHRASE",
     "speaker": null,
@@ -1567,9 +1567,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_b89880ce2058186023dd",
-    "text": "Biological baseline: ordinary human reproduction is biparental. Mammalian development is constrained by genomic imprinting, in which some genes are normally expressed differently depending on whether they are inherited maternally or paternally. Human oocytes can be activated parthenogenetically in laboratory research, but there is no verified healthy human live birth produced by true parthenogenesis. Experimental viable parthenogenetic offspring in mice have required substantial genetic/epigenetic intervention; that is not evidence of naturally occurring human parthenogenesis.",
-    "raw_text": "⟨DOCUMENTED⟩ **Biological baseline:** ordinary human reproduction is biparental. Mammalian development is constrained by genomic imprinting, in which some genes are normally expressed differently depending on whether they are inherited maternally or paternally. Human oocytes can be activated parthenogenetically in laboratory research, but there is no verified healthy human live birth produced by true parthenogenesis. Experimental viable parthenogenetic offspring in mice have required substantial genetic/epigenetic intervention; that is not evidence of naturally occurring human parthenogenesis.",
+    "id": "rk_65606051737d0d4a04ef",
+    "text": "Biological baseline: ordinary human reproduction involves two parental genomes. Genomic imprinting is relevant to mammalian development. [Human parthenogenetic stem-cell research (2007)](https://pubmed.ncbi.nlm.nih.gov/18071366/) reports laboratory activation of human oocytes and derivation of stem-cell lines. A [2014 review](https://academic.oup.com/stcltm/article/3/3/290/6388017) discusses developmental limitations related to imprinting. A [2022 mouse study](https://pubmed.ncbi.nlm.nih.gov/35254875/) reports viable offspring from unfertilized oocytes after targeted epigenetic modification. These studies concern different outcomes and species; none reports a naturally occurring human parthenogenetic live birth.",
+    "raw_text": "⟨DOCUMENTED⟩ **Biological baseline:** ordinary human reproduction involves two parental genomes. Genomic imprinting is relevant to mammalian development. [Human parthenogenetic stem-cell research (2007)](https://pubmed.ncbi.nlm.nih.gov/18071366/) reports laboratory activation of human oocytes and derivation of stem-cell lines. A [2014 review](https://academic.oup.com/stcltm/article/3/3/290/6388017) discusses developmental limitations related to imprinting. A [2022 mouse study](https://pubmed.ncbi.nlm.nih.gov/35254875/) reports viable offspring from unfertilized oocytes after targeted epigenetic modification. These studies concern different outcomes and species; none reports a naturally occurring human parthenogenetic live birth.",
     "provenance_type": "SOURCE",
     "representation_type": "PARAPHRASE",
     "speaker": null,
@@ -1598,9 +1598,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_74176e18dd786f25a9c5",
-    "text": "Method limit: “Science has not verified a human virgin birth” and “science proves the Gospel claim impossible” are not the same statement. The first is an evidence statement; the second would exceed what historical evidence can establish about a claimed singular miracle. Conversely, labeling an event “miraculous” does not supply independent evidence that it occurred. The proper status is: the texts make a supernatural claim; ordinary human reproductive biology does not provide a natural analogue; surviving historical evidence does not independently establish the biological paternity of Jesus.",
-    "raw_text": "⟨INFERENCE⟩ **Method limit:** “Science has not verified a human virgin birth” and “science proves the Gospel claim impossible” are not the same statement. The first is an evidence statement; the second would exceed what historical evidence can establish about a claimed singular miracle. Conversely, labeling an event “miraculous” does not supply independent evidence that it occurred. The proper status is: the texts make a supernatural claim; ordinary human reproductive biology does not provide a natural analogue; surviving historical evidence does not independently establish the biological paternity of Jesus.",
+    "id": "rk_6ef5c12caa8f371fb210",
+    "text": "Method limit: the cited biological research provides a baseline for assessing natural reproductive mechanisms. The surviving historical evidence discussed here does not independently establish Jesus's biological paternity or a divine mechanism. A theological claim of supernatural action requires separate justification; this limited source review neither verifies the reported miracle nor establishes a universal claim about what is metaphysically possible.",
+    "raw_text": "⟨INFERENCE⟩ **Method limit:** the cited biological research provides a baseline for assessing natural reproductive mechanisms. The surviving historical evidence discussed here does not independently establish Jesus's biological paternity or a divine mechanism. A theological claim of supernatural action requires separate justification; this limited source review neither verifies the reported miracle nor establishes a universal claim about what is metaphysically possible.",
     "provenance_type": "CLAUDE",
     "representation_type": "INFERENCE",
     "speaker": "Claude",
@@ -1660,9 +1660,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_9a3c845072531b3c223b",
-    "text": "• Matthew 1:18–25; Luke 1:26–38.",
-    "raw_text": "• Matthew 1:18–25; Luke 1:26–38.",
+    "id": "rk_471209ba842957833707",
+    "text": "• Biblical passages and biomedical source links are provided above. The biomedical papers were checked at the abstract or relevant accessible excerpt level; a comprehensive current literature review and independent examination of all experimental methods remain outside this audit.",
+    "raw_text": "• Biblical passages and biomedical source links are provided above. The biomedical papers were checked at the abstract or relevant accessible excerpt level; a comprehensive current literature review and independent examination of all experimental methods remain outside this audit.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1678,37 +1678,6 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "source_file": "Method_and_Reference.md",
     "source_section": "Method & Reference > 6.1 Supernatural Conception Claims — What Historical and Scientific Method Can Establish",
     "source_reference": "paragraph:54",
-    "parent_id": null,
-    "related_ids": [],
-    "tags": [],
-    "citation": null,
-    "attribution_confidence": "DOCUMENT_DEFAULT",
-    "attribution_evidence": {
-      "method": "document_provenance",
-      "value": "Method & Reference provenance explicitly states the survey method and timeline are Claude compilations from named sources, moved verbatim out of Observations §8/§19 on 10 Aug 2026."
-    },
-    "review_required": false,
-    "parser_version": "1.2.0"
-  },
-  {
-    "id": "rk_b846ae0eade500f30088",
-    "text": "• Reviews of mammalian genomic imprinting and human parthenogenetic stem-cell research in the biomedical literature; see also work on experimentally generated parthenogenetic mice requiring targeted epigenetic rewriting.",
-    "raw_text": "• Reviews of mammalian genomic imprinting and human parthenogenetic stem-cell research in the biomedical literature; see also work on experimentally generated parthenogenetic mice requiring targeted epigenetic rewriting.",
-    "provenance_type": "CLAUDE",
-    "representation_type": "SUMMARY",
-    "speaker": "Claude",
-    "topics": [
-      "Method & Reference",
-      "6.1 Supernatural Conception Claims — What Historical and Scientific Method Can Establish"
-    ],
-    "subtopics": [],
-    "record_type": "OBSERVATION",
-    "status": null,
-    "position_status": null,
-    "original_date": null,
-    "source_file": "Method_and_Reference.md",
-    "source_section": "Method & Reference > 6.1 Supernatural Conception Claims — What Historical and Scientific Method Can Establish",
-    "source_reference": "paragraph:55",
     "parent_id": null,
     "related_ids": [],
     "tags": [],
@@ -1739,7 +1708,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "original_date": null,
     "source_file": "Method_and_Reference.md",
     "source_section": "Method & Reference > 7. Critical Thinking — Definition and How to Apply It",
-    "source_reference": "paragraph:56",
+    "source_reference": "paragraph:55",
     "parent_id": null,
     "related_ids": [],
     "tags": [],
@@ -1753,9 +1722,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_17dca6bd8b05142f854e",
-    "text": "Richard Paul and Linda Elder, Critical Thinking: Tools for Taking Charge of Your Learning and Your Life (Pearson, 3rd ed., 2012), give the most widely used operational framework. Every act of reasoning has eight elements — purpose, the question at issue, information used, concepts applied, assumptions made, point of view, inferences drawn, and implications/consequences — and reasoning is evaluated against nine universal intellectual standards: clarity, accuracy, precision, relevance, depth, breadth, logic, significance, and fairness. The framework's use here: when a claim in this corpus (or in conversation) feels wrong but the reason isn't obvious, run it against the elements first (what's the actual question at issue? what's the unstated assumption?) before reaching for the standards (is this precise, or just clear? is it fair to the opposing camp, or just internally logical?).",
-    "raw_text": "Richard Paul and Linda Elder, *Critical Thinking: Tools for Taking Charge of Your Learning and Your Life* (Pearson, 3rd ed., 2012), give the most widely used operational framework. Every act of reasoning has **eight elements** — purpose, the question at issue, information used, concepts applied, assumptions made, point of view, inferences drawn, and implications/consequences — and reasoning is evaluated against **nine universal intellectual standards**: clarity, accuracy, precision, relevance, depth, breadth, logic, significance, and fairness. The framework's use here: when a claim in this corpus (or in conversation) feels wrong but the reason isn't obvious, run it against the elements first (what's the actual question at issue? what's the unstated assumption?) before reaching for the standards (is this precise, or just clear? is it fair to the opposing camp, or just internally logical?).",
+    "id": "rk_4398ef8ab17ee838b232",
+    "text": "Richard Paul and Linda Elder present a framework for evaluating reasoning in their [Elements of Reasoning and Intellectual Standards](https://www.criticalthinking.org/pages/steps-of-critical-thinking/480) and Critical Thinking: Tools for Taking Charge of Your Learning and Your Life. Their framework distinguishes the purpose, question, information, concepts, assumptions, perspective, inferences and implications of reasoning, and proposes standards for assessing its quality. Use this as one practical framework; its comparative prevalence and universal empirical validity are not established here.",
+    "raw_text": "Richard Paul and Linda Elder present a framework for evaluating reasoning in their [Elements of Reasoning and Intellectual Standards](https://www.criticalthinking.org/pages/steps-of-critical-thinking/480) and *Critical Thinking: Tools for Taking Charge of Your Learning and Your Life*. Their framework distinguishes the purpose, question, information, concepts, assumptions, perspective, inferences and implications of reasoning, and proposes standards for assessing its quality. Use this as one practical framework; its comparative prevalence and universal empirical validity are not established here.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1771,6 +1740,38 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "original_date": null,
     "source_file": "Method_and_Reference.md",
     "source_section": "Method & Reference > 7. Critical Thinking — Definition and How to Apply It > 7.1 A working definition",
+    "source_reference": "paragraph:56",
+    "parent_id": null,
+    "related_ids": [],
+    "tags": [],
+    "citation": null,
+    "attribution_confidence": "DOCUMENT_DEFAULT",
+    "attribution_evidence": {
+      "method": "document_provenance",
+      "value": "Method & Reference provenance explicitly states the survey method and timeline are Claude compilations from named sources, moved verbatim out of Observations §8/§19 on 10 Aug 2026."
+    },
+    "review_required": false,
+    "parser_version": "1.2.0"
+  },
+  {
+    "id": "rk_490b11e52886fbf66827",
+    "text": "Daniel Kahneman's Thinking, Fast and Slow (2011) popularized a distinction between relatively automatic and more deliberative processing. Dual-process models vary; [Evans and Stanovich (2013)](https://doi.org/10.1177/1745691612460685) distinguish types of processing in part through hypothetical reasoning and demands on working memory. These models do not establish that an individual's belief arises solely from a failure to deliberate. The book was not independently reread for this audit.",
+    "raw_text": "Daniel Kahneman's *Thinking, Fast and Slow* (2011) popularized a distinction between relatively automatic and more deliberative processing. Dual-process models vary; [Evans and Stanovich (2013)](https://doi.org/10.1177/1745691612460685) distinguish types of processing in part through hypothetical reasoning and demands on working memory. These models do not establish that an individual's belief arises solely from a failure to deliberate. The book was not independently reread for this audit.",
+    "provenance_type": "CLAUDE",
+    "representation_type": "SUMMARY",
+    "speaker": "Claude",
+    "topics": [
+      "Method & Reference",
+      "7. Critical Thinking — Definition and How to Apply It",
+      "7.2 Why reasoning fails by default, not by exception"
+    ],
+    "subtopics": [],
+    "record_type": "OBSERVATION",
+    "status": null,
+    "position_status": null,
+    "original_date": null,
+    "source_file": "Method_and_Reference.md",
+    "source_section": "Method & Reference > 7. Critical Thinking — Definition and How to Apply It > 7.2 Why reasoning fails by default, not by exception",
     "source_reference": "paragraph:57",
     "parent_id": null,
     "related_ids": [],
@@ -1785,16 +1786,16 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_1bf921ea58550f582c37",
-    "text": "Daniel Kahneman, Thinking, Fast and Slow (Farrar, Straus and Giroux, 2011) — the mind runs on two systems: System 1, fast, automatic, intuitive, always on; System 2, slow, effortful, deliberate, and — this is the operative finding — lazy by default. System 2 doesn't activate to check System 1's output unless something forces it to.  This is the mechanical precondition for the next two findings below: motivated reasoning isn't a character flaw requiring dishonesty, it's what happens when System 2 never gets called in, which is its default state. Kahneman does not make this connection to motivated reasoning himself — it is this corpus's own inference bridging his work to Kunda's.",
-    "raw_text": "Daniel Kahneman, *Thinking, Fast and Slow* (Farrar, Straus and Giroux, 2011) — the mind runs on two systems: System 1, fast, automatic, intuitive, always on; System 2, slow, effortful, deliberate, and — this is the operative finding — lazy by default. System 2 doesn't activate to check System 1's output unless something forces it to. ⟨INFERENCE⟩ This is the mechanical precondition for the next two findings below: motivated reasoning isn't a character flaw requiring dishonesty, it's what happens when System 2 never gets called in, which is its default state. Kahneman does not make this connection to motivated reasoning himself — it is this corpus's own inference bridging his work to Kunda's.",
+    "id": "rk_1398d394212cdaf1eb15",
+    "text": "Peter Wason's [1960 hypothesis-testing experiment](https://doi.org/10.1080/17470216008416717) reports that participants who repeatedly reached incorrect conclusions had difficulty testing their hypotheses. [Klayman and Ha (1987)](https://doi.org/10.1037/0033-295X.94.2.211) distinguish positive testing from confirmation bias and explain that positive tests can be informative under some conditions. [Ziva Kunda (1990)](https://pubmed.ncbi.nlm.nih.gov/2270237/) reviews how accuracy goals and desired conclusions may influence reasoning, including the role of available justifications.  Apply these insights to any argument by examining its selection and evaluation of evidence. The studies do not establish the cognitive mechanism or sincerity of a particular believer or skeptic. The published abstracts were consulted; exact experimental frequencies and broader causal claims remain outside this review.",
+    "raw_text": "Peter Wason's [1960 hypothesis-testing experiment](https://doi.org/10.1080/17470216008416717) reports that participants who repeatedly reached incorrect conclusions had difficulty testing their hypotheses. [Klayman and Ha (1987)](https://doi.org/10.1037/0033-295X.94.2.211) distinguish positive testing from confirmation bias and explain that positive tests can be informative under some conditions. [Ziva Kunda (1990)](https://pubmed.ncbi.nlm.nih.gov/2270237/) reviews how accuracy goals and desired conclusions may influence reasoning, including the role of available justifications. ⟨INFERENCE⟩ Apply these insights to any argument by examining its selection and evaluation of evidence. The studies do not establish the cognitive mechanism or sincerity of a particular believer or skeptic. The published abstracts were consulted; exact experimental frequencies and broader causal claims remain outside this review.",
     "provenance_type": "CLAUDE",
     "representation_type": "INFERENCE",
     "speaker": "Claude",
     "topics": [
       "Method & Reference",
       "7. Critical Thinking — Definition and How to Apply It",
-      "7.2 Why reasoning fails by default, not by exception"
+      "7.3 Confirmation bias and motivated reasoning are two different failures, not one"
     ],
     "subtopics": [],
     "record_type": "OBSERVATION",
@@ -1802,7 +1803,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "position_status": null,
     "original_date": null,
     "source_file": "Method_and_Reference.md",
-    "source_section": "Method & Reference > 7. Critical Thinking — Definition and How to Apply It > 7.2 Why reasoning fails by default, not by exception",
+    "source_section": "Method & Reference > 7. Critical Thinking — Definition and How to Apply It > 7.3 Confirmation bias and motivated reasoning are two different failures, not one",
     "source_reference": "paragraph:58",
     "parent_id": null,
     "related_ids": [],
@@ -1817,41 +1818,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_43afb91e4b62491cfa9e",
-    "text": "Peter Wason, \"On the failure to eliminate hypotheses in a conceptual task,\" Quarterly Journal of Experimental Psychology 12(3) (1960): 129–140 — the founding 2-4-6 experiment. Subjects given a rule to discover overwhelmingly tested it by seeking confirming instances, almost never by trying to falsify it. This is confirmation bias: a search-strategy failure, present even when the person has no stake in the outcome. Ziva Kunda, \"The Case for Motivated Reasoning,\" Psychological Bulletin 108(3) (1990): 480–498 — a distinct mechanism: people reach conclusions they're motivated to reach, but constrained by the need to construct a justification a neutral observer would find reasonable. Kunda's own distinction: accuracy-motivated reasoning (trying to get it right) versus directionally-motivated reasoning (trying to arrive somewhere specific while still feeling like reasoning). The second one is what \"God told me X\" and \"I already believed X and found the verse\" have in common — not lying, a real cognitive process that produces sincere conviction.",
-    "raw_text": "Peter Wason, \"On the failure to eliminate hypotheses in a conceptual task,\" *Quarterly Journal of Experimental Psychology* 12(3) (1960): 129–140 — the founding 2-4-6 experiment. Subjects given a rule to discover overwhelmingly tested it by seeking confirming instances, almost never by trying to falsify it. This is confirmation bias: a search-strategy failure, present even when the person has no stake in the outcome. Ziva Kunda, \"The Case for Motivated Reasoning,\" *Psychological Bulletin* 108(3) (1990): 480–498 — a distinct mechanism: people reach conclusions they're motivated to reach, but *constrained* by the need to construct a justification a neutral observer would find reasonable. Kunda's own distinction: accuracy-motivated reasoning (trying to get it right) versus directionally-motivated reasoning (trying to arrive somewhere specific while still feeling like reasoning). The second one is what \"God told me X\" and \"I already believed X and found the verse\" have in common — not lying, a real cognitive process that produces sincere conviction.",
-    "provenance_type": "CLAUDE",
-    "representation_type": "SUMMARY",
-    "speaker": "Claude",
-    "topics": [
-      "Method & Reference",
-      "7. Critical Thinking — Definition and How to Apply It",
-      "7.3 Confirmation bias and motivated reasoning are two different failures, not one"
-    ],
-    "subtopics": [],
-    "record_type": "OBSERVATION",
-    "status": null,
-    "position_status": null,
-    "original_date": null,
-    "source_file": "Method_and_Reference.md",
-    "source_section": "Method & Reference > 7. Critical Thinking — Definition and How to Apply It > 7.3 Confirmation bias and motivated reasoning are two different failures, not one",
-    "source_reference": "paragraph:59",
-    "parent_id": null,
-    "related_ids": [],
-    "tags": [],
-    "citation": null,
-    "attribution_confidence": "DOCUMENT_DEFAULT",
-    "attribution_evidence": {
-      "method": "document_provenance",
-      "value": "Method & Reference provenance explicitly states the survey method and timeline are Claude compilations from named sources, moved verbatim out of Observations §8/§19 on 10 Aug 2026."
-    },
-    "review_required": false,
-    "parser_version": "1.2.0"
-  },
-  {
-    "id": "rk_f6575bd8ac3ee80abb7a",
-    "text": "Carl Sagan, The Demon-Haunted World: Science as a Candle in the Dark (Random House, 1995), ch. \"The Fine Art of Baloney Detection\" — nine tools, verified against the original text rather than the many garbled paraphrases circulating online: (1) seek independent confirmation of facts where possible; (2) encourage substantive debate on the evidence by knowledgeable proponents of all viewpoints; (3) arguments from authority carry little weight — \"authorities\" have been wrong before and will be again; (4) spin more than one hypothesis, and test ways to falsify each, rather than running with the first idea that appeals; (5) don't get overly attached to a hypothesis just because it's yours; (6) quantify where possible; (7) every link in a chain of argument must work, including the premise, not just the majority of links; (8) apply Occam's Razor — when two hypotheses explain the data equally well, prefer the simpler; (9) ask whether the claim can be falsified at all, in principle. This is a direct, practical companion to §1's survey method — item 2 is §1's \"strongest case for every side,\" item 3 is §1's \"position is context, not disqualification,\" item 9 connects straight to §7.5 below.",
-    "raw_text": "Carl Sagan, *The Demon-Haunted World: Science as a Candle in the Dark* (Random House, 1995), ch. \"The Fine Art of Baloney Detection\" — nine tools, verified against the original text rather than the many garbled paraphrases circulating online: (1) seek independent confirmation of facts where possible; (2) encourage substantive debate on the evidence by knowledgeable proponents of all viewpoints; (3) arguments from authority carry little weight — \"authorities\" have been wrong before and will be again; (4) spin more than one hypothesis, and test ways to falsify each, rather than running with the first idea that appeals; (5) don't get overly attached to a hypothesis just because it's yours; (6) quantify where possible; (7) every link in a chain of argument must work, including the premise, not just the majority of links; (8) apply Occam's Razor — when two hypotheses explain the data equally well, prefer the simpler; (9) ask whether the claim can be falsified at all, in principle. This is a direct, practical companion to §1's survey method — item 2 is §1's \"strongest case for every side,\" item 3 is §1's \"position is context, not disqualification,\" item 9 connects straight to §7.5 below.",
+    "id": "rk_c941d999485b19cbdac3",
+    "text": "Carl Sagan's The Demon-Haunted World, chapter “The Fine Art of Baloney Detection,” offers a practical toolkit ([University of California, Santa Cruz summary](https://ibsc.ucsc.edu/tips-for-writing-the-baloney-detection-kit/)). Adapt it here by checking evidence independently, considering alternatives, seeking informed criticism, quantifying where appropriate, evaluating premises and inferences, avoiding unnecessary assumptions and identifying potential tests. Expert testimony can be evidence when its competence, relevance and independence are established; authority alone does not settle a disputed claim. The original edition was not independently reread in this audit.",
+    "raw_text": "Carl Sagan's *The Demon-Haunted World*, chapter “The Fine Art of Baloney Detection,” offers a practical toolkit ([University of California, Santa Cruz summary](https://ibsc.ucsc.edu/tips-for-writing-the-baloney-detection-kit/)). Adapt it here by checking evidence independently, considering alternatives, seeking informed criticism, quantifying where appropriate, evaluating premises and inferences, avoiding unnecessary assumptions and identifying potential tests. Expert testimony can be evidence when its competence, relevance and independence are established; authority alone does not settle a disputed claim. The original edition was not independently reread in this audit.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1867,7 +1836,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "original_date": null,
     "source_file": "Method_and_Reference.md",
     "source_section": "Method & Reference > 7. Critical Thinking — Definition and How to Apply It > 7.4 A checklist for claims, not just a theory of error",
-    "source_reference": "paragraph:60",
+    "source_reference": "paragraph:59",
     "parent_id": null,
     "related_ids": [],
     "tags": [],
@@ -1881,9 +1850,41 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_fd7ccf50bc53f49b82e9",
-    "text": "Karl Popper, The Logic of Scientific Discovery (German, 1934; English translation, 1959) — a claim is scientific if some observation could in principle count against it, not if it happens to be true. Popper's own point is narrower than it's often used for: falsifiability sorts claims into \"testable\" and \"not testable,\" it does not sort them into \"true\" and \"false.\" An unfalsifiable claim isn't thereby false. This matters directly for this corpus's recurring \"we can't understand God's reasons\" pattern (see the theodicy material at Observations §10, §12.12): the honest conclusion from unfalsifiability is that the claim carries no evidential weight in either direction — it can't be used to prove God's conduct is justified, and by the same logic it can't be used to prove it isn't. Selectively invoking unfalsifiability only when the evidence looks bad is the actual move to watch for, not unfalsifiability itself.",
-    "raw_text": "Karl Popper, *The Logic of Scientific Discovery* (German, 1934; English translation, 1959) — a claim is scientific if some observation could in principle count against it, not if it happens to be true. Popper's own point is narrower than it's often used for: falsifiability sorts claims into \"testable\" and \"not testable,\" it does not sort them into \"true\" and \"false.\" An unfalsifiable claim isn't thereby false. This matters directly for this corpus's recurring \"we can't understand God's reasons\" pattern (see the theodicy material at Observations §10, §12.12): the honest conclusion from unfalsifiability is that the claim carries no evidential weight *in either direction* — it can't be used to prove God's conduct is justified, and by the same logic it can't be used to prove it isn't. Selectively invoking unfalsifiability only when the evidence looks bad is the actual move to watch for, not unfalsifiability itself.",
+    "id": "rk_d8ae31a11c20e9bf036f",
+    "text": "Karl Popper proposed falsifiability as a criterion for distinguishing empirical science from other kinds of inquiry ([Stanford Encyclopedia of Philosophy, Karl Popper](https://plato.stanford.edu/entries/popper/)). His account distinguishes logical falsifiability from the practical evaluation of a theory. Lack of empirical testability does not establish falsity or eliminate possible philosophical arguments.  If an explanation accommodates every possible observation equally, those observations by themselves cannot discriminate it from alternatives. Apply this standard to religious, skeptical and other claims alike, and distinguish empirical evidence from logical or ethical justification.",
+    "raw_text": "Karl Popper proposed falsifiability as a criterion for distinguishing empirical science from other kinds of inquiry ([Stanford Encyclopedia of Philosophy, Karl Popper](https://plato.stanford.edu/entries/popper/)). His account distinguishes logical falsifiability from the practical evaluation of a theory. Lack of empirical testability does not establish falsity or eliminate possible philosophical arguments. ⟨INFERENCE⟩ If an explanation accommodates every possible observation equally, those observations by themselves cannot discriminate it from alternatives. Apply this standard to religious, skeptical and other claims alike, and distinguish empirical evidence from logical or ethical justification.",
+    "provenance_type": "CLAUDE",
+    "representation_type": "INFERENCE",
+    "speaker": "Claude",
+    "topics": [
+      "Method & Reference",
+      "7. Critical Thinking — Definition and How to Apply It",
+      "7.5 Falsifiability is a demarcation test, not a truth test — and it cuts both ways"
+    ],
+    "subtopics": [],
+    "record_type": "OBSERVATION",
+    "status": null,
+    "position_status": null,
+    "original_date": null,
+    "source_file": "Method_and_Reference.md",
+    "source_section": "Method & Reference > 7. Critical Thinking — Definition and How to Apply It > 7.5 Falsifiability is a demarcation test, not a truth test — and it cuts both ways",
+    "source_reference": "paragraph:60",
+    "parent_id": null,
+    "related_ids": [],
+    "tags": [],
+    "citation": null,
+    "attribution_confidence": "PROVEN",
+    "attribution_evidence": {
+      "method": "explicit_marker",
+      "value": "⟨INFERENCE⟩"
+    },
+    "review_required": false,
+    "parser_version": "1.2.0"
+  },
+  {
+    "id": "rk_2e4daff198d0575a1ae1",
+    "text": "Use note: use this toolkit alongside the survey method in §1. Test the project's own conclusions as well as those of other traditions or interpreters, and record uncertainty when relevant evidence cannot be obtained.",
+    "raw_text": "**Use note:** use this toolkit alongside the survey method in §1. Test the project's own conclusions as well as those of other traditions or interpreters, and record uncertainty when relevant evidence cannot be obtained.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1900,38 +1901,6 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "source_file": "Method_and_Reference.md",
     "source_section": "Method & Reference > 7. Critical Thinking — Definition and How to Apply It > 7.5 Falsifiability is a demarcation test, not a truth test — and it cuts both ways",
     "source_reference": "paragraph:61",
-    "parent_id": null,
-    "related_ids": [],
-    "tags": [],
-    "citation": null,
-    "attribution_confidence": "DOCUMENT_DEFAULT",
-    "attribution_evidence": {
-      "method": "document_provenance",
-      "value": "Method & Reference provenance explicitly states the survey method and timeline are Claude compilations from named sources, moved verbatim out of Observations §8/§19 on 10 Aug 2026."
-    },
-    "review_required": false,
-    "parser_version": "1.2.0"
-  },
-  {
-    "id": "rk_805144d2ecdc6f3c94ea",
-    "text": "Use note: this section is a toolkit, not a checklist to append to every entry. §7.4's nine items and §1's method overlap by design — apply §1 to the corpus's own contested claims, and treat §7 as the underlying reason §1's rules are the rules they are, useful for catching the same failures in live conversation where the formal survey method is overkill.",
-    "raw_text": "**Use note:** this section is a toolkit, not a checklist to append to every entry. §7.4's nine items and §1's method overlap by design — apply §1 to the corpus's own contested claims, and treat §7 as the underlying reason §1's rules are the rules they are, useful for catching the same failures in live conversation where the formal survey method is overkill.",
-    "provenance_type": "CLAUDE",
-    "representation_type": "SUMMARY",
-    "speaker": "Claude",
-    "topics": [
-      "Method & Reference",
-      "7. Critical Thinking — Definition and How to Apply It",
-      "7.5 Falsifiability is a demarcation test, not a truth test — and it cuts both ways"
-    ],
-    "subtopics": [],
-    "record_type": "OBSERVATION",
-    "status": null,
-    "position_status": null,
-    "original_date": null,
-    "source_file": "Method_and_Reference.md",
-    "source_section": "Method & Reference > 7. Critical Thinking — Definition and How to Apply It > 7.5 Falsifiability is a demarcation test, not a truth test — and it cuts both ways",
-    "source_reference": "paragraph:62",
     "parent_id": null,
     "related_ids": [],
     "tags": [],

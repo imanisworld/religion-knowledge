@@ -9,18 +9,14 @@
     "Southern Africa"
   ],
   "dating": {
-    "dating_summary": "Documented via 20th-century ethnography (Marshall from the 1950s; Katz's fieldwork early-to-mid 1970s, published 1982; Biesele from the 1970s-90s) as a living practice; no independently dated time-depth for the specific institution as documented, though the general trickster-Mantis figure appears across many San groups' folklore per comparative work (Guenther 1999).",
+    "dating_summary": "Ethnographic accounts document Ju/’hoansi healing dances as communal spiritual practices connected with well-being and social relationships. The age of this institution remains unknown.",
     "earliest_archaeological_evidence": {
       "range": null,
       "note": "Rock art potentially depicting trance-dance postures exists but the link is a contested interpretive claim (Lewis-Williams/Dowson vs. Solomon), not confirmed continuity — see claim_rock_art_shamanism_disputed."
     },
     "earliest_written_attestation": {
-      "range": {
-        "earliest": 1950,
-        "latest": 1959,
-        "precision": "DECADE"
-      },
-      "note": "Lorna Marshall's Nyae Nyae fieldwork, published from 1959 onward, is the earliest substantial published ethnography of this specific group."
+      "range": null,
+      "note": "Marshall 1950s and Katz 1982 are bibliographic leads; exact earliest specific passage not verified."
     },
     "surviving_manuscript_date": null,
     "estimated_composition": {
@@ -30,7 +26,7 @@
     },
     "tradition_internal_claim": {
       "range": null,
-      "note": "No single canonical origin narrative; described by practitioners as a longstanding living institution of \"emotional, social, and moral balance\" (Lee/Biesele framing)."
+      "note": "Keeney and Keeney (2020) describe practitioners' concept of n/om and communal dance; detailed sacred accounts omitted."
     },
     "estimated_oral_origin": {
       "range": null,
@@ -39,5 +35,29 @@
     }
   },
   "relationships": [],
-  "notes": "Richard Katz, Boiling Energy: Community Healing Among the Kalahari Kung (Harvard UP, 1982) — n/um (\"energy\") \"boiling\" during the all-night communal healing dance produces !kia/trance, enabling extraction of sickness; at dances Katz observed, roughly 1/4 of female singers and 2/3 of male dancers functioned as healers — both sexes participate, men a larger share of deep-trance healers. Megan Biesele, Women Like Meat (Witwatersrand UP/Indiana UP, 1993)."
+  "notes": "The modern ethnographic accounts describe attributed healing and social functions, not medical efficacy. Earlier gender-participation percentages, specific rock-art associations and historical age require original-source checking. No generalized numerical claims or procedural details.",
+  "source_links": [
+    {
+      "label": "Hillary Keeney and Bradford Keeney, Dancing in two worlds, Dance, Movement & Spiritualities 6 (2020), 7–25",
+      "url": "https://intellectdiscover.com/content/journals/10.1386/dmas_00002_1",
+      "supports": "Publisher abstract directly read; based on reported field interviews and experience. Full paper unchecked. Attributed healing role does not demonstrate clinical efficacy or date the institution."
+    },
+    {
+      "label": "UNC Greensboro, Peaceful Societies: Ju/’hoansi",
+      "url": "https://peacefulsocieties.uncg.edu/societies/juhoansi/",
+      "supports": "Directly read Social Practices section; secondary educational summary. Underlying ethnographies not checked and present prevalence unknown. No efficacy or population-wide gender statistics inferred."
+    }
+  ],
+  "public_profile_facts": [
+    {
+      "statement": "Hillary and Bradford Keeney describe Ju/’hoan healing dance as a public communal setting for spiritual expression, social reunion, conflict resolution and healing.",
+      "source_url": "https://intellectdiscover.com/content/journals/10.1386/dmas_00002_1",
+      "evidence_scope": "Publisher abstract directly read; based on reported field interviews and experience. Full paper unchecked. Attributed healing role does not demonstrate clinical efficacy or date the institution."
+    },
+    {
+      "statement": "The University of North Carolina Greensboro’s Peaceful Societies summary describes healing dances as supporting social cohesion as well as addressing individual illness.",
+      "source_url": "https://peacefulsocieties.uncg.edu/societies/juhoansi/",
+      "evidence_scope": "Directly read Social Practices section; secondary educational summary. Underlying ethnographies not checked and present prevalence unknown. No efficacy or population-wide gender statistics inferred."
+    }
+  ]
 }

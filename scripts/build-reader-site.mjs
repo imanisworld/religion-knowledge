@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { sourceIdentity, sourceIdentityLabel } from './source-identity.mjs';
 import path from 'node:path';
 import { buildSearchIndex } from './build-search-index.mjs';
 import { buildPublicCatalog } from './build-public-catalog.mjs';
@@ -115,7 +116,7 @@ function parseArgs(argv) {
   return args;
 }
 
-function buildIndexHtml() {
+function buildIndexHtml(identity) {
   const cardsFor = (items) => items.map(([file, title, blurb]) => `
       <a class="card" href="${file}">
         <h2>${title}</h2>
@@ -365,6 +366,9 @@ main>.hero>p{font-size:1.08rem;line-height:1.72;max-width:64ch}
   .grid,.discovery-head + .grid{grid-template-columns:1fr}
   .app-card{padding:1.35rem 1rem}
 }
+/* Source identification is operational metadata, not research verification. */
+.release-identity{max-width:1080px;margin:0 auto;padding:0 1.6rem 2rem;font-size:.875rem;line-height:1.5;overflow-wrap:anywhere}
+.release-identity a{color:inherit;text-decoration:underline}
 </style>
 <link rel="stylesheet" href="site-shell.css">
 <script>try{var __v="religion-knowledge-theme-default-v2";if(!localStorage.getItem(__v)){localStorage.removeItem("religion-knowledge-theme");localStorage.setItem(__v,"1")}var __t=localStorage.getItem("religion-knowledge-theme");document.documentElement.dataset.theme=__t||"light"}catch(e){document.documentElement.dataset.theme="light"}</script>
@@ -423,6 +427,7 @@ main>.hero>p{font-size:1.08rem;line-height:1.72;max-width:64ch}
     <div class="grid compact-grid">${personalCards}</div>
   </section>
 </main>
+<footer class="release-identity" aria-label="Source version">${sourceIdentityLabel(identity)} · <a href="release.json">Build information</a></footer>
 <script>
 const landingTheme=document.getElementById('landingTheme');
 if(landingTheme)landingTheme.addEventListener('click',()=>{
@@ -466,14 +471,16 @@ for (const file of allFiles) {
 // app/index.html now owns the light-first theme bootstrap so local,
 // standalone, and deployed builds all share the same behavior.
 
-fs.writeFileSync(path.join(output, 'index.html'), buildIndexHtml(), 'utf8');
+const identity = sourceIdentity();
+fs.writeFileSync(path.join(output, 'index.html'), buildIndexHtml(identity), 'utf8');
 fs.writeFileSync(path.join(output, 'catalog.html'), buildPublicCatalog(), 'utf8');
 fs.writeFileSync(path.join(output, 'traditions.html'), buildTraditionsPage(), 'utf8');
 
 // Build search index from the reader HTML files already copied to dist
-const searchIndex = buildSearchIndex(output);
+const searchIndex = buildSearchIndex(output, { includePublicDiscovery: true });
 const searchIndexJson = JSON.stringify(searchIndex);
 fs.writeFileSync(path.join(output, 'search-index.json'), searchIndexJson, 'utf8');
+fs.writeFileSync(path.join(output, 'release.json'), JSON.stringify({schemaVersion:1,...identity,searchEntries:searchIndex.length},null,2)+'\n','utf8');
 
 console.log(`READER_SITE_BUILD_SUMMARY=${JSON.stringify({
   output,
@@ -483,5 +490,5 @@ console.log(`READER_SITE_BUILD_SUMMARY=${JSON.stringify({
   canonical_sources: CANONICAL_SOURCES.length,
   public_research_files: PUBLIC_RESEARCH_FILES.length,
   search_entries: searchIndex.length,
-  total_files: allFiles.length + 4,
+  total_files: allFiles.length + 5,
 })}`);

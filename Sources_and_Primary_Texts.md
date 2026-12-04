@@ -5,7 +5,7 @@
 **Companion to:** Study Notes · Observations · Historical Framework
 **Last updated:** 7 August 2026
 
-> **Provenance.** **Written by:** Claude, 7 August 2026. Every link was checked. **What each source says is documented.** What it establishes and fails to establish is Claude's reading and is marked.
+> **Provenance.** Original compilation by Claude, 7 August 2026; the original author reported checking every link. Subsequent targeted AI-assisted audits (see STATUS.md) revised selected claims and recorded the sources actually accessed. Legacy links and assertions have not all been independently rechecked. Preserve the attribution of original observations and subsequent corrections.
 
 > **Who is saying what.** Three markers run through all seven documents:
 >
@@ -16,13 +16,13 @@
 > **The rule:** anything marked ⟨INFERENCE⟩ is Claude reasoning. Treat it exactly as sceptically as you treat everything else here.
 
 
-> **How to use this.** Every entry gives you three things: what the source *is*, what it *actually says*, and what it *does and does not establish*. Links go to free, reputable full texts wherever they exist.
+> **How to use this.** Entries identify source types, summarize their contents and evaluate what their evidence supports. Links may lead to manuscript images, editions, translations, catalogues, academic research or commentary. Check which kind of evidence is available and record access limitations.
 >
-> **The rule that matters:** never cite a source you have not opened. If you name Josephus in a conversation and cannot say which passage, you will be asked, and the answer decides whether the rest of your case is taken seriously.
+> **Evidence rule:** use the source-checking method in Method & Reference §1. Identify the exact passage, edition and accessible portion; a link or search result alone is a lead, not verification.
 
 ## 1. Ancient Near Eastern Inscriptions
 
-These are the hard anchors. They are physical objects with dates, and they are not Jewish or Christian in origin, which is exactly what makes them useful.
+These dated or approximately dated material witnesses preserve accounts from neighboring kingdoms. They provide evidence for historical reconstruction; their authors' purposes, claims, preservation and interpretation must also be considered.
 
 ### 1.1 The Merneptah Stele — c. 1208 BCE
 
@@ -30,23 +30,23 @@ These are the hard anchors. They are physical objects with dates, and they are n
 
 **What it says.** Mostly a victory account over the Libyans. <cite index="54-1">The last three of its 28 lines deal with a separate campaign in Canaan, and a majority of scholars translate a set of hieroglyphs in line 27 as "Israel."</cite> The line claims Israel is laid waste and his seed is not.
 
-**What it establishes.** <cite index="54-1">It is the earliest textual reference to Israel and the only one from ancient Egypt.</cite> Crucially, the hieroglyphic determiner marks Israel as a *people*, not a city-state or territory — a group without a fixed place, on the ground in Canaan by 1208 BCE.
+**What it establishes.** The stele is the earliest widely accepted extrabiblical reference to Israel. The determinative classifies Israel as a people, rather than as a city-state; it does not establish a nomadic population ([Biblical Archaeology Review, Merneptah Stela](https://library.biblicalarchaeology.org/sidebar/the-merneptah-stela-israel-enters-history/)). An earlier reading of the fragmentary Berlin pedestal remains disputed ([van der Veen, Theis and Görg, 2010](https://egyptianexpedition.org/articles/israel-in-canaan-long-before-pharaoh-merenptah-a-fresh-look-at-berlin-statue-pedestal-relief-21687/)).
 
-**What it does not establish.** Nothing about an exodus, a conquest, or a covenant. An Egyptian king says he defeated a people called Israel. That is the whole content.
+**Limits.** The reference to Israel does not independently establish the Exodus narrative, the conquest described in Joshua, or the covenant tradition.
 
 → [Text and translation (Bible Dudes)](https://bibledudes.com/biblical-studies/finds/merneptah-translation.php) · [Background (Wikipedia)](https://en.wikipedia.org/wiki/Merneptah_Stele)
 
 ### 1.2 The Mesha Stele / Moabite Stone — c. 840 BCE
 
-**What it is.** <cite index="55-1">Basalt, about a meter tall, 34 surviving lines in the Moabite language, discovered 1868–70 in Jordan, now in the Louvre.</cite>
+**What it is.** A ninth-century BCE Moabite inscription from Dhiban, preserved in the Louvre ([collection AO 5066](https://collections.louvre.fr/ark:/53355/cl010120339)).
 
-**What it says.** <cite index="55-1">King Mesha of Moab records that Chemosh, the god of Moab, had been angry with his people and allowed them to be subjugated by the kingdom of Israel — and that Chemosh then returned, helped Mesha throw off the Israelite yoke, and restored Moab's lands.</cite>
+**What it says.** Mesha attributes Israelite domination to Chemosh's anger and the recovery of territory to Chemosh's support. The text also recounts construction and military actions ([translated inscription, Livius](https://www.livius.org/sources/content/anet/320-the-stela-of-mesha/)).
 
-**Why this one is worth reading in full.** ⟨INFERENCE — the inscription's content is documented; this structural comparison is Claude's⟩ The theology is *identical in structure* to the Deuteronomistic history: national god is angry, permits defeat by enemies, relents, delivers his people. Mesha is running the exact interpretive framework the biblical authors run. That is the argument. It is standard Iron Age Levantine political theology, not a uniquely Israelite one, and a neighbouring king with a different god states it in the same terms.
+**Comparative interpretation.** ⟨INFERENCE⟩ The Mesha inscription and [2 Kings 3](https://bible.usccb.org/bible/2kings/3) both interpret conflict through divine action, from different perspectives. This is a thematic comparison, not evidence of identical theological systems, direct literary dependence or a universal regional practice.
 
-**What else it establishes.** <cite index="55-1">It is the most extensive inscription ever recovered referring to the kingdom of Israel — the "House of Omri" — and it bears the earliest certain extrabiblical reference to YHWH.</cite>
+**Further evidence.** The inscription names Omri and Israel and refers to YHWH's vessels taken from Nebo. It is an early explicit extrabiblical witness to YHWH. Earlier Egyptian geographical lists contain Yhwʒ; the relationship to the deity's name requires interpretation ([Daniel E. Fleming, *Yahweh before Israel*, ch. 2, 2020](https://www.cambridge.org/core/books/abs/yahweh-before-israel/yhw-of-shasuland/119116DC7806AE299828B5D58EA06539)). The chapter summary, not the full monograph or original inscriptions, was consulted.
 
-**Its relevance to biblical history, stated fairly.** Livius notes it directly: <cite index="60-1">in the nineteenth century many scholars had begun doubting the Bible's reliability as a historical source, and the Mesha stela was seen as an important argument against those skeptics.</cite> It does corroborate the general situation of 2 Kings 3 while leaving the competing theological interpretations visible.
+**Historical relevance.** The Mesha inscription and 2 Kings 3 describe conflict between Moab and Israel, though their details and outcomes differ. This convergence supports the broad historical setting; each account's claims and divine explanations require separate evaluation.
 
 → [Full translation and commentary (Livius.org)](https://www.livius.org/sources/content/anet/320-the-stela-of-mesha/)
 
@@ -56,7 +56,7 @@ These are the hard anchors. They are physical objects with dates, and they are n
 
 **What it says.** An Aramaean king (probably Hazael of Damascus) claims victory over the king of Israel and the king of the "House of David."
 
-**What it establishes.** That within roughly 150 years of David's supposed reign, a neighbouring hostile kingdom identified the southern dynasty by his name. This ended the serious minimalist argument that David was wholly legendary.
+**What it establishes.** The ninth-century inscription records a neighboring Aramaean kingdom's reference to the House of David ([Jewish Museum exhibition](https://thejewishmuseum.org/exhibitions/tel-dan-stele/)). This is evidence for an externally recognized dynasty; the inscription does not independently establish David's biography.
 
 **What it does not establish.** Anything about the *scale* of his kingdom — which is where the actual scholarly fight is. See Historical Framework §2.3.
 
@@ -66,11 +66,11 @@ These are the hard anchors. They are physical objects with dates, and they are n
 
 **What it is.** <cite index="57-1">Three near-identical complete hexagonal clay prisms — the Taylor and Jerusalem Prisms (691 BC) and the ISAC prism (689 BC) — plus at least eight fragmentary prisms in the British Museum.</cite> The Chicago copy is in the Institute for the Study of Ancient Cultures.
 
-**What it says.** The Assyrian king's own annals of his 701 BCE campaign, describing the capture of Levantine cities and the siege of Jerusalem — with the famous line that he shut Hezekiah up like a bird in a cage.
+**What it says.** The Assyrian king's annals of the 701 BCE campaign describe captured cities and Hezekiah confined in Jerusalem. The prism does not explicitly describe a siege of Jerusalem or claim its capture ([Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism)).
 
-**What makes it exceptional.** <cite index="57-1">It gives a different perspective on these events from the Books of Kings, and some passages in 2 Kings 18–19 agree with at least a few of the claims on the prism.</cite> The prism records tribute and the shutting-up, and does **not** claim Jerusalem was taken. 2 Kings says the siege lifted. Two hostile sources, one event, compatible facts, incompatible explanations.
+**What makes it exceptional.** <cite index="57-1">It gives a different perspective on these events from the Books of Kings, and some passages in 2 Kings 18–19 agree with at least a few of the claims on the prism.</cite> The prism records tribute and confinement. [2 Kings 18](https://bible.usccb.org/bible/2kings/18) also reports tribute; [2 Kings 19](https://bible.usccb.org/bible/2kings/19) describes divine deliverance. The sources corroborate the campaign while differing in details and explanations.
 
-**This is the best-corroborated event in the Hebrew Bible.** ⟨INFERENCE — a judgement about relative strength, not a quoted finding⟩ Give that corroboration its full weight while keeping historical agreement separate from theological explanation.
+**The 701 BCE campaign against Judah is well corroborated.** This corroboration concerns the historical campaign, not independent confirmation of every detail or theological explanation.
 
 → [Translation (Livius.org)](https://www.livius.org/sources/content/anet/287-the-sennacherib-prism/) · [Background (Wikipedia)](https://en.wikipedia.org/wiki/Sennacherib's_Annals)
 
@@ -78,31 +78,31 @@ These are the hard anchors. They are physical objects with dates, and they are n
 
 ### 2.1 Sefaria — the whole Jewish library, free
 
-**What it is.** <cite index="38-1">An open-source, free digital library of Jewish scriptural, theological, philosophical, legal, mystical, historical, and ethical texts, in English, Hebrew, and Yiddish.</cite> <cite index="40-1">The largest free library of Jewish texts online — Torah, Tanakh, Talmud, Mishnah, Midrash, and commentaries.</cite>
+**What it is.** A digital library of Jewish texts, editions, translations and linked resources, including Torah, Talmud and commentary collections.
 
-**Why it is the single most useful link in this document.** Every Hebrew text is displayed alongside the English, and every verse links to its commentary tradition — Rashi, Ramban, Ibn Ezra, and the Talmudic passages that cite it. When you want to know what a Hebrew word actually says, or what the rabbis did with a verse, this is where you go.
+**How to use it.** Check the displayed source and translation editions, available commentary and passage references. [Sefaria's help documentation](https://help.sefaria.org/hc/en-us/articles/18613903906716-How-to-Choose-Between-Bilingual-or-Monolingual-Views) explains that translations are not available for every text. Commentary coverage also varies.
 
 **Specific things to look up here:**
-- *Makkot* 23b — R. Simlai's 613 count, the whole basis for that number
+- *Makkot* 23b — R. Simlai's enumeration of 613 commandments; compare subsequent enumeration traditions
 - *Makkot* 24a — the gematria derivation (Torah = 611, plus two heard at Sinai)
-- Leviticus 18 and 19 in Hebrew, to see for yourself that no verse marks the moral/ceremonial boundary
+- Leviticus 18 and 19 — compare Hebrew wording and interpretive classifications (Historical Framework §11)
 - Maimonides, *Sefer HaMitzvot* — the enumeration and the fourteen governing principles
 
 → [Sefaria](https://www.sefaria.org/texts) · [Josephus on Sefaria](https://www.sefaria.org/The_Antiquities_of_the_Jews)
 
 ### 2.2 The Dead Sea Scrolls — discovered 1947
 
-**What they are.** Roughly a thousand manuscripts from Qumran, dating from about the third century BCE to the first century CE — a millennium older than the previously oldest Hebrew biblical manuscripts.
+**What they are.** The [Israel Antiquities Authority](https://www.deadseascrolls.org.il/learn-about-the-scrolls/introduction?locale=en_US) distinguishes Qumran religious manuscripts (roughly third century BCE to first century CE) from other Judean Desert discoveries, including letters and documentary material. Many survive only as fragments.
 
-**What they establish, and it cuts both ways.**
+**Textual transmission:** compare individual witnesses and books.
 
-*For textual stability:* the Great Isaiah Scroll is substantially the same text as the medieval Masoretic Isaiah, across roughly a thousand years of copying. That is a genuinely striking result and apologists cite it correctly.
+*Continuity:* the Great Isaiah Scroll provides an early witness for comparing Isaiah with the medieval Masoretic tradition. Similarities and differences need to be assessed passage by passage; the full manuscript collation has not been independently repeated here.
 
-*For textual fluidity:* the scrolls also contain variant text-types, including readings agreeing with the Septuagint against the Masoretic text, and multiple divergent versions of some books (Jeremiah appears in a significantly shorter form). The picture is not one stable text but several competing text-traditions circulating simultaneously in the Second Temple period.
+*Variation:* Qumran includes biblical manuscript traditions with differing readings, some corresponding to other ancient textual traditions. The extent and significance of variation differ by book; a detailed comparison of Isaiah, Jeremiah and the relevant Greek witnesses remains a source-review task.
 
-**The honest summary** ⟨INFERENCE⟩**:** the consonantal text was transmitted carefully once it stabilized — and it stabilized *late*, after a period of genuine plurality. Both halves are true and most people only ever hear one.
+⟨INFERENCE⟩ Evidence of textual continuity can coexist with evidence of plurality. Neither an individual witness nor a general comparison establishes one date at which the entire Hebrew biblical corpus became uniform.
 
-**They also establish** how varied Second Temple Judaism was: sectarian rules, apocalyptic literature, and community organization that appear nowhere in the Hebrew Bible. See Historical Framework §2.4.
+**Religious context.** The Qumran assemblage contains biblical and other Second Temple religious literature, including texts describing particular community beliefs and practices. It offers evidence of diversity without necessarily representing every Jewish community.
 
 → [Leon Levy Dead Sea Scrolls Digital Library](https://www.deadseascrolls.org.il/) · [Israel Museum digitized scrolls](http://dss.collections.imj.org.il/)
 
@@ -114,13 +114,13 @@ These are the hard anchors. They are physical objects with dates, and they are n
 
 **The two Jesus passages.**
 
-*Antiquities* 20.200 — the James reference. Mentions James, "the brother of Jesus who was called Christ." <cite index="28-1">Widely accepted as authentic</cite> and the stronger of the two, precisely because it is incidental — Josephus is telling a story about a high priest overstepping his authority, and Jesus appears only to identify which James is meant.
+[*Antiquities* 20.200](https://adfonteslibrary.org/work-st-josephus-antiquities-20) — the James reference. The received text identifies James through Jesus, who is called Christ, during a narrative about the high priest Ananus. The reference is widely accepted as authentic; the received wording and independent source information remain distinct questions.
 
-*Antiquities* 18.63–64 — the *Testimonium Flavianum*. <cite index="28-1">Contains language, including explicit affirmation of the resurrection and messianic titles, that many scholars regard as later Christian interpolation, while several recent scholars argue a substantial core describing a wise man executed by Pilate is original.</cite>
+*Antiquities* 18.63–64 — the *Testimonium Flavianum*. The passage's authenticity and transmission are disputed. Proposed explanations include a Josephan core with Christian modifications, greater authenticity, and wholesale later insertion. [T. C. Schmidt (2025)](https://academic.oup.com/book/60034) argues for greater authenticity and eyewitness access; [Steve Mason (2026)](https://doi.org/10.1177/00211400251411327) challenges the eyewitness inference. Assess authorship and the sources of information separately.
 
-**Do not call it a forgery as though that were settled.** <cite index="29-1">Ken Olson and Paul Hopper have argued for wholesale later insertion — solid scholarship by qualified people with no obvious agenda — but they remain a minority, while online mythicism treats "forgery" as hard fact rather than minority interpretation.</cite> The point against you is easy to look up.
+**Source limitation.** Neither full authenticity nor wholesale fabrication should be treated as established solely on the basis of the accessible modern summaries. The original Greek manuscript tradition and arguments for each reconstruction require separate study.
 
-**One argument from silence worth knowing, from the other direction:** <cite index="30-1">no form of the Testimonium is cited by Justin Martyr, Theophilus, Melito, Minucius Felix, Irenaeus, Clement of Alexandria, Julius Africanus, Tertullian, Hippolytus, Origen, Methodius, or Lactantius — all of whom show familiarity with Josephus.</cite> The counter-explanation is also worth knowing: <cite index="30-1">if the original text did nothing more than establish that Jesus existed, and nobody in the first centuries questioned that, there would be no occasion to quote it.</cite>
+**Early reception.** The absence of a quotation from an earlier writer can be relevant to the passage's transmission, but its weight depends on the writer's access, purpose and occasion for quotation. The full early-witness list and its textual context require independent checking before making a categorical argument from silence.
 
 → [Antiquities, full text (Perseus)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0146) · [The Jewish War (Perseus)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0148) · [The Testimonium debate, documented](http://www.earlychristianwritings.com/testimonium.html)
 
@@ -130,30 +130,30 @@ These are the hard anchors. They are physical objects with dates, and they are n
 
 **What it says.** Reporting Nero's scapegoating of Christians for the fire of Rome, Tacitus explains who they were: Christus, from whom the name derives, suffered the extreme penalty under Pontius Pilate during Tiberius's reign, and the movement spread from Judea to Rome.
 
-**Why it carries weight.** <cite index="28-1">Modern scholarship treats the reference as independent and hostile to Christianity, which strengthens its evidentiary value.</cite> Tacitus regards the movement as a destructive superstition. Hostile witnesses do not fabricate origin stories for groups they despise.
+**Why it carries weight.** Tacitus provides a non-Christian Roman account hostile to the movement ([Annals 15.44, text and commentary](https://dcc.dickinson.edu/tacitus-annals/15-44)). The independence of the information underlying that account is a separate question.
 
-**What it establishes.** A man executed under Pilate, a movement named for him, spread to Rome by the 60s. Solid.
+**What it reports.** Tacitus attributes the movement's origin to Christus's execution under Pilate and describes its presence in Rome during Nero's reign. The passage is historical evidence relevant to these claims.
 
-**What it does not.** Tacitus is writing ~85 years later and may be reporting what Christians in Rome said about themselves. It confirms what was believed by the early second century, not what happened in 30 CE. And note the honest limitation raised from the skeptic side: he is not an infallible source and the passage was transmitted by Christian scribes.
+**Source limitation.** Tacitus wrote in the early second century and does not identify the source of the execution detail. Christian reports or other information could underlie it. The account is not contemporary eyewitness testimony; it contributes to historical reconstruction without independently establishing every detail.
 
 ### 3.2 Pliny the Younger, *Letters* 10.96 — c. 112 CE
 
-**What it says.** A provincial governor writes to the emperor Trajan asking how to handle Christians: whether to punish the name itself, what to do with those who recant. He describes them meeting before dawn and singing to Christ as to a god.
+**What it says.** In [Letters 10.96–97](https://www.yorku.ca/pswarney/Texts/pliny-10-96-97.htm), Pliny seeks Trajan's instructions concerning the investigation and punishment of Christians. He reports statements about their meetings and hymns to Christ from people under investigation, and describes his own interrogation practices.
 
-**Why it matters.** It is administrative correspondence, not polemic and not apologetics. It establishes early second-century Christian worship practice from a completely disinterested source.
+**Historical value and limits.** The correspondence is evidence of early second-century Roman administration and reported Christian worship. Pliny's expressed views and responsibilities shape the account; the worship descriptions are reported testimony rather than necessarily firsthand observation.
 
 ## 4. Christian Texts and Manuscripts
 
 ### 4.1 Codex Sinaiticus — 4th century CE
 
-**What it is.** <cite index="49-1">Handwritten over 1,600 years ago, containing the Christian Bible in Greek, including the oldest complete copy of the New Testament.</cite> <cite index="50-1">Its fragments, scattered across four institutions, have been reunited digitally and made freely accessible.</cite>
+**What it is.** A fourth-century Greek biblical manuscript. The [British Library catalogue, Add MS 43725, ff. 200r–347v](https://searcharchives.bl.uk/catalog/040-002169730), lists the New Testament books, Barnabas and incomplete Shepherd of Hermas. The manuscript is accessible through a digital project.
 
-**Why you should actually open it.** You can see the manuscript evidence yourself rather than taking anyone's word. Two things to look at:
+**Manuscript evidence and limits.** A dated witness provides direct evidence of its surviving readings; reconstructing the earliest attainable text requires comparison with other witnesses and expert textual criticism.
 
-- **Mark ends at 16:8** — with the women fleeing and saying nothing. The longer ending (16:9–20), including the snake-handling and poison-drinking, is not there.
-- **John 7:53–8:11** — the woman caught in adultery — is absent.
+- **Mark 16:** H. A. G. Houghton, [*Unfinished Business: The Ending of Mark in Two Catena Manuscripts* (2023), §1](https://www.cambridge.org/core/journals/new-testament-studies/article/unfinished-business-the-ending-of-mark-in-two-catena-manuscripts/549D874ACAA4D63CAD6BC4137214F476), reports the ECM editorial consensus that the earliest attainable text ends at 16:8, attested in Sinaiticus and Vaticanus. This does not decide whether Mark intended the abrupt ending or an earlier ending was lost.
+- **John 7:53–8:11:** the passage has a disputed textual history. The Sinaiticus project's index identifies the relevant John 7–8 leaf; direct image/transcription access failed during this audit, so the specific witness reading remains an open check.
 
-Both passages are in most printed Bibles. Being able to say *I have looked at the fourth-century manuscript and it is not there* is worth more than any secondary citation.
+Compare published critical editions, manuscripts and the notes of the particular English translation. Do not claim personal manuscript inspection where only an index, catalogue or secondary study was accessible.
 
 → [Codex Sinaiticus (browse the manuscript)](https://www.codexsinaiticus.org/en/manuscript.aspx)
 
@@ -161,44 +161,38 @@ Both passages are in most printed Bibles. Being able to say *I have looked at th
 
 **What it is.** A free archive of the non-canonical and sub-apostolic literature: the Didache, 1 Clement, the Epistle of Barnabas, the Shepherd of Hermas, the Gospel of Thomas, the Gospel of Peter, and the rest, with dating discussions and scholarly bibliography.
 
-**Why it matters for the canon argument.** Several of these were treated as scripture in some regions and read in churches. 1 Clement and the Shepherd of Hermas appear in some early manuscript collections. The canon did not divide cleanly into "obviously scripture" and "obviously not" — that clarity is retrospective. See Historical Framework §5.
+**Manuscript collections and reception.** The British Library catalogue records Barnabas and Hermas in Sinaiticus; J. H. Bowman's [1998 article abstract](https://bl.iro.bl.uk/entities/publication/b8f233d6-c708-43bf-a8de-aa2d67cd4206) identifies First and Second Clement in Alexandrinus. Inclusion in a manuscript collection is evidence of transmission and reception, not by itself proof of uniform canonical status or liturgical use. See Historical Framework §5.
 
 → [Early Christian Writings](http://www.earlychristianwritings.com/)
 
 ### 4.3 What to read in the New Testament itself, in this order
 
-For understanding how the theology was built rather than how the story is told:
+One useful reading sequence for comparing early Christian literary and theological evidence; the relative dates of some writings remain debated:
 
-1. **1 Thessalonians** (c. 50 CE) — the earliest Christian document that survives. Note what is *absent*: no virgin birth, no empty tomb narrative, no biography.
-2. **1 Corinthians 15:3–7** — the pre-Pauline creed. Note its early date, that it lists appearances, and that it does not mention an empty tomb.
+1. **1 Thessalonians** (commonly dated around 50 CE) — among the earliest surviving Christian writings. Its genre and subject matter differ from later narratives; absence of an explicit account does not establish absence of an underlying belief.
+2. **[1 Corinthians 15:3–8](https://bible.usccb.org/bible/1corinthians/15)** — Paul says he received and transmitted material about death, burial, resurrection and appearances. Parts are widely argued to reflect earlier tradition; exact dates and boundaries require scholarship. No discovery-of-an-empty-tomb narrative is given.
 3. **Galatians 1–2** — Paul's own account of the Jerusalem conflict, then compare with Acts 15. See Study Notes §9.3.
-4. **Mark 16:1–8** — the original ending.
+4. **Mark 16:1–8** — ending of the earliest attainable text according to the current critical editorial judgment (see §4.1).
 5. **John 1:1–18** — the prologue, where the high Christology is explicit.
 
 ## 5. Islamic Sources
 
-**Quran.** [quran.com](https://quran.com) gives parallel Arabic and multiple English translations, with word-by-word breakdown. Compare at least two translations of any verse you intend to use; the divergences between Sahih International, Yusuf Ali, and Pickthall are frequently the whole argument.
+**Quran.** [quran.com](https://quran.com) offers Arabic text and multiple translations. Record edition and translator; compare the Arabic, context, variant traditions and relevant qualified scholarship where wording matters.
 
-**Hadith.** [sunnah.com](https://sunnah.com) hosts the major collections — Bukhari, Muslim, Abu Dawud, Tirmidhi — with grading notation. The grading system itself is worth understanding: the tradition developed an explicit apparatus for rating transmission chains as sound, good, weak, or fabricated. That is a source-critical method internal to the tradition, and it is more developed than anything the Christian tradition applied to its own texts.
+**Hadith.** [sunnah.com](https://sunnah.com) hosts major collections and provides grading information. Hadith scholarship has developed methods for evaluating chains of transmission and reports, with differences among scholars and traditions. Compare such methods on explicit criteria rather than asserting general superiority over other traditions.
 
-**The comparison worth holding.** The Quranic text was standardized under Uthman within about twenty years of Muhammad's death — much tighter than the New Testament's transmission, and Muslim apologists press this correctly. But the *sira* and hadith, which supply almost all biographical detail, were compiled one to two centuries later, a gap comparable to or worse than the Gospels'. Ibn Ishaq's biography survives only through Ibn Hisham's later edition.
+**Transmission comparison.** Marijn van Putten's [2019 manuscript study](https://doi.org/10.1017/S0041977X19000338) identifies shared orthographic features of early manuscripts that support a common written ancestor for the Uthmanic textual tradition. This supports early codification, without establishing every detail of the traditional recension or eliminating variant readings. New Testament canon formation concerns which books a community recognized as scripture; it is a different question from standardizing the wording of a text. Compare dates, variants, transmission and canon boundaries separately. Major surviving hadith collections and *sira* works were compiled in the eighth and ninth centuries, drawing on earlier traditions of varying dates and transmission histories. Ibn Ishaq's original biography does not survive as a complete independent work: Ibn Hisham preserves its principal continuous recension, and other authors, including al-Tabari, preserve additional material ([Islam Museum, manuscript and transmission overview](https://www.islam.museum/en/work/sira-ibn-ishaq-ibn-hisham/)).
 
 ## 6. Source Verification
 
 ### 6.1 History for Atheists
 
-**What it is.** Tim O'Neill, an atheist, systematically debunking bad atheist history — the Nicaea myths, mythicism, the Dark Ages thesis, the Horus parallels, the Hypatia legend.
+**What it is.** Tim O'Neill's popular-history blog, which examines historical claims made in religious and atheist debates.
 
-**Why it is in this document.** Cited approvingly at Historical Framework §9. When a historical claim appears in reading or conversation, check it here first. His work on the Testimonium models how to state a position: name the minority scholars, credit their work, and then say plainly that they are a minority.
+**How to use it.** The blog can identify historical questions and source leads. Check the primary evidence and relevant specialist publications independently; the author's stated perspective does not establish the reliability of a particular argument.
 
 → [History for Atheists](https://historyforatheists.com/)
 
 ### 6.2 The standing rule
 
-Three questions before relying on any source:
-
-1. **Have I opened it?** Not read about it — opened it.
-2. **How long between the event and the writing?**
-3. **Is this independent, or does it trace back to something I have already counted?**
-
-A source you cannot locate is a rumour with a footnote, not evidence.
+Apply Method & Reference §1 and the project-wide chronology and source-access rules. Record the primary witness or edition, translation and date, what portion was accessed, source dependence and purpose, and any competing interpretation. Distinguish an unexamined reference or search excerpt from evidence actually checked. Source access alone does not establish reliability.

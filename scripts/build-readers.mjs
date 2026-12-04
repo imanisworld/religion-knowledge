@@ -1,3 +1,6 @@
+import { applyAdditionalCurrentConclusions } from './additional-current-conclusions.mjs';
+import { repairVisibleLabels } from './repair-visible-labels.mjs';
+import { applyCurrentConclusions } from './current-conclusions.mjs';
 /**
  * build-readers.mjs — Generates reader HTML files from Markdown sources.
  *
@@ -1847,7 +1850,9 @@ for (const doc of DOCS) {
   const { toc, sections } = parseDocument(src, doc);
   const tocHtml = buildTocHtml(toc);
   const relatedMap = RELATED_BY_DOC[doc.html] || null;
-  let contentHtml = renderSections(sections, relatedMap);
+  let contentHtml = applyCurrentConclusions(doc.html, renderSections(sections, relatedMap));
+  contentHtml = repairVisibleLabels(doc.html, contentHtml);
+  contentHtml = applyAdditionalCurrentConclusions(doc.html, contentHtml);
   if (doc.personIndex) {
     contentHtml = addPersonAnchors(contentHtml, stablePersonIds);
   }

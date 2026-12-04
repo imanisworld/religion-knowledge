@@ -9,18 +9,14 @@
     "Australia"
   ],
   "dating": {
-    "dating_summary": "Central Australian regional occupation is dated to ~38,000-47,830 BP (Karnatukul/Serpent's Glen) but this is regional-occupation evidence, not a date for any specific Jukurrpa narrative; the earliest outsider documentation is Meggitt's 1953-79 fieldwork (published 1962) and Munn's 1956-58 fieldwork (published 1973); no independently verified oral-transmission-depth estimate exists for any specific Warlpiri ceremony.",
+    "dating_summary": "Warlpiri community arts documentation and ethnographic research describe Jukurrpa as connected to Country, social responsibilities and changing cultural expressions. Specific oral origins are undated.",
     "earliest_archaeological_evidence": {
       "range": null,
       "note": "Karnatukul (Serpent's Glen), Western Desert adjacent to the Tanami: re-dated to before 47,830 cal BP median modelled age (Veth et al., revised chronology, Australian Archaeology). A general baseline of ~38,000 BP is also cited for Central Australian interior occupation. Regional occupation evidence only — not a date for Jukurrpa content."
     },
     "earliest_written_attestation": {
-      "range": {
-        "earliest": 1953,
-        "latest": 1962,
-        "precision": "DECADE"
-      },
-      "note": "Mervyn J. Meggitt, Desert People: A Study of the Walbiri Aborigines of Central Australia (Sydney: Angus & Robertson, 1962), fieldwork from 1953. Nancy D. Munn, Walbiri Iconography (Cornell UP, 1973), fieldwork at Yuendumu 1956-58."
+      "range": null,
+      "note": "Meggitt and Munn fieldwork/publications are research leads; first specific passages unchecked."
     },
     "surviving_manuscript_date": {
       "range": null,
@@ -33,7 +29,7 @@
     },
     "tradition_internal_claim": {
       "range": null,
-      "note": "Christine Nicholls, \"What does Jukurrpa ('Dreamtime', 'the Dreaming') mean?\", Australian Aboriginal Studies (AIATSIS), 2014: Jukurrpa is set in a \"fictitious\" past by Warlpiri's own framing, but continues to exist in and act on the present — five interrelated usages (era, beings, manifestations of power, binding law, personal totemic inheritance)."
+      "note": "Warlukurlangu Artists describes the importance of Jukurrpa and custodial relationships in painting. No specific story retold."
     },
     "estimated_oral_origin": {
       "range": null,
@@ -42,5 +38,29 @@
     }
   },
   "relationships": [],
-  "notes": "Category tags reflect a system combining ancestor-linked totemic inheritance with law/moral order; \"primitive\"/evolutionary-stage framing explicitly rejected. Documented internal historical change (not static/timeless): Georgia Curran, \"'Waiting for Jardiwanpa': History and Mediation in Warlpiri Fire Ceremonies,\" Oceania 89(2) (2019), documents post-sedentarization shifts in the Jardiwanpa ceremony's social purpose and the standardization of payment for filmed/public performance beginning in the 1990s."
+  "notes": "Community arts account and Georgia Curran's 2019 abstract document particular historical changes. Do not generalize to all Warlpiri communities or disclose restricted material.",
+  "source_links": [
+    {
+      "label": "Warlukurlangu Artists Aboriginal Corporation, About",
+      "url": "https://warlu.com/pages/about",
+      "supports": "Community arts centre history directly read; public description of artistic responsibilities, not authorization to copy designs or retell stories."
+    },
+    {
+      "label": "Georgia Curran, Waiting for Jardiwanpa, Oceania 89 (2019), 20–35",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/ocea.5211",
+      "supports": "Publisher abstract directly read; full article not read. Scholarly interpretation scoped to Yuendumu, no ceremonial procedures reproduced."
+    }
+  ],
+  "public_profile_facts": [
+    {
+      "statement": "Warlukurlangu Artists describes Jukurrpa paintings as expressing relationships with Country and the responsibilities of custodians, with artistic styles continuing to evolve.",
+      "source_url": "https://warlu.com/pages/about",
+      "evidence_scope": "Community arts centre history directly read; public description of artistic responsibilities, not authorization to copy designs or retell stories."
+    },
+    {
+      "statement": "Georgia Curran’s 2019 study argues that settlement and filmed performances have changed the social purposes and presentation of Warlpiri fire ceremonies in Yuendumu.",
+      "source_url": "https://onlinelibrary.wiley.com/doi/10.1002/ocea.5211",
+      "evidence_scope": "Publisher abstract directly read; full article not read. Scholarly interpretation scoped to Yuendumu, no ceremonial procedures reproduced."
+    }
+  ]
 }

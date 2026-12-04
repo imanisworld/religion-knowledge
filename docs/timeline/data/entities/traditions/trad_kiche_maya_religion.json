@@ -10,14 +10,14 @@
     "Mesoamerica"
   ],
   "dating": {
-    "dating_summary": "The Popol Vuh's earliest surviving written form is Francisco Ximénez's c. 1700–1715 K'iche'/Spanish copy of a now-lost c. 1554-1558 alphabetic K'iche' original. The narrative content itself — the Hero Twins cycle, the Maize God's death and resurrection, the Lords of Xibalba — is independently attested in Classic-period (250-900 CE) painted ceramic iconography, pushing verified narrative antiquity back roughly a millennium before the earliest surviving manuscript, though the exact form and complexity of the pre-contact oral/pictorial tradition cannot be reconstructed with precision.",
+    "dating_summary": "The surviving Popol Vuh is Francisco Ximénez’s K’iche’/Spanish transcription, broadly dated c. 1700–1715 by the Newberry Library. A sixteenth-century alphabetic antecedent is probable; its precise date remains under review. Classic Maya objects are interpreted as depicting motifs related to the later text, including a Hero Twin on a vessel dated 600–800 CE.",
     "earliest_archaeological_evidence": {
       "range": {
         "earliest": 250,
         "latest": 900,
         "precision": "CENTURY"
       },
-      "note": "Classic-period painted ceramics depict Hero Twins narrative scenes (Hunahpu and Xbalanque hunting with blowguns, descent into Xibalba) with enough narrative specificity/consistency that scholars (Michael Coe, \"The Hero Twins: Myth and Image,\" in The Maya Vase Book Vol. 1, Kerr Associates, 1989; Karl Taube) treat the Popol Vuh's core narrative content as demonstrably pre-Columbian. This project already models an earlier Maya WritingSystem/Text pair (ws_maya_script, text_san_bartolo_murals, c. 300-200 BCE) documenting the writing system generally; that earliest writing does not itself carry identifiable Hero-Twins/creation narrative content, which is best attested later, in the Classic period proper."
+      "note": "Classic Maya context (250–900 CE): Princeton object 2008-350, dated 600–800 CE, is interpreted as a Hero Twin defeating Pawatun. Coe revised some earlier iconographic identifications. These interpretations and the dates of objects do not establish the age or unchanged form of the entire K’iche’ narrative."
     },
     "earliest_written_attestation": {
       "range": null,
@@ -32,30 +32,22 @@
       "note": "The Newberry Library, custodian of Ayer MS 1515, dates Ximénez's transcription and Spanish translation to approximately 1700–1715. Some catalogue summaries give a narrower 1700–1703 estimate; the broader custodian range is used rather than claiming unjustified single-year precision. This dates the surviving copy, not the origin of the K'iche' tradition."
     },
     "estimated_composition": {
-      "range": {
-        "earliest": 1554,
-        "latest": 1558,
-        "precision": "YEAR"
-      },
-      "method": "Internal genealogical evidence: the text names Pedro de Robles as the reigning \"Lord Magistrate\" of the Nihaib lineage; de Robles is documented as taking office soon after 1554. Adrián Recinos (Popol Vuh: Las antiguas historias del Quiché, Fondo de Cultura Económica, 1947) and Dennis Tedlock (Popol Vuh: The Definitive Edition, Simon & Schuster, rev. ed. 1996) both independently proposed this window from that genealogical cross-reference. This is the lost c.1554-58 alphabetic K'iche' original Ximénez later copied — what became of it after copying is unknown.",
-      "disputed": false
+      "range": null,
+      "method": "Newberry's guide supports a probable sixteenth-century alphabetic antecedent. Earlier 1554–1558 proposal and genealogical argument attributed to Recinos and Tedlock require exact passage verification.",
+      "disputed": true
     },
     "tradition_internal_claim": {
       "range": null,
-      "note": "The Popol Vuh presents itself internally as a re-writing/re-recording of an earlier sacred book that existed before the Spanish conquest and was lost or hidden; the K'iche' authors explicitly frame their 1550s text as reconstructing this earlier document from memory because \"the original book... can no longer be seen\" (per Tedlock's and Christenson's translations)."
+      "note": "The opening presents the recording of ancestral K’iche’ words and refers to an earlier book that could no longer be seen (Christenson translation). Its physical fate is unknown; the manuscript folio remains unchecked."
     },
     "estimated_oral_origin": {
-      "range": {
-        "earliest": 250,
-        "latest": 900,
-        "precision": "CENTURY"
-      },
-      "method": "Classic-period iconographic evidence (Coe 1989; Taube) pushes verified narrative antiquity back roughly a millennium before the earliest surviving manuscript — see earliest_archaeological_evidence above; the exact pre-contact oral/pictorial form cannot be reconstructed precisely.",
-      "confidence": "MODERATE"
+      "range": null,
+      "method": "Classic iconographic parallels support the antiquity of particular motifs. The earliest oral form of the entire narrative remains undated.",
+      "confidence": "UNKNOWN"
     }
   },
   "relationships": [],
-  "notes": "Scope decision, explicit and sourced: \"Maya\" is not a single people (Matthew Restall, \"Maya Ethnogenesis\"; Sharer and Traxler, The Ancient Maya, 6th ed., Stanford UP, 2006) — this Tradition entity anchors specifically on K'iche' religion via the Popol Vuh, the best-documented Maya religious-narrative text, rather than claiming to represent a uniform pan-Maya religion; the underlying mythic figures (Hero Twins, Maize God, Xibalba) are attested far more broadly across the Classic Maya lowlands centuries before the K'iche' polity itself existed — the iconography is pan-Maya/Classic, the text is K'iche'/colonial. Contemporary K'iche' and broader highland Guatemalan Maya religious practice has documented restricted-knowledge/initiation conventions centered on the ajq'ij (\"daykeeper\") role, practitioners of the 260-day sacred calendar who undergo multi-year oral apprenticeship; ajq'ijab' practiced in secrecy during Guatemala's civil war (1960-1996) due to persecution, becoming more publicly visible only after the 1996 peace accords — reported here per the standing ethical constraint as existence-only, no restricted content described.",
+  "notes": "Scope: the K’iche’ narrative tradition and related Classic Maya imagery. Maya communities are diverse. Earlier working notes and interpretations are preserved in the repository history and batches 01, 02 and 05. Molesky-Poz’s 2006 study concerns Guatemalan Maya practitioners, sacred geography, calendars and ceremonies. Population prevalence and uninterrupted continuity remain unverified; restricted knowledge is not reproduced.",
   "source_links": [
     {
       "label": "Newberry Library — Popol Vuh manuscript research guide",
@@ -66,6 +58,26 @@
       "label": "Library of Congress — digitized Popol Vuh manuscript",
       "url": "https://www.loc.gov/item/2021668226",
       "supports": "Surviving manuscript and catalogue information; reflects narrower dating conventions."
+    },
+    {
+      "label": "Christenson, Popol Vuh: Literal Translation (2007 electronic edition)",
+      "url": "https://www.mesoweb.com/publications/Christenson/PV-Literal.pdf#page=171",
+      "supports": "K’iche’ text and English translation, p. 171, lines 4920–4940, page image checked. Narrative teaching; earliest oral date and original manuscript folio remain unresolved."
+    },
+    {
+      "label": "Princeton University Art Museum, Uk’ib (drinking vessel) 2008-350",
+      "url": "https://artmuseum.princeton.edu/art/collections/objects/17522",
+      "supports": "Museum object record and curatorial interpretation checked. The object does not date the complete colonial K’iche’ text. Coe’s revised identifications and the Met’s caution about changes in motifs are documented in batch 05."
+    },
+    {
+      "label": "University of Texas Press, Contemporary Maya Spirituality (2006)",
+      "url": "https://utpress.utexas.edu/9780292713154/",
+      "supports": "Publisher description and contents checked; full ethnographic chapters not independently read. The study concerns particular practitioners and does not measure present-day prevalence."
+    },
+    {
+      "label": "Smithsonian NMAI, Creation Story of the Maya",
+      "url": "https://maya.nmai.si.edu/the-maya/creation-story-maya",
+      "supports": "Institutional contextual interpretation checked in batch 01. It concerns the recording of this particular text, not the original purpose of all Maya religion."
     }
   ],
   "public_profile_facts": [
@@ -73,6 +85,26 @@
       "statement": "The Newberry Library identifies the Popol Vuh as a K’iche’ Maya account of creation, origins and spiritual history; its surviving copy presents K’iche’ text alongside Spanish translation.",
       "source_url": "https://www.newberry.org/collection/research-guide/popol-vuh",
       "evidence_scope": "Verified against the manuscript custodian’s research guide. This describes the surviving text and cannot date the narrative’s earliest oral form."
+    },
+    {
+      "statement": "The Popol Vuh describes the first human ancestors as formed from yellow and white maize.",
+      "source_url": "https://www.mesoweb.com/publications/Christenson/PV-Literal.pdf#page=171",
+      "evidence_scope": "K’iche’ text and English translation, p. 171, lines 4920–4940, page image checked. Narrative teaching; earliest oral date and original manuscript folio remain unresolved."
+    },
+    {
+      "statement": "Princeton University Art Museum dates vessel 2008-350 to 600–800 CE and identifies its imagery as a Hero Twin defeating the underworld deity Pawatun.",
+      "source_url": "https://artmuseum.princeton.edu/art/collections/objects/17522",
+      "evidence_scope": "Museum object record and curatorial interpretation checked. The object does not date the complete colonial K’iche’ text. Coe’s revised identifications and the Met’s caution about changes in motifs are documented in batch 05."
+    },
+    {
+      "statement": "Jean Molesky-Poz’s 2006 study of Guatemalan Maya spirituality draws on interviews with ritual-calendar keepers and describes sacred geography, sacred time and ceremonial practice.",
+      "source_url": "https://utpress.utexas.edu/9780292713154/",
+      "evidence_scope": "Publisher description and contents checked; full ethnographic chapters not independently read. The study concerns particular practitioners and does not measure present-day prevalence."
+    },
+    {
+      "statement": "The Smithsonian describes the colonial-era recording of the Popol Vuh as preserving ancestral narratives and genealogies relevant to K’iche’ land rights.",
+      "source_url": "https://maya.nmai.si.edu/the-maya/creation-story-maya",
+      "evidence_scope": "Institutional contextual interpretation checked in batch 01. It concerns the recording of this particular text, not the original purpose of all Maya religion."
     }
   ]
 }

@@ -64,9 +64,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_3a6ad93484a7285cc730",
-    "text": "Provenance. Written by: Claude, 7 August 2026. Every link was checked. What each source says is documented. What it establishes and fails to establish is Claude's reading and is marked.",
-    "raw_text": "> **Provenance.** **Written by:** Claude, 7 August 2026. Every link was checked. **What each source says is documented.** What it establishes and fails to establish is Claude's reading and is marked.",
+    "id": "rk_db879d8e7d92f4b8a2d9",
+    "text": "Provenance. Original compilation by Claude, 7 August 2026; the original author reported checking every link. Subsequent targeted AI-assisted audits (see STATUS.md) revised selected claims and recorded the sources actually accessed. Legacy links and assertions have not all been independently rechecked. Preserve the attribution of original observations and subsequent corrections.",
+    "raw_text": "> **Provenance.** Original compilation by Claude, 7 August 2026; the original author reported checking every link. Subsequent targeted AI-assisted audits (see STATUS.md) revised selected claims and recorded the sources actually accessed. Legacy links and assertions have not all been independently rechecked. Preserve the attribution of original observations and subsequent corrections.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -124,9 +124,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_aec2e7a91478fb65a88b",
-    "text": "How to use this. Every entry gives you three things: what the source is, what it actually says, and what it does and does not establish. Links go to free, reputable full texts wherever they exist.\n\nThe rule that matters: never cite a source you have not opened. If you name Josephus in a conversation and cannot say which passage, you will be asked, and the answer decides whether the rest of your case is taken seriously.",
-    "raw_text": "> **How to use this.** Every entry gives you three things: what the source *is*, what it *actually says*, and what it *does and does not establish*. Links go to free, reputable full texts wherever they exist.\n>\n> **The rule that matters:** never cite a source you have not opened. If you name Josephus in a conversation and cannot say which passage, you will be asked, and the answer decides whether the rest of your case is taken seriously.",
+    "id": "rk_a44acab695ec2345ed79",
+    "text": "How to use this. Entries identify source types, summarize their contents and evaluate what their evidence supports. Links may lead to manuscript images, editions, translations, catalogues, academic research or commentary. Check which kind of evidence is available and record access limitations.\n\nEvidence rule: use the source-checking method in Method & Reference §1. Identify the exact passage, edition and accessible portion; a link or search result alone is a lead, not verification.",
+    "raw_text": "> **How to use this.** Entries identify source types, summarize their contents and evaluate what their evidence supports. Links may lead to manuscript images, editions, translations, catalogues, academic research or commentary. Check which kind of evidence is available and record access limitations.\n>\n> **Evidence rule:** use the source-checking method in Method & Reference §1. Identify the exact passage, edition and accessible portion; a link or search result alone is a lead, not verification.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -154,9 +154,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_98504e1cb5a0b54ce062",
-    "text": "These are the hard anchors. They are physical objects with dates, and they are not Jewish or Christian in origin, which is exactly what makes them useful.",
-    "raw_text": "These are the hard anchors. They are physical objects with dates, and they are not Jewish or Christian in origin, which is exactly what makes them useful.",
+    "id": "rk_8a9e4245cbb7d34775e1",
+    "text": "These dated or approximately dated material witnesses preserve accounts from neighboring kingdoms. They provide evidence for historical reconstruction; their authors' purposes, claims, preservation and interpretation must also be considered.",
+    "raw_text": "These dated or approximately dated material witnesses preserve accounts from neighboring kingdoms. They provide evidence for historical reconstruction; their authors' purposes, claims, preservation and interpretation must also be considered.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -249,9 +249,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_5dde4c6fb43699785ac9",
-    "text": "What it establishes. <cite index=\"54-1\">It is the earliest textual reference to Israel and the only one from ancient Egypt.</cite> Crucially, the hieroglyphic determiner marks Israel as a people, not a city-state or territory — a group without a fixed place, on the ground in Canaan by 1208 BCE.",
-    "raw_text": "**What it establishes.** <cite index=\"54-1\">It is the earliest textual reference to Israel and the only one from ancient Egypt.</cite> Crucially, the hieroglyphic determiner marks Israel as a *people*, not a city-state or territory — a group without a fixed place, on the ground in Canaan by 1208 BCE.",
+    "id": "rk_40ec9d449eb1c5f8be90",
+    "text": "What it establishes. The stele is the earliest widely accepted extrabiblical reference to Israel. The determinative classifies Israel as a people, rather than as a city-state; it does not establish a nomadic population ([Biblical Archaeology Review, Merneptah Stela](https://library.biblicalarchaeology.org/sidebar/the-merneptah-stela-israel-enters-history/)). An earlier reading of the fragmentary Berlin pedestal remains disputed ([van der Veen, Theis and Görg, 2010](https://egyptianexpedition.org/articles/israel-in-canaan-long-before-pharaoh-merenptah-a-fresh-look-at-berlin-statue-pedestal-relief-21687/)).",
+    "raw_text": "**What it establishes.** The stele is the earliest widely accepted extrabiblical reference to Israel. The determinative classifies Israel as a people, rather than as a city-state; it does not establish a nomadic population ([Biblical Archaeology Review, Merneptah Stela](https://library.biblicalarchaeology.org/sidebar/the-merneptah-stela-israel-enters-history/)). An earlier reading of the fragmentary Berlin pedestal remains disputed ([van der Veen, Theis and Görg, 2010](https://egyptianexpedition.org/articles/israel-in-canaan-long-before-pharaoh-merenptah-a-fresh-look-at-berlin-statue-pedestal-relief-21687/)).",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -281,9 +281,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_6b98d4852414d4ae8fe1",
-    "text": "What it does not establish. Nothing about an exodus, a conquest, or a covenant. An Egyptian king says he defeated a people called Israel. That is the whole content.",
-    "raw_text": "**What it does not establish.** Nothing about an exodus, a conquest, or a covenant. An Egyptian king says he defeated a people called Israel. That is the whole content.",
+    "id": "rk_a7ca5fdf8e6586e9cba7",
+    "text": "Limits. The reference to Israel does not independently establish the Exodus narrative, the conquest described in Joshua, or the covenant tradition.",
+    "raw_text": "**Limits.** The reference to Israel does not independently establish the Exodus narrative, the conquest described in Joshua, or the covenant tradition.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -345,9 +345,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_52585067008fb72b253a",
-    "text": "What it is. <cite index=\"55-1\">Basalt, about a meter tall, 34 surviving lines in the Moabite language, discovered 1868–70 in Jordan, now in the Louvre.</cite>",
-    "raw_text": "**What it is.** <cite index=\"55-1\">Basalt, about a meter tall, 34 surviving lines in the Moabite language, discovered 1868–70 in Jordan, now in the Louvre.</cite>",
+    "id": "rk_fa8f4d9c505e952ef250",
+    "text": "What it is. A ninth-century BCE Moabite inscription from Dhiban, preserved in the Louvre ([collection AO 5066](https://collections.louvre.fr/ark:/53355/cl010120339)).",
+    "raw_text": "**What it is.** A ninth-century BCE Moabite inscription from Dhiban, preserved in the Louvre ([collection AO 5066](https://collections.louvre.fr/ark:/53355/cl010120339)).",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -377,9 +377,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_f193290e7f5c2f16b626",
-    "text": "What it says. <cite index=\"55-1\">King Mesha of Moab records that Chemosh, the god of Moab, had been angry with his people and allowed them to be subjugated by the kingdom of Israel — and that Chemosh then returned, helped Mesha throw off the Israelite yoke, and restored Moab's lands.</cite>",
-    "raw_text": "**What it says.** <cite index=\"55-1\">King Mesha of Moab records that Chemosh, the god of Moab, had been angry with his people and allowed them to be subjugated by the kingdom of Israel — and that Chemosh then returned, helped Mesha throw off the Israelite yoke, and restored Moab's lands.</cite>",
+    "id": "rk_c77bd3e2ed8c980caa5d",
+    "text": "What it says. Mesha attributes Israelite domination to Chemosh's anger and the recovery of territory to Chemosh's support. The text also recounts construction and military actions ([translated inscription, Livius](https://www.livius.org/sources/content/anet/320-the-stela-of-mesha/)).",
+    "raw_text": "**What it says.** Mesha attributes Israelite domination to Chemosh's anger and the recovery of territory to Chemosh's support. The text also recounts construction and military actions ([translated inscription, Livius](https://www.livius.org/sources/content/anet/320-the-stela-of-mesha/)).",
     "provenance_type": "SOURCE",
     "representation_type": "PARAPHRASE",
     "speaker": null,
@@ -409,9 +409,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_e0d95fa3242b28d7ce47",
-    "text": "Why this one is worth reading in full.  The theology is identical in structure to the Deuteronomistic history: national god is angry, permits defeat by enemies, relents, delivers his people. Mesha is running the exact interpretive framework the biblical authors run. That is the argument. It is standard Iron Age Levantine political theology, not a uniquely Israelite one, and a neighbouring king with a different god states it in the same terms.",
-    "raw_text": "**Why this one is worth reading in full.** ⟨INFERENCE — the inscription's content is documented; this structural comparison is Claude's⟩ The theology is *identical in structure* to the Deuteronomistic history: national god is angry, permits defeat by enemies, relents, delivers his people. Mesha is running the exact interpretive framework the biblical authors run. That is the argument. It is standard Iron Age Levantine political theology, not a uniquely Israelite one, and a neighbouring king with a different god states it in the same terms.",
+    "id": "rk_e22393fdf60de41a3029",
+    "text": "Comparative interpretation.  The Mesha inscription and [2 Kings 3](https://bible.usccb.org/bible/2kings/3) both interpret conflict through divine action, from different perspectives. This is a thematic comparison, not evidence of identical theological systems, direct literary dependence or a universal regional practice.",
+    "raw_text": "**Comparative interpretation.** ⟨INFERENCE⟩ The Mesha inscription and [2 Kings 3](https://bible.usccb.org/bible/2kings/3) both interpret conflict through divine action, from different perspectives. This is a thematic comparison, not evidence of identical theological systems, direct literary dependence or a universal regional practice.",
     "provenance_type": "CLAUDE",
     "representation_type": "INFERENCE",
     "speaker": "Claude",
@@ -435,15 +435,15 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "attribution_confidence": "PROVEN",
     "attribution_evidence": {
       "method": "explicit_marker",
-      "value": "⟨INFERENCE — the inscription's content is documented; this structural comparison is Claude's⟩"
+      "value": "⟨INFERENCE⟩"
     },
     "review_required": false,
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_0c0cb919bdfc26af1ec0",
-    "text": "What else it establishes. <cite index=\"55-1\">It is the most extensive inscription ever recovered referring to the kingdom of Israel — the \"House of Omri\" — and it bears the earliest certain extrabiblical reference to YHWH.</cite>",
-    "raw_text": "**What else it establishes.** <cite index=\"55-1\">It is the most extensive inscription ever recovered referring to the kingdom of Israel — the \"House of Omri\" — and it bears the earliest certain extrabiblical reference to YHWH.</cite>",
+    "id": "rk_fd0e7e3c4242b160dc24",
+    "text": "Further evidence. The inscription names Omri and Israel and refers to YHWH's vessels taken from Nebo. It is an early explicit extrabiblical witness to YHWH. Earlier Egyptian geographical lists contain Yhwʒ; the relationship to the deity's name requires interpretation ([Daniel E. Fleming, Yahweh before Israel, ch. 2, 2020](https://www.cambridge.org/core/books/abs/yahweh-before-israel/yhw-of-shasuland/119116DC7806AE299828B5D58EA06539)). The chapter summary, not the full monograph or original inscriptions, was consulted.",
+    "raw_text": "**Further evidence.** The inscription names Omri and Israel and refers to YHWH's vessels taken from Nebo. It is an early explicit extrabiblical witness to YHWH. Earlier Egyptian geographical lists contain Yhwʒ; the relationship to the deity's name requires interpretation ([Daniel E. Fleming, *Yahweh before Israel*, ch. 2, 2020](https://www.cambridge.org/core/books/abs/yahweh-before-israel/yhw-of-shasuland/119116DC7806AE299828B5D58EA06539)). The chapter summary, not the full monograph or original inscriptions, was consulted.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -473,9 +473,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_e2597fc87edcd60436a3",
-    "text": "Its relevance to biblical history, stated fairly. Livius notes it directly: <cite index=\"60-1\">in the nineteenth century many scholars had begun doubting the Bible's reliability as a historical source, and the Mesha stela was seen as an important argument against those skeptics.</cite> It does corroborate the general situation of 2 Kings 3 while leaving the competing theological interpretations visible.",
-    "raw_text": "**Its relevance to biblical history, stated fairly.** Livius notes it directly: <cite index=\"60-1\">in the nineteenth century many scholars had begun doubting the Bible's reliability as a historical source, and the Mesha stela was seen as an important argument against those skeptics.</cite> It does corroborate the general situation of 2 Kings 3 while leaving the competing theological interpretations visible.",
+    "id": "rk_bb6138d3c6f48ef1e93a",
+    "text": "Historical relevance. The Mesha inscription and 2 Kings 3 describe conflict between Moab and Israel, though their details and outcomes differ. This convergence supports the broad historical setting; each account's claims and divine explanations require separate evaluation.",
+    "raw_text": "**Historical relevance.** The Mesha inscription and 2 Kings 3 describe conflict between Moab and Israel, though their details and outcomes differ. This convergence supports the broad historical setting; each account's claims and divine explanations require separate evaluation.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -601,9 +601,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_c8582ca2a7f3226a5d8d",
-    "text": "What it establishes. That within roughly 150 years of David's supposed reign, a neighbouring hostile kingdom identified the southern dynasty by his name. This ended the serious minimalist argument that David was wholly legendary.",
-    "raw_text": "**What it establishes.** That within roughly 150 years of David's supposed reign, a neighbouring hostile kingdom identified the southern dynasty by his name. This ended the serious minimalist argument that David was wholly legendary.",
+    "id": "rk_8e70c3eafc69da07eb2a",
+    "text": "What it establishes. The ninth-century inscription records a neighboring Aramaean kingdom's reference to the House of David ([Jewish Museum exhibition](https://thejewishmuseum.org/exhibitions/tel-dan-stele/)). This is evidence for an externally recognized dynasty; the inscription does not independently establish David's biography.",
+    "raw_text": "**What it establishes.** The ninth-century inscription records a neighboring Aramaean kingdom's reference to the House of David ([Jewish Museum exhibition](https://thejewishmuseum.org/exhibitions/tel-dan-stele/)). This is evidence for an externally recognized dynasty; the inscription does not independently establish David's biography.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -729,9 +729,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_423a253e43798d6ba0f0",
-    "text": "What it says. The Assyrian king's own annals of his 701 BCE campaign, describing the capture of Levantine cities and the siege of Jerusalem — with the famous line that he shut Hezekiah up like a bird in a cage.",
-    "raw_text": "**What it says.** The Assyrian king's own annals of his 701 BCE campaign, describing the capture of Levantine cities and the siege of Jerusalem — with the famous line that he shut Hezekiah up like a bird in a cage.",
+    "id": "rk_cca0c3b73343d9602446",
+    "text": "What it says. The Assyrian king's annals of the 701 BCE campaign describe captured cities and Hezekiah confined in Jerusalem. The prism does not explicitly describe a siege of Jerusalem or claim its capture ([Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism)).",
+    "raw_text": "**What it says.** The Assyrian king's annals of the 701 BCE campaign describe captured cities and Hezekiah confined in Jerusalem. The prism does not explicitly describe a siege of Jerusalem or claim its capture ([Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism)).",
     "provenance_type": "SOURCE",
     "representation_type": "PARAPHRASE",
     "speaker": null,
@@ -761,9 +761,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_4f2f61cd7c3a8544f0d7",
-    "text": "What makes it exceptional. <cite index=\"57-1\">It gives a different perspective on these events from the Books of Kings, and some passages in 2 Kings 18–19 agree with at least a few of the claims on the prism.</cite> The prism records tribute and the shutting-up, and does not claim Jerusalem was taken. 2 Kings says the siege lifted. Two hostile sources, one event, compatible facts, incompatible explanations.",
-    "raw_text": "**What makes it exceptional.** <cite index=\"57-1\">It gives a different perspective on these events from the Books of Kings, and some passages in 2 Kings 18–19 agree with at least a few of the claims on the prism.</cite> The prism records tribute and the shutting-up, and does **not** claim Jerusalem was taken. 2 Kings says the siege lifted. Two hostile sources, one event, compatible facts, incompatible explanations.",
+    "id": "rk_c344f71fae1fb223105f",
+    "text": "What makes it exceptional. <cite index=\"57-1\">It gives a different perspective on these events from the Books of Kings, and some passages in 2 Kings 18–19 agree with at least a few of the claims on the prism.</cite> The prism records tribute and confinement. [2 Kings 18](https://bible.usccb.org/bible/2kings/18) also reports tribute; [2 Kings 19](https://bible.usccb.org/bible/2kings/19) describes divine deliverance. The sources corroborate the campaign while differing in details and explanations.",
+    "raw_text": "**What makes it exceptional.** <cite index=\"57-1\">It gives a different perspective on these events from the Books of Kings, and some passages in 2 Kings 18–19 agree with at least a few of the claims on the prism.</cite> The prism records tribute and confinement. [2 Kings 18](https://bible.usccb.org/bible/2kings/18) also reports tribute; [2 Kings 19](https://bible.usccb.org/bible/2kings/19) describes divine deliverance. The sources corroborate the campaign while differing in details and explanations.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -793,11 +793,11 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_a0c0311e415732022655",
-    "text": "This is the best-corroborated event in the Hebrew Bible.  Give that corroboration its full weight while keeping historical agreement separate from theological explanation.",
-    "raw_text": "**This is the best-corroborated event in the Hebrew Bible.** ⟨INFERENCE — a judgement about relative strength, not a quoted finding⟩ Give that corroboration its full weight while keeping historical agreement separate from theological explanation.",
+    "id": "rk_1b23373242b1cd9fdac4",
+    "text": "The 701 BCE campaign against Judah is well corroborated. This corroboration concerns the historical campaign, not independent confirmation of every detail or theological explanation.",
+    "raw_text": "**The 701 BCE campaign against Judah is well corroborated.** This corroboration concerns the historical campaign, not independent confirmation of every detail or theological explanation.",
     "provenance_type": "CLAUDE",
-    "representation_type": "INFERENCE",
+    "representation_type": "SUMMARY",
     "speaker": "Claude",
     "topics": [
       "Sources & Primary Texts",
@@ -816,10 +816,10 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "related_ids": [],
     "tags": [],
     "citation": null,
-    "attribution_confidence": "PROVEN",
+    "attribution_confidence": "DOCUMENT_DEFAULT",
     "attribution_evidence": {
-      "method": "explicit_marker",
-      "value": "⟨INFERENCE — a judgement about relative strength, not a quoted finding⟩"
+      "method": "document_provenance",
+      "value": "Sources & Primary Texts provenance explicitly states the document was written by Claude; interpretation of what sources establish is Claude's reading unless separately marked."
     },
     "review_required": false,
     "parser_version": "1.2.0"
@@ -857,9 +857,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_45b7c526954b80319c4a",
-    "text": "What it is. <cite index=\"38-1\">An open-source, free digital library of Jewish scriptural, theological, philosophical, legal, mystical, historical, and ethical texts, in English, Hebrew, and Yiddish.</cite> <cite index=\"40-1\">The largest free library of Jewish texts online — Torah, Tanakh, Talmud, Mishnah, Midrash, and commentaries.</cite>",
-    "raw_text": "**What it is.** <cite index=\"38-1\">An open-source, free digital library of Jewish scriptural, theological, philosophical, legal, mystical, historical, and ethical texts, in English, Hebrew, and Yiddish.</cite> <cite index=\"40-1\">The largest free library of Jewish texts online — Torah, Tanakh, Talmud, Mishnah, Midrash, and commentaries.</cite>",
+    "id": "rk_37b4314778301d0fb711",
+    "text": "What it is. A digital library of Jewish texts, editions, translations and linked resources, including Torah, Talmud and commentary collections.",
+    "raw_text": "**What it is.** A digital library of Jewish texts, editions, translations and linked resources, including Torah, Talmud and commentary collections.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -889,9 +889,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_91e3bc0d3bace57242e3",
-    "text": "Why it is the single most useful link in this document. Every Hebrew text is displayed alongside the English, and every verse links to its commentary tradition — Rashi, Ramban, Ibn Ezra, and the Talmudic passages that cite it. When you want to know what a Hebrew word actually says, or what the rabbis did with a verse, this is where you go.",
-    "raw_text": "**Why it is the single most useful link in this document.** Every Hebrew text is displayed alongside the English, and every verse links to its commentary tradition — Rashi, Ramban, Ibn Ezra, and the Talmudic passages that cite it. When you want to know what a Hebrew word actually says, or what the rabbis did with a verse, this is where you go.",
+    "id": "rk_92c2cdb87f1af35d0ae6",
+    "text": "How to use it. Check the displayed source and translation editions, available commentary and passage references. [Sefaria's help documentation](https://help.sefaria.org/hc/en-us/articles/18613903906716-How-to-Choose-Between-Bilingual-or-Monolingual-Views) explains that translations are not available for every text. Commentary coverage also varies.",
+    "raw_text": "**How to use it.** Check the displayed source and translation editions, available commentary and passage references. [Sefaria's help documentation](https://help.sefaria.org/hc/en-us/articles/18613903906716-How-to-Choose-Between-Bilingual-or-Monolingual-Views) explains that translations are not available for every text. Commentary coverage also varies.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -921,9 +921,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_fd95faee4f92c4b4caf1",
-    "text": "Specific things to look up here:\nMakkot 23b — R. Simlai's 613 count, the whole basis for that number\nMakkot 24a — the gematria derivation (Torah = 611, plus two heard at Sinai)\nLeviticus 18 and 19 in Hebrew, to see for yourself that no verse marks the moral/ceremonial boundary\nMaimonides, Sefer HaMitzvot — the enumeration and the fourteen governing principles",
-    "raw_text": "**Specific things to look up here:**\n- *Makkot* 23b — R. Simlai's 613 count, the whole basis for that number\n- *Makkot* 24a — the gematria derivation (Torah = 611, plus two heard at Sinai)\n- Leviticus 18 and 19 in Hebrew, to see for yourself that no verse marks the moral/ceremonial boundary\n- Maimonides, *Sefer HaMitzvot* — the enumeration and the fourteen governing principles",
+    "id": "rk_d20960adbbff210215f2",
+    "text": "Specific things to look up here:\nMakkot 23b — R. Simlai's enumeration of 613 commandments; compare subsequent enumeration traditions\nMakkot 24a — the gematria derivation (Torah = 611, plus two heard at Sinai)\nLeviticus 18 and 19 — compare Hebrew wording and interpretive classifications (Historical Framework §11)\nMaimonides, Sefer HaMitzvot — the enumeration and the fourteen governing principles",
+    "raw_text": "**Specific things to look up here:**\n- *Makkot* 23b — R. Simlai's enumeration of 613 commandments; compare subsequent enumeration traditions\n- *Makkot* 24a — the gematria derivation (Torah = 611, plus two heard at Sinai)\n- Leviticus 18 and 19 — compare Hebrew wording and interpretive classifications (Historical Framework §11)\n- Maimonides, *Sefer HaMitzvot* — the enumeration and the fourteen governing principles",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -985,9 +985,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_12687ba8475024c22869",
-    "text": "What they are. Roughly a thousand manuscripts from Qumran, dating from about the third century BCE to the first century CE — a millennium older than the previously oldest Hebrew biblical manuscripts.",
-    "raw_text": "**What they are.** Roughly a thousand manuscripts from Qumran, dating from about the third century BCE to the first century CE — a millennium older than the previously oldest Hebrew biblical manuscripts.",
+    "id": "rk_89d0535c3fa577a46eec",
+    "text": "What they are. The [Israel Antiquities Authority](https://www.deadseascrolls.org.il/learn-about-the-scrolls/introduction?locale=en_US) distinguishes Qumran religious manuscripts (roughly third century BCE to first century CE) from other Judean Desert discoveries, including letters and documentary material. Many survive only as fragments.",
+    "raw_text": "**What they are.** The [Israel Antiquities Authority](https://www.deadseascrolls.org.il/learn-about-the-scrolls/introduction?locale=en_US) distinguishes Qumran religious manuscripts (roughly third century BCE to first century CE) from other Judean Desert discoveries, including letters and documentary material. Many survive only as fragments.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1017,9 +1017,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_5ac935efa0a25322138e",
-    "text": "What they establish, and it cuts both ways.",
-    "raw_text": "**What they establish, and it cuts both ways.**",
+    "id": "rk_972b09cb5576ff1caf69",
+    "text": "Textual transmission: compare individual witnesses and books.",
+    "raw_text": "**Textual transmission:** compare individual witnesses and books.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1049,9 +1049,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_38fcfcf19d5a834d2c94",
-    "text": "For textual stability: the Great Isaiah Scroll is substantially the same text as the medieval Masoretic Isaiah, across roughly a thousand years of copying. That is a genuinely striking result and apologists cite it correctly.",
-    "raw_text": "*For textual stability:* the Great Isaiah Scroll is substantially the same text as the medieval Masoretic Isaiah, across roughly a thousand years of copying. That is a genuinely striking result and apologists cite it correctly.",
+    "id": "rk_359015b63f2653690496",
+    "text": "Continuity: the Great Isaiah Scroll provides an early witness for comparing Isaiah with the medieval Masoretic tradition. Similarities and differences need to be assessed passage by passage; the full manuscript collation has not been independently repeated here.",
+    "raw_text": "*Continuity:* the Great Isaiah Scroll provides an early witness for comparing Isaiah with the medieval Masoretic tradition. Similarities and differences need to be assessed passage by passage; the full manuscript collation has not been independently repeated here.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1081,9 +1081,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_6cb2bf68cdf0f8939968",
-    "text": "For textual fluidity: the scrolls also contain variant text-types, including readings agreeing with the Septuagint against the Masoretic text, and multiple divergent versions of some books (Jeremiah appears in a significantly shorter form). The picture is not one stable text but several competing text-traditions circulating simultaneously in the Second Temple period.",
-    "raw_text": "*For textual fluidity:* the scrolls also contain variant text-types, including readings agreeing with the Septuagint against the Masoretic text, and multiple divergent versions of some books (Jeremiah appears in a significantly shorter form). The picture is not one stable text but several competing text-traditions circulating simultaneously in the Second Temple period.",
+    "id": "rk_34b746ad683cdf03a07a",
+    "text": "Variation: Qumran includes biblical manuscript traditions with differing readings, some corresponding to other ancient textual traditions. The extent and significance of variation differ by book; a detailed comparison of Isaiah, Jeremiah and the relevant Greek witnesses remains a source-review task.",
+    "raw_text": "*Variation:* Qumran includes biblical manuscript traditions with differing readings, some corresponding to other ancient textual traditions. The extent and significance of variation differ by book; a detailed comparison of Isaiah, Jeremiah and the relevant Greek witnesses remains a source-review task.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1113,9 +1113,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_8a8c6f92d700cad37775",
-    "text": "The honest summary : the consonantal text was transmitted carefully once it stabilized — and it stabilized late, after a period of genuine plurality. Both halves are true and most people only ever hear one.",
-    "raw_text": "**The honest summary** ⟨INFERENCE⟩**:** the consonantal text was transmitted carefully once it stabilized — and it stabilized *late*, after a period of genuine plurality. Both halves are true and most people only ever hear one.",
+    "id": "rk_10b5b96d63cb981b708d",
+    "text": "Evidence of textual continuity can coexist with evidence of plurality. Neither an individual witness nor a general comparison establishes one date at which the entire Hebrew biblical corpus became uniform.",
+    "raw_text": "⟨INFERENCE⟩ Evidence of textual continuity can coexist with evidence of plurality. Neither an individual witness nor a general comparison establishes one date at which the entire Hebrew biblical corpus became uniform.",
     "provenance_type": "CLAUDE",
     "representation_type": "INFERENCE",
     "speaker": "Claude",
@@ -1145,9 +1145,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_32685909939672a268bf",
-    "text": "They also establish how varied Second Temple Judaism was: sectarian rules, apocalyptic literature, and community organization that appear nowhere in the Hebrew Bible. See Historical Framework §2.4.",
-    "raw_text": "**They also establish** how varied Second Temple Judaism was: sectarian rules, apocalyptic literature, and community organization that appear nowhere in the Hebrew Bible. See Historical Framework §2.4.",
+    "id": "rk_e0956435abb49b715766",
+    "text": "Religious context. The Qumran assemblage contains biblical and other Second Temple religious literature, including texts describing particular community beliefs and practices. It offers evidence of diversity without necessarily representing every Jewish community.",
+    "raw_text": "**Religious context.** The Qumran assemblage contains biblical and other Second Temple religious literature, including texts describing particular community beliefs and practices. It offers evidence of diversity without necessarily representing every Jewish community.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1305,9 +1305,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_0e5305805338d3c2b0a1",
-    "text": "Antiquities 20.200 — the James reference. Mentions James, \"the brother of Jesus who was called Christ.\" <cite index=\"28-1\">Widely accepted as authentic</cite> and the stronger of the two, precisely because it is incidental — Josephus is telling a story about a high priest overstepping his authority, and Jesus appears only to identify which James is meant.",
-    "raw_text": "*Antiquities* 20.200 — the James reference. Mentions James, \"the brother of Jesus who was called Christ.\" <cite index=\"28-1\">Widely accepted as authentic</cite> and the stronger of the two, precisely because it is incidental — Josephus is telling a story about a high priest overstepping his authority, and Jesus appears only to identify which James is meant.",
+    "id": "rk_bd2156552433374175ed",
+    "text": "[Antiquities 20.200](https://adfonteslibrary.org/work-st-josephus-antiquities-20) — the James reference. The received text identifies James through Jesus, who is called Christ, during a narrative about the high priest Ananus. The reference is widely accepted as authentic; the received wording and independent source information remain distinct questions.",
+    "raw_text": "[*Antiquities* 20.200](https://adfonteslibrary.org/work-st-josephus-antiquities-20) — the James reference. The received text identifies James through Jesus, who is called Christ, during a narrative about the high priest Ananus. The reference is widely accepted as authentic; the received wording and independent source information remain distinct questions.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1337,9 +1337,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_b9fc136f05109e24a1c9",
-    "text": "Antiquities 18.63–64 — the Testimonium Flavianum. <cite index=\"28-1\">Contains language, including explicit affirmation of the resurrection and messianic titles, that many scholars regard as later Christian interpolation, while several recent scholars argue a substantial core describing a wise man executed by Pilate is original.</cite>",
-    "raw_text": "*Antiquities* 18.63–64 — the *Testimonium Flavianum*. <cite index=\"28-1\">Contains language, including explicit affirmation of the resurrection and messianic titles, that many scholars regard as later Christian interpolation, while several recent scholars argue a substantial core describing a wise man executed by Pilate is original.</cite>",
+    "id": "rk_1bcad58a76a2d90cfe04",
+    "text": "Antiquities 18.63–64 — the Testimonium Flavianum. The passage's authenticity and transmission are disputed. Proposed explanations include a Josephan core with Christian modifications, greater authenticity, and wholesale later insertion. [T. C. Schmidt (2025)](https://academic.oup.com/book/60034) argues for greater authenticity and eyewitness access; [Steve Mason (2026)](https://doi.org/10.1177/00211400251411327) challenges the eyewitness inference. Assess authorship and the sources of information separately.",
+    "raw_text": "*Antiquities* 18.63–64 — the *Testimonium Flavianum*. The passage's authenticity and transmission are disputed. Proposed explanations include a Josephan core with Christian modifications, greater authenticity, and wholesale later insertion. [T. C. Schmidt (2025)](https://academic.oup.com/book/60034) argues for greater authenticity and eyewitness access; [Steve Mason (2026)](https://doi.org/10.1177/00211400251411327) challenges the eyewitness inference. Assess authorship and the sources of information separately.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1369,9 +1369,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_c1fcf3e838cda65dcb8e",
-    "text": "Do not call it a forgery as though that were settled. <cite index=\"29-1\">Ken Olson and Paul Hopper have argued for wholesale later insertion — solid scholarship by qualified people with no obvious agenda — but they remain a minority, while online mythicism treats \"forgery\" as hard fact rather than minority interpretation.</cite> The point against you is easy to look up.",
-    "raw_text": "**Do not call it a forgery as though that were settled.** <cite index=\"29-1\">Ken Olson and Paul Hopper have argued for wholesale later insertion — solid scholarship by qualified people with no obvious agenda — but they remain a minority, while online mythicism treats \"forgery\" as hard fact rather than minority interpretation.</cite> The point against you is easy to look up.",
+    "id": "rk_33ed3891f0657579c1e9",
+    "text": "Source limitation. Neither full authenticity nor wholesale fabrication should be treated as established solely on the basis of the accessible modern summaries. The original Greek manuscript tradition and arguments for each reconstruction require separate study.",
+    "raw_text": "**Source limitation.** Neither full authenticity nor wholesale fabrication should be treated as established solely on the basis of the accessible modern summaries. The original Greek manuscript tradition and arguments for each reconstruction require separate study.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1401,9 +1401,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_a6703ce4b19fcd511ee2",
-    "text": "One argument from silence worth knowing, from the other direction: <cite index=\"30-1\">no form of the Testimonium is cited by Justin Martyr, Theophilus, Melito, Minucius Felix, Irenaeus, Clement of Alexandria, Julius Africanus, Tertullian, Hippolytus, Origen, Methodius, or Lactantius — all of whom show familiarity with Josephus.</cite> The counter-explanation is also worth knowing: <cite index=\"30-1\">if the original text did nothing more than establish that Jesus existed, and nobody in the first centuries questioned that, there would be no occasion to quote it.</cite>",
-    "raw_text": "**One argument from silence worth knowing, from the other direction:** <cite index=\"30-1\">no form of the Testimonium is cited by Justin Martyr, Theophilus, Melito, Minucius Felix, Irenaeus, Clement of Alexandria, Julius Africanus, Tertullian, Hippolytus, Origen, Methodius, or Lactantius — all of whom show familiarity with Josephus.</cite> The counter-explanation is also worth knowing: <cite index=\"30-1\">if the original text did nothing more than establish that Jesus existed, and nobody in the first centuries questioned that, there would be no occasion to quote it.</cite>",
+    "id": "rk_d1a5b9ffb916464be530",
+    "text": "Early reception. The absence of a quotation from an earlier writer can be relevant to the passage's transmission, but its weight depends on the writer's access, purpose and occasion for quotation. The full early-witness list and its textual context require independent checking before making a categorical argument from silence.",
+    "raw_text": "**Early reception.** The absence of a quotation from an earlier writer can be relevant to the passage's transmission, but its weight depends on the writer's access, purpose and occasion for quotation. The full early-witness list and its textual context require independent checking before making a categorical argument from silence.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1497,9 +1497,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_7843f87efb1ea9dae185",
-    "text": "Why it carries weight. <cite index=\"28-1\">Modern scholarship treats the reference as independent and hostile to Christianity, which strengthens its evidentiary value.</cite> Tacitus regards the movement as a destructive superstition. Hostile witnesses do not fabricate origin stories for groups they despise.",
-    "raw_text": "**Why it carries weight.** <cite index=\"28-1\">Modern scholarship treats the reference as independent and hostile to Christianity, which strengthens its evidentiary value.</cite> Tacitus regards the movement as a destructive superstition. Hostile witnesses do not fabricate origin stories for groups they despise.",
+    "id": "rk_4d091dc41ff79ee0df11",
+    "text": "Why it carries weight. Tacitus provides a non-Christian Roman account hostile to the movement ([Annals 15.44, text and commentary](https://dcc.dickinson.edu/tacitus-annals/15-44)). The independence of the information underlying that account is a separate question.",
+    "raw_text": "**Why it carries weight.** Tacitus provides a non-Christian Roman account hostile to the movement ([Annals 15.44, text and commentary](https://dcc.dickinson.edu/tacitus-annals/15-44)). The independence of the information underlying that account is a separate question.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1529,9 +1529,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_3baaa82cabf31c9d5ae9",
-    "text": "What it establishes. A man executed under Pilate, a movement named for him, spread to Rome by the 60s. Solid.",
-    "raw_text": "**What it establishes.** A man executed under Pilate, a movement named for him, spread to Rome by the 60s. Solid.",
+    "id": "rk_0abc48c43040696096a0",
+    "text": "What it reports. Tacitus attributes the movement's origin to Christus's execution under Pilate and describes its presence in Rome during Nero's reign. The passage is historical evidence relevant to these claims.",
+    "raw_text": "**What it reports.** Tacitus attributes the movement's origin to Christus's execution under Pilate and describes its presence in Rome during Nero's reign. The passage is historical evidence relevant to these claims.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1561,9 +1561,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_2eed402cbe841c006b2c",
-    "text": "What it does not. Tacitus is writing ~85 years later and may be reporting what Christians in Rome said about themselves. It confirms what was believed by the early second century, not what happened in 30 CE. And note the honest limitation raised from the skeptic side: he is not an infallible source and the passage was transmitted by Christian scribes.",
-    "raw_text": "**What it does not.** Tacitus is writing ~85 years later and may be reporting what Christians in Rome said about themselves. It confirms what was believed by the early second century, not what happened in 30 CE. And note the honest limitation raised from the skeptic side: he is not an infallible source and the passage was transmitted by Christian scribes.",
+    "id": "rk_65ecee372345a141f25d",
+    "text": "Source limitation. Tacitus wrote in the early second century and does not identify the source of the execution detail. Christian reports or other information could underlie it. The account is not contemporary eyewitness testimony; it contributes to historical reconstruction without independently establishing every detail.",
+    "raw_text": "**Source limitation.** Tacitus wrote in the early second century and does not identify the source of the execution detail. Christian reports or other information could underlie it. The account is not contemporary eyewitness testimony; it contributes to historical reconstruction without independently establishing every detail.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1593,9 +1593,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_d12854ae3bb572bf15de",
-    "text": "What it says. A provincial governor writes to the emperor Trajan asking how to handle Christians: whether to punish the name itself, what to do with those who recant. He describes them meeting before dawn and singing to Christ as to a god.",
-    "raw_text": "**What it says.** A provincial governor writes to the emperor Trajan asking how to handle Christians: whether to punish the name itself, what to do with those who recant. He describes them meeting before dawn and singing to Christ as to a god.",
+    "id": "rk_49b76ee3b7e329b63a5b",
+    "text": "What it says. In [Letters 10.96–97](https://www.yorku.ca/pswarney/Texts/pliny-10-96-97.htm), Pliny seeks Trajan's instructions concerning the investigation and punishment of Christians. He reports statements about their meetings and hymns to Christ from people under investigation, and describes his own interrogation practices.",
+    "raw_text": "**What it says.** In [Letters 10.96–97](https://www.yorku.ca/pswarney/Texts/pliny-10-96-97.htm), Pliny seeks Trajan's instructions concerning the investigation and punishment of Christians. He reports statements about their meetings and hymns to Christ from people under investigation, and describes his own interrogation practices.",
     "provenance_type": "SOURCE",
     "representation_type": "PARAPHRASE",
     "speaker": null,
@@ -1625,9 +1625,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_44f94d3397aef6be4152",
-    "text": "Why it matters. It is administrative correspondence, not polemic and not apologetics. It establishes early second-century Christian worship practice from a completely disinterested source.",
-    "raw_text": "**Why it matters.** It is administrative correspondence, not polemic and not apologetics. It establishes early second-century Christian worship practice from a completely disinterested source.",
+    "id": "rk_cfad64e7e9db2982b733",
+    "text": "Historical value and limits. The correspondence is evidence of early second-century Roman administration and reported Christian worship. Pliny's expressed views and responsibilities shape the account; the worship descriptions are reported testimony rather than necessarily firsthand observation.",
+    "raw_text": "**Historical value and limits.** The correspondence is evidence of early second-century Roman administration and reported Christian worship. Pliny's expressed views and responsibilities shape the account; the worship descriptions are reported testimony rather than necessarily firsthand observation.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1657,9 +1657,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_f7a8d1c2652d45d95149",
-    "text": "What it is. <cite index=\"49-1\">Handwritten over 1,600 years ago, containing the Christian Bible in Greek, including the oldest complete copy of the New Testament.</cite> <cite index=\"50-1\">Its fragments, scattered across four institutions, have been reunited digitally and made freely accessible.</cite>",
-    "raw_text": "**What it is.** <cite index=\"49-1\">Handwritten over 1,600 years ago, containing the Christian Bible in Greek, including the oldest complete copy of the New Testament.</cite> <cite index=\"50-1\">Its fragments, scattered across four institutions, have been reunited digitally and made freely accessible.</cite>",
+    "id": "rk_7a69be115ead8b8a7d5a",
+    "text": "What it is. A fourth-century Greek biblical manuscript. The [British Library catalogue, Add MS 43725, ff. 200r–347v](https://searcharchives.bl.uk/catalog/040-002169730), lists the New Testament books, Barnabas and incomplete Shepherd of Hermas. The manuscript is accessible through a digital project.",
+    "raw_text": "**What it is.** A fourth-century Greek biblical manuscript. The [British Library catalogue, Add MS 43725, ff. 200r–347v](https://searcharchives.bl.uk/catalog/040-002169730), lists the New Testament books, Barnabas and incomplete Shepherd of Hermas. The manuscript is accessible through a digital project.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1689,9 +1689,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_461dcf99f2cbe84bccc5",
-    "text": "Why you should actually open it. You can see the manuscript evidence yourself rather than taking anyone's word. Two things to look at:",
-    "raw_text": "**Why you should actually open it.** You can see the manuscript evidence yourself rather than taking anyone's word. Two things to look at:",
+    "id": "rk_545f5eff6f6612926f48",
+    "text": "Manuscript evidence and limits. A dated witness provides direct evidence of its surviving readings; reconstructing the earliest attainable text requires comparison with other witnesses and expert textual criticism.",
+    "raw_text": "**Manuscript evidence and limits.** A dated witness provides direct evidence of its surviving readings; reconstructing the earliest attainable text requires comparison with other witnesses and expert textual criticism.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1721,9 +1721,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_114a13ac976ca71cb840",
-    "text": "Mark ends at 16:8 — with the women fleeing and saying nothing. The longer ending (16:9–20), including the snake-handling and poison-drinking, is not there.\nJohn 7:53–8:11 — the woman caught in adultery — is absent.",
-    "raw_text": "- **Mark ends at 16:8** — with the women fleeing and saying nothing. The longer ending (16:9–20), including the snake-handling and poison-drinking, is not there.\n- **John 7:53–8:11** — the woman caught in adultery — is absent.",
+    "id": "rk_d421fce2c8aaef604165",
+    "text": "Mark 16: H. A. G. Houghton, [Unfinished Business: The Ending of Mark in Two Catena Manuscripts (2023), §1](https://www.cambridge.org/core/journals/new-testament-studies/article/unfinished-business-the-ending-of-mark-in-two-catena-manuscripts/549D874ACAA4D63CAD6BC4137214F476), reports the ECM editorial consensus that the earliest attainable text ends at 16:8, attested in Sinaiticus and Vaticanus. This does not decide whether Mark intended the abrupt ending or an earlier ending was lost.\nJohn 7:53–8:11: the passage has a disputed textual history. The Sinaiticus project's index identifies the relevant John 7–8 leaf; direct image/transcription access failed during this audit, so the specific witness reading remains an open check.",
+    "raw_text": "- **Mark 16:** H. A. G. Houghton, [*Unfinished Business: The Ending of Mark in Two Catena Manuscripts* (2023), §1](https://www.cambridge.org/core/journals/new-testament-studies/article/unfinished-business-the-ending-of-mark-in-two-catena-manuscripts/549D874ACAA4D63CAD6BC4137214F476), reports the ECM editorial consensus that the earliest attainable text ends at 16:8, attested in Sinaiticus and Vaticanus. This does not decide whether Mark intended the abrupt ending or an earlier ending was lost.\n- **John 7:53–8:11:** the passage has a disputed textual history. The Sinaiticus project's index identifies the relevant John 7–8 leaf; direct image/transcription access failed during this audit, so the specific witness reading remains an open check.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1753,9 +1753,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_2e57558e0ffa353cf17b",
-    "text": "Both passages are in most printed Bibles. Being able to say I have looked at the fourth-century manuscript and it is not there is worth more than any secondary citation.",
-    "raw_text": "Both passages are in most printed Bibles. Being able to say *I have looked at the fourth-century manuscript and it is not there* is worth more than any secondary citation.",
+    "id": "rk_2aa7676293f8a68c9a23",
+    "text": "Compare published critical editions, manuscripts and the notes of the particular English translation. Do not claim personal manuscript inspection where only an index, catalogue or secondary study was accessible.",
+    "raw_text": "Compare published critical editions, manuscripts and the notes of the particular English translation. Do not claim personal manuscript inspection where only an index, catalogue or secondary study was accessible.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1849,9 +1849,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_3b097ac2c575045556b5",
-    "text": "Why it matters for the canon argument. Several of these were treated as scripture in some regions and read in churches. 1 Clement and the Shepherd of Hermas appear in some early manuscript collections. The canon did not divide cleanly into \"obviously scripture\" and \"obviously not\" — that clarity is retrospective. See Historical Framework §5.",
-    "raw_text": "**Why it matters for the canon argument.** Several of these were treated as scripture in some regions and read in churches. 1 Clement and the Shepherd of Hermas appear in some early manuscript collections. The canon did not divide cleanly into \"obviously scripture\" and \"obviously not\" — that clarity is retrospective. See Historical Framework §5.",
+    "id": "rk_2835e53d5736eee25f93",
+    "text": "Manuscript collections and reception. The British Library catalogue records Barnabas and Hermas in Sinaiticus; J. H. Bowman's [1998 article abstract](https://bl.iro.bl.uk/entities/publication/b8f233d6-c708-43bf-a8de-aa2d67cd4206) identifies First and Second Clement in Alexandrinus. Inclusion in a manuscript collection is evidence of transmission and reception, not by itself proof of uniform canonical status or liturgical use. See Historical Framework §5.",
+    "raw_text": "**Manuscript collections and reception.** The British Library catalogue records Barnabas and Hermas in Sinaiticus; J. H. Bowman's [1998 article abstract](https://bl.iro.bl.uk/entities/publication/b8f233d6-c708-43bf-a8de-aa2d67cd4206) identifies First and Second Clement in Alexandrinus. Inclusion in a manuscript collection is evidence of transmission and reception, not by itself proof of uniform canonical status or liturgical use. See Historical Framework §5.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1913,9 +1913,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_2ce76e52607a3204055b",
-    "text": "For understanding how the theology was built rather than how the story is told:",
-    "raw_text": "For understanding how the theology was built rather than how the story is told:",
+    "id": "rk_9f8a00d2585c1ccb6dda",
+    "text": "One useful reading sequence for comparing early Christian literary and theological evidence; the relative dates of some writings remain debated:",
+    "raw_text": "One useful reading sequence for comparing early Christian literary and theological evidence; the relative dates of some writings remain debated:",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1945,9 +1945,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_d0b86fc8b73a464fdf68",
-    "text": "1. 1 Thessalonians (c. 50 CE) — the earliest Christian document that survives. Note what is absent: no virgin birth, no empty tomb narrative, no biography.\n2. 1 Corinthians 15:3–7 — the pre-Pauline creed. Note its early date, that it lists appearances, and that it does not mention an empty tomb.\n3. Galatians 1–2 — Paul's own account of the Jerusalem conflict, then compare with Acts 15. See Study Notes §9.3.\n4. Mark 16:1–8 — the original ending.\n5. John 1:1–18 — the prologue, where the high Christology is explicit.",
-    "raw_text": "1. **1 Thessalonians** (c. 50 CE) — the earliest Christian document that survives. Note what is *absent*: no virgin birth, no empty tomb narrative, no biography.\n2. **1 Corinthians 15:3–7** — the pre-Pauline creed. Note its early date, that it lists appearances, and that it does not mention an empty tomb.\n3. **Galatians 1–2** — Paul's own account of the Jerusalem conflict, then compare with Acts 15. See Study Notes §9.3.\n4. **Mark 16:1–8** — the original ending.\n5. **John 1:1–18** — the prologue, where the high Christology is explicit.",
+    "id": "rk_ff047bf12b386a245464",
+    "text": "1. 1 Thessalonians (commonly dated around 50 CE) — among the earliest surviving Christian writings. Its genre and subject matter differ from later narratives; absence of an explicit account does not establish absence of an underlying belief.\n2. [1 Corinthians 15:3–8](https://bible.usccb.org/bible/1corinthians/15) — Paul says he received and transmitted material about death, burial, resurrection and appearances. Parts are widely argued to reflect earlier tradition; exact dates and boundaries require scholarship. No discovery-of-an-empty-tomb narrative is given.\n3. Galatians 1–2 — Paul's own account of the Jerusalem conflict, then compare with Acts 15. See Study Notes §9.3.\n4. Mark 16:1–8 — ending of the earliest attainable text according to the current critical editorial judgment (see §4.1).\n5. John 1:1–18 — the prologue, where the high Christology is explicit.",
+    "raw_text": "1. **1 Thessalonians** (commonly dated around 50 CE) — among the earliest surviving Christian writings. Its genre and subject matter differ from later narratives; absence of an explicit account does not establish absence of an underlying belief.\n2. **[1 Corinthians 15:3–8](https://bible.usccb.org/bible/1corinthians/15)** — Paul says he received and transmitted material about death, burial, resurrection and appearances. Parts are widely argued to reflect earlier tradition; exact dates and boundaries require scholarship. No discovery-of-an-empty-tomb narrative is given.\n3. **Galatians 1–2** — Paul's own account of the Jerusalem conflict, then compare with Acts 15. See Study Notes §9.3.\n4. **Mark 16:1–8** — ending of the earliest attainable text according to the current critical editorial judgment (see §4.1).\n5. **John 1:1–18** — the prologue, where the high Christology is explicit.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1977,9 +1977,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_3268cdf1d41b35a1fb76",
-    "text": "Quran. [quran.com](https://quran.com) gives parallel Arabic and multiple English translations, with word-by-word breakdown. Compare at least two translations of any verse you intend to use; the divergences between Sahih International, Yusuf Ali, and Pickthall are frequently the whole argument.",
-    "raw_text": "**Quran.** [quran.com](https://quran.com) gives parallel Arabic and multiple English translations, with word-by-word breakdown. Compare at least two translations of any verse you intend to use; the divergences between Sahih International, Yusuf Ali, and Pickthall are frequently the whole argument.",
+    "id": "rk_8d7f586f145b206ad122",
+    "text": "Quran. [quran.com](https://quran.com) offers Arabic text and multiple translations. Record edition and translator; compare the Arabic, context, variant traditions and relevant qualified scholarship where wording matters.",
+    "raw_text": "**Quran.** [quran.com](https://quran.com) offers Arabic text and multiple translations. Record edition and translator; compare the Arabic, context, variant traditions and relevant qualified scholarship where wording matters.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -2008,9 +2008,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_b1e08220eaaae4f27640",
-    "text": "Hadith. [sunnah.com](https://sunnah.com) hosts the major collections — Bukhari, Muslim, Abu Dawud, Tirmidhi — with grading notation. The grading system itself is worth understanding: the tradition developed an explicit apparatus for rating transmission chains as sound, good, weak, or fabricated. That is a source-critical method internal to the tradition, and it is more developed than anything the Christian tradition applied to its own texts.",
-    "raw_text": "**Hadith.** [sunnah.com](https://sunnah.com) hosts the major collections — Bukhari, Muslim, Abu Dawud, Tirmidhi — with grading notation. The grading system itself is worth understanding: the tradition developed an explicit apparatus for rating transmission chains as sound, good, weak, or fabricated. That is a source-critical method internal to the tradition, and it is more developed than anything the Christian tradition applied to its own texts.",
+    "id": "rk_9963ef17cf75556c5d1c",
+    "text": "Hadith. [sunnah.com](https://sunnah.com) hosts major collections and provides grading information. Hadith scholarship has developed methods for evaluating chains of transmission and reports, with differences among scholars and traditions. Compare such methods on explicit criteria rather than asserting general superiority over other traditions.",
+    "raw_text": "**Hadith.** [sunnah.com](https://sunnah.com) hosts major collections and provides grading information. Hadith scholarship has developed methods for evaluating chains of transmission and reports, with differences among scholars and traditions. Compare such methods on explicit criteria rather than asserting general superiority over other traditions.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -2039,9 +2039,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_4092beb1c7bee7460633",
-    "text": "The comparison worth holding. The Quranic text was standardized under Uthman within about twenty years of Muhammad's death — much tighter than the New Testament's transmission, and Muslim apologists press this correctly. But the sira and hadith, which supply almost all biographical detail, were compiled one to two centuries later, a gap comparable to or worse than the Gospels'. Ibn Ishaq's biography survives only through Ibn Hisham's later edition.",
-    "raw_text": "**The comparison worth holding.** The Quranic text was standardized under Uthman within about twenty years of Muhammad's death — much tighter than the New Testament's transmission, and Muslim apologists press this correctly. But the *sira* and hadith, which supply almost all biographical detail, were compiled one to two centuries later, a gap comparable to or worse than the Gospels'. Ibn Ishaq's biography survives only through Ibn Hisham's later edition.",
+    "id": "rk_50d2d51ad51b9ba178a5",
+    "text": "Transmission comparison. Marijn van Putten's [2019 manuscript study](https://doi.org/10.1017/S0041977X19000338) identifies shared orthographic features of early manuscripts that support a common written ancestor for the Uthmanic textual tradition. This supports early codification, without establishing every detail of the traditional recension or eliminating variant readings. New Testament canon formation concerns which books a community recognized as scripture; it is a different question from standardizing the wording of a text. Compare dates, variants, transmission and canon boundaries separately. Major surviving hadith collections and sira works were compiled in the eighth and ninth centuries, drawing on earlier traditions of varying dates and transmission histories. Ibn Ishaq's original biography does not survive as a complete independent work: Ibn Hisham preserves its principal continuous recension, and other authors, including al-Tabari, preserve additional material ([Islam Museum, manuscript and transmission overview](https://www.islam.museum/en/work/sira-ibn-ishaq-ibn-hisham/)).",
+    "raw_text": "**Transmission comparison.** Marijn van Putten's [2019 manuscript study](https://doi.org/10.1017/S0041977X19000338) identifies shared orthographic features of early manuscripts that support a common written ancestor for the Uthmanic textual tradition. This supports early codification, without establishing every detail of the traditional recension or eliminating variant readings. New Testament canon formation concerns which books a community recognized as scripture; it is a different question from standardizing the wording of a text. Compare dates, variants, transmission and canon boundaries separately. Major surviving hadith collections and *sira* works were compiled in the eighth and ninth centuries, drawing on earlier traditions of varying dates and transmission histories. Ibn Ishaq's original biography does not survive as a complete independent work: Ibn Hisham preserves its principal continuous recension, and other authors, including al-Tabari, preserve additional material ([Islam Museum, manuscript and transmission overview](https://www.islam.museum/en/work/sira-ibn-ishaq-ibn-hisham/)).",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -2070,9 +2070,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_4bda701d2c14a5c42262",
-    "text": "What it is. Tim O'Neill, an atheist, systematically debunking bad atheist history — the Nicaea myths, mythicism, the Dark Ages thesis, the Horus parallels, the Hypatia legend.",
-    "raw_text": "**What it is.** Tim O'Neill, an atheist, systematically debunking bad atheist history — the Nicaea myths, mythicism, the Dark Ages thesis, the Horus parallels, the Hypatia legend.",
+    "id": "rk_f263933aa80b41dd63a6",
+    "text": "What it is. Tim O'Neill's popular-history blog, which examines historical claims made in religious and atheist debates.",
+    "raw_text": "**What it is.** Tim O'Neill's popular-history blog, which examines historical claims made in religious and atheist debates.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -2102,9 +2102,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_1185c0f4be9f09c93470",
-    "text": "Why it is in this document. Cited approvingly at Historical Framework §9. When a historical claim appears in reading or conversation, check it here first. His work on the Testimonium models how to state a position: name the minority scholars, credit their work, and then say plainly that they are a minority.",
-    "raw_text": "**Why it is in this document.** Cited approvingly at Historical Framework §9. When a historical claim appears in reading or conversation, check it here first. His work on the Testimonium models how to state a position: name the minority scholars, credit their work, and then say plainly that they are a minority.",
+    "id": "rk_ef4daa8eb94639ed5f32",
+    "text": "How to use it. The blog can identify historical questions and source leads. Check the primary evidence and relevant specialist publications independently; the author's stated perspective does not establish the reliability of a particular argument.",
+    "raw_text": "**How to use it.** The blog can identify historical questions and source leads. Check the primary evidence and relevant specialist publications independently; the author's stated perspective does not establish the reliability of a particular argument.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -2166,9 +2166,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_330f1e640a85507ecbe3",
-    "text": "Three questions before relying on any source:",
-    "raw_text": "Three questions before relying on any source:",
+    "id": "rk_050db2a6f12d255da2bf",
+    "text": "Apply Method & Reference §1 and the project-wide chronology and source-access rules. Record the primary witness or edition, translation and date, what portion was accessed, source dependence and purpose, and any competing interpretation. Distinguish an unexamined reference or search excerpt from evidence actually checked. Source access alone does not establish reliability.",
+    "raw_text": "Apply Method & Reference §1 and the project-wide chronology and source-access rules. Record the primary witness or edition, translation and date, what portion was accessed, source dependence and purpose, and any competing interpretation. Distinguish an unexamined reference or search excerpt from evidence actually checked. Source access alone does not establish reliability.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -2185,70 +2185,6 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "source_file": "Sources_and_Primary_Texts.md",
     "source_section": "Sources & Primary Texts > 6. Source Verification > 6.2 The standing rule",
     "source_reference": "paragraph:69",
-    "parent_id": null,
-    "related_ids": [],
-    "tags": [],
-    "citation": null,
-    "attribution_confidence": "DOCUMENT_DEFAULT",
-    "attribution_evidence": {
-      "method": "document_provenance",
-      "value": "Sources & Primary Texts provenance explicitly states the document was written by Claude; interpretation of what sources establish is Claude's reading unless separately marked."
-    },
-    "review_required": false,
-    "parser_version": "1.2.0"
-  },
-  {
-    "id": "rk_c497c3f7c20aae8688e2",
-    "text": "1. Have I opened it? Not read about it — opened it.\n2. How long between the event and the writing?\n3. Is this independent, or does it trace back to something I have already counted?",
-    "raw_text": "1. **Have I opened it?** Not read about it — opened it.\n2. **How long between the event and the writing?**\n3. **Is this independent, or does it trace back to something I have already counted?**",
-    "provenance_type": "CLAUDE",
-    "representation_type": "SUMMARY",
-    "speaker": "Claude",
-    "topics": [
-      "Sources & Primary Texts",
-      "6. Source Verification",
-      "6.2 The standing rule"
-    ],
-    "subtopics": [],
-    "record_type": "QUESTION",
-    "status": "OPEN",
-    "position_status": null,
-    "original_date": null,
-    "source_file": "Sources_and_Primary_Texts.md",
-    "source_section": "Sources & Primary Texts > 6. Source Verification > 6.2 The standing rule",
-    "source_reference": "paragraph:70",
-    "parent_id": null,
-    "related_ids": [],
-    "tags": [],
-    "citation": null,
-    "attribution_confidence": "DOCUMENT_DEFAULT",
-    "attribution_evidence": {
-      "method": "document_provenance",
-      "value": "Sources & Primary Texts provenance explicitly states the document was written by Claude; interpretation of what sources establish is Claude's reading unless separately marked."
-    },
-    "review_required": false,
-    "parser_version": "1.2.0"
-  },
-  {
-    "id": "rk_10338d8e864482b7ff1f",
-    "text": "A source you cannot locate is a rumour with a footnote, not evidence.",
-    "raw_text": "A source you cannot locate is a rumour with a footnote, not evidence.",
-    "provenance_type": "CLAUDE",
-    "representation_type": "SUMMARY",
-    "speaker": "Claude",
-    "topics": [
-      "Sources & Primary Texts",
-      "6. Source Verification",
-      "6.2 The standing rule"
-    ],
-    "subtopics": [],
-    "record_type": "OBSERVATION",
-    "status": null,
-    "position_status": null,
-    "original_date": null,
-    "source_file": "Sources_and_Primary_Texts.md",
-    "source_section": "Sources & Primary Texts > 6. Source Verification > 6.2 The standing rule",
-    "source_reference": "paragraph:71",
     "parent_id": null,
     "related_ids": [],
     "tags": [],

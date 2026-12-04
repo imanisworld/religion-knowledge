@@ -1,8 +1,10 @@
+import { currentConclusionText, currentConclusionStatus } from './current-conclusions.mjs';
 /**
  * Build search-index.json from all HTML reader files.
  * Run: node scripts/build-search-index.mjs [--output path/to/search-index.json]
  */
 import fs from 'node:fs';
+import { extractPublicDiscovery } from './public-discovery-search.mjs';
 import path from 'node:path';
 
 const DOC_META = [
@@ -76,14 +78,16 @@ function extractSections(html, filename, docTitle) {
     const nextPos = headings[i + 1]?.pos ?? html.length;
     const body = html.slice(h.end, nextPos);
     // Skip the section if it's mostly nav/metadata (< 30 chars of body text)
-    const text = stripHtml(body);
+    const current = currentConclusionText(body, stripHtml);
+    const text = current ?? stripHtml(body);
     if (text.length < 30) continue;
     entries.push({
       url: `${filename}#${h.id}`,
       doc: docTitle,
       title: h.title,
       text: text.slice(0, 600),
-      flag: false,
+      flag: current !== null,
+      ...(current !== null ? { correctionStatus: currentConclusionStatus(body) } : {}),
     });
   }
   return entries;
@@ -169,7 +173,7 @@ function extractReligionLaw(baseDir) {
   return entries;
 }
 
-export function buildSearchIndex(baseDir = '.') {
+export function buildSearchIndex(baseDir = '.', { includePublicDiscovery = false } = {}) {
   const index = [];
   for (const [filename, docTitle] of DOC_META) {
     const filepath = path.join(baseDir, filename);
@@ -190,6 +194,11 @@ export function buildSearchIndex(baseDir = '.') {
     process.stdout.write(`  ${filename}: ${entries.length} entries\n`);
   }
   index.push(...extractReligionLaw(baseDir));
+  if (includePublicDiscovery) {
+    const catalog=fs.readFileSync(path.join(baseDir,'catalog.html'),'utf8');
+    const traditions=fs.readFileSync(path.join(baseDir,'traditions.html'),'utf8');
+    index.push(...extractPublicDiscovery(catalog,traditions));
+  }
   return index;
 }
 

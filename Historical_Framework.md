@@ -40,7 +40,7 @@ Before any dates, the categories. Most bad arguments — on both sides — are c
 2. **What did the writer have access to, and what were they trying to accomplish?**
 3. **Is there anything independent, or does all of it trace back to one source?**
 
-That third one does the most work. Five sources that all copy one source are one source. This is why "we have multiple attestations" is often weaker than it sounds — and why Tacitus matters more than a fifth Gospel would.
+Source dependence affects the weight of multiple attestations. Several accounts derived from the same information do not supply independent corroboration. Tacitus is a non-Christian author, but the independence of his information must be assessed separately.
 
 ### 1.3 What "confirmed by archaeology" can and cannot mean
 
@@ -52,18 +52,18 @@ It is a separate question whether the **events** happened. A novel set in 1920s 
 
 ## 2. Historical Timeline
 
-Use this timeline to place texts and events in sequence. Dates before roughly 900 BCE are approximate and contested; from the Assyrian period onward, chronology is firm because it is anchored to dated eclipses and king lists.
+Use this timeline to place texts and events in sequence. Confidence varies by event and evidence. Assyrian chronological records provide important anchors, but later dates can also be disputed (for example, Jerusalem's destruction in 587/586 BCE).
 
 ### 2.1 Bronze Age and the emergence of Israel
 
 | Date | Event | Evidence status |
 |---|---|---|
-| c. 1550–1200 BCE | Egyptian New Kingdom controls Canaan | Firm — Egyptian records, Amarna letters |
+| c. 1500–1150 BCE | Egyptian military and administrative presence in Canaan | Approximate regional chronology — [Israel Museum, Pharaoh in Canaan](https://imj.org.il/en/exhibitions/pharaoh-canaan) |
 | c. 1200 BCE | Late Bronze Age collapse; palace civilizations fall across the eastern Mediterranean | Firm — widespread disruption and destruction across many centers |
-| c. 1208 BCE | **Merneptah Stele** — earliest extrabiblical mention of "Israel," as a people, not a place | Firm — the object exists |
+| c. 1208 BCE | **Merneptah Stele** — earliest widely accepted extrabiblical mention of Israel, marked as a people | Earlier proposed Berlin pedestal reading disputed — [van der Veen, Theis and Görg (2010)](https://egyptianexpedition.org/articles/israel-in-canaan-long-before-pharaoh-merenptah-a-fresh-look-at-berlin-statue-pedestal-relief-21687/) |
 | c. 1200–1000 BCE | Highland settlement in Canaan: hundreds of small unwalled villages | Firm — survey archaeology |
 
-**What this means.** The people called Israel are on the ground by 1208 BCE. The archaeological picture of their emergence looks like *gradual settlement of Canaanite highlands*, not conquest from outside. No archaeological pattern supports a single rapid conquest of Canaan at the scale Joshua describes, and the material culture is continuous with Canaanite culture — same pottery, same houses, same language family. The distinguishing marker is negative: an absence of pig bones.
+**What this means.** The people called Israel are on the ground by 1208 BCE. A major archaeological interpretation emphasizes gradual settlement in the Canaanite highlands and material-cultural continuity. The settlement evidence alone cannot identify the language or ethnicity of every inhabitant. Pig remains occur at differing frequencies; their scarcity is not an exclusive ethnic marker, since ecology and subsistence strategies also matter ([The Bible and Interpretation, discussion of Iron Age faunal evidence](https://bibleinterp.arizona.edu/articles/2015/06/pet398010)). The scale and nature of conquest and migration remain separate historical questions.
 
 ### 2.2 Monarchy, Assyria, Babylon
 
@@ -73,10 +73,10 @@ Use this timeline to place texts and events in sequence. Dates before roughly 90
 | c. 840 BCE | **Tel Dan Stele** — Aramaic inscription referring to the "House of David" | Firm — the inscription exists |
 | c. 840 BCE | **Mesha Stele** — Moabite king records war with Israel; names YHWH | Firm |
 | 722 BCE | Assyria destroys the northern kingdom of Israel; deportations | Firm — Assyrian annals + biblical |
-| 701 BCE | **Sennacherib besieges Jerusalem** | Firm — Sennacherib's Prism, Lachish reliefs, 2 Kings 18–19 |
+| 701 BCE | **Sennacherib campaigns against Judah and confines Hezekiah in Jerusalem** | Well corroborated — Sennacherib's Prism, Lachish reliefs, 2 Kings 18–19; details differ |
 | c. 622 BCE | Josiah's reform; "book of the law" found in the Temple | Biblical only |
 | 597 BCE | First Babylonian deportation | Firm — Babylonian Chronicles |
-| 586 BCE | Jerusalem falls; First Temple destroyed | Firm |
+| 587/586 BCE | Jerusalem falls; First Temple destroyed | Event well supported; exact year debated — [archaeological overview](https://biblical-archaeology.org/en/locations/destruction-of-jerusalem/) |
 | 539 BCE | Cyrus takes Babylon | Firm |
 | 539 BCE | **Cyrus Cylinder** — Babylonian propaganda text. **Does NOT mention Judah, Jerusalem, or Jews.** See §2.2a | Object firm; relevance to Judean return indirect and debated |
 | c. 516 BCE | Second Temple completed | Reasonably firm |
@@ -93,20 +93,20 @@ Use this timeline to place texts and events in sequence. Dates before roughly 90
 
 **CORRECTED:** *The Cyrus Cylinder is contextual evidence for Persian-period restoration rhetoric. It is not confirmation of Ezra, and it says nothing about Judeans.*
 
-**The 701 BCE case is worth knowing cold.** It is the best example of independent convergence in the Hebrew Bible. Sennacherib's own annals describe shutting Hezekiah up "like a bird in a cage" — and conspicuously do not claim to have taken Jerusalem. 2 Kings says the siege lifted. Two hostile sources, one event, compatible accounts, different explanations. This is what real historical corroboration looks like, and it is rare.
+**The 701 BCE campaign against Judah is a well-corroborated historical event.** Sennacherib's annals describe confining Hezekiah in Jerusalem, without explicitly describing a siege of the city or claiming its capture. [Israel Museum, Sennacherib Prism](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism). [2 Kings 18](https://bible.usccb.org/bible/2kings/18) describes tribute; [2 Kings 19](https://bible.usccb.org/bible/2kings/19) attributes Jerusalem's deliverance to divine intervention. The accounts corroborate the campaign but differ in details and explanation.
 
 **Give this evidence its full weight.** It is a useful example of following the evidence even when it complicates a preferred conclusion.
 
 ### 2.3 A live scholarly question: how big was David's kingdom?
 
-Not *whether David existed* — the Tel Dan Stele established that a dynasty traced itself to a David within about 150 years of his supposed reign. The question is **scale**.
+The [Tel Dan Stele](https://thejewishmuseum.org/exhibitions/tel-dan-stele/) records an external Aramaean reference to the House of David in the ninth century BCE. It supports the historical existence of a Davidic dynasty; the founder's biography and the scale of the earlier kingdom remain separate questions.
 
 - **Israel Finkelstein** (Tel Aviv) [CRITICAL, "low chronology"]: 10th-century Jerusalem was a modest highland town; the united monarchy as described is a retrojection from the 7th century.
 - **Amihai Mazar** [CRITICAL, "modified conventional chronology"]: a middle position — a real but smaller polity.
 - **William Dever** [CRITICAL, anti-minimalist]: attacks the minimalists hard while rejecting biblical literalism.
 - **Yosef Garfinkel** [CONSERVATIVE-LEANING]: Khirbet Qeiyafa, a fortified site radiocarbon-dated near 1000 BCE, shows more state formation than minimalists allow.
 
-**Best-supported synthesis** ⟨INFERENCE — Claude's read of where the evidence lands between the named camps above⟩**:** the Tel Dan inscription strongly supports that a ninth-century dynasty identified itself as Davidic. That evidences the dynasty's self-description, not the man's deeds. The empire described in Samuel–Kings is not archaeologically supported at that scale. Both findings matter.
+**Best-supported synthesis** ⟨INFERENCE — Claude's read of where the evidence lands between the named camps above⟩**:** the Tel Dan inscription supports an externally recognized Davidic dynasty. It does not directly record the dynasty's own self-description or David's deeds. The archaeological debate over the scale of the kingdom remains open.
 
 ### 2.4 The Second Temple period
 
@@ -115,7 +115,7 @@ This period supplies the often-missing context between Malachi and Matthew, when
 | Date | Event |
 |---|---|
 | 333–332 BCE | Alexander conquers the Levant. Greek becomes the administrative and elite language. |
-| c. 250 BCE | **Septuagint** — Hebrew scriptures translated into Greek in Alexandria |
+| third century BCE onward | **Septuagint** — Pentateuch translated into Greek in Ptolemaic Egypt, probably Alexandria; other books translated subsequently ([Oxford Bibliographies](https://academic.oup.com/reference/62341/reference-article-abstract/561720572)) |
 | 175–164 BCE | Antiochus IV Epiphanes; Temple desecrated; Hellenization crisis |
 | 167–160 BCE | **Maccabean revolt** |
 | 140–63 BCE | Hasmonean independent Jewish state |
@@ -130,7 +130,7 @@ This period supplies the often-missing context between Malachi and Matthew, when
 - **Messianic expectation** in its first-century form.
 - **The sects:** Pharisees, Sadducees, Essenes, Zealots. None of them exist in the Old Testament.
 - **Synagogue, scribal culture, and Torah study** as the center of religious life.
-- **The Septuagint**, which is what the New Testament authors quote — including Isaiah 7:14's *parthenos*.
+- **The Septuagint** influenced many New Testament quotations, including Matthew's use of Isaiah 7:14. New Testament quotations also sometimes align with Hebrew textual forms or other Greek readings ([Gilles Dorival, 2021, chapter 3, abstract](https://academic.oup.com/book/39198/chapter-abstract/338691558)). The specific linguistic interpretation of Isaiah remains a separate translation question.
 
 **Reading and conversation note:** when ideas such as hell, Satan, angels, and resurrection appear in a discussion, compare their treatment in the Torah with their developed forms by the first century. The Second Temple period supplies essential historical context for that development.
 
@@ -155,7 +155,8 @@ This period supplies the often-missing context between Malachi and Matthew, when
 | **70 CE** | **Jerusalem sacked, Second Temple destroyed** | Firm — Josephus, Arch of Titus |
 | c. 70–100 CE | Gospels written | Standard critical dating |
 | 132–135 CE | Bar Kokhba revolt; Jews barred from Jerusalem | Firm |
-| 313 CE | Edict of Milan — Christianity legalized | Firm |
+| 311 CE | Galerius permits Christian worship under conditions | Documented — Lactantius, *On the Deaths of the Persecutors* 34–35 |
+| 313 CE | Milan agreement — Constantine and Licinius extend religious toleration | Documented — Lactantius 48; see §8 |
 | 325 CE | **Council of Nicaea** | Firm — see §7 |
 | 380 CE | Edict of Thessalonica — Christianity becomes the state religion under Theodosius | Firm |
 | 393 / 397 CE | Councils of Hippo and Carthage list canonical books | Firm |
@@ -164,17 +165,17 @@ This period supplies the often-missing context between Malachi and Matthew, when
 
 ### 2.6 Pre-Exilic Folk Religion and the Asherah Evidence
 
-The standard picture of ancient Israelite religion as strictly monotheist from early on is contradicted by both the biblical text itself and material evidence from the 9th–8th centuries BCE. The evidence indicates that devotion to Asherah — whether understood as the goddess or as a cultic symbol associated with her — was an ordinary feature of popular Yahwism during the monarchy period, not an aberrant intrusion.
+Biblical prohibitions and inscriptions from the ninth–eighth centuries BCE document religious diversity alongside Yahweh worship. The meaning of asherah in the inscriptions is disputed, and two excavated sites cannot establish how prevalent these practices were across Israel and Judah.
 
 **The inscriptions.**
 
-Two archaeologically excavated sites preserve the formula "Yahweh and his Asherah" as a routine blessing.
+Two archaeological sites preserve blessing formulas associating Yahweh with asherah; the precise reading and referent are debated ([Religion at Kuntillet ʿAjrud, 2019](https://www.mdpi.com/2077-1444/10/3/211)).
 
-*Kuntillet Ajrud* (northeastern Sinai, ca. 820–745 BCE): Pithos A reads "I bless you by YHWH of Samaria and his Asherah"; Pithos B reads "I bless you by YHWH of Teman and his Asherah." Ze'ev Meshel [CRITICAL], the site's excavator, published the full excavation report (Israel Exploration Society, 2012). The inscriptions appear on storage jars at a waystation — the blessing context is routine, not liturgical.
+*Kuntillet Ajrud* (northeastern Sinai, ca. 820–745 BCE): Pithos A reads "I bless you by YHWH of Samaria and his Asherah"; Pithos B reads "I bless you by YHWH of Teman and his Asherah." Ze'ev Meshel [CRITICAL], the site's excavator, published the full excavation report (Israel Exploration Society, 2012). The inscriptions occur on jars; the site's function and the context of the formulas are debated, including proposals that they reflect scribal exercises.
 
 *Khirbet el-Qom* (western Judah, ca. 750 BCE): "Blessed be Uryahu by Yahweh and by his Asherah." Found on a tomb wall. The same formula as Kuntillet Ajrud, at a geographically distant site in Judah proper, in a different inscription type.
 
-⟨INFERENCE⟩ Two independent sites, same formula, different inscription types and material contexts, spanning the 9th–8th century BCE across different regions. Evidence of widespread practice, not a local aberration.
+⟨INFERENCE⟩ Related formulas at geographically distinct sites support the existence of a practice beyond one location; their distribution does not establish population-wide frequency.
 
 **The condemnation texts — what they reveal by existing.**
 
@@ -184,7 +185,7 @@ The Deuteronomistic editors condemn Asherah-related practice repeatedly and spec
 - 1 Kings 15:13 — Asa removes his grandmother Maacah from the queen-mother position for making an Asherah object; he burns it at the Kidron Valley
 - 2 Kings 23:6 — Josiah removes the Asherah pole from *inside the Jerusalem temple*, burns it at the Kidron Valley, grinds it to powder, and scatters the dust over graves
 
-⟨INFERENCE⟩ Prohibition is evidence of practice. The pole was inside the Jerusalem temple itself in 2 Kings 23. Repeated urgent suppression campaigns — Asa's reform, Josiah's reform — detailed enough to name which individuals kept which objects and where — are the signal of a mainstream practice being pushed out, not a marginal one.
+⟨INFERENCE⟩ Prohibitions indicate the authors' concern with these practices. The accounts in Kings describe the removal of cultic objects, including one in the temple; they are literary testimony, not independent verification of each reported reform or evidence measuring the practices' prevalence.
 
 **The Queen of Heaven — the text preserves the resistance.**
 
@@ -200,7 +201,7 @@ The phrase *ʾšrth* in the inscriptions has generated sustained debate: does th
 
 *Mediating positions:* Judith M. Hadley [CRITICAL] (*The Cult of Asherah in Ancient Israel and Judah*, Cambridge University Press, 2000) proposes that object and goddess were not cleanly separable in practice — the asherah pole functioned as an embodiment of the deity. At Kuntillet Ajrud specifically, Hadley reads the term as a cultic object understood to embody the goddess.
 
-⟨INFERENCE⟩ The grammatical argument (Emerton, Olyan) remains the default in mainstream treatments. But regardless of how the noun/name question resolves, the formula appears in routine blessing contexts at two independent sites. Whatever Asherah was — pole, symbol, or goddess — invoking "Yahweh and his Asherah" was standard practice in 8th-century Israel and Judah.
+The referent of asherah remains debated; goddess, cultic object and other interpretations have been proposed ([Religion at Kuntillet ʿAjrud, 2019, discussion of the possessive suffix](https://www.mdpi.com/2077-1444/10/3/211)). ⟨INFERENCE⟩ The formulas establish usage at the two documented sites; their meaning and prevalence elsewhere cannot be inferred with the same confidence.
 
 **The convergence and differentiation model.**
 
@@ -216,31 +217,29 @@ Iain Provan, V. Philips Long, and Tremper Longman III [CONSERVATIVE-EVANGELICAL]
 
 **What this evidence establishes.**
 
-The inscriptions demonstrate that invoking Yahweh alongside Asherah was ordinary enough to appear in routine blessing formulas at two independent sites across different regions. The biblical condemnation texts record repeated, detailed suppression campaigns — including one focused on a cultic object stored inside the Jerusalem temple. The Queen of Heaven texts preserve explicit popular resistance to prophetic monolatry, in the text's own words. ⟨INFERENCE⟩ The religion the Deuteronomistic editors condemned was not a foreign import or elite aberration: it was the popular religion of Israel and Judah during the monarchy period. The Israel that emerges from Josiah's reform, the Babylonian exile, and the return is a different theological construction from the one that preceded it.
+The inscriptions document related blessings at two sites. Biblical accounts portray suppression of practices involving asherah; Jeremiah's Queen of Heaven passages separately portray resistance to prophetic reform. The texts do not explicitly identify the Queen of Heaven as Asherah. ⟨INFERENCE⟩ These sources support a picture of religious diversity and contested worship, while the distribution of practices, chronology of reform and degree of continuity remain historical questions.
 
 ## 3. Sources Outside the New Testament
 
 Handle this precisely; popular summaries often overstate or understate what the evidence supports.
 
-**Tacitus,** *Annals* 15.44, c. 115 CE. Records that Christus was executed under Pilate during Tiberius's reign and that the movement spread from Judea to Rome. Modern scholarship treats the reference as independent and hostile to Christianity, which strengthens its evidentiary weight. Hostile witnesses do not invent flattering origins for people they despise. **Caveat added 7 Aug 2026:** Tacitus does not name his source. He independently attests what he understood the movement's origin to be; whether the execution detail derives from Roman records or from what Christians in Rome said about themselves is unknown, and it should not be asserted as independently derived from official archives.
+**Tacitus,** *Annals* 15.44, c. 115 CE. Records that Christus was executed under Pilate during Tiberius's reign and that the movement spread from Judea to Rome. The passage is a hostile, non-Christian account ([Tacitus, Annals 15.44, text and commentary](https://dcc.dickinson.edu/tacitus-annals/15-44)). **Source limitation (7 Aug 2026; clarified 4 Dec 2026):** Tacitus does not name his source for the execution detail. His authorship and tone establish a distinct perspective; they do not demonstrate that his information came independently from Roman archives rather than Christian reports.
 
-**Josephus,** two passages. The James reference (*Antiquities* 20.200) mentions James, "the brother of Jesus who was called Christ," and is widely accepted as authentic. The longer *Testimonium Flavianum* (*Antiquities* 18.63–64) contains language — explicit affirmation of the resurrection and messianic titles — that many scholars regard as later Christian interpolation, while a substantial core describing a wise man executed by Pilate is argued by several recent scholars to be original.
+**Josephus,** two passages. The received text of [*Antiquities* 20.200](https://adfonteslibrary.org/work-st-josephus-antiquities-20) refers to James as Jesus's brother and identifies Jesus as the one called Christ. Its authenticity is widely accepted, although the passage and its transmission remain subject to textual criticism. The longer *Testimonium Flavianum* (18.63–64) is disputed: proposals include an authentic core with Christian modifications, greater authenticity, and wholesale later insertion.
 
-**Do not say the Testimonium is a forgery as though it were established.** Tim O'Neill [ATHEIST, History for Atheists] documents this precisely: Ken Olson and Paul Hopper have argued the passage is a wholesale later insertion rather than a Josephan text with Christian additions — solid work by qualified scholars with no obvious agenda — but they remain in the minority, while the idea that the Testimonium is a "forgery" has become almost an article of faith among online mythicism enthusiasts, stated as hard fact rather than as a minority interpretation.
+**Current debate.** T. C. Schmidt's [*Josephus and Jesus* (2025)](https://academic.oup.com/book/60034) argues for greater authenticity and access to people familiar with Jesus's trial. Steve Mason's [2026 review article](https://doi.org/10.1177/00211400251411327) distinguishes the authorship argument from the claim of eyewitness access and challenges the latter. Authenticity of wording and independence or quality of information are separate questions. Neither wholesale fabrication nor eyewitness testimony is established by the evidence cited here.
 
 **Also:** Pliny the Younger (c. 112 CE, administrative correspondence on how to handle Christians), Suetonius, Lucian, and later Talmudic references. Individually limited, together they establish that early Christians worshipped a crucified founder, that Roman officials knew of them, and that Jewish polemicists recognized Jesus-centered factions.
 
 **What this evidence establishes:** a Galilean Jewish teacher was executed by Roman authority under Pilate, and a movement formed around him that spread fast. That is well supported.
 
-**What it does not establish:** anything about miracles, resurrection, virgin birth, or divinity. No independent, contemporary non-Christian source verifies those claims. Keep the two separate and you cannot be trapped.
+**Limits.** The cited non-Christian accounts do not independently verify miracles, resurrection, virgin birth or divinity. They are relevant historical evidence about the movement and its reported origins; the scope and independence of each witness require separate assessment.
 
 ## 4. Manuscripts and Transmission
 
 The manuscript argument is the most common apologetic move and the most commonly mishandled from both sides.
 
-**A common claim:** roughly 5,800 Greek New Testament manuscripts, plus about 10,000 Latin and thousands more in other languages — more than any other ancient work by orders of magnitude, so the New Testament is the best-attested text from antiquity.
-
-**The factual part is true.** Homer is the nearest comparison and it is not close.
+**Manuscript counts:** a 2023 chapter in [The Cambridge History of Ancient Christianity](https://doi.org/10.1017/9781108620420.023) reported 6,014 assigned Gregory-Aland identifiers. The [Institute for New Testament Textual Research](https://www.uni-muenster.de/INTF/en/forschung/cbgm/index.html) describes approximately 5,700 extant manuscripts, most copied in the second millennium. Assigned identifiers, extant objects and independent textual witnesses are different measures. The textual tradition is extensive; a comparative ranking requires consistent counts across works.
 
 **What the numbers actually establish:** the discipline's stated goal is the *initial text* (Ausgangstext) — the earliest recoverable form — using all surviving evidence, and for much of the New Testament that reconstruction is highly confident. That is a real achievement and worth conceding without hedging.
 
@@ -249,28 +248,26 @@ The manuscript argument is the most common apologetic move and the most commonly
 **What they do not establish:**
 
 1. **Quantity measures copying, not accuracy.** Christianity became the state religion of an empire with scriptoria. The number reflects institutional power over fourteen centuries. It is a measure of the religion's success, not of the text's truth.
-2. **The gap is where the damage happens.** The earliest substantial manuscripts are second- and third-century; the events are first-century. Manuscripts cannot reach behind the earliest copy. Reconstructing the second-century text is not reconstructing an original.
+2. **Limits of reconstruction.** No New Testament autograph survives. The [INTF's method](https://www.uni-muenster.de/INTF/en/forschung/cbgm/index.html) uses relationships between variants to infer the initial text, which need not coincide in date with the oldest extant witness. The reconstruction is a reasoned hypothesis; the degree of confidence varies by passage. Textual reconstruction does not independently establish the events narrated.
 3. **Most manuscripts are late and derivative.** The overwhelming majority are medieval minuscules copied from copies. Five thousand descendants of one exemplar is still one line of evidence.
 4. **We know substantial passages were added,** because the manuscripts themselves show it: the longer ending of Mark (16:9–20), the woman caught in adultery (John 7:53–8:11), the Johannine Comma (1 John 5:7–8). Modern critical editions bracket or footnote all three. The manuscript tradition is the evidence *that the text changed*, not merely evidence *for* the text.
 5. **Reconstructing the words is not establishing the events.** Even a perfectly transmitted text is a perfectly transmitted first-century claim.
 
-**Concise formulation:** *"We can reconstruct what the second-century text said with considerable confidence. A separate question concerns the earlier decades that no surviving manuscript can directly reach."*
+**Concise formulation:** textual criticism reconstructs the earliest attainable text from surviving evidence, with uncertainty that varies by passage. Historical verification of reported events requires separate evidence.
 
 ## 5. How the Canon Was Actually Formed
 
 Slow, contested, regional, and never decided by a single vote.
 
-- **c. 140 CE — Marcion** produces the first known canon: an edited Luke plus ten Pauline letters, rejecting the Hebrew scriptures entirely. Declared heretical. His challenge probably accelerated everyone else's list-making.
+- **c. 140 CE — Marcion** promoted an early defined Christian collection consisting of a gospel closely related to Luke and ten Pauline letters, excluding the Jewish Scriptures. The direction of dependence between the gospels and the extent of Marcion's influence on other Christian collections remain debated ([Cambridge research repository, Marcion and the Corruption of Paul’s Gospel](https://www.repository.cam.ac.uk/items/eee1175b-c295-4b46-8d41-cb4007ead6c0); see §12.3).
 - **c. 180 CE — Irenaeus** argues for exactly four Gospels, on the reasoning that there are four winds and four corners of the earth. That is the actual argument in *Against Heresies*.
-- **c. 170–200 CE — the Muratorian Fragment**, the earliest surviving list, already close to the final shape but not identical.
-- **Third century** — Origen and Eusebius classify books as accepted, disputed, or spurious. Hebrews, James, 2 Peter, 2–3 John, Jude, and Revelation sit in the disputed column for a long time.
+- **Muratorian Fragment** — traditionally dated to the late second century; some scholars argue for a fourth-century composition ([Hahneman, 1992](https://academic.oup.com/book/1386); [The Original Language of the Muratorian Fragment, 2015](https://academic.oup.com/jts/article-abstract/66/2/596/2386035)). Its list differs from the eventual 27-book canon.
+- **Third and early fourth centuries** — Origen's discussions of scriptural books are quoted in Eusebius's [Church History VI.25](https://www.newadvent.org/fathers/250106.htm). In the early fourth century Eusebius surveys accepted and disputed books and other writings in [Church History III.25](https://www.newadvent.org/fathers/250103.htm). The treatment of individual books varied.
 - **367 CE — Athanasius's 39th Festal Letter** is the first surviving list matching the 27-book New Testament exactly.
 - **393 / 397 CE — Hippo and Carthage** ratify regional lists.
 - **The Eastern churches never fully converged.** The Ethiopian Orthodox canon is larger. The Syriac Peshitta long omitted several books. Catholic, Protestant, and Orthodox Old Testaments still differ.
 
-**The honest critical point:** **the process was human, political, and contested for three centuries** — not a conspiracy that picked the books. The criteria (apostolic origin, orthodoxy, widespread use) were applied by people who already held the positions the criteria selected for, and there is still no single Christian canon today.
-
-That argument is stronger than the conspiracy version because it is true and cannot be refuted by a historian.
+**Canon formation.** The evidence in §5 documents a gradual process involving different communities, disputed books and changing institutional decisions. ⟨INFERENCE⟩ Criteria such as apostolic origin, doctrinal consistency and widespread use could interact with pre-existing beliefs and practices; their application should be evaluated case by case. Christian traditions retain differing canons.
 
 ## 6. Islam — Minimal Parallel Timeline
 
@@ -285,9 +282,9 @@ For comparative work, the same evidentiary standards apply.
 | c. 650 CE | Uthmanic recension — standardization is dated here **by later Islamic tradition**; early manuscripts support a very early textual tradition, but details of the recension and the suppression of variants remain debated |
 | 8th–9th c. | Hadith collections compiled; *sira* biographies written |
 
-**Structural comparison worth holding:** the Quran was standardized far closer to its origin than the New Testament was — a real point in its favor on transmission, and one Muslim apologists press hard. But the *sira* and hadith, which supply nearly all biographical detail about Muhammad, were written down one to two centuries later — a gap comparable to or worse than the Gospels'. Ibn Ishaq's biography survives only in Ibn Hisham's later edition.
+**Transmission comparison.** Marijn van Putten's [2019 manuscript study](https://doi.org/10.1017/S0041977X19000338) identifies shared orthographic features of early manuscripts that support a common written ancestor for the Uthmanic textual tradition. This supports early codification, without establishing every detail of the traditional recension or eliminating variant readings. New Testament canon formation concerns which books a community recognized as scripture; it is a different question from standardizing the wording of a text. Compare dates, variants, transmission and canon boundaries separately. Major surviving hadith collections and *sira* works were compiled in the eighth and ninth centuries, drawing on earlier traditions of varying dates and transmission histories. Ibn Ishaq's original biography does not survive as a complete independent work: Ibn Hisham preserves its principal continuous recension, and other authors, including al-Tabari, preserve additional material ([Islam Museum, manuscript and transmission overview](https://www.islam.museum/en/work/sira-ibn-ishaq-ibn-hisham/)).
 
-**The symmetry to note:** each tradition applies rigorous source criticism to the other's texts and not to its own. That observation is more useful than any individual fact.
+**Comparative method.** Apply the same questions about dating, source dependence, textual variants and corroboration to the evidence from each tradition. Neither religious affiliation nor skepticism determines the reliability of an individual source.
 
 ## 7. Constantine and Nicaea — What the Evidence Shows
 
@@ -295,7 +292,7 @@ The popular claim that Nicaea created the biblical canon is false, and the corre
 
 **What Nicaea (325 CE) actually did:** its key purpose was resolving the Arian controversy over the status of Jesus as God the Son in relation to God the Father, producing the Nicene Creed that became the basis for later Christological formulations. It also set a common date for Easter and issued disciplinary canons.
 
-**What it did not do:** the council did not vote on or even discuss the biblical canon — which books counted as scripture, which were useful but not scriptural, and which were heretical. There is not a shred of evidence that the canon was raised at Nicaea at all.
+**Biblical canon:** the surviving records do not establish that the council selected or fixed the biblical books. Eusebius records agreement on matters of faith and Easter observance (*Life of Constantine* III.14–19, [translation](https://www.newadvent.org/fathers/25023.htm)). For the canon question specifically, see [Roukema and Heikens, 2025](https://doi.org/10.1080/21692327.2025.2564797).
 
 **Where the myth comes from:** a late-ninth-century Greek manuscript, the *Synodicon Vetus*, claims that at Nicaea the canonical books were miraculously separated from the spurious ones by being placed on an altar, with the inspired works found on top after prayer. That account was later picked up by Voltaire in the eighteenth century and reached mass culture through *The Da Vinci Code*.
 
@@ -309,54 +306,55 @@ The documented history is more useful than the myth.
 
 ## 8. Christianity and the Roman Empire
 
-- **313 CE** — Edict of Milan legalizes Christianity. It does not make it the state religion.
+- **311 CE** — Galerius permits Christian assemblies under conditions.
+- **313 CE** — Constantine and Licinius extend religious toleration to Christians and others, including restoration of Christian property. [Lactantius, *On the Deaths of the Persecutors* 34–35, 48 (translation)](https://sourcebooks.fordham.edu/source/edict-milan.asp). This does not establish a state religion.
 - **325 CE** — Nicaea.
 - **380 CE** — Edict of Thessalonica under Theodosius makes Nicene Christianity the state religion.
-- **391–392 CE** — Theodosius bans public pagan sacrifice; temples close.
+- **391–392 CE** — Theodosius issues restrictions on pagan sacrifices and cult practices; enforcement and the persistence of worship vary by place ([St Andrews Encyclopaedia of Theology, Christianity and Graeco-Roman Paganism](https://www.saet.ac.uk/Christianity/ChristianityandGraecoRomanPaganism)).
 
-**The mechanism worth naming** ⟨INFERENCE — the dates are documented; the framing is Claude's⟩**:** in under eighty years Christianity moved from persecuted minority to persecuting majority, and the persecuted-to-persecutor transition took about one generation after acquiring state power. That is a claim about institutions and power, it is fully documented, and it does not require any conspiracy.
+**Institutional change.** ⟨INFERENCE⟩ The fourth-century sequence illustrates how imperial sponsorship and legislation changed the relationship between Christianity and other religious communities. The transition varied by region and institution; legislation alone does not establish population-wide conversion, enforcement or the end of pagan worship.
 
 **Pre-Constantine persecution was real but sporadic** — mostly localized, with empire-wide efforts under Decius (250) and Diocletian (303–311). Note also that toleration preceded Milan: Gallienus issued an edict of toleration around 260, and Galerius's Edict of Serdica in 311 ended the Diocletianic persecution two years before Milan. Christianity was not a uniformly persecuted minority right up to 313. Popular accounts overstate both its continuity and its death toll.
 
 ## 9. ⚑ COMMON SKEPTICAL CLAIMS — What the Evidence Supports
 
-These claims circulate widely but are false or badly overstated. Every item below is rejected by secular historians, not only by apologists.
+These examples illustrate common historical arguments and the limits of their supporting evidence. Assess each separately; disagreement among historians and religious interpretations should remain visible.
 
 **"Constantine created the Bible / Nicaea voted on Jesus's divinity."** False. See §7. Traces to a ninth-century manuscript via Voltaire and Dan Brown.
 
 **"Jesus never existed."** Mythicism is a fringe position among historians, including atheist and agnostic ones — Bart Ehrman [CRITICAL, agnostic] and the late Maurice Casey [CRITICAL, secular] both wrote book-length refutations of it. Richard Carrier is its main credentialed defender and has not persuaded the field. The historically supported starting point is an apocalyptic Jewish preacher executed by Rome; the later development of claims about divinity is a separate question.
 
-**"Jesus is a copy of Horus / Mithras / Dionysus / Krishna."** Almost entirely fabricated. The specific parallels — Horus born of a virgin on December 25th with twelve disciples, crucified and resurrected — are not in any Egyptian source. This traces to Gerald Massey (19th c.) and *Zeitgeist* (2007). Egyptologists reject it flatly.
+**"Jesus is a copy of Horus / Mithras / Dionysus / Krishna."** Each proposed parallel requires its own ancient textual or material evidence and a plausible transmission history. For Horus, the [Metropolitan Museum's account of the Osiris myth](https://www.metmuseum.org/art/collection/search/545961) describes Isis conceiving Horus after reviving Osiris; this differs from the Christian infancy narratives. This example alone does not adjudicate every claimed parallel or establish the origins of modern comparative claims.
 
-**"The Church caused the Dark Ages and suppressed science."** The conflict thesis, from Draper (1874) and White (1896), has been abandoned by historians of science. Medieval universities were church institutions; Copernicus was a canon; Aquinas built on Aristotle. Real critiques of religious interference exist and are specific — make those instead.
+**"The Church caused the Dark Ages and suppressed science."** Historians of science have largely moved beyond a single universal conflict narrative toward examining specific relationships in their historical contexts, including cooperation and conflict ([*BJHS Themes*, 2024](https://www.cambridge.org/core/journals/bjhs-themes/article/history-of-science-religion-and-the-big-picture/C50A94C2744104FBC87DB0011903D495)). Institutional support for learning and instances of religious interference should both be documented.
 
-**"Christians burned the Library of Alexandria."** It declined over centuries through multiple causes. The dramatic single-destruction story is not supported.
+**"Christians burned the Library of Alexandria."** Distinguish the original Ptolemaic library from the Serapeum, destroyed in 391 CE. Scholarship disputes whether the latter still housed a library: [Vestrheim (2016)](https://eos.ptf.edu.pl/index.php/eos/article/view/203) questions evidence for a Serapeum collection; a [2022 *Klio* article](https://doi.org/10.1515/klio-2021-0021) argues for its destruction with the temple. The fate of the original library and that of the Serapeum require separate evidence.
 
-**"Hypatia was murdered for defending science."** She was killed in 415 CE in a factional political and ecclesiastical conflict in Alexandria. Real, ugly, and not a martyrdom for science. The *Agora* version is fiction.
+**"Hypatia was murdered for defending science."** Hypatia was killed in Alexandria in 415 CE. [Socrates Scholasticus, *Ecclesiastical History* VII.15](https://www.newadvent.org/fathers/26017.htm), describes political rivalry and religious zeal in the attack and condemns the perpetrators. His account does not establish that scientific findings were the specific cause of her murder or that Cyril ordered it. See also the [Coptic Encyclopedia entry](https://ccdl.claremont.edu/digital/collection/cce/id/2159/rec/1).
 
-**"Christmas is just Saturnalia / Sol Invictus."** Contested and weaker than usually claimed. The Sol Invictus festival on December 25th may be *later* than the Christian date, not earlier.
+**"Christmas is just Saturnalia / Sol Invictus."** Two major approaches to the December 25 date emphasize influence from Roman religious festivals and Christian chronological calculation, respectively. [C. P. E. Nothaft (2012)](https://www.cambridge.org/core/journals/church-history/article/abs/origins-of-the-christmas-date-some-recent-trends-in-historical-research/3767138672A4C2DFBED6BD1B004FB78A) calls for considering both. The order of surviving attestations alone does not establish the direction of borrowing.
 
-**"The Bible is like a game of telephone — copied so many times it's meaningless."** Wrong model. Textual criticism works by comparing surviving copies, and errors in independent lines can be detected and corrected precisely because there are many manuscripts. Use the argument in §4 instead: the reconstruction is real but only reaches the second century.
+**"The Bible is like a game of telephone — copied so many times it's meaningless."** Comparing textual witnesses allows scholars to identify variants and infer earlier readings. The oldest surviving manuscript is not a hard limit on textual inference. See §4 for the distinction between textual reconstruction and historical verification.
 
-**"Nicaea removed reincarnation from the Bible."** No evidence. Origen's speculations on pre-existence were condemned at Constantinople in 553, not Nicaea, and never appeared in canonical texts.
+**"Nicaea removed reincarnation from the Bible."** Surviving evidence does not establish such a decision at Nicaea (see §7). Origen is named in anathema 11 of [Constantinople II (553)](https://www.newadvent.org/fathers/3812.htm); attribution of the separate anti-Origenist anathemas to that council is disputed (see the [editorial introduction to the translated decrees](https://origin.ewtn.com/catholicism/library/history-and-text-1456)). Pre-existence, reincarnation and eventual restoration are distinct doctrines.
 
 **The resource:** Tim O'Neill's **History for Atheists** is an atheist site devoted to correcting bad atheist history. It is a useful place to check a historical claim before relying on it.
 
 ## 10. ⚑ COMMON APOLOGETIC CLAIMS — What the Evidence Supports
 
-**"5,800 manuscripts."** True. See §4. Accept the number while evaluating the inference separately.
+**"5,800 manuscripts."** Counts depend on date and definition. See §4 for the distinction between assigned identifiers, surviving witnesses and independent lines of transmission.
 
-**"The 1 Corinthians 15:3–7 creed dates to within a few years of the crucifixion."** The early-creed identification is real and mainstream — the formulaic language and Paul's handing-on vocabulary mark it as pre-Pauline material, plausibly from the 30s. Note precisely what it establishes: that people believed in a resurrection appearance very early. Early belief is not evidence of the event believed in. Movements generate rapid conviction routinely; the question is what produced it.
+**"The 1 Corinthians 15:3–7 creed dates to within a few years of the crucifixion."** [1 Corinthians 15:3–8](https://bible.usccb.org/bible/1corinthians/15) explicitly presents material Paul says he received. A pre-Pauline origin is widely argued, with a date in the 30s plausible but not established by the wording alone. The passage is early testimony to resurrection and appearance claims and is relevant historical evidence. Its date and sincerity alone do not independently verify the events described.
 
-**"The apostles died for what they saw — nobody dies for a known lie."** The martyrdom traditions are late, mostly from apocryphal Acts of the second century and later, and reliable evidence exists for almost none of the individual deaths. Even granting the premise: people die for sincerely held beliefs constantly, across every religion, which shows sincerity, not accuracy.
+**"The apostles died for what they saw — nobody dies for a known lie."** The evidence varies by person. Even an explicitly apologetic treatment by [Sean McDowell (2013)](https://www.biola.edu/blogs/biola-magazine/2013/did-the-apostles-really-die-as-martyrs-for-their-f) distinguishes stronger cases (Peter, Paul and James son of Zebedee) from substantially weaker traditions for others. Assess the evidence for each death, motive, opportunity to recant and claimed eyewitness knowledge separately. Willingness to suffer can support sincerity; sincerity by itself does not establish the truth of a belief.
 
 **"Archaeology has confirmed the Bible."** It has confirmed the setting repeatedly. See §1.3. Ask which specific event, then ask what the evidence would look like if it were only the setting that was accurate.
 
 **"The Hittites were thought mythical until archaeology proved the Bible right."** Overstated, and it is an argument from one past vindication to unlimited future credit. The same reasoning would have vindicated the conquest of Jericho, which the archaeology did not support.
 
-**"Christianity ended slavery."** Abolition was driven substantially by Christians — Wilberforce, the Quakers — and that is real. So was the biblical defense of slavery, using Colossians 3:22 and Ephesians 6:5, for eighteen centuries prior. The text supported both sides, which is the actual point. See Study Notes §6.5 for the disputed-letter dimension, which sharpens this considerably.
+**"Christianity ended slavery."** In British and American abolition movements, Christian arguments and activism mattered, alongside resistance by enslaved people, Black abolitionist leadership, and arguments grounded in human equality and rights. Christians also defended slavery through biblical interpretation, including household-code passages. The [Library of Congress abolition exhibition](https://www.loc.gov/exhibits/african-american-odyssey/abolition.html) documents Black and white abolitionists and competing Christian arguments in the United States. Distinguish these specific historical movements from the global history of slavery. See Study Notes §6.5 for the disputed-letter question.
 
-**"The Crusades were defensive."** Partly defensible for the First Crusade in context of Seljuk expansion; not defensible for the Fourth, which sacked Christian Constantinople. Do not accept the framing wholesale and do not reject it wholesale.
+**"The Crusades were defensive."** The First Crusade followed a Byzantine request for military assistance and also pursued armed pilgrimage and the capture of Jerusalem, with religious, political and territorial objectives. The Fourth Crusade culminated in the sack of Constantinople in 1204. These episodes require separate assessments ([OpenStax, §§13.3–13.4](https://openstax.org/books/world-history-volume-1/pages/13-3-patriarch-and-papacy-the-church-and-the-call-to-crusade); [The Crusading Movement](https://openstax.org/books/world-history-volume-1/pages/13-4-the-crusading-movement)).
 
 ## 11. Handling Uncertainty in Reading and Conversation
 
@@ -368,13 +366,13 @@ This is honest, opens a path to better sources, and prevents an uncertain claim 
 
 **The principle underneath** ⟨INFERENCE⟩**:** one confidently stated wrong fact can distort an entire discussion. This is the same lesson as the audit log in the Study Notes, applied in real time.
 
-**A textual question that requires no historical claim:** Leviticus 19 puts "love your neighbor as yourself" nine verses from "don't wear wool and linen together," with identical divine attribution. Nothing in the text marks the boundary. Every later scheme for sorting them comes from outside the text.
+**A textual question:** [Leviticus 19:18–19](https://bible.usccb.org/bible/leviticus/19) places neighbor-love immediately before a prohibition on mixed-material clothing. [Deuteronomy 22:11](https://bible.usccb.org/bible/deuteronomy/22) specifically names wool and linen. Leviticus 19 does not explicitly classify these adjacent commands using the later moral, ceremonial and civil categories. ⟨INFERENCE⟩ Readers who distinguish their continuing applicability should explain the interpretive criteria.
 
 ## 12. The Patristic Era — Church Fathers, Church Mothers, and the Councils
 
 ### 12.1 The shared core
 
-Across the major early Christian writers — men and women, across the centuries this section covers — a real common core exists: Jesus central to salvation, his crucifixion and resurrection, the authority of Scripture, the importance of baptism, prayer/repentance/moral discipline, preserving apostolic teaching, martyrdom as a supreme act of faithfulness, ascetic and sexual discipline commonly (not universally) valued, the reality of resurrection and final judgment, and rejection of idolatry. Much of this crystallized in the Nicene Creed (325/381 CE — see §7). Everything below this line is where they didn't agree.
+Many surviving early Christian writings discuss Jesus's role in salvation, crucifixion and resurrection, scriptural authority, baptism, moral discipline and apostolic teaching. The Nicene and Constantinopolitan creeds provide specific formulations of faith, Christology and related doctrines; they do not exhaust the disagreements about ethics, authority and religious practice (see §§7 and 12.3). The surviving writers are neither a uniform group nor a representative sample of all Christians.
 
 ### 12.2 Chronological table
 
@@ -382,7 +380,7 @@ Across the major early Christian writers — men and women, across the centuries
 |---|---|---|---|---|
 | 1st–2nd c. | Christianity separating from Judaism; local, sporadic persecution (see §8); no fixed NT canon yet | Clement of Rome, Ignatius of Antioch, Polycarp, Justin Martyr | Jesus, resurrection, baptism, church unity | Authority, relation to Judaism, martyrdom |
 | 3rd c. | Expansion under continued sporadic persecution, empire-wide under Decius (250); theological schools develop | Origen, Tertullian, Cyprian, Perpetua (martyred Carthage, 7 March 203) | Scripture, Christ, church, salvation | Allegory vs. literal reading, free will, rebaptism of heretics, restoration after apostasy |
-| 4th c. | Legalized (313), then state religion (380); emperors convene councils to settle doctrine | Athanasius, Basil the Great, Gregory of Nazianzus, Gregory of Nyssa, Macrina the Younger, Syncletica | Christianity now needs formal, empire-wide doctrine | The Trinity, Jesus' full divinity (Arius vs. Athanasius — see §7), asceticism |
+| 4th c. | Toleration (311, extended 313), then imperial establishment of Nicene Christianity (380); emperors convene councils to settle doctrine | Athanasius, Basil the Great, Gregory of Nazianzus, Gregory of Nyssa, Macrina the Younger, Syncletica | Christianity now needs formal, empire-wide doctrine | The Trinity, Jesus' full divinity (Arius vs. Athanasius — see §7), asceticism |
 | 5th c. | Institutionally dominant in the Roman world; Christological formula fought over and formalized | Augustine, Jerome, Cyril of Alexandria, Leo the Great, Melania the Elder, Paula | Nicene Christianity as baseline | Original sin, grace, predestination, Christ's two natures (Chalcedon, 451), authority (papal vs. conciliar) |
 | 6th–8th c. | East and West diverge institutionally; Byzantine Christianity consolidates, then fractures again over Christ's will | Gregory the Great, Maximus the Confessor, John of Damascus | Inherited Nicene/Chalcedonian Christianity | Monothelitism (one will vs. two in Christ — see below), papal authority, then icons |
 | 1054 | East–West Schism | — | Sacramental, apostolic Christianity | Papal authority, the *Filioque*, jurisdiction |
@@ -390,7 +388,7 @@ Across the major early Christian writers — men and women, across the centuries
 | 1500s | Protestant Reformation | Luther, Calvin, Zwingli | Jesus, Scripture, salvation | Papal authority, justification, sacraments |
 | 1600s–1900s | Protestant denominations multiply | Baptists, Methodists, Pentecostals, and others | Basic Christian core (see §12.1) | Baptism, predestination, spiritual gifts, women's ordination, salvation |
 
-**Maximus the Confessor's punishment is worth stating plainly, not softening.** He opposed Monothelitism — the doctrine, briefly imperially favored, that Christ had only one will rather than two (divine and human) — and was tried, mutilated (tongue excised, right hand severed — most sources place this in 661), and exiled to Lazica in the Caucasus, where he died on 13 August 662. Monothelitism was itself condemned as heresy nineteen years later, at the Third Council of Constantinople (680–681). Sources: Pauline Allen and Bronwen Neil, *Maximus the Confessor and His Companions: Documents from Exile* (Oxford University Press, 2002) — a translation of the trial/exile documents themselves — and Andrew Louth, *Maximus the Confessor* (Routledge, 1996).
+**Maximus the Confessor.** Maximus opposed the imperially favored doctrine of one will in Christ, defending two wills. His second trial took place in 662, and he was exiled to Lazica, where he died that year. [Pauline Allen and Bronwen Neil (2002), introduction §7](https://www.myriobiblos.gr/texts/english/allenneil_maximus_7.html) discuss the sources reporting mutilation; the [*Oxford Handbook of Maximus the Confessor*, preface](https://academic.oup.com/edited-volume/38661/chapter/335782530) treats the mutilation as possible rather than certain. The Third Council of Constantinople (680–681) subsequently condemned Monothelitism.
 
 ### 12.3 Where they actually disagreed
 
@@ -400,17 +398,17 @@ Across the major early Christian writers — men and women, across the centuries
 | Free will and grace | Origen and most Eastern writers: substantial human freedom | Augustine: the will is damaged by sin; grace is decisive |
 | Original sin | Augustine: humanity inherits a profoundly fallen condition | Eastern writers: inherited mortality/corruption emphasized over inherited guilt |
 | Predestination | Augustine: strong doctrine of election | Most Eastern writers: markedly less deterministic |
-| Hell | Augustine: eternal conscious punishment | Origen: entertained eventual universal restoration; condemned at Constantinople II, 553 |
+| Hell | Augustine: eternal conscious punishment | Origen: entertained eventual restoration; named in anathema 11 of Constantinople II (553); attribution of separate anti-Origenist anathemas is disputed (see §9) |
 | Scripture interpretation | Origen: allegorical/spiritual readings | Antiochene writers (Chrysostom, Theodore of Mopsuestia): historical/literal emphasis — see caveat below |
 | Marriage vs. celibacy | Jerome: celibacy clearly superior | Others defended marriage more strongly |
 | Rebaptizing converts from heretical groups | Cyprian of Carthage: rebaptize | Stephen of Rome: earlier baptism can remain valid |
-| Christ's one will or two | Monothelite position (imperially favored, mid-600s) | Maximus the Confessor: two wills — opposed Monothelitism, died for it, see §12.2 |
+| Christ's one will or two | Monothelite position (imperially favored, mid-600s) | Maximus the Confessor: two wills — tried and exiled; died in exile in 662, see §12.2 |
 | Church authority | Rome: increasing claim to universal jurisdiction | Eastern bishops: resisted universal papal control |
 | Canon | Some accepted Hebrews, Revelation, James, 2 Peter | Others doubted or rejected them — see §5 |
 
 **The Alexandrian/Antiochene split needs a caveat.** [CRITICAL] Frances Young, *Biblical Exegesis and the Formation of Christian Culture* (Cambridge University Press, 1997), argues the standard "Alexandria = allegory, Antioch = literal history" textbook binary is overdrawn — the real methodological difference concerned how to read Scripture as unified narrative, not a clean allegorical-vs-literal split, and both schools used both techniques to some degree. This reframing has gained ground in patristics scholarship since the 1990s. The table row above is standard shorthand — not wrong, but it compresses a more nuanced dispute.
 
-**Marcion deserves more than "rejected the Old Testament."** He proposed, around the 140s CE, the first known fixed Christian scriptural canon: an edited Luke plus ten Pauline letters, no Old Testament. [CRITICAL, early 20th c.] Adolf von Harnack, *Marcion: Das Evangelium vom fremden Gott* (1921, expanded 1924), argued this forced the proto-orthodox church to define its own canon in direct response — a "catalyst" framing repeated in scholarship for decades. It is not settled. [CRITICAL, revisionist] John Barton directly disputes it, arguing in "Marcion Revisited" (in McDonald and Sanders, eds., *The Canon Debate*, pp. 341–354; reprinted in Barton, *The Old Testament: Canon, Literature and Theology*, 2007, ch. 6) that, "to put it in a somewhat exaggerated form, Marcion was not responsible for Christians adopting a New Testament; he was responsible for their retaining an Old Testament" — that Marcion's canon provoked the church into keeping the Hebrew Bible more than it provoked the New Testament's formation. David Trobisch, *On the Origin of Christian Scripture* (2024), offers a third position: the canonical NT reads as a deliberate, centrally edited "second edition" responding to a Marcionite prototype. **Treat Harnack's version as a real, historically influential thesis, not a settled fact** ⟨INFERENCE — the three positions are documented; the "not settled" framing is Claude's synthesis of the disagreement between them⟩.
+**Marcion deserves more than "rejected the Old Testament."** He promoted an early defined Christian scriptural collection around the 140s CE: a gospel closely related to Luke and ten Pauline letters, without the Jewish Scriptures. The textual relationship between the gospels remains disputed (see §5). [CRITICAL, early 20th c.] Adolf von Harnack, *Marcion: Das Evangelium vom fremden Gott* (1921, expanded 1924), argued this forced the proto-orthodox church to define its own canon in direct response — a "catalyst" framing repeated in scholarship for decades. It is not settled. [CRITICAL, revisionist] John Barton directly disputes it, arguing in "Marcion Revisited" (in McDonald and Sanders, eds., *The Canon Debate*, pp. 341–354; reprinted in Barton, *The Old Testament: Canon, Literature and Theology*, 2007, ch. 6) that, "to put it in a somewhat exaggerated form, Marcion was not responsible for Christians adopting a New Testament; he was responsible for their retaining an Old Testament" — that Marcion's canon provoked the church into keeping the Hebrew Bible more than it provoked the New Testament's formation. David Trobisch, *On the Origin of Christian Scripture* (2024), offers a third position: the canonical NT reads as a deliberate, centrally edited "second edition" responding to a Marcionite prototype. **Treat Harnack's version as a real, historically influential thesis, not a settled fact** ⟨INFERENCE — the three positions are documented; the "not settled" framing is Claude's synthesis of the disagreement between them⟩.
 
 ### 12.4 Why "Church Father" is itself a retrospective label
 
@@ -430,7 +428,7 @@ Across the major early Christian writers — men and women, across the centuries
 - Justin Martyr — 2nd c. (c. 100–165) — philosophical defense of Christianity
 - Irenaeus of Lyons — 2nd c. (c. 130–202) — anti-Gnostic, apostolic tradition
 - Tertullian — late 2nd/early 3rd c. (c. 155–220) — major Latin theologian; later Montanist
-- Origen — 3rd c. (c. 185–253) — allegory, free will, speculative theology; condemned posthumously, Constantinople II, 553
+- Origen — 3rd c. (c. 185–253) — allegory, free will, speculative theology; named in anathema 11 of Constantinople II (553); see §9 for the separate anathemas' disputed attribution
 - Cyprian of Carthage — 3rd c. (c. 200–258) — church authority, baptism, the *lapsi* controversy
 - Athanasius of Alexandria — 4th c. (c. 296–373) — defended Jesus' full divinity against Arius
 - Basil the Great — 4th c. (c. 330–379) — Trinity, monasticism
@@ -443,7 +441,7 @@ Across the major early Christian writers — men and women, across the centuries
 - Cyril of Alexandria — 5th c. (c. 376–444) — Christological disputes (opposed Nestorius)
 - Leo the Great — 5th c. (c. 400–461) — papal authority; Christology at Chalcedon
 - Gregory the Great — pope 590–604 — major Western pope-theologian, spans 6th/7th c.
-- Maximus the Confessor — c. 580–662 — opposed Monothelitism; mutilated and exiled for it — see §12.2
+- Maximus the Confessor — c. 580–662 — opposed Monothelitism; tried and exiled, reportedly mutilated; see §12.2
 - John of Damascus — c. 675–749 — defended icons against Byzantine Iconoclasm
 
 **Disputed or "losing-side" figures** (the label "heretic" is retrospective — see §12.4):
@@ -451,7 +449,7 @@ Across the major early Christian writers — men and women, across the centuries
 - Arius — the Son not eternal in the same sense as the Father
 - Pelagius — emphasized human moral capacity and free will; opposed by Augustine
 - Nestorius — condemned at Ephesus (431) for allegedly dividing Christ into two persons; his own objection was specifically to calling Mary *Theotokos*. **The label attached to his name likely misrepresents both him and the tradition named after him:** [CRITICAL] Sebastian Brock, "The 'Nestorian' Church: A Lamentable Misnomer," *Bulletin of the John Rylands Library* 78.3 (1996), 23–35, argues the Church of the East's connection to Nestorius is "of a very tenuous nature" — across its eight synods (486–612) Nestorius's name never once appears, while Theodore of Mopsuestia is repeatedly affirmed as its actual theological touchstone. This is the standard reference on the mislabeling, not a fringe position.
-- Marcion — proposed the first fixed Christian canon (edited Luke + ten Pauline letters, no OT); excommunicated c. 144 — see §12.3 for his disputed role in provoking the mainstream canon
+- Marcion — promoted an early defined Christian collection (gospel closely related to Luke + ten Pauline letters, without the Jewish Scriptures); excommunicated c. 144 — see §§5 and 12.3 for the disputed textual relationship and influence on canon formation
 - Montanus — continuing prophecy, ecstatic spiritual gifts ("New Prophecy"); later joined by Tertullian
 
 **Church Mothers** (the category is far less standardized, and the surviving evidence is much thinner — see the note below):
@@ -472,7 +470,7 @@ Across the major early Christian writers — men and women, across the centuries
 - Egeria — 4th c. pilgrim; her travel account (*Itinerarium Egeriae*) is a major primary source for early Christian liturgy in Jerusalem
 - Proba — 4th c. Christian poet; retold biblical themes using recombined lines of Virgil (a *cento*)
 
-**Did the Mothers and Fathers disagree along sex lines?** No — and this is the actual finding, not a caveat to it ⟨INFERENCE⟩. The visible pattern is theological network, not gender: Macrina and Gregory of Nyssa share an Eastern, more hopeful theology; Melania the Elder sits in Origenist circles; Jerome and Paula share an intensely ascetic emphasis. The honest limitation is evidentiary, not conceptual: far less writing by women survives, because women were excluded from the episcopal hierarchy that controlled councils and textual preservation, not because they weren't participating in the same disputes. The surviving record tells you what male institutions preserved about women's theology at least as much as it tells you what women actually believed.
+**Gender and the surviving evidence.** ⟨INFERENCE⟩ The examples here illustrate some shared theological networks and priorities, such as the relationships of Macrina and Gregory of Nyssa, or Jerome and Paula. They do not establish whether theological positions differed systematically by sex. Surviving evidence is uneven and often mediated through male-authored accounts; women's roles in authorship, copying, patronage and transmission also merit attention (see [Yale University Library's guide to women in early Christianity](https://guides.library.yale.edu/ancientchristianity/women)). The causes of preservation bias and any gender-linked pattern require separate evidence.
 
 ---
 
