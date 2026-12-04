@@ -1,5 +1,17 @@
 # Repository Status
 
+## Integrated QA checkpoint — 4 December 2026
+
+All six original PRs are merged, and documentation consolidation #314/#310 is integrated at dev `96d169d1`; #312 is superseded, not a competing change. [PR #316](https://github.com/imanisworld/religion-knowledge/pull/316) adds a dependency-free actual PNG integrity check to the existing capture harness, with four passing unit tests and 106 previously captured PNGs verified locally. Exact prior head `49d6bce5` passed [corpus](https://github.com/imanisworld/religion-knowledge/actions/runs/47449814667), [preflight](https://github.com/imanisworld/religion-knowledge/actions/runs/47449814662), and [governance](https://github.com/imanisworld/religion-knowledge/actions/runs/47449814613). Fresh CI is required on this reconciled documentation/QA candidate; no merge claim yet.
+
+- Baseline dev `521e2243`: four workflows green; 14/14 representative screenshots rendered; earlier full matrix 92/92 valid; not final acceptance of #315.
+- Source link audit [47448578989](https://github.com/imanisworld/religion-knowledge/actions/runs/47448578989): 1,554/1,554 checked; 23 missing candidates reconciled to 10 prior independent-access dispositions, 12 prior alternate leads, one new Vermont AG alternate lead. Direct Vermont retrieval failed; indexed official Secretary of State chronology identifies Charity Clark's term through January 2027. Retain original office-source URL, October 2026 snapshot, and unknown affiliation; legal reviewer to verify replacement directly if needed. No citation or claim upgrade. Three editorial flags already reviewed.
+- [Integrated QA memo and release checklist](https://github.com/imanisworld/religion-knowledge/blob/qa/visual-artifact-integrity-20261204/docs/ui/integrated-qa-20261204.md); [coordination #284](https://github.com/imanisworld/religion-knowledge/issues/284).
+- [ ] Finish #316 exact-head CI and serialized dev merge, preserving #315's collections work and #313's independent source review.
+- [ ] After #315 and other approved candidates integrate, freeze a dev revision and rerun exact full matrix, derived, navigation, source-link/editorial and applicable packaging checks; carry forward existing link dispositions, review only changed/new findings.
+- [ ] Manual keyboard traversal, actual 200% browser zoom/reflow, focus and unobscured content, production-font appearance, accessibility and source/community/specialist acceptance remain open. Local browser navigation policy blocked actual interaction testing; automated focus/viewport proxies and PNG validation do not establish acceptance.
+- [ ] Verify administrator branch protections and production gate, then obtain explicit owner approval for exact dev-to-main candidate. No deployment or tag authorized.
+
 ## Current six-PR closeout — 4 December 2026 (dev `521e2243`)
 
 This checkpoint supersedes older pending-integration notes below; retain them as historical audit evidence.
