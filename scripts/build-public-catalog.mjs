@@ -296,6 +296,7 @@ export function buildPublicCatalog() {
     '<link rel="stylesheet" href="site-shell.css">'+
     '<style>:root{--f-body:var(--rk-body,system-ui,sans-serif)}*{box-sizing:border-box}html{scroll-padding-top:7rem}'+
     'body{margin:0;background:var(--ground);color:var(--ink);font:16px/1.55 var(--f-body)}'+
+    'main a{color:var(--accent);text-underline-offset:.18em}main a:focus-visible{outline:var(--rk-focus-width) solid var(--accent);outline-offset:2px}'+
     'main{max-width:1140px;padding:3.2rem 1.2rem 6rem;margin:auto}'+
     'h1,h2{font-family:var(--rk-display,Georgia,serif);letter-spacing:-.025em;font-weight:500}h1{font-size:clamp(2.3rem,6vw,3.8rem);line-height:1.1;margin:.4rem 0 .7rem}'+
     '.lede{max-width:76ch;color:var(--ink2)}.jump{display:flex;gap:.8rem 1.1rem;flex-wrap:wrap;margin:1.8rem 0 3rem;border-block:1px solid var(--rule);padding:1rem 0}'+

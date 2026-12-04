@@ -21,14 +21,16 @@
     }
     const previous = document.createElement('button');
     previous.type = 'button';
-    previous.textContent = 'Previous';
+    previous.textContent = '← Previous';
+    previous.setAttribute('aria-label', 'Previous ' + (label.includes('case') || label.includes('Case') ? 'case' : label.includes('Table') ? 'table page' : 'section'));
     const next = document.createElement('button');
     next.type = 'button';
-    next.textContent = 'Next';
+    next.textContent = 'Next →';
+    next.setAttribute('aria-label', 'Next ' + (label.includes('case') || label.includes('Case') ? 'case' : label.includes('Table') ? 'table page' : 'section'));
     const status = document.createElement('span');
     status.className = 'rk-pager-status';
     status.setAttribute('aria-live', 'polite');
-    nav.append(title, select, previous, next, status);
+    nav.append(title, previous, select, next, status);
     return {nav, select, previous, next, status};
   }
 
@@ -54,6 +56,7 @@
     const controls = makeNav('Choose a section', titles);
     const footer = makeNav('Section navigation', titles);
     footer.nav.classList.add('rk-topic-footer');
+    footer.select.hidden = true;
     const before = opts.insertBefore ? root.querySelector(opts.insertBefore) : null;
     // A single reference panel needs row pagination, not a redundant topic selector.
     if (sections.length > 1) {
@@ -74,6 +77,7 @@
       const nav = makeNav('Choose a case', cases.map(cardName));
       const end = makeNav('Case navigation', cases.map(cardName));
       end.nav.classList.add('rk-topic-footer');
+      end.select.hidden = true;
       cases[0].before(nav.nav);
       cases[cases.length - 1].after(end.nav);
       let index = 0;
@@ -157,6 +161,7 @@
       active = clamp(i, sections.length - 1);
       sections.forEach((sec, index) => {
         sec.hidden = index !== active;
+        if (opts.disclosures && sec.tagName === 'DETAILS') sec.open = index === active;
         sec.classList.toggle('rk-active-topic', index === active);
       });
       for (const c of allControls) {
@@ -168,7 +173,9 @@
       paginateItems(sections[active]);
       refreshTables();
       if (updateUrl) {
-        const anchor = sections[active].id;
+        const anchor = opts.disclosures
+          ? (sections[active].querySelector('summary h2[id]')?.id || sections[active].id)
+          : sections[active].id;
         const params = new URLSearchParams(location.hash.slice(1));
         if (opts.routeScoped && (params.has('doc') || params.has('state'))) {
           params.set('topic', anchor);
@@ -215,6 +222,7 @@
     window.addEventListener('hashchange', () => { if(root.isConnected) revealHash(true); }, {signal:listeners.signal});
     window.addEventListener('popstate', () => { if(root.isConnected) revealHash(true); }, {signal:listeners.signal});
     root.classList.add('rk-research-paginated');
+    if (opts.disclosures) root.classList.add('rk-disclosure-paginated');
     if (!revealHash()) show(0);
     const api = {show, refreshTables, dispose(){
       listeners.abort();
@@ -251,7 +259,11 @@
   window.ResearchPageNav = {attach, attachHeadings, detach};
   function init() {
     const main = document.querySelector('main[data-research-pager]');
-    if (main) { try { attach(main); } catch(error) { window.__researchPagerError=String(error)+' at '+(error.stack||''); console.error(error); } }
+    const disclosures = document.querySelector('[data-research-disclosures]');
+    try {
+      if (main) attach(main);
+      if (disclosures) attach(disclosures, {selector:':scope > details.chapter',disclosures:true});
+    } catch(error) { window.__researchPagerError=String(error)+' at '+(error.stack||''); console.error(error); }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();

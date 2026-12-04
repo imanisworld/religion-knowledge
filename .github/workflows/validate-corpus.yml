@@ -23,6 +23,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          fetch-depth: 2
 
       - name: Set up supported Node.js LTS
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
@@ -179,16 +180,28 @@ jobs:
           if-no-files-found: error
           retention-days: 7
 
-      - name: Capture representative pages for human visual review
-        if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/dev' }}
-        timeout-minutes: 3
-        run: bash scripts/capture-review-screenshots.sh
+      - name: Capture public pages for human visual review
+        if: ${{ (github.event_name == 'push' && github.ref == 'refs/heads/dev') || (github.event_name == 'pull_request' && github.base_ref == 'dev') }}
+        timeout-minutes: 5
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [[ "$EVENT_NAME" == pull_request ]]; then
+            changed="$(git diff --name-only HEAD^1 HEAD)"
+            if ! grep -Eq '^(site-shell\.css|reader-chapters\.(js|css)|research-page-nav\.(js|css)|reading-preferences\.js|scripts/(public-reader-ui\.mjs|build-reader-site\.mjs|capture-review-screenshots\.sh))$' <<< "$changed"; then
+              echo "No shared UI changes; visual sampling deferred to integrated dev."
+              exit 0
+            fi
+            bash scripts/capture-review-screenshots.sh --full
+          else
+            bash scripts/capture-review-screenshots.sh
+          fi
 
       - name: Preserve visual review samples
-        if: ${{ always() && github.event_name == 'push' && github.ref == 'refs/heads/dev' }}
+        if: ${{ always() && ((github.event_name == 'push' && github.ref == 'refs/heads/dev') || (github.event_name == 'pull_request' && github.base_ref == 'dev')) }}
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: dev-visual-review-${{ github.sha }}
+          name: public-visual-review-${{ github.sha }}
           path: dist/visual-review/
           if-no-files-found: ignore
           retention-days: 7
