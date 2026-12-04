@@ -28,6 +28,8 @@
 
 **2 Corinthians 5 reading handoff (4 Dec 2026):** Reading completed through chapter 5; next reading begins at 2 Corinthians 6. Added afterlife and present-life priorities, heavenly dwelling/intermediate-state debates, reconciliation and continuing reception to the existing apocalyptic research queue. Verify primary texts, named competing scholarship and modern survey evidence; distinguish the owner's cultural-immortality observation from historical claims about Paul's intentions. No public content or claim status changed. Preserve during concurrent reconciliation.
 
+**Galatians reading handoff (4 Dec 2026):** Reading progressed through Galatians 5. Added flesh/Spirit/soul, divine versus human agency, personal autonomy and discernment research within existing revelation/epistemology/ethics work, plus late Corinthians and Galatians cross-textual and rhetorical questions. Initial scholarship leads include Martyn, Barclay, Eastman, Luhrmann and philosophy of religious experience; verify full works and competing interpretations. The owner's concern about distinguishing divine instructions from internal judgment is recorded as an epistemic question; do not substitute ordinary self-regulation for the text's theological demands. Evaluate observable consequences and source attribution separately from intentions; no new public claims or implementation. Preserve concurrent research.
+
 ---
 
 ## Research accuracy audit checkpoint — 4 December 2026 (US Eastern)
