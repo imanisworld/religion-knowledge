@@ -20,9 +20,15 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Checkout exact commit
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+
+      - name: Set up supported Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
 
       - name: Show runtime
         run: node --version
@@ -57,7 +63,7 @@ jobs:
 
       - name: Preserve regeneration manifest and patch
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: derived-review-${{ github.sha }}
           path: ${{ runner.temp }}/derived-review/
@@ -140,7 +146,7 @@ jobs:
           python3 scripts/audit-site-quality.py
           node --test tests/search-destinations.test.mjs
       - name: Preserve site quality inventory for dev review
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: site-quality-inventory
           path: dist/site-quality.json
@@ -157,7 +163,7 @@ jobs:
         run: npm run build:standalone
 
       - name: Preserve generated records for review
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: normalized-records
           path: data/normalized/generated/
@@ -166,7 +172,7 @@ jobs:
 
       - name: Preserve integrated dev site for review
         if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/dev' }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: dev-reader-site-${{ github.sha }}
           path: dist/reader-site/
