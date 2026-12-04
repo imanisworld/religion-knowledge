@@ -29,6 +29,10 @@ URL_RE = re.compile(r"https?://[^\s<>\"'\x60]+", re.I)
 
 def clean_url(raw):
     raw=raw.strip().rstrip(".,;:!?")
+    # Markdown link closures can be followed by emphasis delimiters.
+    # Strip them only when the trailing parenthesis is unmatched.
+    if re.search(r"\)\*{1,3}$", raw) and raw.count(")")>raw.count("("):
+        raw=raw.rstrip("*")
     while raw.endswith(")") and raw.count(")")>raw.count("("):
         raw=raw[:-1]
     while raw.endswith("]") and raw.count("]")>raw.count("["):
