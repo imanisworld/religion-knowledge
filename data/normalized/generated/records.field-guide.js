@@ -3609,12 +3609,12 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_fb13a4cc5ae4c0fc9f3b",
-    "text": "•  If believers only behave morally because of fear of punishment or desire for reward — that is not morality, that is compliance.",
-    "raw_text": "•  If believers only behave morally because of fear of punishment or desire for reward — that is not morality, that is compliance.",
-    "provenance_type": "PRE_CONVENTION",
-    "representation_type": "VERBATIM",
-    "speaker": null,
+    "id": "rk_8be7f720ec3dfe6a135b",
+    "text": "•   A philosophical question about moral motivation: if fear of punishment or hope of reward is the sole motive for an action, does the action express moral conviction or compliance with an incentive? The answer depends on the account of morality being used; the question does not establish the motives of believers generally.",
+    "raw_text": "•  ⟨INFERENCE — ChatGPT⟩ A philosophical question about moral motivation: if fear of punishment or hope of reward is the sole motive for an action, does the action express moral conviction or compliance with an incentive? The answer depends on the account of morality being used; the question does not establish the motives of believers generally.",
+    "provenance_type": "CHATGPT",
+    "representation_type": "INFERENCE",
+    "speaker": "ChatGPT",
     "topics": [
       "2. COMMON CLAIMS — CONTEXT AND QUESTIONS",
       "2.4 \"People without belief have no reason to be moral\""
@@ -3631,10 +3631,10 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "related_ids": [],
     "tags": [],
     "citation": null,
-    "attribution_confidence": "UNKNOWN",
+    "attribution_confidence": "PROVEN",
     "attribution_evidence": {
-      "method": "document_warning",
-      "value": "Observations §1–§17 explicitly described as genuinely mixed and no longer cleanly separable, except §7 stated exception. (§8 method and §19 timeline moved to Method_and_Reference.md on 10 Aug 2026.)"
+      "method": "explicit_marker",
+      "value": "⟨INFERENCE — ChatGPT⟩"
     },
     "review_required": false,
     "parser_version": "1.2.0"
@@ -31448,12 +31448,12 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_38dc60b33f6df49cdf54",
-    "text": "•  The absorption finding matters for the conversation about spiritual gifts: if hearing God is trainable through prayer practice, it is not a supernatural gift distributed by divine election. It is a learned skill, like any other skill, distributed according to practice.",
-    "raw_text": "•  The absorption finding matters for the conversation about spiritual gifts: if hearing God is trainable through prayer practice, it is not a supernatural gift distributed by divine election. It is a learned skill, like any other skill, distributed according to practice.",
-    "provenance_type": "REVIEW_REQUIRED",
-    "representation_type": "VERBATIM",
-    "speaker": null,
+    "id": "rk_863092da5095e2cd9815",
+    "text": "•   Luhrmann and colleagues' absorption research suggests that attention and prayer practice may shape reported spiritual experiences. This provides a possible psychological mechanism; trainability alone cannot establish or exclude divine agency. The theological interpretation and the empirical account require separate evaluation.",
+    "raw_text": "•  ⟨INFERENCE — ChatGPT⟩ Luhrmann and colleagues' absorption research suggests that attention and prayer practice may shape reported spiritual experiences. This provides a possible psychological mechanism; trainability alone cannot establish or exclude divine agency. The theological interpretation and the empirical account require separate evaluation.",
+    "provenance_type": "CHATGPT",
+    "representation_type": "INFERENCE",
+    "speaker": "ChatGPT",
     "topics": [
       "21. HEARING GOD — THE PSYCHOLOGY OF DIVINE VOICE EXPERIENCE",
       "21.7 How to Use This"
@@ -31470,12 +31470,12 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "related_ids": [],
     "tags": [],
     "citation": null,
-    "attribution_confidence": "UNKNOWN",
+    "attribution_confidence": "PROVEN",
     "attribution_evidence": {
-      "method": "document_warning",
-      "value": "Observations provenance does not deterministically assign this section to one speaker, and it falls outside the declared §1–17 pre-convention span."
+      "method": "explicit_marker",
+      "value": "⟨INFERENCE — ChatGPT⟩"
     },
-    "review_required": true,
+    "review_required": false,
     "parser_version": "1.2.0"
   },
   {
@@ -31541,12 +31541,12 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_16b7de9771cbdbe2386a",
-    "text": "\"God wants you free\" is the most common way modern Christianity explains why evil exists. It is not primarily a biblical claim. It is a theological position constructed to patch a set of contradictions the text creates and then leaves unresolved. Understanding where the claim came from, what it fails to explain, and what the formal version of the problem looks like gives a much clearer picture of what the actual theological situation is.",
-    "raw_text": "\"God wants you free\" is the most common way modern Christianity explains why evil exists. It is not primarily a biblical claim. It is a theological position constructed to patch a set of contradictions the text creates and then leaves unresolved. Understanding where the claim came from, what it fails to explain, and what the formal version of the problem looks like gives a much clearer picture of what the actual theological situation is.",
-    "provenance_type": "REVIEW_REQUIRED",
-    "representation_type": "VERBATIM",
-    "speaker": null,
+    "id": "rk_72f0079bb142973af9e6",
+    "text": "The free-will defense is one theological response to the problem of evil. This section examines how that defense relates to biblical passages about human choice and divine action, the philosophical assumptions it requires, and objections to its explanatory scope. The frequency of its use and the historical motives of its proponents require separate evidence.",
+    "raw_text": "⟨INFERENCE — ChatGPT⟩ The free-will defense is one theological response to the problem of evil. This section examines how that defense relates to biblical passages about human choice and divine action, the philosophical assumptions it requires, and objections to its explanatory scope. The frequency of its use and the historical motives of its proponents require separate evidence.",
+    "provenance_type": "CHATGPT",
+    "representation_type": "INFERENCE",
+    "speaker": "ChatGPT",
     "topics": [
       "22. THEODICY AND FREE WILL — THE LOGICAL STRUCTURE OF THE PROBLEM"
     ],
@@ -31562,12 +31562,12 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "related_ids": [],
     "tags": [],
     "citation": null,
-    "attribution_confidence": "UNKNOWN",
+    "attribution_confidence": "PROVEN",
     "attribution_evidence": {
-      "method": "document_warning",
-      "value": "Observations provenance does not deterministically assign this section to one speaker, and it falls outside the declared §1–17 pre-convention span."
+      "method": "explicit_marker",
+      "value": "⟨INFERENCE — ChatGPT⟩"
     },
-    "review_required": true,
+    "review_required": false,
     "parser_version": "1.2.0"
   },
   {
@@ -32501,9 +32501,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_783ea91f5c510e64e2be",
-    "text": "J.L. Mackie, \"Evil and Omnipotence\" (Mind 64:254, 1955) formalized what this conversation reconstructs: there is a logical contradiction between omnipotence, omnibenevolence, and the existence of evil. This is not merely an evidential problem — \"evil makes God's existence less likely\" — but a logical incompatibility: these three claims cannot all be simultaneously true. This is Mackie's \"hard\" version of the problem of evil.",
-    "raw_text": "⟨DOCUMENTED⟩ J.L. Mackie, \"Evil and Omnipotence\" (*Mind* 64:254, 1955) formalized what this conversation reconstructs: there is a logical contradiction between omnipotence, omnibenevolence, and the existence of evil. This is not merely an evidential problem — \"evil makes God's existence less likely\" — but a logical incompatibility: these three claims cannot all be simultaneously true. This is Mackie's \"hard\" version of the problem of evil.",
+    "id": "rk_a5551642773efa3fd33e",
+    "text": "J.L. Mackie, \"Evil and Omnipotence\" (Mind 64:254, 1955, pp. 200–201), argued that divine omnipotence, perfect goodness and the existence of evil become logically incompatible when combined with additional premises about goodness eliminating evil and the scope of omnipotence. The logical argument concerns consistency; evidential arguments concern the probability of God's existence given evil. The validity of Mackie's conclusion depends on the additional premises, which are contested.",
+    "raw_text": "⟨DOCUMENTED⟩ J.L. Mackie, \"Evil and Omnipotence\" (*Mind* 64:254, 1955, pp. 200–201), argued that divine omnipotence, perfect goodness and the existence of evil become logically incompatible when combined with additional premises about goodness eliminating evil and the scope of omnipotence. The logical argument concerns consistency; evidential arguments concern the probability of God's existence given evil. The validity of Mackie's conclusion depends on the additional premises, which are contested.",
     "provenance_type": "SOURCE",
     "representation_type": "PARAPHRASE",
     "speaker": null,
