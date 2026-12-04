@@ -163,3 +163,10 @@ test('release audit separates source scope from unreviewed historical leads', ()
  assert.match(html,/Read unreviewed research leads/);
  assert.match(html,/Independent historical and community review remains outstanding/);
 });
+
+
+test('reconciled profiles keep catalog backlinks and evidence disclosures together', () => {
+  for (const row of profiles) assert.ok(html.includes('href="catalog.html#catalog-'+row.id+'"'), 'Missing catalog backlink: '+row.id);
+  assert.match(html,/Provisional research labels/);
+  assert.match(html,/Independent historical and community review remains outstanding/);
+});
