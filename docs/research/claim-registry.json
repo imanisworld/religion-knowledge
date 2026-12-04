@@ -8745,5 +8745,263 @@
         }
       ]
     }
+  },
+  {
+    "claim_id": "CP-MACINTYRE-001",
+    "claim_text": "MacIntyre's 1959 article challenges the conventional interpretation of Hume's is–ought distinction by examining Hume's reasoning about justice and common interest.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Alasdair MacIntyre, Hume on 'Is' and 'Ought', Philosophical Review 68 (1959)",
+        "locator": "pp. 452, 456–459, 462, 467–468; https://doi.org/10.2307/2182491"
+      }
+    ],
+    "secondary_sources": [],
+    "public_locations": [
+      {
+        "file": "cited-persons.html",
+        "anchor": "#person-macintyre-alasdair"
+      }
+    ],
+    "notes": "Earlier dated audit records inspection; pages not re-read for this carry-forward. Biography remains unresolved.",
+    "counterargument": "R. F. Atkinson, Philosophical Review 70 (1961), 231–238, disputes his reading; original reply not inspected here.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded attribution review; earlier audit evidence carried forward where stated",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Narrow attribution from prior batch 01 original page images",
+      "limitations": "Earlier dated audit records inspection; pages not re-read for this carry-forward. Biography remains unresolved.",
+      "competing_views": "R. F. Atkinson, Philosophical Review 70 (1961), 231–238, disputes his reading; original reply not inspected here.",
+      "reviewer": "AI-assisted; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Prior batch 01 documented page-image inspection, exact pages above"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "CP-MACKIE-001",
+    "claim_text": "Mackie's Ethics (1977) argues against objective moral values, and his 1955 Mind article formulates a logical problem of evil using further premises.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "J. L. Mackie, Ethics: Inventing Right and Wrong (1977)",
+        "locator": "ch. 1, pp. 15–17, 38–40; https://spot.colorado.edu/~heathwoo/readings/mackie.pdf"
+      },
+      {
+        "source": "J. L. Mackie, Evil and Omnipotence, Mind 64 (1955)",
+        "locator": "pp. 200–212; https://doi.org/10.1093/mind/LXIV.254.200"
+      }
+    ],
+    "secondary_sources": [],
+    "public_locations": [
+      {
+        "file": "cited-persons.html",
+        "anchor": "#person-mackie-jl"
+      }
+    ],
+    "notes": "Earlier audit checked facsimile and transcription; no new independent philosophical verdict. Biography remains unresolved.",
+    "counterargument": "Error theory does not entail rejection of everyday morality; moral realism and defenses against logical inconsistency remain alternatives.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded attribution review; earlier audit evidence carried forward where stated",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Prior batch 02 direct author-text attribution",
+      "limitations": "Earlier audit checked facsimile and transcription; no new independent philosophical verdict. Biography remains unresolved.",
+      "competing_views": "Error theory does not entail rejection of everyday morality; moral realism and defenses against logical inconsistency remain alternatives.",
+      "reviewer": "AI-assisted; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Prior batch 02 exact chapter pages"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Prior batch 02 author-text transcription with page markers"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "CP-MACRINA-001",
+    "claim_text": "Gregory of Nyssa portrays Macrina as influencing Basil's ascetic turn in Life of Macrina and as his teacher in On the Soul and the Resurrection.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Gregory of Nyssa, Life of Macrina, W. K. Lowther Clarke translation",
+        "locator": "pp. 27–28; https://www.tertullian.org/fathers/gregory_macrina_1_life.htm"
+      },
+      {
+        "source": "Gregory of Nyssa, On the Soul and the Resurrection, NPNF II/5",
+        "locator": "p. 429; https://ccel.org/ccel/schaff/npnf205.x.iii.ii.html"
+      }
+    ],
+    "secondary_sources": [],
+    "public_locations": [
+      {
+        "file": "cited-persons.html",
+        "anchor": "#person-macrina-the-younger"
+      }
+    ],
+    "notes": "Translated passages previously inspected; literary testimony does not establish independent historical causation or verbatim teaching. Biography remains unresolved.",
+    "counterargument": "Prior audit identifies competing reconstructions by Przyszychowska and Silvas; do not treat either as settled.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded attribution review; earlier audit evidence carried forward where stated",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "What Gregory's texts portray, per prior batch 02",
+      "limitations": "Translated passages previously inspected; literary testimony does not establish independent historical causation or verbatim teaching. Biography remains unresolved.",
+      "competing_views": "Prior audit identifies competing reconstructions by Przyszychowska and Silvas; do not treat either as settled.",
+      "reviewer": "AI-assisted; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Prior batch 02 pp. 27–28"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Prior batch 02 opening dialogue p. 429"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "CP-MAITZEN-001",
+    "claim_text": "Maitzen's 2006 paper argues that geographical variation in theistic belief challenges explanations of divine hiddenness; his distinct 2009 paper argues skeptical theism undermines ordinary obligations to intervene against suffering.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Stephen Maitzen, Divine hiddenness and the demographics of theism, Religious Studies 42 (2006)",
+        "locator": "pp. 177, 180, 188; https://philosophy.acadiau.ca/files/sites/phil/resources/documents/Maitzen_Hiddenness.pdf"
+      },
+      {
+        "source": "Stephen Maitzen, Skeptical theism and moral obligation, IJPR 65 (2009)",
+        "locator": "pp. 93, 101; https://philosophy.acadiau.ca/files/sites/phil/resources/documents/Maitzen_STMO.pdf"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Jason Marsh, Do the demographics of theistic belief disconfirm theism? (2008)",
+        "locator": "abstract; https://doi.org/10.1017/S0034412508009669",
+        "stance": "opposes"
+      },
+      {
+        "citation": "Stephen Maitzen, Does Molinism explain the demographics of theism? (2008)",
+        "locator": "abstract; https://doi.org/10.1017/S0034412508009670",
+        "stance": "supports"
+      }
+    ],
+    "public_locations": [
+      {
+        "file": "cited-persons.html",
+        "anchor": "#person-maitzen-stephen"
+      }
+    ],
+    "notes": "No independent validation of dated population figures, full rebuttal or philosophical truth. Biography remains unresolved.",
+    "counterargument": "Marsh proposes Molinism; Maitzen disputes it. Bergmann and Rea defend skeptical theism against moral skepticism.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded attribution review; earlier audit evidence carried forward where stated",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Two distinct author arguments; original journal page images checked 4 Dec",
+      "limitations": "No independent validation of dated population figures, full rebuttal or philosophical truth. Biography remains unresolved.",
+      "competing_views": "Marsh proposes Molinism; Maitzen disputes it. Bergmann and Rea defend skeptical theism against moral skepticism.",
+      "reviewer": "AI-assisted; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Original page images pp.177,180,188"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Original page images pp.93,101"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "abstract",
+          "supports_claim": false,
+          "checked_scope": "Publisher abstract: counterposition"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "abstract",
+          "supports_claim": false,
+          "checked_scope": "Publisher abstract: author reply"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "CP-MAIMONIDES-001",
+    "claim_text": "Maimonides sets out fourteen principles for deciding which commandments to enumerate within the inherited total of 613.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Maimonides, Introduction to Sefer HaMitzvot, Berel Bell translation",
+        "locator": "introduction and principles 1–14; https://www.chabad.org/library/article_cdo/aid/904154/jewish/The-Principles.htm"
+      }
+    ],
+    "secondary_sources": [],
+    "public_locations": [
+      {
+        "file": "cited-persons.html",
+        "anchor": "#person-maimonides"
+      }
+    ],
+    "notes": "No original-language collation; inherited number and method distinguished. Biography remains unresolved.",
+    "counterargument": "Nahmanides disputes some inclusion criteria; counting requires interpretation is project inference.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded attribution review; earlier audit evidence carried forward where stated",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Prior batch 02 translated author text",
+      "limitations": "No original-language collation; inherited number and method distinguished. Biography remains unresolved.",
+      "competing_views": "Nahmanides disputes some inclusion criteria; counting requires interpretation is project inference.",
+      "reviewer": "AI-assisted; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Prior batch 02 checked introduction and numbered principles"
+        }
+      ]
+    }
   }
 ]
