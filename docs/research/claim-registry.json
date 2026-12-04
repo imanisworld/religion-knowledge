@@ -6160,5 +6160,241 @@
       }
     ],
     "notes": "Exhibition description directly read; Smoak and Schniedewind section 3 compare Ketef Hinnom and Kuntillet Ajrud formulas. No date assigned to the compilation of Numbers or the entire Torah. See batch 09; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-MEXICA-001",
+    "claim_text": "INAH describes the Templo Mayor’s two shrines as dedicated to Huitzilopochtli, associated with warfare, and Tlaloc, associated with rain and sustenance.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Eduardo Matos Moctezuma, The Templo Mayor Museum, INAH, adapted from Obras maestras del Templo Mayor (2005)",
+        "locator": "Introduction; Huitzilopochtli and Tlaloc galleries",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 10 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_mexica_religion"
+      }
+    ],
+    "notes": "Museum exhibition text directly read, opening and Tlaloc sections; the named temple's cults do not represent every household or community. See batch 10; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-MEXICA-002",
+    "claim_text": "INAH assigns funerary urns to Templo Mayor Stage II (approximately 1390 CE) and offering 41 near the Tlaloc shrine to Stage IV-b (approximately 1470 CE).",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Templo Mayor funerary urns and offering 41",
+        "locator": "INAH exhibition description, Stage II and Stage IV-b"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Eduardo Matos Moctezuma, The Templo Mayor Museum, INAH, adapted from Obras maestras del Templo Mayor (2005)",
+        "locator": "Death gallery and Tlaloc: Water and Life",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 10 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_mexica_religion"
+      }
+    ],
+    "notes": "Exhibition text directly read, both dated contexts. Original excavation catalogues and object accession details not examined. Phase dates cannot establish a founding date. See batch 10; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-MEXICA-003",
+    "claim_text": "Getty researchers identify the Florentine Codex, completed in 1577, as a bilingual manuscript compiled by Bernardino de Sahagún and Indigenous Nahua authors and artists.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Florentine Codex, Mediceo Palatino 218–220",
+        "locator": "Getty account of manuscript production"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Kim N. Richter, Alicia Maria Houtrouw and Joshua Fitzgerald, Competing Narratives on the Conquest of Mexico and the Fall of the Aztec Empire, Getty (2020; updated 2023)",
+        "locator": "A Bilingual and Bicultural Manuscript",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 10 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_mexica_religion"
+      }
+    ],
+    "notes": "Directly read scholarly overview and manuscript attribution; individual religious folios not examined, LOC access blocked and digital interface did not return folio text. Colonial context and Indigenous collaboration preserved. See batch 10; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-INCA-001",
+    "claim_text": "The Met dates Inca kero 2004.212 to 1400–1535 CE and describes such vessels as used in ritual drinking to maintain relationships with ancestors, sacred entities and community members.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Met object 2004.212",
+        "locator": "Object Information and curatorial description"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Met, Kero (beaker), accession 2004.212",
+        "locator": "Object 2004.212, description and date",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 10 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_inca_state_religion"
+      }
+    ],
+    "notes": "Directly read catalogue and date, curatorial interpretation citing Cummins (2002), p.39; not a proven use-history of this particular vessel or an earliest date. See batch 10; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-INCA-002",
+    "claim_text": "The Met’s catalogue of figurine 1995.481.5 relates Inca ritual offerings to the Sun and royal authority, while noting that similar figurines occur in contexts without human remains.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Met object 1995.481.5",
+        "locator": "Object Information and curatorial comment"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Met, Female figurine, accession 1995.481.5",
+        "locator": "Description, opening paragraphs; Cieza 1959 pp.190–193; Betanzos 1996 pp.46,132 (citations only)",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 10 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_inca_state_religion"
+      }
+    ],
+    "notes": "Directly read catalogue (1400–1533 CE) and discussion citing Cieza and Betanzos. Proposed ritual association is not a proven excavation context for this object. Underlying editions not read. See batch 10; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-INCA-003",
+    "claim_text": "Johanna Hecht describes colonial-era keros as continuing Inca ceremonial traditions of paired drinking vessels while their imagery and uses changed under Spanish rule.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Johanna Hecht, Colonial Kero Cups, Met (2003)",
+        "locator": "Paragraphs on paired cups, colonial decoration and continuing production",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 10 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_inca_state_religion"
+      }
+    ],
+    "notes": "Directly read essay and discussion of post-conquest production and use; not proof of unchanged practices or current prevalence. See batch 10; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-GUARANI-001",
+    "claim_text": "The Instituto Socioambiental’s Mbyá Guarani account describes communal prayer houses, spiritual leadership and prayers connected to everyday agricultural and family concerns.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Instituto Socioambiental, Indigenous Peoples in Brazil: Guarani Mbya",
+        "locator": "Social organization; House of prayer",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 10 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_guarani_religion"
+      }
+    ],
+    "notes": "Public ethnographic account directly read, House of prayer and social organization; source cites Ladeira (1992). No universal practice, current prevalence or restricted details asserted. See batch 10; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-GUARANI-002",
+    "claim_text": "The same Mbyá account describes agriculture, reciprocity and sacred time as interconnected aspects of community life.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Instituto Socioambiental, Indigenous Peoples in Brazil: Guarani Mbya",
+        "locator": "Productive system",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 10 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_guarani_religion"
+      }
+    ],
+    "notes": "Public description directly read, Productive system and House of prayer. Community-specific account, not a historical origin date or survey of all Guarani peoples. See batch 10; independent review pending."
+  },
+  {
+    "claim_id": "TRAD-GUARANI-003",
+    "claim_text": "Diego Villar and Isabelle Combès trace the scholarly development of the Land Without Evil motif from Curt Nimuendajú’s 1914 account of Apapocúva-Guarani traditions through later generalizations.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Diego Villar and Isabelle Combès, La Tierra Sin Mal. Leyenda de la creación y destrucción de un mito, Tellus 24, 201–225 (journal site 2014; issue 2013)",
+        "locator": "Abstract; publication metadata",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted group 10 source audit; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_guarani_religion"
+      }
+    ],
+    "notes": "Journal abstract and bibliographic record directly read; full article not examined. This is an attributed critique of scholarly synthesis, not a denial of specific communities' beliefs. See batch 10; independent review pending."
   }
 ]

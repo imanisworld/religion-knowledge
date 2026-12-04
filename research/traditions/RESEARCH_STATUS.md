@@ -3,7 +3,7 @@ Last updated: 4 December 2026 (draft research checkpoint; canonical baseline 20 
 
 ## Active checkpoint — 4 December 2026
 
-**Working branch:** `research/tradition-evidence-batch-20261204`, [draft PR #257](https://github.com/imanisworld/religion-knowledge/pull/257). **Canonical publication counts remain 27 records, 3 narrowly source-linked profiles, 24 without checked public source-specific summaries.** Nine research notes exist on this draft. Twelve existing records have been updated on the branch, with qualified findings and unresolved evidence preserved; no merge, public deployment or whole-profile completion. October baseline below is retained for provenance. Batch notes record prior assistant source checks, not independent specialist approval.
+**Working branch:** `research/tradition-evidence-batch-20261204`, [draft PR #257](https://github.com/imanisworld/religion-knowledge/pull/257). **Canonical publication counts remain 27 records, 3 narrowly source-linked profiles, 24 without checked public source-specific summaries.** Ten research notes exist on this draft. Fifteen existing records have been updated on the branch, with 49 source-linked findings and unresolved evidence preserved; 194 candidate registry entries; no merge, public deployment or whole-profile completion. October baseline below is retained for provenance. Batch notes record prior assistant source checks, not independent specialist approval.
 
 ### Batch register (resume here; do not restart)
 
@@ -37,7 +37,7 @@ Verified the 27 existing tradition filenames on the candidate head. Excluding th
 | 07 — candidate integrated | `trad_aksumite_paganism`, `trad_aksumite_christianity`, `trad_kongo_christianity` |
 | 08 — candidate integrated | `trad_kongo_traditional_religion`, `trad_antonianism`, `trad_ifa_orisa` |
 | 09 — candidate integrated | `trad_fon_vodun`, `trad_shona_religion`, `trad_early_israelite_yahwism` |
-| 10 | `trad_mexica_religion`, `trad_inca_state_religion`, `trad_guarani_religion` |
+| 10 — candidate integrated | `trad_mexica_religion`, `trad_inca_state_religion`, `trad_guarani_religion` |
 | 11 | `trad_haudenosaunee_religion`, `trad_lakota_religion`, `trad_hopi_religion` |
 | 12 | `trad_anangu_tjukurpa`, `trad_arrernte_altyerre`, `trad_warlpiri_jukurrpa` |
 | 13 | `trad_tiwi_pukumani`, `trad_yolngu_wangarr`, `trad_tasmanian_aboriginal_religion` |
@@ -63,11 +63,17 @@ Group 09: nine qualified findings integrated into Fon Vodun, Shona religion and 
 
 [Batch 09](2026-12-04-teachings-evidence-batch-09.md) records exact sources and unresolved dating/interpretation. Resume group 10.
 
+### Group 10 integration checkpoint
+
+Group 10: nine qualified source-linked findings added to Mexica, Inca and Guarani; 15 of 27 candidate profiles expanded, 49 findings, 194 candidate registry entries (148 on main at latest checked baseline), 12 profiles remaining. Group 09 passed corpus 47380201523, timeline 47380201285 and governance 47380201277. Reconciled main 93293ea TODO update and preserved public research roadmap task, separate website PR #270 and overlapping accuracy-registry PR #268. Before release, reconcile #268's registry edits by ID; never overwrite them. No new relationship edges; original staged dossiers unchanged. Group 10 CI, independent review and visual acceptance pending. Next group 11: Haudenosaunee, Lakota, Hopi.
+
+[Batch 10](2026-12-04-teachings-evidence-batch-10.md) records the checked source passages and date corrections. Resume group 11. Historical counts below are baseline snapshots, not the current draft count.
+
 ### Next actions in order
 1. Completed scoped Ugaritic check in batch 06 (translated council and two ritual texts). Carry forward prior KTU 1.6, broad artifact dates and disputed scribal chronology. Defer wider corpus review and missing page images as explicit gaps; do not redo verified transmission edges without contrary evidence.
 2. Draft integration completed; review the bounded findings for these three existing IDs: `trad_akan_traditional_religion`, `trad_kiche_maya_religion`, `trad_late_bronze_canaanite_religion`. Preserve Akan null earliest attestation for the full tripartite system; distinguish Opoku's indirect attribution from direct verification. Narrow Maya continuity claims to identified motifs and objects, preserve copy-date uncertainty, and distinguish cultural access from religious adherence. Keep Ugaritic literary and ritual evidence separate. Unknown/disputed fields may remain explicitly qualified; no invented resolution.
 3. Current-main reconciliation completed at the recorded base; recheck for newer concurrent changes before merge. Verify the generated profile reader and relevant derived data via final-head CI, review actual browser behavior, source access and applicable publication approval. Update status after integration, merge and deployment separately. Do not claim a gate passed without checking it.
-4. Remaining 24 IDs inventoried above. Proceed by the eight planned groups, starting with existing staged dossiers. Recover previously drafted #196 grids where available; don't rebuild duplicate modules or substitute a new chronology for lost provenance. Compare traditions independently by historical context, original teachings, purposes where ascertainable, change, modern interpretations/practice and actual overlaps/differences. Do not impose a salvation framework on every tradition.
+4. Groups 07–10 are integrated in the candidate. Resume group 11; 12 profiles remain across groups 11–14. Reuse existing staged dossiers. Recover previously drafted #196 grids where available; don't rebuild duplicate modules or substitute a new chronology for lost provenance. Compare traditions independently by historical context, original teachings, purposes where ascertainable, change, modern interpretations/practice and actual overlaps/differences. Do not impose a salvation framework on every tradition.
 
 **Handoff rule:** at the end of each batch record the file/commit/PR, exact checks and limitations, next action and integration state here and in the relevant root/issue tracking. Reopen completed source work only for new evidence, a detected mistake or a specifically listed source gap. Drafts are research leads, not canonical public evidence. Preserve the consolidation freeze and unrelated UI work. 
 

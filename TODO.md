@@ -1,6 +1,6 @@
 # Repository To-Do — verified working queue
 
-**Checkpoint:** 20 October 2026 (US Eastern) · [Status](STATUS.md) · Canonical branch: `main`
+**Checkpoint:** 4 December 2026 (US Eastern; earlier baseline retained below) · [Status](STATUS.md) · Canonical branch: `main`
 
 This lists **work still open**, not a request to reopen deployed fixes. Review the current `main` before each branch; respect the general research consolidation freeze and the narrow, separately authorized releases. GitHub workflow success does **not** substitute for manual visual review or historical source verification.
 
@@ -14,10 +14,11 @@ Owner requested completion of existing research before new expansion. Continue [
 - [x] Add source-provenance and uncertainty regression tests; timeline and governance workflows passed on integration commit `edceaee2`.
 - [x] All three workflows passed on `39f087a`; release source recheck found and corrected the Pardee translation locator (p. 65). Exact checks and limitations recorded in module status.
 - [ ] Recheck CI on new corrected head, independent/release review, source-access exceptions and human visual acceptance before merge/deploy.
-- [x] Inventory remaining 24 existing profiles in eight groups; see module status. Groups 07–09 draft integrated; next group 10: Mexica, Inca, Guarani.
+- [x] Inventory remaining 24 existing profiles in eight groups; see module status. Groups 07–10 draft integrated; next group 11: Haudenosaunee, Lakota, Hopi.
 - [x] Group 07: integrate seven qualified Aksum/Kongo findings with original staged records unchanged; exact source/remaining gaps recorded in batch 07. Verify new CI and review before release.
 - [x] Group 08: nine scoped Kongo/Antonian/Ifá findings and registry entries integrated; date semantics corrected. See batch 08; fresh CI and release gates pending.
 - [x] Group 09: integrate nine qualified Fon/Shona/Yahwism findings; preserve source gaps and prior drafts. See batch 09; fresh CI pending.
+- [x] Group 10: nine scoped findings integrated; Group 09 all CI passed; latest main TODO carried forward. See batch 10.
 - [ ] Complete finite evidence batches and track each field's disposition (supported, corrected, disputed, blocked, not applicable). Recover existing #196 comparison grids in parallel if originals accessible; compare scoped findings instead of creating another overlapping reader.
 - [ ] After every batch, update the module status, relevant root status/TODO and issue/PR handoff. Report checked vs discovered sources, precise gaps, commit/PR and integration state; do not erase earlier decisions or duplicate work in another branch. Check live main and existing PRs before edits.
 
@@ -74,6 +75,8 @@ See [detailed findings, evidence and acceptance criteria](docs/ui/website-audit-
 [UI implementation and feedback record](docs/ui/gender-over-time-followup.md).
 
 ## Priority 1B — post-deployment website spot-check
+
+- [ ] **Public Research Roadmap & Updates page:** Build a public-facing overview of planned research, active work, source/correction review, and recently released updates. Maintain a public-safe curated status manifest reconciled with TODO.md, STATUS.md and topic-specific records; do not expose internal files or private notes. Show last verified update, plain-language scope/status and links to released research; distinguish planned work from approved publication and merged changes from confirmed deployment. No speculative deadlines or unverified conclusions. Integrate with public navigation, mobile/light/dark accessibility and link regression checks; review public exposure and current-main CI before release. This queue item does not authorize publication of unreleased research.
 
 - [x] Deploy compact document switching, Cited Persons alphabet paging and specialist bounded navigation: merged [PR #230](https://github.com/imanisworld/religion-knowledge/pull/230) and [PR #235](https://github.com/imanisworld/religion-knowledge/pull/235). Phone/laptop browser checks passed.
 - [x] Exclude internal review, status and staging documents from the production research file bundle while preserving source data needed by readers (PR #235).
