@@ -423,14 +423,15 @@ function runSearch(raw) {
   results.slice(0, cap).forEach((rec, idx) => {
     const snip = getSnippet(rec.text, terms);
     const hashIdx = rec.url.indexOf('#');
-    const destUrl = hlParam
+    // Corrected entries use their exact section anchor. Global highlighting can jump to archived or unrelated text.
+    const destUrl = hlParam && !rec.correctionStatus
       ? (hashIdx >= 0
           ? rec.url.slice(0, hashIdx) + hlParam + rec.url.slice(hashIdx)
           : rec.url + hlParam)
       : rec.url;
     const li = document.createElement('li');
     li.innerHTML = `<a class="rcard" href="${escapeHtml(destUrl)}" data-idx="${idx}">
-      <div class="rdoc">${escapeHtml(rec.doc)}${rec.flag ? '<span class="flag-chip">&#9873; flagged</span>' : ''}</div>
+      <div class="rdoc">${escapeHtml(rec.doc)}${rec.correctionStatus === 'current-disputed' ? '<span class="flag-chip">Audit correction · disputed interpretation</span>' : rec.flag ? '<span class="flag-chip">&#9873; flagged</span>' : ''}</div>
       <div class="rtitle">${highlightText(rec.title, terms)}</div>
       <div class="rsnip">${highlightText(snip, terms)}</div>
     </a>`;
