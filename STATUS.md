@@ -36,6 +36,8 @@
 
 **Hebrews follow-up and historical context (4 Dec 2026):** Extended existing research queue with promise-by-promise new covenant fulfillment review (Jer 31; Heb 5, 7–10, 13), Melchizedek and named figures, Greek sacrificial terminology, faith versus witnessed signs/fear/obedience, leadership and warning rhetoric. Added a standing requirement to reconstruct the composition-era political, social, economic, religious and intellectual context of every biblical book/passage; begin Hebrews with pre/post-70 dating, Second Temple Judaism, diaspora/Roman circumstances and comparative Jewish/Greco-Roman writings. Distinguish inherited interpretive conventions from innovations, theological inauguration from evidence of fulfillment, and reported events from independent historical evidence. Named scholarship remains verification leads; no canonical claims, prophecy verdicts or public content changed. Hebrews complete; preserve concurrent work.
 
+**Colossians reading handoff (4 Dec 2026):** Colossians completed; next 1 Thessalonians. Expanded cosmic Christology, Wisdom precedents, disputed authorship and relationship to Ephesians, philosophy/inquiry, selective obligations and authority research. Explicitly trace who actually issued, transmitted and accepted religious rules, distinguishing claimed authority from independently documented decision-making and later canon reception. Named scholarship and modern prosociality studies remain source-check leads; no public content or claim status changed. Preserve concurrent work.
+
 ---
 
 ## Research accuracy audit checkpoint — 4 December 2026 (US Eastern)
