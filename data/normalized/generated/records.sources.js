@@ -729,9 +729,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_423a253e43798d6ba0f0",
-    "text": "What it says. The Assyrian king's own annals of his 701 BCE campaign, describing the capture of Levantine cities and the siege of Jerusalem — with the famous line that he shut Hezekiah up like a bird in a cage.",
-    "raw_text": "**What it says.** The Assyrian king's own annals of his 701 BCE campaign, describing the capture of Levantine cities and the siege of Jerusalem — with the famous line that he shut Hezekiah up like a bird in a cage.",
+    "id": "rk_cca0c3b73343d9602446",
+    "text": "What it says. The Assyrian king's annals of the 701 BCE campaign describe captured cities and Hezekiah confined in Jerusalem. The prism does not explicitly describe a siege of Jerusalem or claim its capture ([Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism)).",
+    "raw_text": "**What it says.** The Assyrian king's annals of the 701 BCE campaign describe captured cities and Hezekiah confined in Jerusalem. The prism does not explicitly describe a siege of Jerusalem or claim its capture ([Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism)).",
     "provenance_type": "SOURCE",
     "representation_type": "PARAPHRASE",
     "speaker": null,
@@ -761,9 +761,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_4f2f61cd7c3a8544f0d7",
-    "text": "What makes it exceptional. <cite index=\"57-1\">It gives a different perspective on these events from the Books of Kings, and some passages in 2 Kings 18–19 agree with at least a few of the claims on the prism.</cite> The prism records tribute and the shutting-up, and does not claim Jerusalem was taken. 2 Kings says the siege lifted. Two hostile sources, one event, compatible facts, incompatible explanations.",
-    "raw_text": "**What makes it exceptional.** <cite index=\"57-1\">It gives a different perspective on these events from the Books of Kings, and some passages in 2 Kings 18–19 agree with at least a few of the claims on the prism.</cite> The prism records tribute and the shutting-up, and does **not** claim Jerusalem was taken. 2 Kings says the siege lifted. Two hostile sources, one event, compatible facts, incompatible explanations.",
+    "id": "rk_c344f71fae1fb223105f",
+    "text": "What makes it exceptional. <cite index=\"57-1\">It gives a different perspective on these events from the Books of Kings, and some passages in 2 Kings 18–19 agree with at least a few of the claims on the prism.</cite> The prism records tribute and confinement. [2 Kings 18](https://bible.usccb.org/bible/2kings/18) also reports tribute; [2 Kings 19](https://bible.usccb.org/bible/2kings/19) describes divine deliverance. The sources corroborate the campaign while differing in details and explanations.",
+    "raw_text": "**What makes it exceptional.** <cite index=\"57-1\">It gives a different perspective on these events from the Books of Kings, and some passages in 2 Kings 18–19 agree with at least a few of the claims on the prism.</cite> The prism records tribute and confinement. [2 Kings 18](https://bible.usccb.org/bible/2kings/18) also reports tribute; [2 Kings 19](https://bible.usccb.org/bible/2kings/19) describes divine deliverance. The sources corroborate the campaign while differing in details and explanations.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -793,11 +793,11 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_a0c0311e415732022655",
-    "text": "This is the best-corroborated event in the Hebrew Bible.  Give that corroboration its full weight while keeping historical agreement separate from theological explanation.",
-    "raw_text": "**This is the best-corroborated event in the Hebrew Bible.** ⟨INFERENCE — a judgement about relative strength, not a quoted finding⟩ Give that corroboration its full weight while keeping historical agreement separate from theological explanation.",
+    "id": "rk_1b23373242b1cd9fdac4",
+    "text": "The 701 BCE campaign against Judah is well corroborated. This corroboration concerns the historical campaign, not independent confirmation of every detail or theological explanation.",
+    "raw_text": "**The 701 BCE campaign against Judah is well corroborated.** This corroboration concerns the historical campaign, not independent confirmation of every detail or theological explanation.",
     "provenance_type": "CLAUDE",
-    "representation_type": "INFERENCE",
+    "representation_type": "SUMMARY",
     "speaker": "Claude",
     "topics": [
       "Sources & Primary Texts",
@@ -816,10 +816,10 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "related_ids": [],
     "tags": [],
     "citation": null,
-    "attribution_confidence": "PROVEN",
+    "attribution_confidence": "DOCUMENT_DEFAULT",
     "attribution_evidence": {
-      "method": "explicit_marker",
-      "value": "⟨INFERENCE — a judgement about relative strength, not a quoted finding⟩"
+      "method": "document_provenance",
+      "value": "Sources & Primary Texts provenance explicitly states the document was written by Claude; interpretation of what sources establish is Claude's reading unless separately marked."
     },
     "review_required": false,
     "parser_version": "1.2.0"
