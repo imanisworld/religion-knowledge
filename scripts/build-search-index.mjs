@@ -78,7 +78,18 @@ function extractSections(html, filename, docTitle) {
     const nextPos = headings[i + 1]?.pos ?? html.length;
     const body = html.slice(h.end, nextPos);
     // Skip the section if it's mostly nav/metadata (< 30 chars of body text)
-    const current = currentConclusionText(body, stripHtml);
+    // Reviewed Study Notes carry-forward corrections have a leading current reading and a retained audit.
+    // Scope this to explicit reviewed sections; never infer that all legacy audits supersede all prose.
+    const reviewedStudyNote = filename === 'master-notes.html' && ['s3-2', 's3-6'].includes(h.id);
+    let studyCurrent = null;
+    if (reviewedStudyNote) {
+      const auditStart = body.indexOf('<details class="audit"');
+      if (auditStart < 0 || !body.slice(0, auditStart).includes('<strong>Current reading (4 December 2026).</strong>')) {
+        throw new Error('Study Notes current reading mapping requires review: ' + h.id);
+      }
+      studyCurrent = stripHtml(body.slice(0, auditStart));
+    }
+    const current = studyCurrent ?? currentConclusionText(body, stripHtml);
     const text = current ?? stripHtml(body);
     if (text.length < 30) continue;
     entries.push({
@@ -87,7 +98,7 @@ function extractSections(html, filename, docTitle) {
       title: h.title,
       text: text.slice(0, 600),
       flag: current !== null,
-      ...(current !== null ? { correctionStatus: currentConclusionStatus(body) } : {}),
+      ...(current !== null ? { correctionStatus: reviewedStudyNote ? 'current-corrected' : currentConclusionStatus(body) } : {}),
     });
   }
   return entries;

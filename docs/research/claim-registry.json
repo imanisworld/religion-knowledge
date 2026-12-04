@@ -8385,5 +8385,147 @@
         }
       ]
     }
+  },
+  {
+    "claim_id": "MN-JER-001",
+    "claim_text": "Jeremiah 21:8–10 offers survival to those who surrender; Jeremiah 27:6–11 calls for temporary submission to Babylon and anticipates its dominance ending.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Jeremiah 21:8–10, NRSVue",
+        "locator": "https://www.biblegateway.com/passage/?search=Jeremiah+21%3A8-10&version=NRSVUE"
+      },
+      {
+        "source": "Jeremiah 27:6–11, NABRE",
+        "locator": "https://bible.usccb.org/bible/jeremiah/27"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded translated-text review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s3-2"
+      }
+    ],
+    "notes": "English translations read; no Hebrew collation or historical verification of fulfillment.",
+    "counterargument": "The sequence in these passages does not establish that every statement in Jeremiah is mutually consistent.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Received English passages, conditional survival and succession of events.",
+      "limitations": "English translations read; no Hebrew collation or historical verification of fulfillment.",
+      "competing_views": "The sequence in these passages does not establish that every statement in Jeremiah is mutually consistent.",
+      "reviewer": "AI-assisted bounded translated-text review; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Jeremiah 21:8–10, NRSVue; https://www.biblegateway.com/passage/?search=Jeremiah+21%3A8-10&version=NRSVUE"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Jeremiah 27:6–11, NABRE; https://bible.usccb.org/bible/jeremiah/27"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "MN-JER-002",
+    "claim_text": "Jeremiah 31:31–34 addresses Israel and Judah in a covenant-renewal promise, and Hebrews 8:6–13 quotes that passage in its argument for Jesus as mediator.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Jeremiah 31:31–34, NABRE",
+        "locator": "https://bible.usccb.org/bible/jeremiah/31"
+      },
+      {
+        "source": "Hebrews 8:6–13, NABRE",
+        "locator": "https://bible.usccb.org/bible/hebrews/8"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded translated-text review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s3-2"
+      }
+    ],
+    "notes": "No original-language collation or independent dating study; chronology carries forward the existing Observations §12.2 audit.",
+    "counterargument": "The presence of a quotation establishes textual reuse, not the theological validity of its application or the date of all later doctrines.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Named recipients and explicit later quotation in the received English passages.",
+      "limitations": "No original-language collation or independent dating study; chronology carries forward the existing Observations §12.2 audit.",
+      "competing_views": "The presence of a quotation establishes textual reuse, not the theological validity of its application or the date of all later doctrines.",
+      "reviewer": "AI-assisted bounded translated-text review; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Jeremiah 31:31–34, NABRE; https://bible.usccb.org/bible/jeremiah/31"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Hebrews 8:6–13, NABRE; https://bible.usccb.org/bible/hebrews/8"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "MN-MIC-001",
+    "claim_text": "Micah 6:6–8 contrasts escalating offerings with justice, kindness and humility before God.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Micah 6:1–8, NRSVue",
+        "locator": "https://www.biblegateway.com/passage/?search=Micah+6%3A1-8%2CAmos+5%3A14-24&version=NRSVUE"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded translated-text review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s3-6"
+      }
+    ],
+    "notes": "English passage read; no full scholarly monographs, Hebrew collation or consensus survey performed.",
+    "counterargument": "Interpreters debate the wider relationship to ritual law; ethical emphasis alone does not prove abolition of the entire ritual system.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Literary contrast in the received English passage.",
+      "limitations": "English passage read; no full scholarly monographs, Hebrew collation or consensus survey performed.",
+      "competing_views": "Interpreters debate the wider relationship to ritual law; ethical emphasis alone does not prove abolition of the entire ritual system.",
+      "reviewer": "AI-assisted bounded translated-text review; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Micah 6:1–8, NRSVue; https://www.biblegateway.com/passage/?search=Micah+6%3A1-8%2CAmos+5%3A14-24&version=NRSVUE"
+        }
+      ]
+    }
   }
 ]
