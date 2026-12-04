@@ -252,11 +252,43 @@ Bizarre visions (eating scrolls, cooking food over dung, lying on his side for 3
 
 ### 3.4 Amos
 
+**Current reading (4 December 2026).** Amos 5:7–15 condemns economic oppression and corruption in adjudication. Verses 21–24 reject the audience's worship and emphasize justice and righteousness. That is a substantial ethical critique, but it does not alone establish abolition of all ritual. Reading Amos as particularly important for ethical analysis is a study preference, not a measured ranking of prophetic books. Carry forward the Observations §12.10 distinction between ethical priority and rejection of ritual; the earlier note about King's reception of Amos remains part of the reading history.
+
+#### ⚑ AUDIT — Amos: justice and worship
+
+`CHECKED 4 DEC 2026`
+
+**AS RECORDED:**
+
 Most important book in the minor prophets for ethical analysis. Rare social justice focus: explicitly condemns economic oppression, rich exploiting poor, corrupt courts, luxury while poor suffer. Amos 5:21-24 — God 'hates and despises' Israel's feasts, takes no delight in assemblies, won't accept offerings or worship music. What God wants instead: 'let justice roll down like waters, and righteousness like an ever-flowing stream.' MLK quoted this in the March on Washington.
+
+**STATUS: Overstated** — see the current reading. Earlier wording and dated audits remain historical records, not current conclusions.
+
+**AUDIT** — [Amos 5:7–24, NABRE](https://bible.usccb.org/bible/amos/5), including the translation's note on 5:21–27, opened. [Stanford King Institute, I Have a Dream](https://kinginstitute.stanford.edu/i-have-dream), contextual account opened; the Institute discusses the Amos language in King's earlier 1963 address. No exhaustive prophetic comparison or direct speech transcript check.
+
+**CORRECTED:** *Amos 5:7–15 condemns economic oppression and corruption in adjudication. Verses 21–24 reject the audience's worship and emphasize justice and righteousness. That is a substantial ethical critique, but it does not alone establish abolition of all ritual. Reading Amos as particularly important for ethical analysis is a study preference, not a measured ranking of prophetic books. Carry forward the Observations §12.10 distinction between ethical priority and rejection of ritual; the earlier note about King's reception of Amos remains part of the reading history.*
+
+---
 
 ### 3.5 Jonah
 
+**Current reading (4 December 2026).** Jonah 3:5–10 narrates Nineveh's repentance and God's withdrawal of threatened punishment. In chapter 4, Jonah resents this mercy, and God responds by expressing concern for the city's people and animals. Nineveh is a city, not identical to the entire Assyrian empire. The story invites questions about hostility toward outsiders and divine compassion; a claim that Jonah is the most universalist biblical book would require a comparative definition and evidence. The narrative is not independent confirmation that the events occurred.
+
+#### ⚑ AUDIT — Jonah: narrative setting and divine mercy
+
+`CHECKED 4 DEC 2026`
+
+**AS RECORDED:**
+
 Satirical. God shows mercy to Nineveh — the Assyrian empire that destroyed Israel. When the city repents, God spares them. God's final words: 'should I not care about 120,000 people?' The book critiques Jonah's nationalism as petty and contradicts the dominant nationalist violence theology of the other prophets. Most universalist book in the OT.
+
+**STATUS: Overstated** — see the current reading. Earlier wording and dated audits remain historical records, not current conclusions.
+
+**AUDIT** — [Jonah 3](https://bible.usccb.org/bible/jonah/3) and [Jonah 4](https://bible.usccb.org/bible/jonah/4), NABRE English text opened. Genre, date and historical relation to Assyria's conquest of Israel remain separate questions.
+
+**CORRECTED:** *Jonah 3:5–10 narrates Nineveh's repentance and God's withdrawal of threatened punishment. In chapter 4, Jonah resents this mercy, and God responds by expressing concern for the city's people and animals. Nineveh is a city, not identical to the entire Assyrian empire. The story invites questions about hostility toward outsiders and divine compassion; a claim that Jonah is the most universalist biblical book would require a comparative definition and evidence. The narrative is not independent confirmation that the events occurred.*
+
+---
 
 ### 3.6 Micah
 
@@ -671,13 +703,45 @@ What Jesus actually says vs. what Paul builds: these are frequently in tension. 
 
 ## 8. John — The Theological Blueprint
 
+**Current reading (4 December 2026).** John's narrative includes references to exclusion from synagogues. J. Louis Martyn's influential reconstruction connects them to the experience of a later community of Jesus-followers. This historical reconstruction is disputed: Adele Reinhartz describes her own move away from it, Martinus C. de Boer retains a version of the expulsion explanation, and Wally V. Cirafesi proposes reading the passages through the politics of ancient public assemblies. The existence, composition and experiences of a particular Johannine community cannot be inferred as settled facts from the narrative alone.
+
+#### ⚑ AUDIT — John: community reconstruction is disputed
+
+`CHECKED 4 DEC 2026`
+
+**AS RECORDED:**
+
 Latest Gospel (~90-100 CE). Written after the Jesus community has been expelled from synagogues — the Greek word aposynagogos (expelled) appears only in John. That social wound is baked into the entire text.
 
+**STATUS: Overstated** — see the current reading. Earlier wording and dated audits remain historical records, not current conclusions.
+
+**AUDIT** — [Reinhartz, 2018 retrospective](https://www.ancientjewreview.com/read/2018/2/24/reflections-on-my-journey-with-john-a-retrospective-from-adele-reinhartz), her own account opened; [de Boer, NTS 66 (2020), 367–391](https://doi.org/10.1017/S0028688519000535), publisher abstract; [Cirafesi, JBL 142 (2023), 677–697](https://doi.org/10.15699/jbl.1424.2023.7), university repository abstract opened. Full monographs and journal articles not independently read.
+
+**CORRECTED:** *John's narrative includes references to exclusion from synagogues. J. Louis Martyn's influential reconstruction connects them to the experience of a later community of Jesus-followers. This historical reconstruction is disputed: Adele Reinhartz describes her own move away from it, Martinus C. de Boer retains a version of the expulsion explanation, and Wally V. Cirafesi proposes reading the passages through the politics of ancient public assemblies. The existence, composition and experiences of a particular Johannine community cannot be inferred as settled facts from the narrative alone.*
+
+---
+
 ### 8.1 What John is doing differently
+
+**Current reading (4 December 2026).** John contains extended discourses and figurative teaching. John 10:1–6 presents the shepherd and sheepfold discourse and identifies it as a figure of speech. Whether it is called a parable depends on the literary definition; a categorical statement that John contains no figurative or parabolic teaching is misleading. The earlier note's comparison of narrative and cosmological layers is a project interpretation. The purpose and prior beliefs of the intended audience, and comparisons with the other Gospels, require separate evidence.
+
+#### ⚑ AUDIT — John's figurative teaching and literary interpretation
+
+`CHECKED 4 DEC 2026`
+
+**AS RECORDED:**
 
 ⟨INFERENCE⟩ John collapses three time frames simultaneously: what Jesus is doing in the story, its cosmic eternal meaning, and what it means for John's community right now. This creates the slippery, layered feeling — you're not imagining it. The other Gospels stay in narrative time. John lives in eternity and narrative at once.
 
 Jesus in John doesn't teach in parables. He gives long theological monologues. ⟨INFERENCE⟩ That's because John's community already believes the conclusion — Jesus is God — and the Gospel is constructing the argument backward. Explanation dressed as story.
+
+**STATUS: Overstated** — see the current reading. Earlier wording and dated audits remain historical records, not current conclusions.
+
+**AUDIT** — [John 10:1–6, NABRE](https://bible.usccb.org/bible/john/10), English passage opened. No Greek terminology or exhaustive Synoptic genre comparison.
+
+**CORRECTED:** *John contains extended discourses and figurative teaching. John 10:1–6 presents the shepherd and sheepfold discourse and identifies it as a figure of speech. Whether it is called a parable depends on the literary definition; a categorical statement that John contains no figurative or parabolic teaching is misleading. The earlier note's comparison of narrative and cosmological layers is a project interpretation. The purpose and prior beliefs of the intended audience, and comparisons with the other Gospels, require separate evidence.*
+
+---
 
 ### 8.2 The 'I Am' statements
 
@@ -695,7 +759,21 @@ Jesus feeds 5,000 then pivots: I am the bread, eat my flesh, drink my blood for 
 
 ### 8.5 John's antisemitism problem
 
+**Current reading (4 December 2026).** John's polemic about Jews and Jewish authorities raises important ethical and historical questions. Distinguish the referents of particular passages, the author's proposed rhetorical aims, and later uses of the text. Do not assign collective guilt to Jewish people. As already recognized in the earlier audit, the expulsion reconstruction is contested; Reinhartz's own retrospective describes a proposed rhetorical separation rather than treating a pre-existing expelled community as established. This does not remove the ethical concerns about the language or its reception. Specific historical causal claims about persecution, comparative frequency of citations and translation choices still need their own evidence. See the current reading at §8.
+
+#### ⚑ AUDIT — John: rhetoric, audience and reception
+
+`CHECKED 4 DEC 2026`
+
+**AS RECORDED:**
+
 'You are of your father the devil' — Jesus to Jewish leaders, John 8:44. 'The Jews' are treated as a category separate from and opposed to Jesus, despite Jesus being Jewish. This is a community processing its synagogue expulsion by demonizing the people who expelled them. This language becomes the theological foundation for centuries of Christian antisemitism — pogroms, expulsions, and the cultural soil that enabled the Holocaust. Scholars draw this line directly.
+
+**STATUS: Overstated** — see the current reading. Earlier wording and dated audits remain historical records, not current conclusions.
+
+**AUDIT** — [Reinhartz, 2018 retrospective](https://www.ancientjewreview.com/read/2018/2/24/reflections-on-my-journey-with-john-a-retrospective-from-adele-reinhartz), discussion of her revised hypothesis opened; competing positions in §8. Prior audit and named arguments preserved, not independently reverified in full. No reception-history survey completed.
+
+**CORRECTED:** *John's polemic about Jews and Jewish authorities raises important ethical and historical questions. Distinguish the referents of particular passages, the author's proposed rhetorical aims, and later uses of the text. Do not assign collective guilt to Jewish people. As already recognized in the earlier audit, the expulsion reconstruction is contested; Reinhartz's own retrospective describes a proposed rhetorical separation rather than treating a pre-existing expelled community as established. This does not remove the ethical concerns about the language or its reception. Specific historical causal claims about persecution, comparative frequency of citations and translation choices still need their own evidence. See the current reading at §8.*
 
 #### ⚑ AUDIT — "John Is Textually Antisemitic"
 
@@ -731,9 +809,23 @@ I flagged this as likely overstated, assuming the *Ioudaioi* = "Judeans" transla
 
 ### 8.6 The delay of the parousia — John's solution
 
+**Current reading (4 December 2026).** John 5:24–25 presents eternal life as a present reality, while 5:28–29 describes a future resurrection and judgment. John's eschatology therefore cannot be reduced to elimination of future expectation. The interpretation of Mark 13:30 and Matthew 16:28 remains disputed (carry forward Observations §12.4); whether delayed expectations drove John's theology is a separate causal hypothesis, not a conclusion demonstrated by these verses. Keep the earlier proposed explanation and moral questions as historical project interpretations, alongside the competing accounts.
+
+#### ⚑ AUDIT — John: present and future eschatology
+
+`CHECKED 4 DEC 2026`
+
+**AS RECORDED:**
+
 Mark 13:30 — 'this generation will not pass away until all these things take place.' Matthew 16:28 — some standing here won't taste death before the Son of Man comes. These are specific claims with deadlines that passed. The early church expected the end imminently. Then people died. Jesus didn't return.
 
 John's solution: shift from future apocalyptic to present mystical. Eternal life is available NOW through belief (John 5:24 — already 'passed from death to life,' past tense). You don't wait for the kingdom — you ingest it weekly in the Eucharist. Crisis absorbed into sustainable ritual. This is why John feels so different from Mark — it's a later community's theological revision of a failed timeline.
+
+**STATUS: Overstated** — see the current reading. Earlier wording and dated audits remain historical records, not current conclusions.
+
+**AUDIT** — [John 5:24–29, NABRE](https://bible.usccb.org/bible/john/5), English text opened. Reuse existing Observations §12.4 and earlier audit; no new full-text review of the named historical theories.
+
+**CORRECTED:** *John 5:24–25 presents eternal life as a present reality, while 5:28–29 describes a future resurrection and judgment. John's eschatology therefore cannot be reduced to elimination of future expectation. The interpretation of Mark 13:30 and Matthew 16:28 remains disputed (carry forward Observations §12.4); whether delayed expectations drove John's theology is a separate causal hypothesis, not a conclusion demonstrated by these verses. Keep the earlier proposed explanation and moral questions as historical project interpretations, alongside the competing accounts.*
 
 #### ⚑ AUDIT — Is the Parousia Delay Actually the Cause?
 
@@ -1016,9 +1108,25 @@ Deuteronomy's treaty structure breaks into six elements that parallel ancient Ne
 
 ### 9.6.5 The Theological Engine: Deuteronomy 28
 
+**Current reading (4 December 2026).** Deuteronomy 28 sets out blessings for obedience and curses for disobedience. The covenant framework also includes restoration and compassion: Deuteronomy 30:1–6 envisages a return after dispersion, restoration and circumcision of the heart. Read the two chapters together rather than reduce the covenant to punishment. Similarities between curse imagery and later narratives are evidence to evaluate in the composition debate, not proof of an exact redaction date or independent historical fulfillment. Use 587/586 BCE for the disputed year of Jerusalem's destruction, consistent with the existing historical correction.
+
+#### ⚑ AUDIT — Deuteronomy: covenant curses and restoration
+
+`CHECKED 4 DEC 2026`
+
+**AS RECORDED:**
+
 Deuteronomy 28 is the explicit statement of what §1.2 of these notes calls the transactional covenant model. Verses 1–14: obey and you will be exalted above all nations, blessed in city and field, victorious over enemies. Verses 15–68: disobey and you will be struck with disease, defeated, scattered, driven to cannibalism during siege, sold as slaves, and exiled — no one will buy you.
 
 ⟨INFERENCE⟩ The curse list is longer, more vivid, and more specific than the blessing list — and its specificity is significant. The curses describe what *actually happened* to Israel: siege, cannibalism (fulfilled at 2 Kings 6:28–29), exile, enslavement among foreign nations. Read from the far side of 586 BCE, Deuteronomy 28 reads less like a prospective warning than a retrospective map of the disaster — specific enough to have been shaped by knowledge of the events. **Patrick D. Miller** [CRITICAL], *Deuteronomy* (Interpretation, John Knox Press, 1990), treats the curses as covenant-enforcement language in the ANE treaty tradition, which is formally accurate — but the exilic redaction question remains live even within that framework.
+
+**STATUS: Overstated** — see the current reading. Earlier wording and dated audits remain historical records, not current conclusions.
+
+**AUDIT** — [Deuteronomy 30:1–6, NABRE](https://bible.usccb.org/bible/deuteronomy/30), English passage opened. Deuteronomy 28 discussion and historical chronology carried forward from previous audit; original Hebrew, treaty corpus and exact composition dates not newly verified.
+
+**CORRECTED:** *Deuteronomy 28 sets out blessings for obedience and curses for disobedience. The covenant framework also includes restoration and compassion: Deuteronomy 30:1–6 envisages a return after dispersion, restoration and circumcision of the heart. Read the two chapters together rather than reduce the covenant to punishment. Similarities between curse imagery and later narratives are evidence to evaluate in the composition debate, not proof of an exact redaction date or independent historical fulfillment. Use 587/586 BCE for the disputed year of Jerusalem's destruction, consistent with the existing historical correction.*
+
+---
 
 ### 9.6.6 Key Passages
 
