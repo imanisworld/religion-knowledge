@@ -20,6 +20,8 @@
 
 **Chapter 15 reading handoff (4 Dec 2026):** Added comparative resurrection and immortality research to the existing Corinthians queue, including Greek and Jewish precedents, Paul's conditional resurrection argument, transformed bodies and named scholarly leads (Endsjø, Cook, Wright). Bibliographic and passage verification remains pending; distinguish distinct ancient concepts and avoid inferring direct borrowing from parallels. Reuse the prophecy and chronology work. No public content or claim-status changes.
 
+**2 Corinthians reading handoff (4 Dec 2026):** Added cross-scriptural comparisons (Paul versus earlier Jewish texts and Gospel Jesus traditions; other NT versus Hebrew Bible) and an epistemology research task on belief, knowledge, trust, conviction and responsibility for unbelief. Begin with Exodus 34 and 2 Corinthians 3–4, including supersessionism and authority scholarship, then extend within existing Study Notes/Law & Covenant/Prophecy Audit work. Plato, Teresa Morgan and doxastic voluntarism scholarship are starting leads; compare strong competing historical and theological interpretations. Distinguish direct textual conflicts from context-dependent differences and later harmonizations, and distinguish direct choice of belief from indirect influence. No new findings promoted or public content changed; carry forward both queue additions during concurrent reconciliation.
+
 ---
 
 ## Research accuracy audit checkpoint — 4 December 2026 (US Eastern)
