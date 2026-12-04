@@ -4,6 +4,21 @@
 
 This lists **work still open**, not a request to reopen deployed fixes. Review the current `main` before each branch; respect the general research consolidation freeze and the narrow, separately authorized releases. GitHub workflow success does **not** substitute for manual visual review or historical source verification.
 
+## Research accuracy audit — carry-forward queue (4 December 2026)
+
+Completed audit passes (do not restart the same review):
+
+- [x] Pass 01 — canonical registry recount and four historical foundations findings: [#258](https://github.com/imanisworld/religion-knowledge/issues/258).
+- [x] Pass 02 — targeted Historical Framework chronology/archaeology review and eight correction items: [#259](https://github.com/imanisworld/religion-knowledge/issues/259).
+- [x] Pass 03 — targeted witnesses/manuscripts/canon/comparative history review and reasoning findings: [#260](https://github.com/imanisworld/religion-knowledge/issues/260).
+
+Remaining work (not yet corrected or certified):
+
+- [ ] Implement bounded corrections from #258–#260, reconciling overlapping claims across source Markdown and registry; preserve existing attribution and source uncertainty. Verify sources at the level required by research governance before changing claim status. Rebuild affected reader/search/app artifacts as applicable and pass CI through a PR. Track implementation separately from audit completion; do not close issues on issue creation or search-only evidence.
+- [ ] Finish Historical Framework's unresolved gates listed in #260 and remaining chronology rows; targeted Method & Reference checks. Do not repeat the three completed targeted passes or the completed Cited Persons triage of 171 unresolved entries.
+- [ ] Audit Sources_and_Primary_Texts.md, then Translations.md, Study Notes, Observations (including legacy attribution ambiguity), The Strongest Case and remaining specialist modules. Apply symmetric standards to religious and skeptical claims; preserve personal reflections as personal, not facts.
+- [ ] For each subsequent audit or implementation batch update STATUS.md and this queue together, link evidence/issue/PR, record remaining gates and merge/CI/deployment state separately. Check current main before edits and preserve unrelated completed work, including #248 UI and existing consolidation freeze. Do not treat audit as permission to publish new research.
+
 ## Priority 0 — December website audit defects and carry-forward
 
 See [detailed findings, evidence and acceptance criteria](docs/ui/website-audit-20261204.md).
