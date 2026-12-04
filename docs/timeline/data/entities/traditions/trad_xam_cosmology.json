@@ -15,20 +15,16 @@
       "note": "No rock art panel has been securely, independently identified as depicting the Kaggen-eland narrative specifically (see trad claim on the shamanistic-interpretation dispute)."
     },
     "earliest_written_attestation": {
-      "range": {
-        "earliest": 1870,
-        "latest": 1884,
-        "precision": "DECADE"
-      },
-      "note": "Digital archive metadata records ||kabbo's September 1871 telling and |hanǂkass'o's March–April 1878 telling. These are checked dated examples, not established earliest records."
+      "range": null,
+      "note": "Digital Bleek and Lloyd catalogue records dated examples: ||kabbo, September 1871 (story 207), and |hanǂkass'o, 21 March–5 April 1878 (story 624). Earliest specific record not established."
     },
     "surviving_manuscript_date": {
       "range": {
-        "earliest": 1870,
-        "latest": 1884,
-        "precision": "DECADE"
+        "earliest": 1871,
+        "latest": 1878,
+        "precision": "YEAR"
       },
-      "note": "The digital archive catalogues 140 |xam notebooks and includes dated 1871 and 1878 records. Original folio images not inspected; broad prior 1870–1884 range remains a working collection-context estimate."
+      "note": "Digital Bleek and Lloyd catalogue dates two surviving notebook records (1871 and 1878; stories 207 and 624). Span of checked examples, not exhaustive collection date; original folios unchecked."
     },
     "estimated_composition": {
       "range": null,

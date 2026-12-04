@@ -32,13 +32,9 @@
       "note": "The Newberry Library, custodian of Ayer MS 1515, dates Ximénez's transcription and Spanish translation to approximately 1700–1715. Some catalogue summaries give a narrower 1700–1703 estimate; the broader custodian range is used rather than claiming unjustified single-year precision. This dates the surviving copy, not the origin of the K'iche' tradition."
     },
     "estimated_composition": {
-      "range": {
-        "earliest": 1554,
-        "latest": 1558,
-        "precision": "YEAR"
-      },
-      "method": "Internal genealogical evidence: the text names Pedro de Robles as the reigning \"Lord Magistrate\" of the Nihaib lineage; de Robles is documented as taking office soon after 1554. Adrián Recinos (Popol Vuh: Las antiguas historias del Quiché, Fondo de Cultura Económica, 1947) and Dennis Tedlock (Popol Vuh: The Definitive Edition, Simon & Schuster, rev. ed. 1996) both independently proposed this window from that genealogical cross-reference. This is the lost c.1554-58 alphabetic K'iche' original Ximénez later copied — what became of it after copying is unknown. The specific 1554–1558 window and underlying genealogical sources have not been independently checked in this research; retain as a working estimate.",
-      "disputed": false
+      "range": null,
+      "method": "Newberry's guide supports a probable sixteenth-century alphabetic antecedent. Earlier 1554–1558 proposal and genealogical argument attributed to Recinos and Tedlock require exact passage verification.",
+      "disputed": true
     },
     "tradition_internal_claim": {
       "range": null,

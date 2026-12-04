@@ -32,12 +32,8 @@
       "disputed": true
     },
     "tradition_internal_claim": {
-      "range": {
-        "earliest": 1111,
-        "latest": 1111,
-        "precision": "YEAR"
-      },
-      "note": "Mexica origin narratives (Aztlán departure, Huitzilopochtli-directed migration, the eagle-on-cactus omen at Tenochtitlan's founding) are preserved only in post-conquest sources and place the Aztlán departure conventionally at c. 1111 CE in later chronicles. This internal claim cannot be independently verified pre-conquest and was itself reshaped by Tlacaelel's documented mid-15th-century historical revisionism (credited, with moderate confidence, with ordering the burning of earlier codices to rewrite Mexica origin history for imperial ideology) — materially undermining the internal claim as reliable early-dating evidence."
+      "range": null,
+      "note": "Earlier notes cite a conventional 1111 CE Aztlán departure date in later chronicles; exact chronicle and passage unverified. Migration accounts and Tlacaelel historical-reform interpretation require separate source checks."
     },
     "estimated_oral_origin": {
       "range": null,
@@ -46,7 +42,7 @@
     }
   },
   "relationships": [],
-  "notes": "Category tags: polytheism is the standard classification (Huitzilopochtli/war-sun, Tlaloc/rain, Tezcatlipoca/night-fate, Quetzalcoatl/wind-knowledge, etc.), but specialists also document an elite/priestly monistic-philosophical layer (the concept of teotl, a diffuse sacred force, and the god-title Ometeotl/Tloque Nahuaque) approaching philosophical pantheism among educated elites/priests, coexisting with popular polytheism among commoners — both tags included; \"monotheism\" is explicitly rejected as a fringe/apologetic-adjacent claim not supported by mainstream Mesoamericanist consensus. The imperial-cult elevation of Huitzilopochtli functions as a practical henotheism in state-ritual context specifically, without denying other gods' existence. Contemporary Nahua communities today (millions of speakers, direct linguistic/cultural though not political descendants of the Mexica) maintain living syncretic religious practice (Catholic-plus-pre-Hispanic ritual elements, e.g. Huasteca-region paper-cutting ritual specialists with genuine apprenticeship-gated restricted knowledge) — this is modern lived Nahua practice, genealogically and cosmologically connected but discontinuous with the destroyed 1521 imperial state cult, and should not be treated as either a purely dead tradition or a direct 1:1 continuation. Distinguish the archaeological contexts and colonial manuscript production from religious origin. No new evidence for the earlier pantheism classification, Toltec transmission claim or contemporary prevalence in this batch; these remain research leads.",
+  "notes": "Templo Mayor and colonial manuscript findings are source-specific. Earlier claims about pantheism, teotl, Ometeotl, elite/commoner beliefs, Toltec transmission, imperial reforms and modern Nahua practices remain research leads. No population-wide classification or direct continuity established. Do not reproduce restricted ritual knowledge.",
   "source_links": [
     {
       "label": "Eduardo Matos Moctezuma, The Templo Mayor Museum, INAH, adapted from Obras maestras del Templo Mayor (2005)",

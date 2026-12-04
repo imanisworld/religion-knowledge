@@ -35,7 +35,7 @@ test('dating fields describe types of evidence and never create fake founding da
   assert.match(html, /Estimated oral antecedents/);
   assert.match(html, /Tradition-internal account/);
   assert.match(html, /Date not established/);
-  assert.doesNotMatch(html, /A source-specific summary of beliefs and practices has not yet been independently checked/);
+  assert.doesNotMatch(html, /No source-linked finding has been attached/);
   assert.match(html, /A full source-checked account of ceremonies and continuity remains/);
   assert.match(html, /Open supporting source ↗/);
   assert.match(html, /relationship requires its own evidence review/);
@@ -152,4 +152,14 @@ test('all 27 profiles now have bounded source-linked evidence; registry provenan
  }
  for (const id of ["trad_anangu_tjukurpa","trad_arrernte_altyerre","trad_warlpiri_jukurrpa","trad_tiwi_pukumani","trad_yolngu_wangarr","trad_tasmanian_aboriginal_religion","trad_dine_bahane","trad_juhoansi_trance_healing"]) assert.equal(byId.get(id).dating.earliest_written_attestation.range,null);
  assert.equal(byId.get('trad_tiwi_pukumani').dating.estimated_oral_origin.range,null);
+});
+
+
+test('release audit separates source scope from unreviewed historical leads', () => {
+ const byId=new Map(profiles.map(p=>[p.id,p]));
+ for(const [id,field] of [["trad_akan_traditional_religion","surviving_manuscript_date"],["trad_aksumite_paganism","earliest_archaeological_evidence"],["trad_aksumite_paganism","earliest_written_attestation"],["trad_antonianism","earliest_written_attestation"],["trad_kiche_maya_religion","estimated_composition"],["trad_kongo_christianity","earliest_written_attestation"],["trad_kongo_christianity","surviving_manuscript_date"],["trad_mexica_religion","tradition_internal_claim"],["trad_xam_cosmology","earliest_written_attestation"]]) assert.equal(byId.get(id).dating[field].range,null,id+' '+field);
+ assert.deepEqual(byId.get('trad_xam_cosmology').dating.surviving_manuscript_date.range,{earliest:1871,latest:1878,precision:'YEAR'});
+ assert.match(html,/Provisional research labels/);
+ assert.match(html,/Read unreviewed research leads/);
+ assert.match(html,/Independent historical and community review remains outstanding/);
 });

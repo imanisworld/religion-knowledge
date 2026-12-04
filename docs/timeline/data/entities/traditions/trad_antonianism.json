@@ -16,12 +16,8 @@
       "note": null
     },
     "earliest_written_attestation": {
-      "range": {
-        "earliest": 1704,
-        "latest": 1706,
-        "precision": "YEAR"
-      },
-      "note": "Historical accounts of 1704–1706 rely heavily on Capuchin missionary testimony, especially Bernardo da Gallo and Lorenzo da Lucca. Exact original texts, dates and comprehensive surviving source inventory have not been checked in this batch."
+      "range": null,
+      "note": "1704–1706 dates the movement's historical events. Original Capuchin testimony dates and earliest written witness remain unchecked."
     },
     "surviving_manuscript_date": {
       "range": null,
