@@ -4,11 +4,24 @@ on:
     branches: [dev]
     paths:
       - '**.html'
-      - '**.md'
+      - '*.md'
+      - '!STATUS.md'
+      - '!TODO.md'
+      - '!CLAUDE.md'
+      - '!AGENTS.md'
+      - '!README.md'
       - 'research/**'
+      - 'docs/timeline/data/**'
+      - 'docs/research/traditions/**'
+      - 'package-lock.json'
+      - 'package.json'
+      - '.node-version'
       - 'scripts/build-*.mjs'
       - 'scripts/audit-site-quality.py'
       - '.github/workflows/audit-external-links.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '35 12 * * 1'
 permissions:
   contents: read
 concurrency:
@@ -19,18 +32,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+          ref: ${{ github.event_name == 'push' && github.sha || 'dev' }}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: '22'
+          node-version-file: '.node-version'
+          check-latest: true
           cache: npm
       - run: npm ci
       - run: npm run build:reader-site
       - name: Inventory and verify all public HTTP targets with bounded concurrency
         run: python3 scripts/audit-site-quality.py --network --limit 0 --output dist/site-quality-network.json
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: ${{ always() }}
         with:
           name: external-source-link-report
