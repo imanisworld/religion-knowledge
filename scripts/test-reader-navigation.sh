@@ -33,10 +33,12 @@ setTimeout(() => {
         (child.textContent || '').trim().length > 16));
     const heading = active[0]?.querySelector('h1,h2,h3');
     const aboutOk = !!about?.querySelector('#sec-intro');
+    const titleSpacingOk = !!select && [...select.options].every(option =>
+      !/^§\\d+(?:\\.\\d+)*[A-Za-z]/.test(option.textContent.trim()));
     const firstOk = active.length === 1 && !!heading &&
       select && select.value === '0' &&
       !/Introduction/i.test(select.options[0].textContent) &&
-      chapters.length >= 3 && blanks.length === 0 && aboutOk && compactNavOk;
+      chapters.length >= 3 && blanks.length === 0 && aboutOk && compactNavOk && titleSpacingOk;
     let navOk = false;
     if (firstOk) {
       const old = select.value;
@@ -84,7 +86,7 @@ setTimeout(() => {
       (firstOk && navOk && hashOk && laptopOk && singleCurrent && dockOk && auditOk) ? 'pass' : 'fail';
     document.body.dataset.readerTopicDetail = JSON.stringify({
       chapters:chapters.length,blank:blanks.map(s => s.id).slice(0,8),
-      firstOk,navOk,hashOk,laptopOk,singleCurrent,dockOk,auditOk,compactNavOk,viewport:[innerWidth,innerHeight]
+      firstOk,navOk,hashOk,laptopOk,singleCurrent,dockOk,auditOk,compactNavOk,titleSpacingOk,viewport:[innerWidth,innerHeight]
     });
   } catch (error) {
     document.body.dataset.readerTopicSmoke = 'fail';
