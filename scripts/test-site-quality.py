@@ -41,6 +41,8 @@ class QualityTest(unittest.TestCase):
             self.assertEqual(report["network"][0]["priorReview"]["status"],"independent-access")
     def test_markdown_url_delimiter(self):
         self.assertEqual(audit.clean_url("https://example.org/work_(edition))."),"https://example.org/work_(edition)")
+        self.assertEqual(audit.clean_url("https://bible.usccb.org/bible/1corinthians/15)**"),"https://bible.usccb.org/bible/1corinthians/15")
+        self.assertEqual(audit.clean_url("https://example.org/work_(edition))**"),"https://example.org/work_(edition)")
 
 if __name__=="__main__":
     unittest.main()

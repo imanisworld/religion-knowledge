@@ -6,6 +6,8 @@ Provenance is a hard data-integrity requirement. The application must never pres
 
 The uploaded corpus already uses explicit provenance markers including `⟨YOURS⟩`, `⟨DOCUMENTED⟩`, and `⟨INFERENCE⟩`. Those markers are source evidence and must be preserved.
 
+New AI-authored editorial reasoning may use the explicit `⟨INFERENCE — ChatGPT⟩` marker. Preserve the older unsuffixed `⟨INFERENCE⟩` convention as Claude-authored; the two must not be conflated. A paragraph containing both requires attribution review. This is an authorship marker, not evidence of historical accuracy or owner endorsement.
+
 Older sections that explicitly predate the convention or are described as mixed must remain `REVIEW_REQUIRED`; ownership must not be reconstructed from writing style.
 
 ## Normalized provenance types
