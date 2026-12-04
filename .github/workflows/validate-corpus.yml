@@ -17,7 +17,7 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 13
     steps:
       - name: Checkout exact commit
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -140,6 +140,7 @@ jobs:
       - name: Audit rendered editorial candidates and every Search destination
         run: |
           python3 scripts/test-site-quality.py
+          bash -n scripts/capture-review-screenshots.sh
           python3 scripts/audit-site-quality.py
           node --test tests/search-destinations.test.mjs
       - name: Preserve site quality inventory for dev review
@@ -174,4 +175,18 @@ jobs:
           name: dev-reader-site-${{ github.sha }}
           path: dist/reader-site/
           if-no-files-found: error
+          retention-days: 7
+
+      - name: Capture representative pages for human visual review
+        if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/dev' }}
+        timeout-minutes: 3
+        run: bash scripts/capture-review-screenshots.sh
+
+      - name: Preserve visual review samples
+        if: ${{ always() && github.event_name == 'push' && github.ref == 'refs/heads/dev' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: dev-visual-review-${{ github.sha }}
+          path: dist/visual-review/
+          if-no-files-found: ignore
           retention-days: 7
