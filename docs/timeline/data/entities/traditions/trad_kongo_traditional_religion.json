@@ -9,26 +9,18 @@
     "Central Africa"
   ],
   "dating": {
-    "dating_summary": "Nearly everything popularly stated about \"precolonial Kongo religion\" is actually late-19th/early-20th-century ethnography (the Laman manuscript collection, c. 1915, written by Protestant converts) or the missionary-syncretic vocabulary retrojected backward; treat pre-1483 Kongo religious content as substantially reconstructed, not directly documented.",
+    "dating_summary": "Historical reconstructions of pre-contact Kongo religious practices draw on later ethnographic writing, indigenous-language manuscripts and material objects. The surviving evidence documents distinct local traditions and changing meanings of religious terms. Precise origins remain unresolved.",
     "earliest_archaeological_evidence": {
       "range": null,
-      "note": "The Kongo Kingdom's traditional founding (Lukeni lua Nimi, c. 1390) rests on genealogical/oral reconstruction, not archaeology; no specific dated excavated site for pre-contact religious material culture was verified in this research pass."
+      "note": "No excavated pre-contact object was verified. The Met dates Mangaaka object 2008.30 to c.1880–1900; this documents later material practice in a particular region."
     },
     "earliest_written_attestation": {
-      "range": {
-        "earliest": 1483,
-        "latest": 1491,
-        "precision": "DECADE"
-      },
-      "note": "Portuguese contact from 1483 (Diogo Cão); these are external/colonial observer accounts, not Kongo-authored texts, and post-date any actual founding of the religious system by an unknown span."
+      "range": null,
+      "note": "Portuguese contact in the late fifteenth century provides a historical context for European accounts. No exact 1483–1491 passage attesting the named religious system was verified; the prior range is retained here as a research lead."
     },
     "surviving_manuscript_date": {
-      "range": {
-        "earliest": 1915,
-        "latest": 1915,
-        "precision": "YEAR"
-      },
-      "note": "Karl Laman's ~10,000-page manuscript collection from Protestant converts, c. 1915 — over 400 years after first European contact, and already shaped by the missionary encounter."
+      "range": null,
+      "note": "MacGaffey (2022) describes indigenous-language manuscripts from the beginning of the colonial period. The Laman collection's previous c.1915 point date, manuscript identifiers and individual dates have not been verified."
     },
     "estimated_composition": {
       "range": null,
@@ -41,10 +33,44 @@
     },
     "estimated_oral_origin": {
       "range": null,
-      "method": "Jan Vansina's comparative-historical-linguistics/Bantu-expansion dating places the general ancestor-veneration/nkisi-type cultural substrate as considerably older than the Kongo kingdom itself, plausibly first-millennium-CE Bantu-speaking Central Africa — a linguistic-reconstruction inference, not a hard date.",
+      "method": "Earlier linguistic reconstruction proposals are research leads. No specific origin date for the named system has been established.",
       "confidence": "LOW"
     }
   },
   "relationships": [],
-  "notes": "DISPUTED: whether Nzambi a Mpungu was originally a benevolent creator/sky-father (older ethnographic synthesis, e.g. Fu-Kiau) or originally a personification of death, with the life/creation valence instead carried by bisimbi (chthonic land/water spirit forces) — per Wyatt MacGaffey, \"Precolonial Beliefs in God, Nzambi, and Chthonic Beings: Evidence from Kongo Texts,\" Journal of Religion in Africa 52(1-2), 2022, using the Laman manuscripts. See claim_nzambi_meaning_disputed. \"Fetish\" (from Portuguese feitiço) is a documented colonial mistranslation of nkisi/minkisi — MacGaffey, \"Fetishism Revisited: Kongo Nkisi in Sociological Perspective,\" Africa journal."
+  "notes": "MacGaffey's 2022 abstract proposes a historical reinterpretation of Nzambi and bisimbi; full article and underlying manuscripts remain unchecked. The competing creator interpretation is an unresolved lead. Hersak's 2001 abstract cautions against a single definition of nkisi across Vili and Yombe communities. The record covers historical reconstructions and later evidence; present-day practice needs separate evidence. Earlier working notes remain in repository history.",
+  "source_links": [
+    {
+      "label": "Met Mangaaka Power Figure (Nkisi N’Kondi), 2008.30",
+      "url": "https://www.metmuseum.org/art/collection/search/320053",
+      "supports": "Object description, metadata and audio transcript featuring Wyatt MacGaffey read directly. A late-nineteenth-century object with attributed function; no pre-contact origin or universal practice established."
+    },
+    {
+      "label": "MacGaffey, Precolonial Beliefs in God, Nzambi, and Chthonic Beings (2022)",
+      "url": "https://www.researchgate.net/publication/361768539_Precolonial_Beliefs_in_God_Nzambi_and_Chthonic_Beings_Evidence_from_Kongo_Texts",
+      "supports": "Author's published abstract directly read; full article and original indigenous-language manuscripts unavailable. This is an attributed hypothesis about earlier meanings, not an independently established reconstruction."
+    },
+    {
+      "label": "Hersak, There are Many Kongo Worlds (2001)",
+      "url": "https://www.cambridge.org/core/journals/africa/article/abs/there-are-many-kongo-worlds-particularities-of-magicoreligious-beliefs-among-the-vili-and-yombe-of-congobrazzaville/2055B647C05E2C988653FADECCCBF7F4",
+      "supports": "Publisher abstract and bibliographic metadata read directly; full ethnographic article not read. This supports local diversity and caution about retrojecting later meanings."
+    }
+  ],
+  "public_profile_facts": [
+    {
+      "statement": "The Met identifies a Yombe-Kongo Mangaaka power figure, dated approximately 1880–1900, with ritual specialists’ use of spiritual authority in enforcing community law and order.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/320053",
+      "evidence_scope": "Object description, metadata and audio transcript featuring Wyatt MacGaffey read directly. A late-nineteenth-century object with attributed function; no pre-contact origin or universal practice established."
+    },
+    {
+      "statement": "MacGaffey (2022) proposes that Nzambi originally personified death and that bisimbi were associated with life-giving powers; he connects later changes in religious vocabulary with translation into Christianity.",
+      "source_url": "https://www.researchgate.net/publication/361768539_Precolonial_Beliefs_in_God_Nzambi_and_Chthonic_Beings_Evidence_from_Kongo_Texts",
+      "evidence_scope": "Author's published abstract directly read; full article and original indigenous-language manuscripts unavailable. This is an attributed hypothesis about earlier meanings, not an independently established reconstruction."
+    },
+    {
+      "statement": "Dunja Hersak’s 2001 study of Vili and Yombe communities argues that the meaning of nkisi varies by place and period, with uses referring to spirits or material objects.",
+      "source_url": "https://www.cambridge.org/core/journals/africa/article/abs/there-are-many-kongo-worlds-particularities-of-magicoreligious-beliefs-among-the-vili-and-yombe-of-congobrazzaville/2055B647C05E2C988653FADECCCBF7F4",
+      "evidence_scope": "Publisher abstract and bibliographic metadata read directly; full ethnographic article not read. This supports local diversity and caution about retrojecting later meanings."
+    }
+  ]
 }

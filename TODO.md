@@ -14,8 +14,9 @@ Owner requested completion of existing research before new expansion. Continue [
 - [x] Add source-provenance and uncertainty regression tests; timeline and governance workflows passed on integration commit `edceaee2`.
 - [x] All three workflows passed on `39f087a`; release source recheck found and corrected the Pardee translation locator (p. 65). Exact checks and limitations recorded in module status.
 - [ ] Recheck CI on new corrected head, independent/release review, source-access exceptions and human visual acceptance before merge/deploy.
-- [x] Inventory remaining 24 existing profiles in eight groups; see module status. Group 07 draft integrated; next group 08: Kongo traditional religion, Antonianism, Ifá/Orisha.
+- [x] Inventory remaining 24 existing profiles in eight groups; see module status. Groups 07–08 draft integrated; next group 09: Fon Vodun, Shona religion, early Israelite Yahwism.
 - [x] Group 07: integrate seven qualified Aksum/Kongo findings with original staged records unchanged; exact source/remaining gaps recorded in batch 07. Verify new CI and review before release.
+- [x] Group 08: nine scoped Kongo/Antonian/Ifá findings and registry entries integrated; date semantics corrected. See batch 08; fresh CI and release gates pending.
 - [ ] Complete finite evidence batches and track each field's disposition (supported, corrected, disputed, blocked, not applicable). Recover existing #196 comparison grids in parallel if originals accessible; compare scoped findings instead of creating another overlapping reader.
 - [ ] After every batch, update the module status, relevant root status/TODO and issue/PR handoff. Report checked vs discovered sources, precise gaps, commit/PR and integration state; do not erase earlier decisions or duplicate work in another branch. Check live main and existing PRs before edits.
 

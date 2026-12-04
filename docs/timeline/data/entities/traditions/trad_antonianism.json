@@ -10,7 +10,7 @@
     "Central Africa"
   ],
   "dating": {
-    "dating_summary": "A dated, bounded reform movement: began 1704 with Kimpa Vita's claimed possession by Saint Anthony of Padua; ended with her execution by burning in 1706.",
+    "dating_summary": "A religious and political movement led by Kimpa Vita emerged in 1704 during Kongo civil conflicts. Her execution in 1706 is documented in historical scholarship. Its subsequent legacy and the extent of later adherence require separate evidence.",
     "earliest_archaeological_evidence": {
       "range": null,
       "note": null
@@ -21,15 +21,11 @@
         "latest": 1706,
         "precision": "YEAR"
       },
-      "note": "No surviving African-authored primary source exists; the entire documentary record consists of accounts by Italian Capuchin missionaries (chiefly Bernardo da Gallo and Lorenzo da Lucca), hostile witnesses given she was tried and executed as a heretic largely on their testimony."
+      "note": "Historical accounts of 1704–1706 rely heavily on Capuchin missionary testimony, especially Bernardo da Gallo and Lorenzo da Lucca. Exact original texts, dates and comprehensive surviving source inventory have not been checked in this batch."
     },
     "surviving_manuscript_date": {
-      "range": {
-        "earliest": 1704,
-        "latest": 1706,
-        "precision": "YEAR"
-      },
-      "note": "Same Capuchin missionary accounts."
+      "range": null,
+      "note": "The prior 1704–1706 range dates the events and contemporary accounts, rather than an identified surviving manuscript. Physical witness dates remain unverified."
     },
     "estimated_composition": {
       "range": null,
@@ -38,7 +34,7 @@
     },
     "tradition_internal_claim": {
       "range": null,
-      "note": "Kimpa Vita claimed to have died and been reincarnated/possessed by Saint Anthony of Padua in 1704, and preached that Jesus, Mary, and the saints were themselves Kongolese/African."
+      "note": "According to Bortolot (2003) and Almeida (2026), Kimpa Vita reported communication with Saint Anthony and preached an African Holy Family and restoration of Kongo. These accounts are mediated by later historical interpretation of earlier records."
     },
     "estimated_oral_origin": {
       "range": null,
@@ -54,5 +50,39 @@
       "claim_id": "claim_antonianism_reform"
     }
   ],
-  "notes": "John K. Thornton, The Kongolese Saint Anthony: Dona Beatriz Kimpa Vita and the Antonian Movement, 1684-1706 (Cambridge UP, 1998) — the foundational modern academic monograph, reading the hostile Capuchin sources \"against the grain.\" Movement arose amid civil wars over the Kongo throne following the 1665 Battle of Mbwila; Thornton frames it as having taken on the character of \"something of a theocracy,\" aimed at ending the wars and restoring unified sacralized kingship. Executed on orders connected to King Pedro IV, with Capuchin missionary involvement in her heresy condemnation. See claim_kimpa_vita_does_not_demonstrate."
+  "notes": "John K. Thornton, The Kongolese Saint Anthony (Cambridge University Press, 1998), publisher summary describes the movement as pursuing peace during civil wars; full chapters and edited Capuchin testimony unavailable. Bortolot (2003) gives Pedro II, while Almeida (2026) gives Pedro IV; do not state a ruler as independently settled until primary accounts or Thornton’s exact pages are checked. Later Saint Anthony objects cannot automatically be assigned to Antonian followers.",
+  "source_links": [
+    {
+      "label": "Thornton, The Kongolese Saint Anthony (1998)",
+      "url": "https://www.cambridge.org/core/books/kongolese-saint-anthony/C4CA5BBE5BAB38F5120CF2E510D8BCF7",
+      "supports": "Publisher's book description and contents directly read; chapters and contemporary testimony not accessible. This is Thornton's historical characterization, with no inferred uniform motives among followers."
+    },
+    {
+      "label": "Bortolot, Women Leaders in African History: Dona Beatriz, Kongo Prophet (2003)",
+      "url": "https://www.metmuseum.org/ko/essays/dona-beatriz-kongo-prophet",
+      "supports": "Full curatorial account read and compared with Carlos Almeida's 2026 Met essay. Contemporary missionary testimony and original wording remain unchecked. The essays disagree on the ruler’s name; no ruler asserted in this statement."
+    },
+    {
+      "label": "Met Pendant with Saint Anthony of Padua, 1999.295.1",
+      "url": "https://www.metmuseum.org/art/collection/search/318317",
+      "supports": "Kristen Windmuller-Luna's 2016 curatorial text and broad 16th–19th-century object date read directly. A possible association is not a secure attribution of this pendant to Kimpa Vita or an uninterrupted institutional history."
+    }
+  ],
+  "public_profile_facts": [
+    {
+      "statement": "Historian John K. Thornton describes the Antonian movement as a popular effort to end the Kongo civil wars and restore peace.",
+      "source_url": "https://www.cambridge.org/core/books/kongolese-saint-anthony/C4CA5BBE5BAB38F5120CF2E510D8BCF7",
+      "evidence_scope": "Publisher's book description and contents directly read; chapters and contemporary testimony not accessible. This is Thornton's historical characterization, with no inferred uniform motives among followers."
+    },
+    {
+      "statement": "The Met’s historical account reports that Kimpa Vita began preaching in 1704, placed Christian sacred history in Kongo, called for reunification and was executed in 1706.",
+      "source_url": "https://www.metmuseum.org/ko/essays/dona-beatriz-kongo-prophet",
+      "evidence_scope": "Full curatorial account read and compared with Carlos Almeida's 2026 Met essay. Contemporary missionary testimony and original wording remain unchecked. The essays disagree on the ruler’s name; no ruler asserted in this statement."
+    },
+    {
+      "statement": "The Met’s catalogue of Saint Anthony pendant 1999.295.1 describes the saint’s continued popularity in Kongo after the suppression of Antonianism and identifies a possible association of locally made pendants with the movement.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/318317",
+      "evidence_scope": "Kristen Windmuller-Luna's 2016 curatorial text and broad 16th–19th-century object date read directly. A possible association is not a secure attribution of this pendant to Kimpa Vita or an uninterrupted institutional history."
+    }
+  ]
 }

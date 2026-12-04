@@ -107,3 +107,18 @@ test('December evidence integration preserves uncertainty and source-specific cl
     assert.ok(row.public_profile_facts.some(f => f.statement === claim.claim_text && f.evidence_scope && row.source_links.some(s => s.url === f.source_url)));
   }
 });
+
+
+test('Group 08 retains unresolved historical dates and exact provenance', () => {
+  const byId = new Map(profiles.map(p => [p.id,p]));
+  assert.equal(byId.get('trad_kongo_traditional_religion').dating.earliest_written_attestation.range, null);
+  assert.equal(byId.get('trad_ifa_orisa').dating.earliest_written_attestation.range, null);
+  assert.equal(byId.get('trad_antonianism').dating.surviving_manuscript_date.range, null);
+  const registry = JSON.parse(fs.readFileSync('docs/research/claim-registry.json','utf8'));
+  for (const id of ["TRAD-KONGOT-001","TRAD-KONGOT-002","TRAD-KONGOT-003","TRAD-ANTON-001","TRAD-ANTON-002","TRAD-ANTON-003","TRAD-IFA-001","TRAD-IFA-002","TRAD-IFA-003"]) {
+    const claim = registry.find(c => c.claim_id === id);
+    assert.ok(claim, 'Missing provenance: '+id);
+    const row = byId.get(claim.public_locations.find(l => l.file === 'traditions.html').anchor.slice(1));
+    assert.ok(row.public_profile_facts.some(f => f.statement === claim.claim_text && f.evidence_scope && row.source_links.some(s => s.url === f.source_url)));
+  }
+});

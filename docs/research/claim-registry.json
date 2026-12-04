@@ -5693,5 +5693,236 @@
       }
     ],
     "notes": "Collection description read directly; object image unavailable. The ritual functions and symbolism are attributed curatorial interpretations. They do not establish that every Kongo Christian held identical beliefs or that the symbols had identical origins. See research/traditions/2026-12-04-teachings-evidence-batch-07.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-KONGOT-001",
+    "claim_text": "The Met identifies a Yombe-Kongo Mangaaka power figure, dated approximately 1880–1900, with ritual specialists’ use of spiritual authority in enforcing community law and order.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Mangaaka Power Figure, Metropolitan Museum of Art",
+        "locator": "accession 2008.30, catalogue"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Metropolitan Museum of Art, Mangaaka Power Figure, object 2008.30",
+        "locator": "description; audio transcript 1547",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 08; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_kongo_traditional_religion"
+      }
+    ],
+    "notes": "Object description, metadata and audio transcript featuring Wyatt MacGaffey read directly. A late-nineteenth-century object with attributed function; no pre-contact origin or universal practice established. See research/traditions/2026-12-04-teachings-evidence-batch-08.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-KONGOT-002",
+    "claim_text": "MacGaffey (2022) proposes that Nzambi originally personified death and that bisimbi were associated with life-giving powers; he connects later changes in religious vocabulary with translation into Christianity.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Wyatt MacGaffey, Precolonial Beliefs in God, Nzambi, and Chthonic Beings: Evidence from Kongo Texts, Journal of Religion in Africa 52 (2022), 1–21",
+        "locator": "abstract; DOI 10.1163/15700666-12340224",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 08; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_kongo_traditional_religion"
+      }
+    ],
+    "notes": "Author's published abstract directly read; full article and original indigenous-language manuscripts unavailable. This is an attributed hypothesis about earlier meanings, not an independently established reconstruction. See research/traditions/2026-12-04-teachings-evidence-batch-08.md. Independent specialist review pending.",
+    "counterargument": "Alternative creator interpretation in the existing working record remains to be verified against named scholars and early sources; no conclusion about the original meaning is promoted."
+  },
+  {
+    "claim_id": "TRAD-KONGOT-003",
+    "claim_text": "Dunja Hersak’s 2001 study of Vili and Yombe communities argues that the meaning of nkisi varies by place and period, with uses referring to spirits or material objects.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Dunja Hersak, There are Many Kongo Worlds, Africa 71(4) (2001), 614–640",
+        "locator": "abstract; DOI 10.3366/afr.2001.71.4.614",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 08; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_kongo_traditional_religion"
+      }
+    ],
+    "notes": "Publisher abstract and bibliographic metadata read directly; full ethnographic article not read. This supports local diversity and caution about retrojecting later meanings. See research/traditions/2026-12-04-teachings-evidence-batch-08.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-ANTON-001",
+    "claim_text": "Historian John K. Thornton describes the Antonian movement as a popular effort to end the Kongo civil wars and restore peace.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "John K. Thornton, The Kongolese Saint Anthony: Dona Beatriz Kimpa Vita and the Antonian Movement, 1684–1706 (Cambridge UP, 1998)",
+        "locator": "publisher description; chapter 9, The War for Peace, locator only",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 08; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_antonianism"
+      }
+    ],
+    "notes": "Publisher's book description and contents directly read; chapters and contemporary testimony not accessible. This is Thornton's historical characterization, with no inferred uniform motives among followers. See research/traditions/2026-12-04-teachings-evidence-batch-08.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-ANTON-002",
+    "claim_text": "The Met’s historical account reports that Kimpa Vita began preaching in 1704, placed Christian sacred history in Kongo, called for reunification and was executed in 1706.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Alexander Ives Bortolot, Women Leaders in African History: Dona Beatriz, Kongo Prophet, Met (2003)",
+        "locator": "paragraphs on civil wars, teaching, execution",
+        "stance": "supports"
+      },
+      {
+        "citation": "Carlos Almeida, Christianity and Kongo Visual Culture, Met (2026)",
+        "locator": "paragraphs on Saint Anthony and Kimpa Vita",
+        "stance": "qualifies"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 08; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_antonianism"
+      }
+    ],
+    "notes": "Full curatorial account read and compared with Carlos Almeida's 2026 Met essay. Contemporary missionary testimony and original wording remain unchecked. The essays disagree on the ruler’s name; no ruler asserted in this statement. See research/traditions/2026-12-04-teachings-evidence-batch-08.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-ANTON-003",
+    "claim_text": "The Met’s catalogue of Saint Anthony pendant 1999.295.1 describes the saint’s continued popularity in Kongo after the suppression of Antonianism and identifies a possible association of locally made pendants with the movement.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Metropolitan Museum of Art, pendant 1999.295.1",
+        "locator": "catalogue and object date"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Kristen Windmuller-Luna, Met catalogue essay (2016)",
+        "locator": "object 1999.295.1, discussion of local production and later devotion",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 08; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_antonianism"
+      }
+    ],
+    "notes": "Kristen Windmuller-Luna's 2016 curatorial text and broad 16th–19th-century object date read directly. A possible association is not a secure attribution of this pendant to Kimpa Vita or an uninterrupted institutional history. See research/traditions/2026-12-04-teachings-evidence-batch-08.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-IFA-001",
+    "claim_text": "UNESCO’s description of a 2004 documentary by the Ifa Group of Oyo identifies Ifá as a system of divination in Yoruba and diaspora communities, with trained practitioners interpreting signs to guide important decisions.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "UNESCO Multimedia Archives / Ifa Group of Oyo, Ifa of the Yoruba People of Nigeria (2004)",
+        "locator": "description and publication metadata",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 08; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_ifa_orisa"
+      }
+    ],
+    "notes": "Full public description and documentary metadata directly reread; film itself and individual Odù verses not examined. Contemporary documentation; no founding date or universal practice inferred. See research/traditions/2026-12-04-teachings-evidence-batch-08.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-IFA-002",
+    "claim_text": "UNESCO’s Osun-Osogbo Sacred Grove record describes regular worship, an annual festival and twentieth-century sculptures that renewed the site’s cultural and religious significance.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "UNESCO World Heritage Centre, Osun-Osogbo Sacred Grove (inscribed 2005)",
+        "locator": "Brief synthesis and criteria ii, iii, vi",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 08; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_ifa_orisa"
+      }
+    ],
+    "notes": "Brief synthesis and criteria ii, iii and vi directly read. This documents a particular sacred landscape and living tradition at the time of the heritage description; no origin date, current population estimate or uniform practice established. See research/traditions/2026-12-04-teachings-evidence-batch-08.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-IFA-003",
+    "claim_text": "The Met catalogues a Yoruba terracotta horse head from Ilé-Ifẹ̀, loan number L.2026.23.1, dated to the twelfth through fifteenth centuries.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Yoruba horse head, Met loan L.2026.23.1",
+        "locator": "catalogue, object date and place"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 08; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_ifa_orisa"
+      }
+    ],
+    "notes": "Object metadata and curator's interpretation of medieval Ilé-Ifẹ̀ royal artistic context read directly; no object-specific evidence for Ifá divination or a date of origin follows. See research/traditions/2026-12-04-teachings-evidence-batch-08.md. Independent specialist review pending."
   }
 ]

@@ -3,7 +3,7 @@ Last updated: 4 December 2026 (draft research checkpoint; canonical baseline 20 
 
 ## Active checkpoint — 4 December 2026
 
-**Working branch:** `research/tradition-evidence-batch-20261204`, [draft PR #257](https://github.com/imanisworld/religion-knowledge/pull/257). **Canonical publication counts remain 27 records, 3 narrowly source-linked profiles, 24 without checked public source-specific summaries.** Six research notes exist on this draft. Three existing records have been updated on the branch, with qualified findings and unresolved evidence preserved; no merge, public deployment or whole-profile completion. October baseline below is retained for provenance. Batch notes record prior assistant source checks, not independent specialist approval.
+**Working branch:** `research/tradition-evidence-batch-20261204`, [draft PR #257](https://github.com/imanisworld/religion-knowledge/pull/257). **Canonical publication counts remain 27 records, 3 narrowly source-linked profiles, 24 without checked public source-specific summaries.** Eight research notes exist on this draft. Nine existing records have been updated on the branch, with qualified findings and unresolved evidence preserved; no merge, public deployment or whole-profile completion. October baseline below is retained for provenance. Batch notes record prior assistant source checks, not independent specialist approval.
 
 ### Batch register (resume here; do not restart)
 
@@ -35,7 +35,7 @@ Verified the 27 existing tradition filenames on the candidate head. Excluding th
 | Group | Existing IDs |
 |---|---|
 | 07 — candidate integrated | `trad_aksumite_paganism`, `trad_aksumite_christianity`, `trad_kongo_christianity` |
-| 08 | `trad_kongo_traditional_religion`, `trad_antonianism`, `trad_ifa_orisa` |
+| 08 — candidate integrated | `trad_kongo_traditional_religion`, `trad_antonianism`, `trad_ifa_orisa` |
 | 09 | `trad_fon_vodun`, `trad_shona_religion`, `trad_early_israelite_yahwism` |
 | 10 | `trad_mexica_religion`, `trad_inca_state_religion`, `trad_guarani_religion` |
 | 11 | `trad_haudenosaunee_religion`, `trad_lakota_religion`, `trad_hopi_religion` |
@@ -50,6 +50,12 @@ First group reuses the staged Aksumite coin, Frumentius letter, and Kongo royal 
 Group 07: seven qualified findings integrated into the three existing Aksum/Kongo candidate records; candidate registry 167 (was 160). Both British Museum coin object pages remain blocked, so the original staged coin claims retain their draft and search-snippet status; prior Frumentius and 1517 request drafts also preserved. New direct-readable sources and exact locators are in batch 07. Rufinus composition date removed from surviving-manuscript date field. Six candidate profiles now contain 22 source-linked findings; canonical main/public deployment unchanged. Previous correction head cf809fac passed corpus 47377614002, governance 47377614127 and timeline 47377614114. New group requires its own CI and independent release review. Remaining 21 profiles in groups 08–14; next Kongo traditional religion, Antonianism, Ifá/Orisha. No repeat of completed groups without specific new evidence.
 
 [Batch 07](2026-12-04-teachings-evidence-batch-07.md) records the seven claims and preserved evidence gates.
+
+### Group 08 integration checkpoint
+
+Group 08: nine qualified source-specific findings integrated into three existing records; candidate registry 176 (was 167), nine expanded profiles and 31 source-linked facts. Earlier staged Antonian/Ifá claims preserved as draft. Corrected unverified Kongo and Ifá earliest-attestation ranges and Antonian/Kongo surviving-manuscript date semantics; original ranges remain as historical leads in notes/history. No new relationships. Group 07 head 502205b passed governance 47378270774, timeline 47378270728 and corpus 47378270957. Reconciled eight concurrent website commits at fde35d1, preserving latest main 15afcb8. Group 08 requires fresh CI and release review; no merge or deployment. Next group 09: Fon Vodun, Shona religion, early Israelite Yahwism. Remaining 18 candidate profiles.
+
+[Batch 08](2026-12-04-teachings-evidence-batch-08.md) records new sources, unresolved Nzambi meaning, the two Met accounts' ruler discrepancy, and the limits of contemporary heritage documentation. Group 09 is next. Preserve the staged claim records and completed source checks.
 
 ### Next actions in order
 1. Completed scoped Ugaritic check in batch 06 (translated council and two ritual texts). Carry forward prior KTU 1.6, broad artifact dates and disputed scribal chronology. Defer wider corpus review and missing page images as explicit gaps; do not redo verified transmission edges without contrary evidence.
