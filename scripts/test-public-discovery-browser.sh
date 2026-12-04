@@ -33,7 +33,9 @@ const timer=setInterval(()=>{
   select?.dispatchEvent(arrow);
   const selected=select?.value===mode && [...select.options].some(o=>o.value==='Law & Covenant');
   const fits=select && select.getBoundingClientRect().right<=innerWidth+1;
-  if(!selected||!fits||arrow.defaultPrevented||labelSize<14){document.body.dataset.discoverySmoke='fail-filter-readability';document.body.dataset.discoveryDetail=JSON.stringify({selected,fits,prevented:arrow.defaultPrevented,labelSize});return;}
+  const correction=document.getElementById('cf-btn');
+  const correctionInFlow=!correction||!!correction.closest('main')&&getComputedStyle(correction).position==='static';
+  if(!selected||!fits||arrow.defaultPrevented||labelSize<14||!correctionInFlow){document.body.dataset.discoverySmoke='fail-filter-readability';document.body.dataset.discoveryDetail=JSON.stringify({selected,fits,prevented:arrow.defaultPrevented,labelSize});return;}
   document.body.dataset.discoveryNext=a.getAttribute('href');
   document.body.dataset.discoverySmoke='pass';
 },100);
@@ -64,9 +66,12 @@ setTimeout(()=>{
     const fits=document.documentElement.scrollWidth<=innerWidth+2;
     const theme=document.getElementById('theme'),before=document.documentElement.dataset.theme;
     theme?.click();const switched=document.documentElement.dataset.theme!==before;
+    const linkColorsMatch=()=>getComputedStyle(document.querySelector('main > p a')).color===getComputedStyle(document.querySelector('.jump a')).color;
+    const switchedLinks=linkColorsMatch();
     theme?.click();const restored=document.documentElement.dataset.theme===before;
-    document.body.dataset.discoverySmoke=(visible&&exact&&knownTarget&&fits&&switched&&restored)?'pass':'fail-catalog';
-    document.body.dataset.discoveryDetail=JSON.stringify({visible,exact,knownTarget,fits,switched,restored,mode});
+    const linkContrast=switchedLinks&&linkColorsMatch();
+    document.body.dataset.discoverySmoke=(visible&&exact&&knownTarget&&fits&&switched&&restored&&linkContrast)?'pass':'fail-catalog';
+    document.body.dataset.discoveryDetail=JSON.stringify({visible,exact,knownTarget,fits,switched,restored,linkContrast,mode});
   }catch(e){document.body.dataset.discoverySmoke='fail-catalog-exception';document.body.dataset.discoveryDetail=String(e);}
 },200);
 </script>'''

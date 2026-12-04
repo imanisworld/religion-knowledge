@@ -84,6 +84,12 @@ setTimeout(() => {
       (innerWidth>1080 || getComputedStyle(menu).position==='static');
     const correctionPlaced=!correction || !!correction.closest('#tools') &&
       getComputedStyle(correction).position==='static';
+    const toolbar=document.getElementById('tools');
+    const toolsFit=innerWidth>899 || [...toolbar.querySelectorAll('button,summary')]
+      .filter(el=>el.getClientRects().length).every(el=>{
+        const rect=el.getBoundingClientRect(),bar=toolbar.getBoundingClientRect();
+        return rect.left>=bar.left-2&&rect.right<=bar.right+2&&rect.right<=innerWidth+2;
+      });
     const focusTarget = topPager.querySelector('.reader-next:not(:disabled)') ||
       topPager.querySelector('select');
     focusTarget.focus({preventScroll:true});
@@ -106,10 +112,10 @@ setTimeout(() => {
         footerBox.bottom <= innerHeight + 5;
     }
     document.body.dataset.readerTopicSmoke =
-      (firstOk && navOk && hashOk && laptopOk && singleCurrent && dockOk && auditOk && focusOk && controlsFit && menuPlaced && correctionPlaced) ? 'pass' : 'fail';
+      (firstOk && navOk && hashOk && laptopOk && singleCurrent && dockOk && auditOk && focusOk && controlsFit && menuPlaced && correctionPlaced && toolsFit) ? 'pass' : 'fail';
     document.body.dataset.readerTopicDetail = JSON.stringify({
       chapters:chapters.length,blank:blanks.map(s => s.id).slice(0,8),
-      firstOk,navOk,hashOk,laptopOk,singleCurrent,dockOk,auditOk,compactNavOk,titleSpacingOk,focusOk,controlsFit,menuPlaced,correctionPlaced,viewport:[innerWidth,innerHeight]
+      firstOk,navOk,hashOk,laptopOk,singleCurrent,dockOk,auditOk,compactNavOk,titleSpacingOk,focusOk,controlsFit,menuPlaced,correctionPlaced,toolsFit,viewport:[innerWidth,innerHeight]
     });
   } catch (error) {
     document.body.dataset.readerTopicSmoke = 'fail';

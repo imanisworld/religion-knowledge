@@ -121,7 +121,8 @@
     '<p id="cf-alt">No GitHub? <a id="cf-email-link" href="#">Email it instead</a></p>';
 
   const readerTools = document.body.classList.contains('rk-reader-page') && document.getElementById('tools');
-  (readerTools || document.body).appendChild(btn);
+  const searchContent = document.body.classList.contains('rk-search-page') && document.querySelector('main');
+  (readerTools || searchContent || document.body).appendChild(btn);
   document.body.appendChild(overlay);
   document.body.appendChild(panel);
 

@@ -728,3 +728,25 @@ body.rk-reader-page{font-size:18px;line-height:1.65}
 .rk-reader-page #tools > #cf-btn:focus-visible {
   outline:var(--rk-focus-width) solid var(--accent);outline-offset:2px
 }
+
+/* Narrow readers no longer need space for the former floating menu.
+   Wrap visible tools instead of clipping actions in a horizontal strip. */
+@media(max-width:899px) {
+  html.reader-paginated body.rk-reader-page main > #tools {
+    flex-wrap:wrap;overflow:visible;margin-inline:0;padding:.45rem 0;
+    gap:var(--rk-control-gap);justify-content:flex-start;align-items:center;
+  }
+  html.reader-paginated body.rk-reader-page #tools #focusbtn {margin-left:0}
+  html.reader-paginated body.rk-reader-page #tools > :is(button,details) {
+    max-width:100%;flex:0 1 auto;
+  }
+}
+.rk-search-page main > #cf-btn {
+  position:static;display:inline-flex;margin:1rem 0;min-height:var(--rk-control-height);
+  padding:var(--rk-control-padding);font:var(--rk-control-font);
+  color:var(--ink);background:var(--paper);border:1px solid var(--rule);
+  border-radius:var(--rk-control-radius);box-shadow:none;transform:none;
+}
+.rk-search-page main > #cf-btn:focus-visible {
+  outline:var(--rk-focus-width) solid var(--accent);outline-offset:2px;
+}
