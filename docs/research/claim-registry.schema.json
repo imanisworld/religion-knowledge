@@ -57,17 +57,30 @@
       "confidence": {
         "type": "string",
         "description": "Evidential confidence level, independent of status.",
-        "enum": ["high", "medium", "low", "contested"]
+        "enum": [
+          "high",
+          "medium",
+          "low",
+          "contested"
+        ]
       },
       "primary_sources": {
         "type": "array",
         "description": "Primary texts, manuscripts, inscriptions, or archaeological evidence directly supporting or relevant to this claim.",
         "items": {
           "type": "object",
-          "required": ["source", "locator"],
+          "required": [
+            "source",
+            "locator"
+          ],
           "properties": {
-            "source": { "type": "string" },
-            "locator": { "type": "string", "description": "Page, section, verse, line, or URL" }
+            "source": {
+              "type": "string"
+            },
+            "locator": {
+              "type": "string",
+              "description": "Page, section, verse, line, or URL"
+            }
           }
         }
       },
@@ -76,16 +89,27 @@
         "description": "Scholarly secondary literature. Each entry records author, title, locator, and stance.",
         "items": {
           "type": "object",
-          "required": ["citation", "locator", "stance"],
+          "required": [
+            "citation",
+            "locator",
+            "stance"
+          ],
           "properties": {
             "citation": {
               "type": "string",
               "description": "Full bibliographic citation: Author, Title, Publisher, Year."
             },
-            "locator": { "type": "string" },
+            "locator": {
+              "type": "string"
+            },
             "stance": {
               "type": "string",
-              "enum": ["supports", "qualifies", "contradicts", "discusses"]
+              "enum": [
+                "supports",
+                "qualifies",
+                "contradicts",
+                "discusses"
+              ]
             }
           }
         }
@@ -113,16 +137,110 @@
         "minItems": 1,
         "items": {
           "type": "object",
-          "required": ["file", "anchor"],
+          "required": [
+            "file",
+            "anchor"
+          ],
           "properties": {
-            "file": { "type": "string" },
-            "anchor": { "type": "string" }
+            "file": {
+              "type": "string"
+            },
+            "anchor": {
+              "type": "string"
+            }
           }
         }
       },
       "notes": {
         "type": "string",
         "description": "Free-text notes, correction history, or context not captured by other fields."
+      },
+      "evidence_review": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "attribution",
+          "scope",
+          "limitations",
+          "competing_views",
+          "reviewer",
+          "sources"
+        ],
+        "properties": {
+          "attribution": {
+            "enum": [
+              "source_report",
+              "textual_observation",
+              "historical_reconstruction",
+              "scholarly_interpretation",
+              "tradition_position",
+              "project_inference",
+              "owner_reflection"
+            ]
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "limitations": {
+            "type": "string",
+            "minLength": 1
+          },
+          "competing_views": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewer": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "kind",
+                "index",
+                "access",
+                "supports_claim",
+                "checked_scope"
+              ],
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "primary",
+                    "secondary"
+                  ]
+                },
+                "index": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "access": {
+                  "enum": [
+                    "not_accessed",
+                    "search_excerpt",
+                    "metadata",
+                    "abstract",
+                    "passage",
+                    "full_work",
+                    "manuscript_image",
+                    "catalogue",
+                    "edition_preface"
+                  ]
+                },
+                "supports_claim": {
+                  "type": "boolean"
+                },
+                "checked_scope": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        }
       }
     }
   }

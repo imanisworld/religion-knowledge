@@ -6,6 +6,9 @@ Use this checklist for any pull request that adds, modifies, or removes a factua
 
 ## Claim Summary
 
+Include one line per changed root research file: `Research review: Historical_Framework.md | HF-LEV19-001` (comma-separated IDs as needed). For a change without factual assertions give the reason: `Research review: translation-evidence.html | no-claim: repaired keyboard focus without changing evidence`.
+
+
 - **What claim is being added or changed?** (exact wording)
 - **Which file(s) are affected?** (Markdown source + any generated HTML)
 - **Is the search index (`search-index.json`) rebuilt by this change?**
@@ -30,7 +33,10 @@ Use this checklist for any pull request that adds, modifies, or removes a factua
 
 - **Primary source(s):** (author/text, specific locator — page, verse, section, or URL)
 - **Secondary source(s):** (full citation + page range + stance: supports / qualifies / contradicts)
-- **Source I have actually opened and read:** yes / no — _if no, this PR cannot be merged_
+- **Actual source access:** for each cited source record access category, exact checked scope, whether it supports this bounded statement, and remaining limitations. Metadata and search excerpts are leads, not verified support. An abstract can support a qualified report of its own argument, not the unread full work.
+- **Attribution:** documented source report, textual observation, historical reconstruction, scholarly interpretation, tradition position, project inference or owner's reflection. Do not guess authorship. Apply equivalent evidence standards to religious and critical claims.
+- **Source currency:** check relevant current scholarship, edition changes and publisher corrections/retractions where available; record what changed and what was accessible.
+- **Competing views and uncertainty:** record the strongest relevant evidence and open questions; unresolved is an acceptable result.
 
 ---
 
@@ -53,7 +59,9 @@ Use this checklist for any pull request that adds, modifies, or removes a factua
 
 - [ ] A `claim_id` has been assigned
 - [ ] The claim is entered or updated in `docs/research/claim-registry.json`
-- [ ] `node scripts/validate-claim-registry.mjs` passes locally
+- [ ] Structured evidence_review recorded for each new/changed entry; all locations resolve; unchanged legacy entries are not promoted by this check.
+- [ ] `node scripts/validate-claim-registry.mjs` and `node scripts/validate-evidence-delta.mjs` pass; evidence-delta tests pass.
+- [ ] Reviewed the complete changed prose for unregistered assertions and linked corrections; record independent review/remaining source and publication gates separately.
 
 ---
 

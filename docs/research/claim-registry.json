@@ -3643,7 +3643,7 @@
     "secondary_sources": [
       {
         "citation": "Brittany E. Wilson, 'Neither Male nor Female: The Ethiopian Eunuch in Acts 8.26–40,' New Testament Studies 60.3 (2014): 403–422",
-        "locator": "DOI 10.1017/S0028688514000103",
+        "locator": "DOI 10.1017/S0028688514000083",
         "stance": "discusses"
       }
     ],
@@ -3659,7 +3659,30 @@
         "file": "research/gender-over-time/index.md",
         "anchor": "#historical-layer-ii--second-temple-judaism-early-christianity-and-precolonial-south-asia"
       }
-    ]
+    ],
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "NABRE, Acts 8:26–40; repeated designation and baptism in the received English narrative.",
+      "limitations": "English translation read; no original Greek witness collation. Wilson's 2014 abstract consulted, not the full philological argument. No claim about the person's modern identity or historical bodily status.",
+      "competing_views": "The literary designation is distinct from debated historical and social interpretations, including Wilson's discussion of status, gender and ethnicity.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04, not specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "NABRE Acts 8:26–40, especially 27, 34, 36–39; https://bible.usccb.org/bible/acts/8"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "abstract",
+          "supports_claim": false,
+          "checked_scope": "Cambridge abstract, DOI 10.1017/S0028688514000083; contextual interpretation, not the full article"
+        }
+      ]
+    }
   },
   {
     "claim_id": "GOT-MATT19-001",
