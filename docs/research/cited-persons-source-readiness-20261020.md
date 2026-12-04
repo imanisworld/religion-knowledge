@@ -272,3 +272,8 @@ The paired [JSON register](./cited-persons-source-readiness-20261020.json) conta
 | 171 | Zwingli, Ulrich | `manual_evidence_review` | [Batch 14](./cited-persons-primary-pages-batch14-20261020.md) |
 
 **The source-discovery first pass is closed; the source-page verification and public correction backlog are open.**
+
+
+## 4 December follow-up
+
+See [passage follow-up 01](cited-persons-passage-followup-01-20261204.md). **Cited Persons follow-up 01 (4 Dec 2026, claimed under #198/#284):** The follow-up memo records new Barton secondary corroboration (not original pp.119–121), Briggs 2007 Appendix A pp.163–171 exact missing locator and direct author-text model attribution, MacDonald pp.5–9 still unavailable, and MacIntyre's previously page-checked but unimplemented attribution. Archer/Barton print checks retained, not repeated. 194 documented / 171 unresolved; no marker or public-output changes. Next: controlled carry-forward and batch 02 unresolved author passages. Research-only dev PR, no status or production promotion.
