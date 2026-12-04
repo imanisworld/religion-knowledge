@@ -151,8 +151,10 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
-      - name: Check homepage and navigation reading order
-        run: node --test tests/library-order.test.mjs
+      - name: Check homepage, roadmap and navigation reading order
+        run: |
+          node --test tests/library-order.test.mjs tests/public-roadmap.test.mjs
+          bash scripts/test-roadmap-browser.sh
 
       - name: Run complete repository test suite after generating site
         run: node --test
