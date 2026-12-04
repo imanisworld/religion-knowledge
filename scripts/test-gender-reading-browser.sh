@@ -35,8 +35,9 @@ setTimeout(() => {
         if (card?.id !== "faafafine" || location.hash !== "#faafafine") throw Error("Case selection failed");
         const picker = caseSelect.closest(".rk-topic-pager");
         const navBottom = document.querySelector(".rk-sitebar").getBoundingClientRect().bottom;
+        const pickerTopAfterSelection = picker.getBoundingClientRect().top;
         const mobileNav = innerWidth > 820 || (getComputedStyle(document.querySelector(".localnav")).position === "static" &&
-          picker.getBoundingClientRect().top >= navBottom - 2 && picker.getBoundingClientRect().top < innerHeight);
+          pickerTopAfterSelection >= navBottom - 2 && pickerTopAfterSelection < innerHeight);
         // Capture the selected case, not just the topic picker. Instant scrolling
         // avoids timing-dependent screenshots in headless Chromium.
         card.querySelector("h3").scrollIntoView({block:"start",behavior:"instant"});
@@ -79,7 +80,7 @@ setTimeout(() => {
           heading: parseFloat(style(heading).fontSize)>=20
         };
         document.body.dataset.genderUiPass = Object.values(checks).every(Boolean) ? "1":"0";
-        document.body.dataset.genderUiDetail=JSON.stringify({checks,viewport:[width,innerHeight],bodyBG:bg,badge:badge.textContent.trim(),caseId:card.id,heading:rect(heading).top,picker:rect(picker).top});
+        document.body.dataset.genderUiDetail=JSON.stringify({checks,viewport:[width,innerHeight],bodyBG:bg,badge:badge.textContent.trim(),caseId:card.id,heading:rect(heading).top,picker:rect(picker).top,pickerTopAfterSelection,navBottom});
       } catch(e){document.body.dataset.genderUiPass="0";document.body.dataset.genderUiDetail=String(e);}
     }, 200);
   } catch(e){document.body.dataset.genderUiPass="0";document.body.dataset.genderUiDetail=String(e);}
