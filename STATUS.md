@@ -8,6 +8,15 @@
 
 ---
 
+## Current accuracy workstream handoff — 4 December 2026
+
+- **Integrated:** #283 translations, #288 preventive evidence/review/regression controls and #290 maintenance alignment are already in dev. Do not restart them. Source verification, independent review and release approval remain separate gates.
+- **Sole active Study Notes implementation:** [#297](https://github.com/imanisworld/religion-knowledge/pull/297), head `8b915b62`, for [#285](https://github.com/imanisworld/religion-knowledge/issues/285). Three bounded textual claims and corrected-first Jeremiah/Micah paragraphs are on the candidate only (260 candidate claims vs. 257 integrated). Original wording is retained in dated audits. Four generated blobs were recovered and hash-verified; 2,034 normalized candidate records, 106 review-required, zero generator warnings. Those numbers are not the integrated dev manifest.
+- **Exact current blocker:** [corpus 47416900501](https://github.com/imanisworld/religion-knowledge/actions/runs/47416900501) reports only Search drift; [governance 47416900152](https://github.com/imanisworld/religion-knowledge/actions/runs/47416900152) fails the new corrected-Search regression because the committed row still has flag=false. [Preflight 47416900096](https://github.com/imanisworld/religion-knowledge/actions/runs/47416900096) passed. Recover the revision-stamped Search delta, verify both corrected snippets exclude archived claims and rerun exact integrated CI. Do not treat either failure as resolved. Reconcile latest dev without overwriting other agents.
+- **Reviewed, not fully corrected:** §§0–1 findings in #285; §§2–5 dispositions and §§6–9.4 Gospel/Acts dispositions in [pass 09 memo](https://github.com/imanisworld/religion-knowledge/blob/8b915b62743984b81e30051956e5c311ae7806a3/docs/research/study-notes-pass09-continuation-20261204.md) and [Gospel/Acts memo](https://github.com/imanisworld/religion-knowledge/blob/8b915b62743984b81e30051956e5c311ae7806a3/docs/research/study-notes-pass09-gospels-acts-20261204.md). These are bounded reviews, not blanket scholarly verification. Implement outstanding scoped corrections (including Pauline chronology, Herod's reported assessment, four Acts 15 restrictions and Gal 2:10) with actual source access and attribution. Preserve owner reflections and historical audit text.
+- **Next unread audit range:** §§9.5–11; do not re-audit unchanged §§0–9.4. Full-text/original-language, disputed authorship/chronology and independent bias checks remain open. #297 owns its implementation; no competing Study Notes PR. #291, #293 and #296 remain distinct workstreams; #295 roadmap already integrated.
+- **Release:** dev only, no production promotion or live acceptance. Manual integrated visual/source/bias review and administrative enforcement remain outstanding.
+
 ## Development integration and production promotion — owner direction, 4 Dec 2026
 
 - `dev` is the shared integration branch. New implementation and research PRs target dev, based on its current head. Existing stacked PRs retain their dependency order until reconciled; do not merge duplicate branches or overwrite newer changes.
