@@ -104,19 +104,95 @@ for theme in light dark; do
   for size in 1280,800 390,844; do
     filename="${theme}-${size/,/x}"
     url="http://127.0.0.1:8898/gender-over-time.visual-${theme}.html"
-    "$BROWSER" --headless --no-sandbox --disable-gpu --hide-scrollbars \
-      --window-size="$size" --virtual-time-budget=3300 --dump-dom \
-      "$url" >"$TMP/${filename}.html" 2>"$TMP/${filename}.log"
-    if ! grep -Fq 'data-gender-ui-pass="1"' "$TMP/${filename}.html"; then
-      echo "FAIL theme=$theme size=$size" >&2
-      grep -o 'data-gender-ui-detail="[^"]*"' "$TMP/${filename}.html" | head -1 >&2 || true
-      tail -15 "$TMP/${filename}.log" >&2 || true
-      exit 1
-    fi
-    echo "PASS theme=$theme size=$size"
-    "$BROWSER" --headless --no-sandbox --disable-gpu --hide-scrollbars \
-      --window-size="$size" --virtual-time-budget=3300 \
-      --screenshot="gender-visual-screenshots/${filename}.png" "$url" \
-      >/dev/null 2>"$TMP/${filename}.png.log"
+    timeout --kill-after=5s 55s node --input-type=module - "$BROWSER" "$url" "$size" "gender-visual-screenshots/$filename.png" <<'JS'
+import {spawn} from 'node:child_process';
+import {mkdtemp,readFile,writeFile,rm} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {setTimeout as delay} from 'node:timers/promises';
+const [browser,url,size,output]=process.argv.slice(2);
+const [width,height]=size.split(',').map(Number);
+const profile=await mkdtemp(join(tmpdir(),'rk-gender-'));
+const chrome=spawn(browser,['--headless','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--no-first-run','--disable-background-networking','--disable-background-timer-throttling','--disable-renderer-backgrounding','--hide-scrollbars','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore'});
+let ws,seq=0;
+const pending=new Map();
+const deadline=Date.now()+30000;
+async function until(fn){
+  while(Date.now()<deadline){
+    const value=await fn();
+    if(value)return value;
+    if(chrome.exitCode!==null)throw Error('Chromium exited before capture');
+    await delay(100);
+  }
+  throw Error('Timed out waiting for Gender browser evidence');
+}
+function call(method,params={}){
+  return new Promise((resolve,reject)=>{
+    const id=++seq;
+    const timer=setTimeout(()=>{pending.delete(id);reject(Error('CDP timeout: '+method))},6000);
+    pending.set(id,{resolve,reject,timer});
+    ws.send(JSON.stringify({id,method,params}));
+  });
+}
+async function evaluate(expression,awaitPromise=false){
+  const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise});
+  if(r.exceptionDetails)throw Error('Browser evaluation failed: '+JSON.stringify(r.exceptionDetails));
+  return r.result.value;
+}
+try{
+  const port=await until(async()=>{try{return (await readFile(join(profile,'DevToolsActivePort'),'utf8')).split('\n')[0]}catch{return null}});
+  const page=await until(async()=>{const r=await fetch('http://127.0.0.1:'+port+'/json/list',{signal:AbortSignal.timeout(2500)});return (await r.json()).find(x=>x.type==='page')});
+  ws=new WebSocket(page.webSocketDebuggerUrl);
+  await new Promise((resolve,reject)=>{
+    const timer=setTimeout(()=>reject(Error('CDP connection timeout')),4000);
+    ws.addEventListener('open',()=>{clearTimeout(timer);resolve()},{once:true});
+    ws.addEventListener('error',()=>{clearTimeout(timer);reject(Error('CDP connection error'))},{once:true});
+  });
+  ws.addEventListener('message',event=>{
+    const m=JSON.parse(event.data),p=pending.get(m.id);
+    if(!p)return;
+    pending.delete(m.id);clearTimeout(p.timer);
+    if(m.error)p.reject(Error(m.error.message));else p.resolve(m.result);
+  });
+  await call('Page.enable');
+  await call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:false});
+  await call('Page.bringToFront');
+  const nav=await call('Page.navigate',{url});
+  if(nav.errorText)throw Error(nav.errorText);
+  // The existing page probe selects the case and checks picker, contrast,
+  // viewport, heading, badge and paragraph. No second browser navigation.
+  const state=await until(async()=>{
+    try{return await evaluate('document.body?.dataset.genderUiPass ? {pass:document.body.dataset.genderUiPass,detail:document.body.dataset.genderUiDetail} : null')}
+    catch(e){if(/context|navigation/i.test(e.message))return null;throw e}
+  });
+  console.log('GENDER_VIEWPORT '+state.detail);
+  if(state.pass!=='1')throw Error('Gender DOM assertions failed: '+state.detail);
+  const verify=()=>evaluate('(()=>{const c=document.querySelector("#faafafine"),header=document.querySelector(".rk-sitebar");if(!c||!header||c.hidden||c.closest("section").hidden)return false;const top=header.getBoundingClientRect().bottom;const visible=n=>{if(!n)return false;const r=n.getBoundingClientRect(),y=Math.max(r.top+2,top+2);if(y>=Math.min(r.bottom,innerHeight)-1)return false;const hit=document.elementFromPoint((r.left+r.right)/2,y);return hit===n||n.contains(hit)};return {width:innerWidth,height:innerHeight,hash:location.hash,visible:[c.querySelector("h3"),c.querySelector(".tag"),c.querySelector("p")].every(visible)}})()');
+  // Bounded real-time compositor settle; never await requestAnimationFrame
+  // indefinitely in a backgrounded headless tab.
+  for(let attempt=0;attempt<3;attempt++){
+    await delay(250);
+    const view=await verify();
+    if(!view||view.width!==width||view.height!==height||view.hash!=='#faafafine'||!view.visible)throw Error('Incorrect selected-case capture state: '+JSON.stringify(view));
+    const {data}=await call('Page.captureScreenshot',{format:'png',fromSurface:true,captureBeyondViewport:false});
+    const colors=await evaluate('(async()=>{const img=new Image();img.src="data:image/png;base64,'+data+'";await img.decode();const c=document.createElement("canvas");c.width=c.height=48;const ctx=c.getContext("2d");ctx.drawImage(img,0,0,48,48);const b=ctx.getImageData(0,0,48,48).data,colors=new Set();for(let i=0;i<b.length;i+=4)colors.add((b[i]<<16)|(b[i+1]<<8)|b[i+2]);return {colors:colors.size,width:img.naturalWidth,height:img.naturalHeight}})()',true);
+    const after=await verify();
+    if(colors.width!==width||colors.height!==height||!after||JSON.stringify(after)!==JSON.stringify(view))throw Error('Capture dimensions or selected state changed');
+    if(colors.colors>=4){
+      await writeFile(output,Buffer.from(data,'base64'));
+      console.log('PASS '+size+' '+JSON.stringify(view)+' colors='+colors.colors);
+      break;
+    }
+    if(attempt===2)throw Error('Uniform screenshot rejected');
+  }
+}finally{
+  ws?.close();
+  for(const p of pending.values())clearTimeout(p.timer);
+  chrome.kill('SIGTERM');
+  await delay(300);
+  if(chrome.exitCode===null)chrome.kill('SIGKILL');
+  await rm(profile,{recursive:true,force:true,maxRetries:2,retryDelay:100}).catch(()=>{});
+}
+JS
   done
 done
