@@ -58,3 +58,47 @@ This is a new bounded synthesis of the existing 27 candidate records and their 7
 ## Publication and missing original tables
 
 See [consolidated release audit](2026-12-04-consolidated-release-audit.md). All three Aug 31 originals remain blocked on exact row recovery. This analysis does not substitute for those tables or duplicate existing comparisons.html. Preserve this as internal source-indexed research and only integrate into existing comparison navigation after original-recovery and source/review decisions. The existing 27-profile reader is the primary public candidate. Community permissions, original source exceptions, independent/release review, final integrated CI and human visual review remain outstanding.
+
+
+## Expanded textual and lived-religion comparison — 4 December 2026
+
+Internal extension of the existing matrix. Named texts, later scholarly interpretation and dated self-reports are separate evidence types. The sample does not establish founding intentions, complete doctrines or uniform present-day practice.
+
+| Selected textual tradition | Literary/historical setting | Documented concerns and means | Limits |
+|---|---|---|---|
+| Hebrew Bible and Jewish reception | Deuteronomy presents Moses addressing Israel before entry into the land; Leviticus addresses Israel's congregation. | Covenant allegiance, holiness, instruction of children, fair treatment and provision for vulnerable people; worship, Sabbath, offerings and obligations to neighbor and resident stranger. | Narrative setting does not date composition or verify the speech. Later Jewish interpretations and observance differ. |
+| Pauline Christianity | First Corinthians addresses a Christian congregation in the Roman world. | Death for sins, resurrection through Christ, love as a criterion for gifts and conduct (1 Cor 13, 15). | Reuse batch 01; preserve the separate Pauline contextual-study queue. No universal Christian interpretation or proof of miracle inferred. |
+| Bhagavad Gita (Hindu traditions) | Sanskrit Mahabharata dialogue before Arjuna's battle with his kin; epic's formulation broadly near the beginning of the Common Era in Ranganathan's account. | Duty, disciplined action without attachment to results, compassion, devotion and liberation through refuge in Krishna (2.47–51, 12.13–14, 18.59–73). | A literary battlefield setting, not independently established historical event or founding date. No universal pacifism or single Hindu theology inferred. |
+| Early Buddhist texts | SN 56.11 presents a discourse at the Deer Park; Snp 1.8 teaches goodwill. | Suffering, craving, cessation, Eightfold Path and loving-kindness. | Reuse earlier translations; date of event distinct from textual transmission. No universal Buddhist practice inferred. |
+| Quranic teaching | Selected proclamations preserved in the Quran. | Righteousness, divine unity, judgment, prayer, charity and fidelity (2:177); views of Jesus (4:157, 171). | Reuse batch 01; exact historical setting and later exegesis require separate evidence. |
+
+### Source checks and locators
+- Hebrew Bible: Mechon-Mamre Hebrew/English (JPS 1917), [Deut 6:1–9](https://mechon-mamre.org/p/pt/pt0506.htm), [Lev 19:1–18,33–34](https://mechon-mamre.org/p/pt/pt0319.htm); [NABRE Lev 19](https://bible.usccb.org/bible/leviticus/19). Directly read HTML. Deut 6 relates obedience and well-being in the land and requires teaching children. Lev 19 includes ritual and social duties and specifically extends love to resident strangers. Sefaria returned navigation without text; USCCB Deut 6 and Matthew 22 failed. No original-language philological analysis.
+- Tzvi Novick, “Covenant and Community in Early Rabbinic Literature,” Harvard Theological Review 117(2), 2024, [DOI 10.1017/S0017816024000075](https://doi.org/10.1017/S0017816024000075), Cambridge HTML, covenant renewal and prayer sections and conclusion. Novick argues that rabbinic covenant emphasizes mutual communal responsibility and reconstructs changes in the Shema liturgy, acknowledging uncertainty. He discusses E. P. Sanders and Lester Grabbe's different accounts of covenant. This is attributed scholarship, not settled consensus. Original Mishnah passages unavailable via Sefaria in this pass.
+- Swami Sivananda, [The Bhagavad Gita (translation only)](https://www.dlshq.org/books/the-bhagavad-gita-translation-only/), Divine Life Society, preface 1996, 2.47–51 and 18.59–73 read directly. Action without attachment to rewards includes avoiding inaction; Krishna urges reflection and choice, devotion and refuge with a promise of liberation. [Translation and commentary](https://gurudevsivananda.org/THE_BHAGAVAD_GITA.html), title page 19th ed. 2023, 12.13–14 and 11.55 read: compassion, forgiveness, detachment and devotion. Sanskrit printed alongside translation; no independent philological analysis. IIT Kanpur modern interface returned headings without translations and legacy site inaccessible. No claim of direct Shankara/Ramanuja commentary review.
+- Shyam Ranganathan, [“Bhagavad Gītā,” Internet Encyclopedia of Philosophy](https://iep.utm.edu/bhagavad-gita/), Introduction and §§1–2 read. Historical setting within epic, commentaries by Śaṅkara, Rāmānuja and Madhva; broad date of epic formulation does not precisely date Gita composition. Procedural ethical reading is Ranganathan's interpretation. Divine Life Society edition represents one modern devotional reception, not population practice.
+- Reuse [batch 01](2026-12-04-teachings-evidence-batch-01.md) and earlier calibration for Paul, Pali discourses and Quran. Preserve earlier source scopes; no new source promotion.
+
+### Lived belief: dated survey evidence
+
+India: Pew Research Center, [Religion in India: Tolerance and Segregation](https://www.pewresearch.org/religion/2021/06/29/religion-in-india-tolerance-and-segregation/), overview/methodology and [Religious beliefs across India](https://www.pewresearch.org/religion/2021/06/29/religious-beliefs-2/), June 29 2021. Direct HTML read; face-to-face survey Nov 17 2019–Mar 23 2020, 29,999 adults, 17 languages. Published subgroup samples: 22,975 Hindu, 3,336 Muslim, 1,011 Christian, 719 Buddhist, 1,782 Sikh, 109 Jain, 67 other/unaffiliated. Excludes Manipur, Sikkim, remote island territories and Kashmir Valley; report estimates coverage of about 98% of Indian population and around 95% of Muslim population. Percentages are weighted estimates, not raw sample ratios.
+
+| Self-identified group | Belief in karma | Belief in reincarnation |
+|---|---:|---:|
+| Hindu | 77% | 40% |
+| Muslim | 77% | 27% |
+| Christian | 54% | 29% |
+| Buddhist | Not extracted in this pass | 18% |
+
+Pew additionally reports that 47% of Hindus believe in moksha. Different survey questions on moksha and nirvana cannot be equated. Reported beliefs may cross institutional boundaries; wording, local conceptions, and respondent interpretation matter. No global or current 2026 measurement, private motivation or historical borrowing inferred.
+
+U.S. Jewish adults: Pew [dataset description](https://www.pewresearch.org/dataset/jewish-americans-in-2020/) and [Jewish identity and belief in the U.S.](https://www.pewresearch.org/religion/2021/05/11/jewish-identity-and-belief/), May 11 2021. Direct HTML read. Westat online/mail survey Nov 19 2019–June 3 2020, 4,718 adults (3,836 Jews by religion; 882 Jews of no religion). Of U.S. Jewish adults, 72% considered ethical/moral life essential to Jewish identity, 59% justice/equality, 51% family traditions, 15% Jewish law. Among Orthodox Jewish respondents, 83% called observance of halakha essential; different subgroup denominator. These identity-priority questions do not measure religious observance and are not numerically comparable to Indian belief questions.
+
+### Project inference
+The selected texts describe different goals and authorities: covenant and holiness, resurrection through Christ, action and refuge in Krishna, cessation of suffering, and Quranic accountability and righteousness. Shared prosocial concerns are supported by particular passages; they do not demonstrate common cosmology, metaphysics, mechanisms, historical origin or purpose. The survey data demonstrate both cross-tradition overlap in reported beliefs and substantial differences among followers. The data do not establish that the traditions started alike or that all adherents interpret identical wording alike.
+
+### Specific editorial handoff
+Field Guide at 6ce79ea around line 1406 characterizes Lev 19:17–18 love obligations as group-bounded. Lev 19:33–34 explicitly includes the resident stranger. Route to existing accuracy/Pauline ethics queue, not a competing edit. Do not extrapolate beyond the text's stated recipients.
+
+### Remaining work
+The five-tradition matrix is a bounded sample. Jain, Sikh, Confucian and Daoist texts are next candidates. Detailed history, internal interpretive diversity, community practices and current prevalence remain separate research. No new public profiles, recovered August 31 grids, or registry promotions. Preserve independent/community review, visual acceptance and release gates.

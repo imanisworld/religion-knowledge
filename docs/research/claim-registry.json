@@ -5500,6 +5500,353 @@
     "counterargument": "Origen's earlier discussions survive in part through Eusebius's quotations; classifications varied by writer and book."
   },
   {
+    "claim_id": "HF-JOSEPHUS-001",
+    "claim_text": "The received text of Josephus's Antiquities 20.200 identifies James through Jesus, who is called Christ.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Josephus, Antiquities 20.200",
+        "locator": "Book 20, chapter 9; Greek/English text at https://adfonteslibrary.org/work-st-josephus-antiquities-20"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "Historical_Framework.md",
+        "anchor": "#3-sources-outside-the-new-testament"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s3"
+      },
+      {
+        "file": "Sources_and_Primary_Texts.md",
+        "anchor": "#23-josephus--c-37100-ce"
+      },
+      {
+        "file": "sources.html",
+        "anchor": "#s2-3"
+      }
+    ],
+    "notes": "Received wording checked through published text; full textual tradition not examined.",
+    "counterargument": "Received text and authenticity of each phrase are distinct; the text does not establish independent eyewitness access."
+  },
+  {
+    "claim_id": "HF-JOSEPHUS-002",
+    "claim_text": "The authenticity and transmission of the Testimonium Flavianum are disputed.",
+    "claim_type": "historical_interpretation",
+    "status": "disputed",
+    "confidence": "contested",
+    "primary_sources": [
+      {
+        "source": "Josephus, Antiquities 18.63–64",
+        "locator": "Received passage; full manuscript comparison remains open"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "T. C. Schmidt, Josephus and Jesus (OUP, 2025)",
+        "locator": "Publisher book description https://academic.oup.com/book/60034",
+        "stance": "supports"
+      },
+      {
+        "citation": "Steve Mason, The Historical Jesus: New Evidence or New Techniques? Irish Theological Quarterly 91(1), 2026, 74–98",
+        "locator": "DOI 10.1177/00211400251411327; accessible discussion and abstract",
+        "stance": "qualifies"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "Historical_Framework.md",
+        "anchor": "#3-sources-outside-the-new-testament"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s3"
+      },
+      {
+        "file": "Sources_and_Primary_Texts.md",
+        "anchor": "#23-josephus--c-37100-ce"
+      },
+      {
+        "file": "sources.html",
+        "anchor": "#s2-3"
+      }
+    ],
+    "notes": "Schmidt publisher description and Mason accessible discussion rechecked. Schmidt full book and original manuscript transmission not checked. Existing proposed reconstructions remain open.",
+    "counterargument": "A largely authentic passage, partial interpolation, and full insertion are proposed; even authentic authorship would not establish that Josephus had eyewitness informants."
+  },
+  {
+    "claim_id": "HF-QURAN-001",
+    "claim_text": "A 2019 manuscript study argues that early manuscripts of the Uthmanic textual tradition descend from a common written ancestor.",
+    "claim_type": "manuscript_textual_critical",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Marijn van Putten, The Grace of God as evidence for a written Uthmanic archetype, BSOAS 82(2), 2019, 271–288",
+        "locator": "DOI 10.1017/S0041977X19000338; abstract and discussion of shared orthographic features",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "Historical_Framework.md",
+        "anchor": "#6-islam--minimal-parallel-timeline"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s6"
+      },
+      {
+        "file": "Sources_and_Primary_Texts.md",
+        "anchor": "#5-islamic-sources"
+      },
+      {
+        "file": "sources.html",
+        "anchor": "#s5"
+      }
+    ],
+    "notes": "Study's argument rechecked; not an independent collation of the manuscripts.",
+    "counterargument": "Supports early codification, not every traditional detail or absence of variants; not directly comparable to choosing the New Testament canon."
+  },
+  {
+    "claim_id": "HF-SIRA-001",
+    "claim_text": "Ibn Ishaq's biography survives principally through Ibn Hisham's recension, with additional material preserved by other authors including al-Tabari.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Islam Museum, The Sira of Ibn Ishaq in Ibn Hisham's recension",
+        "locator": "https://www.islam.museum/en/work/sira-ibn-ishaq-ibn-hisham/; transmission overview",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "Historical_Framework.md",
+        "anchor": "#6-islam--minimal-parallel-timeline"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s6"
+      },
+      {
+        "file": "Sources_and_Primary_Texts.md",
+        "anchor": "#5-islamic-sources"
+      },
+      {
+        "file": "sources.html",
+        "anchor": "#s5"
+      }
+    ],
+    "notes": "Museum summary rechecked; no independent comparison of recension and quotation witnesses.",
+    "counterargument": "The original independent work is not extant as a whole; later preservation does not establish the date or reliability of every individual tradition."
+  },
+  {
+    "claim_id": "HF-ORIGEN-001",
+    "claim_text": "The eleventh anathema of Constantinople II (553) names Origen; attribution of the separate anti-Origenist anathemas to that council is disputed.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Constantinople II, anathema 11",
+        "locator": "English translation https://www.newadvent.org/fathers/3812.htm"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Editorial introduction to Second Council of Constantinople, Sentence and Anathemas against the Three Chapters",
+        "locator": "https://origin.ewtn.com/catholicism/library/history-and-text-1456; introduction",
+        "stance": "qualifies"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s9"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s12-3"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s12-5"
+      }
+    ],
+    "notes": "Translated anathema and editorial introduction consulted; Greek/Latin edition not independently collated.",
+    "counterargument": "Separate anathemas must not be conflated with anathema 11 or with the distinct doctrines of reincarnation and restoration."
+  },
+  {
+    "claim_id": "HF-MAXIMUS-001",
+    "claim_text": "Maximus's second trial occurred in 662; reports of mutilation are qualified by later scholarship.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Pauline Allen and Bronwen Neil, Maximus the Confessor and his Companions: Documents from Exile (OUP, 2002)",
+        "locator": "Introduction §7 https://www.myriobiblos.gr/texts/english/allenneil_maximus_7.html",
+        "stance": "supports"
+      },
+      {
+        "citation": "The Oxford Handbook of Maximus the Confessor",
+        "locator": "Preface https://academic.oup.com/edited-volume/38661/chapter/335782530",
+        "stance": "qualifies"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "Historical_Framework.md",
+        "anchor": "#122-chronological-table"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s12-2"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s12-3"
+      },
+      {
+        "file": "history.html",
+        "anchor": "#s12-5"
+      }
+    ],
+    "notes": "Accessible introduction and preface consulted; original trial documents not independently collated.",
+    "counterargument": "Sources report mutilation but the handbook qualifies it as possible; do not claim a certain causal explanation of death."
+  },
+  {
+    "claim_id": "HF-HYPATIA-001",
+    "claim_text": "Socrates Scholasticus describes political rivalry and religious zeal in the killing of Hypatia.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Socrates Scholasticus, Ecclesiastical History VII.15",
+        "locator": "https://www.newadvent.org/fathers/26017.htm; translated account"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Claremont Coptic Encyclopedia, Hypatia",
+        "locator": "https://ccdl.claremont.edu/digital/collection/cce/id/2159/rec/1",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s9"
+      }
+    ],
+    "notes": "Translated passage and encyclopedia discussion consulted.",
+    "counterargument": "Does not establish that her scientific work was the specific motive or that Cyril directly ordered the murder."
+  },
+  {
+    "claim_id": "HF-SERAPEUM-001",
+    "claim_text": "Scholars dispute whether a library remained in the Serapeum at the time of its destruction in 391 CE.",
+    "claim_type": "historical_interpretation",
+    "status": "disputed",
+    "confidence": "contested",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Gjert Vestrheim, The Destruction of the Alexandrian Library, Eos 103(2), 2016",
+        "locator": "Abstract https://eos.ptf.edu.pl/index.php/eos/article/view/203",
+        "stance": "qualifies"
+      },
+      {
+        "citation": "The Destruction of the Serapeum of Alexandria, Its Library, and the Immediate Reactions, Klio 104(1), 2022",
+        "locator": "DOI 10.1515/klio-2021-0021; abstract",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s9"
+      }
+    ],
+    "notes": "Competing abstracts consulted, not full papers; original library and Serapeum treated separately.",
+    "counterargument": "Vestrheim questions evidence for the collection, while the Klio article argues for its destruction."
+  },
+  {
+    "claim_id": "HF-XMAS-001",
+    "claim_text": "The origin of the December 25 Christmas date has competing explanations involving religious influence and Christian chronological calculation.",
+    "claim_type": "historical_interpretation",
+    "status": "disputed",
+    "confidence": "contested",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "C. P. E. Nothaft, The Origins of the Christmas Date: Some Recent Trends in Historical Research, Church History 81(4), 2012, 903–911",
+        "locator": "Publisher abstract https://www.cambridge.org/core/journals/church-history/article/abs/origins-of-the-christmas-date-some-recent-trends-in-historical-research/3767138672A4C2DFBED6BD1B004FB78A",
+        "stance": "qualifies"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s9"
+      }
+    ],
+    "notes": "Abstract consulted; full competing literature and calendar witnesses not independently examined.",
+    "counterargument": "Earliest surviving attestation does not by itself establish which practice influenced the other."
+  },
+  {
+    "claim_id": "HF-ABOLITION-001",
+    "claim_text": "Black and white abolitionists participated in nineteenth-century United States antislavery movements, with Christian arguments used on both sides.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Library of Congress, African American Odyssey: Abolition, Anti-Slavery Movements, and the Rise of the Sectional Controversy",
+        "locator": "https://www.loc.gov/exhibits/african-american-odyssey/abolition.html; exhibit summary and Christianity/slavery section",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s10"
+      }
+    ],
+    "notes": "Exhibit consulted; not a comprehensive cross-national history of abolition.",
+    "counterargument": "Do not equate US abolition with worldwide abolition, assign all abolition to one religion, or infer an individual's motive without evidence."
+  },
+  {
     "claim_id": "TRAD-AKAN-001",
     "claim_text": "Van Dantzig identifies a 1703 Dutch edition of Bosman’s account behind the English translation of 1705; surviving Dutch copies are also catalogued under 1704.",
     "claim_type": "historical_date_event",

@@ -225,7 +225,7 @@
 
 ## 7. Contested specifics
 
-**Testimonium Flavianum** — The passage in Josephus describing Jesus. Partly altered by Christian copyists; how much is disputed.
+**Testimonium Flavianum** — The passage about Jesus in Josephus's *Antiquities* 18.63–64. Its authenticity and transmission are disputed, including proposals of an authentic core with Christian modifications, greater authenticity, and wholesale later insertion. See Historical Framework §3.
 
 **mythicism** — The claim that Jesus never existed as a person. A fringe position among historians, including atheist ones.
 
