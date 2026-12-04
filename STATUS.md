@@ -8,6 +8,16 @@
 
 ---
 
+## Active traditions completion work — 4 December 2026 (draft, not canonical)
+
+[PR #257](https://github.com/imanisworld/religion-knowledge/pull/257) is the active continuation of #220, #196 and #198. Five dated evidence batches are committed on its branch. **No canonical tradition profiles or public readers have changed; zero of the three targeted profiles are fully completed.** The October canonical publication counts below remain unchanged until an approved merge.
+
+Resume from [the traditions research status and batch register](research/traditions/RESEARCH_STATUS.md). Akan scholarly positions and precise source-access gaps are recorded; K'iche' Maya passage, object and living-tradition evidence is recorded; Ugaritic chronology and KTU 1.6 are recorded, with ritual and divine-council passages next. Do not restart these checks, repeat broad source discovery, create duplicate comparison modules, or treat draft findings as published. Reopen a checked finding only for specific contrary evidence, an identified error, or an explicitly outstanding verification step.
+
+Owner direction (2026-12-04): prioritize completion, maintain status/TODO and issue handoffs after every batch, preserve other agents' changes, and carry reviewed corrections forward into canonical profiles and generated readers with tests. Keep existing source/approval gates and the separate website QA track. Check current main and open PRs before edits; reconcile changes, never overwrite unrelated work. This is an operational checkpoint, not a release authorization or a new full-corpus audit.
+
+---
+
 ## Latest verified checkpoint — 20 October 2026 (US Eastern)
 
 The following are distinct statuses: **merged to `main`**, **deployed**, **automated-test passed**, **human visual-reviewed**, and **research approved for public publication**. One status does not imply another.
