@@ -34,8 +34,8 @@
 .reader-section-nav button,
 .reader-section-footer button {
   min-width:0;
-  min-height:42px;
-  border-radius:7px;
+  min-height:var(--rk-control-height);
+  border-radius:var(--rk-control-radius);
   border:1px solid var(--rule);
   background:var(--ground);
   color:var(--ink);
@@ -130,14 +130,6 @@
    distinct paper/ground surfaces, near-white body text and legible controls. */
 :root[data-theme=dark] body.rk-reader-page {
   color-scheme:dark;
-  --ground:#262A30;
-  --paper:#373D44;
-  --ink:#F7F9FC;
-  --ink2:#E4E9ED;
-  --ink3:#C6CFD8;
-  --rule:#88949F;
-  --accent:#FFD0D8;
-  --accent-soft:#45383D;
   --toolbar-bg:rgba(38,42,48,.97);
   --rail-bg:#1D242C;
   --rail-deep:#222A33;
@@ -422,8 +414,8 @@
 .reader-paginated .reader-section-controls label {display:none}
 .reader-paginated .reader-section-controls :is(select,button),
 .reader-paginated .reader-section-footer button {
-  min-height:42px;
-  padding:.4rem .65rem;
+  min-height:var(--rk-control-height);
+  padding:var(--rk-control-padding);
 }
 .reader-paginated .reader-section-controls select {
   grid-row:auto;
@@ -452,7 +444,7 @@
 }
 .reader-paginated :is(.reader-section-nav,.reader-section-footer) :is(button,select):focus-visible,
 .reader-paginated #toc a:focus-visible {
-  outline:3px solid var(--accent);
+  outline:var(--rk-focus-width) solid var(--accent);
   outline-offset:2px;
 }
 
@@ -514,7 +506,7 @@
       max(.65rem,env(safe-area-inset-left));
     box-shadow:0 -3px 15px rgba(0,0,0,.14);
   }
-  .reader-paginated .reader-section-footer button {min-height:44px}
+  .reader-paginated .reader-section-footer button {min-height:var(--rk-control-height)}
 }
 @media(max-width:640px) {
   .reader-paginated .reader-section-controls {
@@ -548,7 +540,7 @@
   min-height:38px;
   padding:.35rem .65rem;
   border:1px solid var(--rule);
-  border-radius:7px;
+  border-radius:var(--rk-control-radius);
   background:var(--paper);
   color:var(--ink);
   font:600 .8rem/1.25 var(--rk-body,system-ui,sans-serif);
@@ -563,7 +555,7 @@
 }
 .reader-paginated #tools .reader-audit-menu[open] > summary::after {content:"⌃"}
 .reader-paginated #tools .reader-audit-menu > summary:focus-visible {
-  outline:3px solid var(--accent);
+  outline:var(--rk-focus-width) solid var(--accent);
   outline-offset:2px;
 }
 .reader-paginated #tools .reader-audit-actions {
