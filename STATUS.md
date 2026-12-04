@@ -8,6 +8,12 @@
 
 ---
 
+## Pauline reading and comparative research queue — 4 December 2026 (US Eastern)
+
+**Owner-requested scope; planned, not researched to publication standard.** [TODO.md](TODO.md) now tracks the comparative study of love (1 Corinthians 13), the body/community metaphor and slavery (12:12–27; 7:20–24), alongside related questions about household holiness and inherited responsibility, bodily autonomy, sex/food restrictions, self-discipline, and gendered hair/head-covering conventions. Check Leviticus, Aristotle, Mozi and Seneca (Letters 47 and 95) against primary texts and relevant scholarship. Reuse existing Galatians 3:27–28 notes and comparative-teaching work (#245/#220/#196/#95; draft #257); no duplicate module or claim promotion. Existing revelation/psychological-experience and apocalyptic-expectations tasks remain separate, open, and cross-linked where relevant. The public roadmap is still queued; only public-safe status summaries may be considered for that page after its release gates. No research findings, registry changes, generated readers, or website publication are authorized by this backlog update. Preserve this entry and the corresponding TODO item during concurrent audit/implementation reconciliation.
+
+---
+
 ## Research accuracy audit checkpoint — 4 December 2026 (US Eastern)
 
 **Targeted audit passes completed; corrections pending implementation.** This checkpoint supplements (does not replace) the October verified deployment and governance checkpoint below. Five audit passes reviewed the canonical claim registry and selected claims in Historical Framework and Method & Reference. These are AI-assisted source/logic checks, not independent specialist approval or full-document certification.
