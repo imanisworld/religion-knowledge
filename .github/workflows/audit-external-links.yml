@@ -1,0 +1,38 @@
+name: Audit external source links (dev only)
+on:
+  push:
+    branches: [dev]
+    paths:
+      - '**.html'
+      - '**.md'
+      - 'research/**'
+      - 'scripts/build-*.mjs'
+      - 'scripts/audit-site-quality.py'
+      - '.github/workflows/audit-external-links.yml'
+permissions:
+  contents: read
+concurrency:
+  group: external-source-links-dev
+  cancel-in-progress: true
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run build:reader-site
+      - name: Inventory and verify first bounded batch of public URLs
+        run: python3 scripts/audit-site-quality.py --network --limit 300 --output dist/site-quality-network.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-source-link-report
+          path: dist/site-quality-network.json
+          if-no-files-found: error
+          retention-days: 14

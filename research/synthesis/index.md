@@ -76,7 +76,7 @@ Relevant mechanisms include:
 - marriage and family law
 - policing and punishment
 
-The project therefore asks not only "what did people believe?" but also "what institution could act on that belief, and what consequences followed?"
+The research asks two questions: What did people believe? Which institutions could act on that belief, and what consequences followed?
 
 **Confidence:** High as an analytical framework; the degree of institutional effect remains case-specific.
 
@@ -120,11 +120,7 @@ Written archives disproportionately preserve states, courts, elites, rulers, pri
 
 Oral societies, ordinary people, women, enslaved people, marginalized gender categories, and non-state communities can be historically under-recorded.
 
-Therefore:
-
-**absence from the surviving archive is not automatically evidence of historical absence.**
-
-At the same time, the project does not fill archival gaps with speculation. Missing evidence remains missing evidence.
+**Surviving archives may be incomplete.** Missing evidence can leave a historical question unresolved; it does not justify speculation.
 
 **Confidence:** High as a methodological principle.
 
