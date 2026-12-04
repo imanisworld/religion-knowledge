@@ -265,7 +265,7 @@ Reference for Bible reading and thoughtful conversation. Each entry identifies a
 
 •  Evolutionary basis for altruism, cooperation, and fairness is well-documented.
 
-•  If believers only behave morally because of fear of punishment or desire for reward — that is not morality, that is compliance.
+•  ⟨INFERENCE⟩ A philosophical question about moral motivation: if fear of punishment or hope of reward is the sole motive for an action, does the action express moral conviction or compliance with an incentive? The answer depends on the account of morality being used; the question does not establish the motives of believers generally.
 
 **Why this assessment holds — questions for conversation:**
 
@@ -2330,7 +2330,7 @@ The claim "God told me personally" cannot be evaluated from outside. The framewo
 
 •  The cross-cultural content data is the sharpest single point: if the mechanism were divine speech, you'd expect the content to be consistent across cultures. American voice-hearers hearing violent and disturbing content while Ghanaian and Indian voice-hearers hear warm, relational, divine content is exactly what you'd predict from a culturally loaded inner-speech mechanism — and the opposite of what you'd predict from a God who speaks.
 
-•  The absorption finding matters for the conversation about spiritual gifts: if hearing God is trainable through prayer practice, it is not a supernatural gift distributed by divine election. It is a learned skill, like any other skill, distributed according to practice.
+•  ⟨INFERENCE⟩ Luhrmann and colleagues' absorption research suggests that attention and prayer practice may shape reported spiritual experiences. This provides a possible psychological mechanism; trainability alone cannot establish or exclude divine agency. The theological interpretation and the empirical account require separate evaluation.
 
 •  The Epley finding addresses the "personal relationship" claim at the belief level: people's God shares their political views, their moral judgments, their social priorities. The God of a pacifist opposes war. The God of a nationalist supports the nation. This is documented, not argued.
 
@@ -2338,7 +2338,7 @@ The claim "God told me personally" cannot be evaluated from outside. The framewo
 
 # 22. THEODICY AND FREE WILL — THE LOGICAL STRUCTURE OF THE PROBLEM
 
-"God wants you free" is the most common way modern Christianity explains why evil exists. It is not primarily a biblical claim. It is a theological position constructed to patch a set of contradictions the text creates and then leaves unresolved. Understanding where the claim came from, what it fails to explain, and what the formal version of the problem looks like gives a much clearer picture of what the actual theological situation is.
+The free-will defense is one theological response to the problem of evil. This section examines how that defense relates to biblical passages about human choice and divine action, the philosophical assumptions it requires, and objections to its explanatory scope. The frequency of its use and the historical motives of its proponents require separate evidence.
 
 ## 22.1 The Predestination Texts: What the Text Actually Says
 
@@ -2412,7 +2412,7 @@ The dilemma has two horns and classical theism cannot cleanly exit through eithe
 
 ## 22.6 The Honest State of the Problem
 
-⟨DOCUMENTED⟩ J.L. Mackie, "Evil and Omnipotence" (*Mind* 64:254, 1955) formalized what this conversation reconstructs: there is a logical contradiction between omnipotence, omnibenevolence, and the existence of evil. This is not merely an evidential problem — "evil makes God's existence less likely" — but a logical incompatibility: these three claims cannot all be simultaneously true. This is Mackie's "hard" version of the problem of evil.
+⟨DOCUMENTED⟩ J.L. Mackie, "Evil and Omnipotence" (*Mind* 64:254, 1955, pp. 200–201), argued that divine omnipotence, perfect goodness and the existence of evil become logically incompatible when combined with additional premises about goodness eliminating evil and the scope of omnipotence. The logical argument concerns consistency; evidential arguments concern the probability of God's existence given evil. The validity of Mackie's conclusion depends on the additional premises, which are contested.
 
 ⟨INFERENCE⟩ The omni-attributes as a formal package — omnipotent, omniscient, omnibenevolent — are not assembled as a package in the text. The philosophical vocabulary is not biblical. But the underlying claims are there: God knows everything (1 John 3:20, Psalm 139:1–4), God can do anything (Job 42:2, Jeremiah 32:17), God is good (Psalm 34:8, Mark 10:18). The theologians systematized what the text implies into formal language. The formalization exposed a contradiction the text was carrying without noticing. "The text doesn't use the word omnipotent" is not a resolution — the claims are there; the philosophical vocabulary only made the contradiction visible.
 
