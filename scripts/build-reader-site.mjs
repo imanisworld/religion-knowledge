@@ -479,6 +479,16 @@ fs.writeFileSync(path.join(output, 'catalog.html'), buildPublicCatalog(), 'utf8'
 fs.writeFileSync(path.join(output, 'traditions.html'), buildTraditionsPage(), 'utf8');
 fs.writeFileSync(path.join(output, 'roadmap.html'), buildRoadmapPage(), 'utf8');
 
+// Every public library page, old or newly added, must inherit the shared
+// shell. Keep the internal app's separate interface outside this contract.
+for (const file of fs.readdirSync(output).filter(name => name.endsWith('.html'))) {
+  const html = fs.readFileSync(path.join(output, file), 'utf8');
+  if (!/<link\b[^>]*href=["']site-shell\.css["'][^>]*>/i.test(html) ||
+      !/<body\b[^>]*class=["'][^"']*\brk-with-sitebar\b/i.test(html)) {
+    throw new Error('Public page missing shared library UI: ' + file);
+  }
+}
+
 // Build search index from the reader HTML files already copied to dist
 const searchIndex = buildSearchIndex(output, { includePublicDiscovery: true });
 const searchIndexJson = JSON.stringify(searchIndex);
