@@ -19,6 +19,19 @@ Remaining work (not yet corrected or certified):
 - [ ] Audit Sources_and_Primary_Texts.md, then Translations.md, Study Notes, Observations (including legacy attribution ambiguity), The Strongest Case and remaining specialist modules. Apply symmetric standards to religious and skeptical claims; preserve personal reflections as personal, not facts.
 - [ ] For each subsequent audit or implementation batch update STATUS.md and this queue together, link evidence/issue/PR, record remaining gates and merge/CI/deployment state separately. Check current main before edits and preserve unrelated completed work, including #248 UI and existing consolidation freeze. Do not treat audit as permission to publish new research.
 
+## Priority 0 — December website audit defects and carry-forward
+
+See [detailed findings, evidence and acceptance criteria](docs/ui/website-audit-20261204.md).
+
+- [x] Baseline inventory, editorial scan across 16 documents, triage of 73 priority Study Notes/Observations candidate lines and static inspection of 40 Comparison Tables local links. Do not restart those completed inspection passes on unchanged content.
+- [ ] AUD-013/014: corrected-first reader presentation and correction-aware Search. Retain original claims in historical audits, preserve anchors and statuses; begin with Observations §12.4 and add regression checks before generalizing.
+- [ ] AUD-015: repair malformed labels in canonical Markdown, regenerate readers/index/data as applicable, run reader-sync/parser tests.
+- [ ] AUD-016 and targeted editorial/accuracy handoff: adjudicate unsupported predictions and categorical or argumentative language; keep owner observations and quotations intact. Coordinate with the separate accuracy/bias review rather than duplicating source checks.
+- [ ] AUD-009: integrate approved public Catalog and Traditions in Search, with evidence status; do not include internal or personal reflection data. Reuse current catalog/traditions work.
+- [ ] Reconcile existing #245/#220/#196/#95 and draft #257; retain the Timeline publication boundary and unresolved-source gates. No duplicate teaching/comparison batch.
+- [ ] Verify rendered mobile/desktop, both themes, and dynamic/external links when accessible. Existing Gender UI acceptance and QA-only #251 remain open below. Do not redo merged #210/#230/#235/#248.
+- [ ] Update STATUS, this queue and the detailed audit record with every material change and exact verification evidence; reconcile current main and pass integrated CI before implementation merges. Record deployed and visually verified separately.
+
 ## Priority 1 — close remaining *review* of implemented Gender Over Time UI
 
 **Already implemented, not a fresh build queue:** [PR #210](https://github.com/imanisworld/religion-knowledge/pull/210) improved fonts/table readability across the website; [PR #235](https://github.com/imanisworld/religion-knowledge/pull/235) added section-by-section and case-by-case pagination for Gender Over Time and related research pages; [PR #248](https://github.com/imanisworld/religion-knowledge/pull/248) delivered accessible, neutral light/dark colors, larger case text and clear evidence labels and was deployed. The owner thought the UI work was already done, which these merges confirm. The status incorrectly duplicated this work as an unimplemented redesign in PR #254.
