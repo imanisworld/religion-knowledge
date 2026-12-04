@@ -42,3 +42,25 @@
 - [ ] Work through the 21 unresearched leads, 54 detailed case-source checks and 11 partly unconfirmed scholarly citations where applicable; do not mark them complete from automated UI tests.
 
 **Stop condition:** The inventory passes a documented completeness search for the declared scope, and every included distinct attribution has a verifiable source passage or is explicitly marked unresolved. There is no universally agreed single count of 'all prophecies.'
+
+
+## Different Christian interpretations — new staged layer
+
+- [x] Record two or more competing Christian understandings for each of the existing **65** cases, totaling **141** illustrative positions in `christian-interpretations.json`.
+- [x] Distinguish official Catholic/Adventist doctrinal statements, Orthodox catechesis, independent ministry and comparative-school overviews; **do not treat all examples as formally endorsed church interpretations of exact verses**.
+- [x] Place short comparison paragraphs on each public HTML card and keep matching methodological caveats in `index.md`; historical-evidence conclusions unchanged.
+- [x] Add automated 65-card/141-view completeness and source-scope regression checks.
+- [ ] Confirm individual verse-level theological school attributions against actual original denominational commentaries and scholarly pages; **framework-level links are incomplete evidence for case-specific characterization**.
+- [ ] Rebuild/search-sync and check 390px/1440px, accessibility, keyboard-expanded details, source links and reading flow; independently review before merge.
+- [ ] Later add concise contextual links in The Strongest Case, Study Notes, Translations, Law & Covenant and Illness where relevant—without copying 141 long examples into each reader.
+
+
+- [x] First **eight-case passage-specific** source pass: upgrade **14** original church/author positions and explicitly mark **126** broader approach citations plus one Catholic doctrine-only citation.
+- [ ] Source-gate the remaining **122** specific interpretation claims against official church verse commentary or a named author's source passage (do not equate verified viewpoint with historical fulfillment).
+ 
+- [x] Second targeted source pass: four more direct author passages (Hosea 11:1, Jeremiah 31:15, Micah 5:2 and Zechariah 9:9); 18 direct, 122 general, 1 doctrine-only. Keep draft pending review.
+
+
+## Dev integration checkpoint
+
+**Dev integration: Gender QA and prophecy comparisons (4 Dec 2026).** Prior integrated dev `35b0e74` passed [corpus](https://github.com/imanisworld/religion-knowledge/actions/runs/47396646113), [governance](https://github.com/imanisworld/religion-knowledge/actions/runs/47396646192), [timeline data](https://github.com/imanisworld/religion-knowledge/actions/runs/47396646203) and [timeline UI](https://github.com/imanisworld/religion-knowledge/actions/runs/47396646106). Integrate #251 (`9ec31ee4`) QA-only script and workflow, extended to dev/PRs to dev; Gender Over Time HTML unchanged. Integrate #250 (`021c4874`) existing 65-case Christian readings candidate after confirming original prophecy data, HTML and research index baselines unchanged. 141 illustrative readings: 18 passage-specific attributed statements, 122 general-framework examples, one official doctrine-only statement. Original historical findings unchanged; preserve the existing newer post-release checklist and append the staged-layer tasks. No stronger denomination-wide or fulfillment claims inferred. Prior #202 exception covers only original 65-case edition; new readings require their own production review. Combined CI and four human-reviewed screenshots, source/interpretation acceptance and owner approval still pending. Main stays `fea8e48`; no production promotion. #283 translation correction branch requires generated outputs and integrated checks; #240 Law reconciliation requires preservation of current navigation, claim IDs, search and pending-causation gates. Do not integrate superseded #218–#225 separately. Coordinate via #284.
