@@ -37,3 +37,9 @@
 - [ ] Causation / influence / borrowing — three-part test met (chronology + transmission channel + meaningful correspondence)
 - [ ] Theological/doctrinal claims — attributed to named traditions, not presented as historical fact
 - [ ] Comparative religion — similarity distinguished from dependence
+
+
+### Development integration
+- [ ] Current dev reconciled and PR targets dev, or explicitly approved promotion.
+- [ ] Registry merged by ID, generated outputs regenerated together.
+- [ ] Exact head, CI, status and pending review gates recorded.

@@ -1,0 +1,37 @@
+name: Integration preflight
+
+on:
+  pull_request:
+    branches: [dev, main]
+
+permissions:
+  contents: read
+
+jobs:
+  integration-contract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify target ancestry and registry retention
+        env:
+          BASE_REF: ${{ github.event.pull_request.base.ref }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          THIS_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if [[ "$BASE_REF" == main && ( "$HEAD_REF" != dev || "$HEAD_REPO" != "$THIS_REPO" ) ]]; then
+            echo 'Production promotion must come from this repository dev branch.' >&2; exit 1
+          fi
+          git merge-base --is-ancestor "$BASE_SHA" "$HEAD_SHA" || { echo 'Reconcile current target branch first.' >&2; exit 1; }
+          git show "$BASE_SHA:docs/research/claim-registry.json" > "$RUNNER_TEMP/base-registry.json"
+          node scripts/reconcile-claim-registry.mjs --check-carry-forward "$RUNNER_TEMP/base-registry.json" docs/research/claim-registry.json
+          node --test tests/registry-reconciliation.test.mjs

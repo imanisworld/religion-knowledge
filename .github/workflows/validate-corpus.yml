@@ -52,23 +52,23 @@ jobs:
       - name: Validate Religion & Law overview records
         run: npm run validate:religion-law-overview
 
-      - name: Regenerate reader HTML
-        run: npm run build:readers -- --output .
+      - name: Regenerate all derived outputs and check drift
+        run: node scripts/regenerate-derived.mjs --check --artifact-dir "$RUNNER_TEMP/derived-review"
 
-      - name: Verify committed readers match Markdown
-        run: git diff --exit-code -- master-notes.html field-guide.html history.html sources.html other-side.html translations.html method-reference.html glossary.html law-covenant.html
+      - name: Preserve regeneration manifest and patch
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: derived-review-${{ github.sha }}
+          path: ${{ runner.temp }}/derived-review/
+          if-no-files-found: ignore
+          retention-days: 7
 
       - name: Verify Markdown and reader structure are in sync
         run: npm run validate:reader-sync
 
       - name: Check unresolved public person entries
         run: node --test tests/public-cited-persons-source-gate.test.mjs
-
-      - name: Regenerate cross-document search index
-        run: npm run build:search-index
-
-      - name: Verify committed search index matches readers
-        run: git diff --exit-code -- search-index.json
 
       - name: Check corrected-first reader and Search pilot
         run: |
@@ -79,12 +79,6 @@ jobs:
         run: |
           node --test tests/public-cited-persons-source-gate.test.mjs
           node --test tests/public-cited-persons-bibliography-corrections.test.mjs
-
-      - name: Regenerate normalized record chunks
-        run: npm run generate-records
-
-      - name: Verify committed chunks match parser output
-        run: git diff --exit-code -- data/normalized/generated/
 
       - name: Check generated JavaScript syntax
         run: |
@@ -162,10 +156,19 @@ jobs:
       - name: Build standalone bundle
         run: npm run build:standalone
 
-      - name: Preserve generated records for private review
+      - name: Preserve generated records for review
         uses: actions/upload-artifact@v4
         with:
           name: normalized-records
           path: data/normalized/generated/
           if-no-files-found: error
           retention-days: 1
+
+      - name: Preserve integrated dev site for review
+        if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/dev' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: dev-reader-site-${{ github.sha }}
+          path: dist/reader-site/
+          if-no-files-found: error
+          retention-days: 7
