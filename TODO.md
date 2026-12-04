@@ -21,7 +21,7 @@ This lists **work still open**, not a request to reopen deployed fixes. Review c
 **Accuracy queue:**
 
 - [x] Scoped disposition review through §11 recorded on #297; do not repeat unchanged ranges.
-- [ ] Finish #297 Search synchronization and exact CI; integrate to dev only after gates pass.
+- [x] #297 Search synchronization and all exact CI passed; integrated into dev at `38642c3a`.
 - [ ] Implement unresolved corrections across pass 09 under #285, retaining source limitations and original attribution.
 - [ ] Independent bias/source and integrated visual review; owner-approved release only.
 
@@ -306,3 +306,6 @@ See [detailed findings, evidence and acceptance criteria](docs/ui/website-audit-
 - [ ] Pass 09 batch 02: validate six corrected sections, five source-bounded records and Search status; integrate after #297. Continue remaining memo dispositions, not repeat triage.
 
 **Pass 09 correction batch 02 (stacked on #297 `51861ad0`):** bounded current-reading corrections in §§6.3,7,9.2–3,9.5.4,11.2; earlier wording and dated audits retained. Five new source-bounded claims (265 candidate vs parent 260). Luke 23, Acts 15, Gal 2, Tolmie §3 and two chronology summaries checked; original-language, full specialist texts, competing author/date and social-practice gates remain. Extend the existing scoped current-first Search mapping and exact regression fixtures rather than introduce another system. Parent #297 must integrate first; regenerate all derived outputs and validate exact combined revision before dev merge. No repeat of disposition triage or publication. Other pass 09 findings remain queued.
+
+
+**Pass 09 batch 01 integrated:** #297 exact revision `51861ad0` passed [corpus](https://github.com/imanisworld/religion-knowledge/actions/runs/47420782856), [governance](https://github.com/imanisworld/religion-knowledge/actions/runs/47420782668), and [preflight](https://github.com/imanisworld/religion-knowledge/actions/runs/47420782783); merged to dev at `38642c3a`. 260 integrated claims; two corrected Study Notes Search entries, archive retained. Batch 02 source edits and five claim records (265 candidate) committed at `2d717e71`; generated-output synchronization and integrated CI remain. All initial disposition memos retained. Do not repeat prior work or promote production.
