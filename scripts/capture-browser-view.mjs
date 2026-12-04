@@ -37,7 +37,7 @@ try{
   await call('Page.enable');
   await call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:false});
   const n=await call('Page.navigate',{url});if(n.errorText)throw Error(n.errorText);
-  const ready='(()=>{if(location.href!=='+JSON.stringify(url)+'||document.readyState==="loading")return false;const e=document.querySelector('+JSON.stringify(selector)+');if(!e||!e.getClientRects().length)return false;const r=e.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight&&(!'+JSON.stringify(marker)+'||document.body.dataset.genderUiPass==='+JSON.stringify(marker)+');})()';
+  const ready='(()=>{if(('+JSON.stringify(marker)+'?location.href.split("#")[0]!=='+JSON.stringify(url.split("#")[0])+':location.href!=='+JSON.stringify(url)+')||document.readyState==="loading")return false;const e=document.querySelector('+JSON.stringify(selector)+');if(!e||!e.getClientRects().length)return false;const r=e.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight&&(!'+JSON.stringify(marker)+'||document.body.dataset.genderUiPass==='+JSON.stringify(marker)+');})()';
   await until(async()=>{try{return await evaluate(ready)}catch(e){if(/context|navigation/i.test(e.message))return false;throw e}});
   await evaluate('Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,2000))]).then(()=>true)');
   for(let attempt=0;attempt<3;attempt++){
