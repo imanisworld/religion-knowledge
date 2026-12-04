@@ -306,3 +306,6 @@ This project does not yet have tagged public releases. Until versioning is estab
 - Several research sections listed above are unreviewed — see `docs/research/claim-registry.json` for tracking
 - Site footer does not yet display commit SHA or content-build timestamp
 - Versioned public releases not yet tagged
+
+
+**Research regression prevention #286 — first control candidate:** pinned 253-entry dev baseline `1123bfe5` (legacy unchanged entries exempt only from new metadata gate), structured evidence-review schema, incremental validation of source-access/support, attribution, review scope, uncertainty and public anchors, 15 regression tests including invalid changes and location checks, aligned agent method and research checklist. Fourteen pure contract fixtures executed in authoring environment; repository Node tests and exact integrated CI still pending. Candidate only; no enforcement or production promotion claimed. Remaining gates: review/activate against current dev, adapt in-flight #283 additions with accurate access records, changed-prose registration coverage, cross-document correction fixtures, independent bias review and administrative branch protection. Do not restart completed research.

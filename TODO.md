@@ -236,3 +236,6 @@ See [detailed findings, evidence and acceptance criteria](docs/ui/website-audit-
 - [ ] **Operational hygiene:** Resolve legacy `wrangler.toml` deprecation safely, decide how to display commit/date identifiers on public pages, and prepare a versioned release only after documented quality gates. See [STATUS.md](STATUS.md).
 
 **Not queued to redo:** Deployed UI/navigation changes in **#210, #230, #235 and #248**; completed 171-person first-pass triage (#216); Prophecy and Illness releases; or the already merged cursing dataset. **Visual acceptance and source-specific work remain open.** Do not assume another Gender redesign is required before reviewing actual observations.
+
+
+- [ ] [#286](https://github.com/imanisworld/religion-knowledge/issues/286) first control candidate: run integrated Node/governance/corpus tests, review baseline and in-flight claim migrations, then complete linked correction tests, changed-prose coverage and independent bias/release review. Do not close audit based on metadata gate alone.
