@@ -60,4 +60,22 @@ for page in index master-notes search catalog traditions religion-law; do
     test -s "$out/$label.png"
   done
 done
-echo "VISUAL_REVIEW_CAPTURED=12 (sample only; human acceptance required)"
+# The focused reader needs all four viewport/theme combinations. Preserve the
+# 12 baseline samples; add the two missing Study Notes variants for UI review.
+for view in desktop mobile; do
+  if [[ "$view" == desktop ]]; then
+    size="1280,900"; theme="dark"
+  else
+    size="390,844"; theme="light"
+  fi
+  label="master-notes-$view-$theme"
+  timeout --kill-after=3s 20s "$browser" --headless --no-sandbox --disable-gpu \
+    --no-first-run --disable-background-networking --hide-scrollbars \
+    --user-data-dir="$tmp/profile-$label" --window-size="$size" \
+    --virtual-time-budget=4200 --screenshot="$out/$label.png" \
+    "http://127.0.0.1:8794/master-notes-visual-$theme.html" >"$tmp/$label.log" 2>&1 || {
+      tail -20 "$tmp/$label.log" >&2; exit 1;
+    }
+  test -s "$out/$label.png"
+done
+echo "VISUAL_REVIEW_CAPTURED=14 (sample only; human acceptance required)"
