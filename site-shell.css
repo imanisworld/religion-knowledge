@@ -14,6 +14,14 @@
   --rk-display:"Newsreader",Georgia,serif;
   --rk-body:"Atkinson Hyperlegible Next",system-ui,sans-serif;
   --rk-mono:"Atkinson Hyperlegible Mono",ui-monospace,monospace;
+  /* Shared reading controls: all public renderer families inherit these. */
+  --rk-control-radius:7px;
+  --rk-panel-radius:8px;
+  --rk-control-height:44px;
+  --rk-control-gap:.45rem;
+  --rk-control-padding:.4rem .65rem;
+  --rk-control-font:600 .88rem/1.3 var(--rk-body);
+  --rk-focus-width:3px;
 }
 .rk-sitebar{
   position:sticky;top:0;z-index:100;
@@ -54,12 +62,12 @@
 /* A softer charcoal palette for the whole public library. Retain the user's
    selected mode while ensuring secondary text and controls remain readable. */
 :root[data-theme=dark] .rk-with-sitebar{
-  --ground:#25262A;--paper:#32343A;--ink:#FBFBFD;--ink2:#E4E6EB;--ink3:#C5C9D2;
-  --rule:#888D98;--accent:#FFC0CF;--accent-soft:#493740;
+  --ground:#262A30;--paper:#373D44;--ink:#F7F9FC;--ink2:#E4E9ED;--ink3:#C6CFD8;
+  --rule:#88949F;--accent:#FFD0D8;--accent-soft:#45383D;
 }
 :root[data-theme=dark] .rk-sitebar{
-  --rk-ground:#25262A;--rk-paper:#32343A;--rk-ink:#FBFBFD;--rk-ink2:#E4E6EB;
-  --rk-ink3:#C5C9D2;--rk-rule:#888D98;--rk-accent:#FFC0CF;--rk-accent-strong:#FFC0CF;--rk-soft:#493740;
+  --rk-ground:#262A30;--rk-paper:#373D44;--rk-ink:#F7F9FC;--rk-ink2:#E4E9ED;
+  --rk-ink3:#C6CFD8;--rk-rule:#88949F;--rk-accent:#FFD0D8;--rk-accent-strong:#FFD0D8;--rk-soft:#45383D;
 }
 .rk-reader-page #rail{top:var(--rk-nav-h);bottom:0}
 .rk-reader-page #progress{top:var(--rk-nav-h)}
@@ -631,4 +639,21 @@ body.rk-reader-page{font-size:18px;line-height:1.65}
   .rk-global-nav{scrollbar-width:thin}
   .rk-global-nav::-webkit-scrollbar{display:block;height:4px}
   .rk-global-nav a,.rk-site-control{font-size:.85rem;min-height:32px}
+}
+
+
+/* Shared pager primitives. Individual renderers own placement and routing,
+   never separate visual tokens. Scope to pagers; evidence colors are intact. */
+:is(.reader-section-nav,.reader-section-footer,.rk-topic-pager) {
+  border-radius:var(--rk-panel-radius);
+}
+:is(.reader-section-nav,.reader-section-footer,.rk-topic-pager) :is(button,select) {
+  min-height:var(--rk-control-height);
+  border-radius:var(--rk-control-radius);
+  font:var(--rk-control-font);
+  padding:var(--rk-control-padding);
+}
+:is(.reader-section-nav,.reader-section-footer,.rk-topic-pager) :is(button,select):focus-visible {
+  outline:var(--rk-focus-width) solid var(--accent,var(--rk-accent));
+  outline-offset:2px;
 }
