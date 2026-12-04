@@ -1,5 +1,7 @@
 # Repository Status
 
+**Prophecy field parity — #245 / #293 (4 Dec 2026):** Reviewed all 65 historical cases (650 content fields, 287 reference pairs) and 141 Christian readings; zero substantive discrepancies. Two permanent parity tests; no public content or registry changes. Prior candidate `f0d768e6` passed [preflight](https://github.com/imanisworld/religion-knowledge/actions/runs/47430157031), [governance](https://github.com/imanisworld/religion-knowledge/actions/runs/47430157022) and [corpus](https://github.com/imanisworld/religion-knowledge/actions/runs/47430157014). Reconciled to dev `989a9ee1`; preserve concurrent changes and require fresh exact-head checks before integration. Do not repeat unchanged parity review. #293 and #284 track integration/ownership. The 122 framework-level reading source checks, 54 broader case-source checks, visual/independent review and production gates remain open.
+
 **Production branch:** `main` · **Integration branch:** `dev`  
 **Authoritative deployment config:** `wrangler.jsonc` (supersedes `wrangler.toml` — see note below)  
 **Last content audit:** 2026-09-26  
@@ -358,3 +360,12 @@ This project does not yet have tagged public releases. Until versioning is estab
 
 
 **Priority 2 #234 — claimed source-check workstream, 4 Dec 2026:** Pass 15 completed bounded Northampton archive discovery; independent edited-volume note identifies 1698–1751 borough conviction lists. Exact manuscript reference and parish receipts remain access-blocked; archive enquiry is next, no payment/send authorized. See [topic checklist](research/cursing-classism/TODO.md) and #234. Do not duplicate pass 15; remaining topic evidence tasks open, research-only. No public page, claim-registry or production change.
+
+
+**Pass 09 correction batch 02 (stacked on #297 `51861ad0`):** bounded current-reading corrections in §§6.3,7,9.2–3,9.5.4,11.2; earlier wording and dated audits retained. Five new source-bounded claims (265 candidate vs parent 260). Luke 23, Acts 15, Gal 2, Tolmie §3 and two chronology summaries checked; original-language, full specialist texts, competing author/date and social-practice gates remain. Extend the existing scoped current-first Search mapping and exact regression fixtures rather than introduce another system. Parent #297 must integrate first; regenerate all derived outputs and validate exact combined revision before dev merge. No repeat of disposition triage or publication. Other pass 09 findings remain queued.
+
+
+**Pass 09 batch 01 integrated:** #297 exact revision `51861ad0` passed [corpus](https://github.com/imanisworld/religion-knowledge/actions/runs/47420782856), [governance](https://github.com/imanisworld/religion-knowledge/actions/runs/47420782668), and [preflight](https://github.com/imanisworld/religion-knowledge/actions/runs/47420782783); merged to dev at `38642c3a`. 260 integrated claims; two corrected Study Notes Search entries, archive retained. Batch 02 source edits and five claim records (265 candidate) committed at `2d717e71`; generated-output synchronization and integrated CI remain. All initial disposition memos retained. Do not repeat prior work or promote production.
+
+
+**Pass 09 batch 02 generation checkpoint (#301):** preflight 47421578724 passed; governance 47421578718 failed only the new Search fixture because committed outputs were stale; corpus 47421578704 generated all outputs and reported four expected stale files. Exact revision cf8cef09 transport recovered with full old/new Git blob hash verification. Candidate: 265 claims, 2,070 normalized records, 99 review-required, zero warnings, 812 Search entries. Six Study Notes Search rows updated, all corrected/disputed statuses verified and archived wording excluded; all other rows preserved. Six reader sections verified current-first with archived audits retained. No source or assertion changes to bypass failure. Final exact integrated CI and dev merge pending. Do not repeat completed triage or promote production.
