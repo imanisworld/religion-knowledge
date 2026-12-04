@@ -16,6 +16,8 @@ Completed audit passes (do not restart the same review):
 
 Remaining work (not yet corrected or certified):
 
+- [ ] Implementation batch 01 candidate: bounded source and registry edits for Nicaea, Sennacherib, Paul, toleration and Lev 19 adjacency. Do not redo these on the candidate branch; run existing generators, review all diffs, validate and merge only after source/CI gates. All other issue items remain open.
+
 - [ ] Implement bounded corrections from #258–#260, #263 and #266, reconciling overlapping claims across source Markdown and registry; preserve existing attribution and source uncertainty. Verify sources at the level required by research governance before changing claim status. Rebuild affected reader/search/app artifacts as applicable and pass CI through a PR. Track implementation separately from audit completion; do not close issues on issue creation or search-only evidence.
 - [ ] Finish remaining specific source gates listed in #260, #263 and #266; prioritize implementing already supported fixes, including the direct Lev 19:18–19 error, before expanding the audit backlog. Coordinate with website audit AUD-013/014/016; preserve concurrent work. Continue remaining chronology and targeted Method & Reference checks. Do not repeat the five completed targeted passes or the completed Cited Persons triage of 171 unresolved entries.
 - [ ] Audit Sources_and_Primary_Texts.md, then Translations.md, Study Notes, Observations (including legacy attribution ambiguity), The Strongest Case and remaining specialist modules. Apply symmetric standards to religious and skeptical claims; preserve personal reflections as personal, not facts.
