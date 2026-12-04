@@ -119,3 +119,7 @@ Line references are for the baseline only; re-anchor after edits. Findings descr
 ## Search and accessibility merged
 
 **Search and accessibility merged (4 Dec 2026):** #271 exact reconciled head `6e8593c0` passed [corpus](https://github.com/imanisworld/religion-knowledge/actions/runs/47391084953) and [governance](https://github.com/imanisworld/religion-knowledge/actions/runs/47391084702); merged at `814eaaf24c8a3c8acf4326a8de345d1d6cfbd1b2`. Public discovery, reciprocal links, collection selector and readable evidence labels complete on main. Prior 940-entry build and all four viewport/route checks verified; deployed Search expansion remains unverified. #274 retargets to main, preserving all accuracy and website changes; Law browser roundtrip and integrated CI required before merge. Do not reopen #271 or repeat its implementation. Human visual inspection remains separate.
+
+## Verified Search production deployment
+
+**Production Search verified (4 Dec 2026):** [Cloudflare deployment 47391640117](https://github.com/imanisworld/religion-knowledge/actions/runs/47391640117) succeeded for checkout `814eaaf24c8a3c8acf4326a8de345d1d6cfbd1b2`, Worker version `d3ecbd79-13f6-4f1e-8964-4476be91e851`; logs report 940 Search entries (128 added). #271 is merged and deployed. Do not redo its indexing, selector, reciprocal links or label changes. Human visual acceptance remains open. #274 retargeted to main; no CI returned for `2d145b93`. Documentation-only checkpoint triggers synchronize validation. Preserve active #278 and #257. AUD-006 remains separate.
