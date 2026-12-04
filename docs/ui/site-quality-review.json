@@ -72,7 +72,7 @@
       "url": "https://courts.delaware.gov/supreme/justices.aspx",
       "status": "alternate-lead",
       "evidence": "https://www.courts.delaware.gov/supreme/justices.aspx",
-      "reason": "Official judicial officers page with www host; verify cited historical snapshot before changing citation.",
+      "reason": "Official www-host judicial officers page independently opened. Current roster is accessible; historical snapshot and affiliation evidence not reverified.",
       "reviewedOn": "2026-12-04"
     },
     {
@@ -119,16 +119,16 @@
     },
     {
       "url": "https://historicalchristian.faith/doctrine/doctrines/nt-use-of-ot/arguments/amos-9-11-12.html",
-      "status": "unresolved",
-      "evidence": null,
-      "reason": "Verify exact passage interpretation and author before replacement; coordinate prophecy workstream.",
+      "status": "independent-access",
+      "evidence": "https://historicalchristian.faith/doctrine/doctrines/nt-use-of-ot/arguments/amos-9-11-12.html",
+      "reason": "Original article title and text independently retrieved. This confirms access, not scholarly standing or the passage's interpretation; preserve original citation and independent evidence review.",
       "reviewedOn": "2026-12-04"
     },
     {
       "url": "https://idwr.idaho.gov/wp-content/uploads/sites/2/iwrb/2026/IWRB-Special-Board-Meeting-No.-4-26-20260304-Meeting-Materials.pdf",
-      "status": "unresolved",
-      "evidence": null,
-      "reason": "Locate exact March 4 meeting materials and cited page; coordinate legal research.",
+      "status": "alternate-lead",
+      "evidence": "https://idwr.idaho.gov/iwrb-overview/iwrb-meeting-materials-schedules/",
+      "reason": "Official schedule confirms March 4, 2026 Special Board Meeting 4-26 and links agenda and minutes; does not list the cited meeting packet. Keep exact-document and locator review open.",
       "reviewedOn": "2026-12-04"
     },
     {
@@ -140,9 +140,9 @@
     },
     {
       "url": "https://legcouncil.akleg.gov/docs/pdf/citizens_guide.pdf",
-      "status": "unresolved",
-      "evidence": null,
-      "reason": "Locate exact edition of citizen guide and cited passage.",
+      "status": "alternate-lead",
+      "evidence": "https://akleg.gov/publications.php",
+      "reason": "Official publications index identifies Citizen's Guide to the Constitution, sixth edition; direct guide PDF still inaccessible. Separate official 2024 constitution PDF available, but not the cited commentary/edition.",
       "reviewedOn": "2026-12-04"
     },
     {
@@ -182,9 +182,9 @@
     },
     {
       "url": "https://www.kslegislature.gov/li_2016/m/statute/092_001_0000_chapter/092_001_0000_article/092_001_0007_section/092_001_0007_k.pdf",
-      "status": "unresolved",
-      "evidence": null,
-      "reason": "Locate cited 2016 statute/edition, not merely current statute.",
+      "status": "alternate-lead",
+      "evidence": "https://www.sos.ks.gov/publications/kansas-constitution/kansas-constitution-bill-of-rights.html",
+      "reason": "Official Secretary of State Bill of Rights page retrieved. Original 2016 legislative PDF and exact edition still unverified; legal review before replacement.",
       "reviewedOn": "2026-12-04"
     },
     {

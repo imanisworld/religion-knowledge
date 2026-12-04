@@ -2,6 +2,8 @@
 
 Instructions for Claude Code working in this repo. Read this before touching anything.
 
+Follow the shared cross-agent rules in `AGENTS.md` and the single maintenance standard in `docs/DEV_INTEGRATION.md`. The current dev integration policy supersedes older references to direct-main feature merges.
+
 ## What this is
 
 A long-running critical study of the Bible and religious belief systems, approached historically and analytically rather than devotionally. The research corpus has nine cross-linked Markdown/reference-reader pairs. Eight canonical sources feed the app dataset; `Cited_Persons.md` is intentionally excluded while its entries remain under review.

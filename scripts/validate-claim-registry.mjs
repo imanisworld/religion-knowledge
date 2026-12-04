@@ -6,6 +6,7 @@
  */
 
 import { readFileSync } from 'fs';
+import { verificationDateIssue, needsScholarshipReview } from './research-review-date.mjs';
 import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
 
@@ -39,7 +40,7 @@ const PROHIBITED_WORDING = [
 ];
 
 const CLAIM_ID_PATTERN = /^[A-Z]{2,6}-[A-Z0-9]{2,12}-[0-9]{3}$/;
-const DATE_PATTERN = /^[0-9]{4}-[0-9]{2}-[0-9]{2}$/;
+const TODAY = new Date().toISOString().slice(0,10);
 
 let errors = [];
 let warnings = [];
@@ -101,9 +102,11 @@ for (let i = 0; i < registry.length; i++) {
     error(`${prefix}: invalid confidence '${entry.confidence}'`);
   }
 
-  // last_verified date format
-  if (entry.last_verified && !DATE_PATTERN.test(entry.last_verified)) {
-    error(`${prefix}: last_verified '${entry.last_verified}' must be YYYY-MM-DD`);
+  // Verification dates must describe an actual non-future calendar date.
+  if (entry.last_verified) {
+    const issue = verificationDateIssue(entry.last_verified,TODAY);
+    if (issue) error(`${prefix}: last_verified '${entry.last_verified}' is ${issue}`);
+    else if (needsScholarshipReview(entry,TODAY)) warn(`${prefix}: scholarship review due; review new evidence without auto-changing status/date`);
   }
 
   // public_locations

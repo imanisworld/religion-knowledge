@@ -12,10 +12,10 @@ The Markdown is canonical. `scripts/build-readers.mjs` deterministically generat
 
 ## Attribution markers
 
-Three markers run through every document, so you always know whose claim you are looking at:
+Attribution markers distinguish source-backed statements, AI reasoning and owner observations:
 
 - **⟨DOCUMENTED⟩** — a named scholar in a named publication. Checkable.
-- **⟨INFERENCE⟩** — Claude's reasoning on top of documented facts. Not published by anyone. Never cite it as though it were.
+- **⟨INFERENCE⟩** — legacy Claude reasoning; **⟨INFERENCE — ChatGPT⟩** identifies newer ChatGPT reasoning. Neither is evidence of a published conclusion or owner endorsement.
 - **⟨YOURS⟩** — your own observation, kept because it survived scrutiny.
 
 Audit entries also carry a `CHECKED` date. Anything without one has not been verified.
@@ -72,3 +72,7 @@ Open `master-notes.html` first. The research readers share the Documents switche
 - Audit: Study Notes queue closed — 11 of 11 complete (§11.2). Observations queue in progress — see Method & Reference §4.
 - Reading: Old Testament complete; New Testament through Acts; Pauline epistles in progress (Acts → Galatians → Romans → Corinthians).
 - Standing method at Study Notes §11.1 — applies to everything.
+
+## Development and maintenance
+
+Use [the shared integration and maintenance guide](docs/DEV_INTEGRATION.md) and [agent rules](AGENTS.md). Development work targets `dev`; production promotion is separate.
