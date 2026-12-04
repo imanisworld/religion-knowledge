@@ -1,3 +1,4 @@
+import { applyAdditionalCurrentConclusions } from './additional-current-conclusions.mjs';
 import { repairVisibleLabels } from './repair-visible-labels.mjs';
 import { applyCurrentConclusions } from './current-conclusions.mjs';
 /**
@@ -1851,6 +1852,7 @@ for (const doc of DOCS) {
   const relatedMap = RELATED_BY_DOC[doc.html] || null;
   let contentHtml = applyCurrentConclusions(doc.html, renderSections(sections, relatedMap));
   contentHtml = repairVisibleLabels(doc.html, contentHtml);
+  contentHtml = applyAdditionalCurrentConclusions(doc.html, contentHtml);
   if (doc.personIndex) {
     contentHtml = addPersonAnchors(contentHtml, stablePersonIds);
   }

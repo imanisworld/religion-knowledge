@@ -26,8 +26,13 @@ export function applyCurrentConclusions(filename,html) {
     section.slice(auditStart)+html.slice(end);
 }
 
+function readCurrentConclusion(body){const matches=[...body.matchAll(/<p data-current-conclusion="true"(?: data-correction-status="(current-corrected)")?>([\s\S]*?)<\/p>/g)];if(matches.length>1)throw new Error('Multiple current conclusions in a single Search section');return matches.length?{html:matches[0][2],status:matches[0][1]??'current-disputed'}:null;}
+
 export function currentConclusionText(body,stripHtml) {
-  const matches = [...body.matchAll(/<p data-current-conclusion="true">([\s\S]*?)<\/p>/g)];
-  if (matches.length > 1) throw new Error('Multiple current conclusions in a single Search section');
-  return matches.length ? stripHtml(matches[0][1]) : null;
+  const current=readCurrentConclusion(body);
+  return current ? stripHtml(current.html) : null;
+}
+
+export function currentConclusionStatus(body) {
+  return readCurrentConclusion(body)?.status ?? null;
 }
