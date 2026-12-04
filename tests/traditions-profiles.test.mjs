@@ -183,3 +183,17 @@ test('each displayed tradition finding has exactly one matching registered claim
   }
   assert.equal(claims.length,profiles.reduce((n,row)=>n+row.public_profile_facts.length,0));
 });
+
+
+test('targeted living-context findings preserve historical dating and exact scope', () => {
+ const registry=JSON.parse(fs.readFileSync('docs/research/claim-registry.json','utf8'));
+ const byId=new Map(profiles.map(p=>[p.id,p]));
+ for(const id of ['TRAD-AKAN-005','TRAD-AKAN-006','TRAD-AKSUMC-004']) {
+  const c=registry.find(x=>x.claim_id===id); assert.equal(c.status,'verified_with_qualification');
+  const row=byId.get(c.public_locations[0].anchor.slice(1));
+  const fact=row.public_profile_facts.find(f=>f.statement===c.claim_text); assert.ok(fact);
+  assert.match(fact.evidence_scope,/not|no /i);
+ }
+ assert.equal(byId.get('trad_akan_traditional_religion').dating.earliest_written_attestation.range,null);
+ assert.equal(byId.get('trad_akan_traditional_religion').dating.estimated_oral_origin.range,null);
+});

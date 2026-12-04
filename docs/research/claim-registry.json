@@ -7758,5 +7758,82 @@
       }
     ],
     "notes": "Verified at corpus inventory level. Further passage-level checks are required for specific interpretations or claims of borrowing by other traditions. Exact legacy statement registered after source recheck; no whole-profile or publication approval."
+  },
+  {
+    "claim_id": "TRAD-AKAN-005",
+    "claim_text": "Genevieve Nrenzah’s 2015 ethnographic thesis describes two Ghanaian shrines whose leaders identify their practices with Akan religious traditions and analyzes changes in their activities in a competitive religious environment.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Genevieve Nrenzah, Modernizing Indigenous Priesthood and Revitalizing Old Shrines: Current Developments on Ghana’s Religious Landscape, doctoral thesis, University of Bayreuth (2015), viii + 313 pp.",
+        "locator": "Repository abstract, paragraphs 1–3; published-version record",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted targeted continuity review; independent/community release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_akan_traditional_religion"
+      }
+    ],
+    "notes": "University repository abstract and doctoral thesis metadata directly read; full dissertation and fieldwork chapters not examined. Two cases, not a population survey; the author’s account of competition is an attributed interpretation. No pre-contact origin or uniform continuity inferred. See COMPLETION_REVIEW.md, targeted continuity pass. No new relationship edge or full-profile release approval."
+  },
+  {
+    "claim_id": "TRAD-AKAN-006",
+    "claim_text": "Lauren Coyle Rosen’s 2024 article describes links between a Maryland shrine house and a shrine in Larteh, Ghana, and examines two priestesses’ work in spiritual governance, healing and dispute resolution.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Lauren Coyle Rosen, Copresent jurisdictions: Spirits, theopolitics, and the rise of Akan spirituality in the United States, PoLAR: Political and Legal Anthropology Review 47(1) (2024), 76–87, DOI 10.1111/plar.12568",
+        "locator": "Abstract; published 8 May 2024",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted targeted continuity review; independent/community release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_akan_traditional_religion"
+      }
+    ],
+    "notes": "Publisher abstract and bibliographic metadata directly read; full article not inspected. Collaborative ethnography as described by the author, scoped to the named transnational network. Attributed healing role, not evidence of clinical efficacy, numerical prevalence or unchanged pre-contact practice. See COMPLETION_REVIEW.md, targeted continuity pass. No new relationship edge or full-profile release approval."
+  },
+  {
+    "claim_id": "TRAD-AKSUMC-004",
+    "claim_text": "Reporting in 2022 and 2026 documents Ethiopian Orthodox Christians celebrating the feast of Saint Mary of Zion in Aksum, in northern Ethiopia.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Africanews with Amanuel Gebremedhin, In shadow of war, thousands gather in Ethiopia’s Axum for Orthodox festival (1 December 2026)",
+        "locator": "Report opening and interviews",
+        "stance": "supports"
+      },
+      {
+        "citation": "Ethiopian News Agency, Axum Tsion Mariam Annual Anniversary Colorfully Celebrated (30 November 2022)",
+        "locator": "Opening paragraphs, https://www.ena.et/web/eng/w/en_40708",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted targeted continuity review; independent/community release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_aksumite_christianity"
+      }
+    ],
+    "notes": "Africanews report dated 1 December 2026 and Ethiopian News Agency report dated 30 November 2022 directly read. Documents later Ethiopian Orthodox worship at the ancient city, not identical fourth-century practice, an unbroken institutional history, attendance estimates or the historical truth of Ark and Acts traditions. Distinguish contemporary reporting from specialist research. See COMPLETION_REVIEW.md, targeted continuity pass. No new relationship edge or full-profile release approval."
   }
 ]

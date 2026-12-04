@@ -38,7 +38,7 @@
     }
   },
   "relationships": [],
-  "notes": "Competing positions on Nyame's creator conception are documented in the cited findings. Bowdich, Dupuis, Danquah, Rattray's 1927 volume and Ephirim-Donkor remain source leads; exact passages and historical mediation require review. Bosman's testimony has limited geographic scope. Pre-contact origins and present-day prevalence remain unverified.",
+  "notes": "Competing positions on Nyame's creator conception are documented in the cited findings. Bowdich, Dupuis, Danquah, Rattray's 1927 volume and Ephirim-Donkor remain source leads; exact passages and historical mediation require review. Bosman's testimony has limited geographic scope. Pre-contact origins and present-day prevalence remain unverified. Nrenzah (2015) and Coyle Rosen (2024) document particular later Ghanaian and diasporic practices; no current population-wide prevalence established.",
   "source_links": [
     {
       "label": "University of Ghana — English Bosman and Dutch Bosman: A Comparison of Texts",
@@ -69,6 +69,16 @@
       "label": "Owusu-Gyamfi — accessible article copy (ResearchGate)",
       "url": "https://www.researchgate.net/publication/362920376_What_Did_Captain_Robert_Sutherland_Rattray_Say_about_the_Akan_Concept_of_Sunsum",
       "supports": "Abstract and bibliographic metadata checked; journal endpoint was inaccessible. The study examines Rattray’s ethnographic treatment, not a dated pre-contact religious system."
+    },
+    {
+      "label": "University of Bayreuth, Genevieve Nrenzah, Modernizing Indigenous Priesthood and Revitalizing Old Shrines (2015)",
+      "url": "https://epub.uni-bayreuth.de/id/eprint/2178/",
+      "supports": "University repository abstract and doctoral thesis metadata directly read; full dissertation and fieldwork chapters not examined. Two cases, not a population survey; the author’s account of competition is an attributed interpretation. No pre-contact origin or uniform continuity inferred."
+    },
+    {
+      "label": "Lauren Coyle Rosen, Copresent jurisdictions, PoLAR 47(1) (2024)",
+      "url": "https://anthrosource.onlinelibrary.wiley.com/doi/10.1111/plar.12568",
+      "supports": "Publisher abstract and bibliographic metadata directly read; full article not inspected. Collaborative ethnography as described by the author, scoped to the named transnational network. Attributed healing role, not evidence of clinical efficacy, numerical prevalence or unchanged pre-contact practice."
     }
   ],
   "public_profile_facts": [
@@ -91,6 +101,16 @@
       "statement": "Platvoet (2012) argues that the creator attribute of Nyame developed through Muslim and Christian contact, while Asare Opoku (1978) treats the creator conception as fundamental to Akan belief.",
       "source_url": "https://jangplatvoet.nl/content/uploads/2016/10/NyameNeAberewa.2016.pdf#page=16",
       "evidence_scope": "Platvoet’s page image checked. Opoku’s position is cited through Platvoet; his original book was not independently read. The origin of the creator conception remains disputed."
+    },
+    {
+      "statement": "Genevieve Nrenzah’s 2015 ethnographic thesis describes two Ghanaian shrines whose leaders identify their practices with Akan religious traditions and analyzes changes in their activities in a competitive religious environment.",
+      "source_url": "https://epub.uni-bayreuth.de/id/eprint/2178/",
+      "evidence_scope": "University repository abstract and doctoral thesis metadata directly read; full dissertation and fieldwork chapters not examined. Two cases, not a population survey; the author’s account of competition is an attributed interpretation. No pre-contact origin or uniform continuity inferred."
+    },
+    {
+      "statement": "Lauren Coyle Rosen’s 2024 article describes links between a Maryland shrine house and a shrine in Larteh, Ghana, and examines two priestesses’ work in spiritual governance, healing and dispute resolution.",
+      "source_url": "https://anthrosource.onlinelibrary.wiley.com/doi/10.1111/plar.12568",
+      "evidence_scope": "Publisher abstract and bibliographic metadata directly read; full article not inspected. Collaborative ethnography as described by the author, scoped to the named transnational network. Attributed healing role, not evidence of clinical efficacy, numerical prevalence or unchanged pre-contact practice."
     }
   ]
 }
