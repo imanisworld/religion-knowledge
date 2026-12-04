@@ -30,7 +30,7 @@ body.rk-gender-page .rk-sitebar{
   --rk-accent:var(--accent);--rk-accent-strong:var(--accent-strong);--rk-soft:var(--soft);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:78px}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--rk-nav-h,56px) + .75rem)}
 body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.62 var(--body);-webkit-font-smoothing:antialiased}
 a{color:var(--accent);text-underline-offset:3px}
 main{max-width:1180px;margin:0 auto;padding:4.5rem 1.4rem 6rem}
@@ -44,6 +44,9 @@ h1{font-size:clamp(2.8rem,7vw,5.2rem);line-height:.96;margin:0 0 1rem}
 .pill.pending{color:var(--ink2)}
 .localnav{position:sticky;top:var(--rk-nav-h,56px);z-index:20;margin:0 -1.4rem 2.5rem;padding:.65rem 1.4rem;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);background:color-mix(in srgb,var(--ground) 94%,transparent);backdrop-filter:blur(14px);display:flex;gap:.35rem;overflow-x:auto;scrollbar-width:none}
 .localnav::-webkit-scrollbar{display:none}
+/* The enhanced reader already has a native section selector. Keep the
+   index of section links in normal flow rather than stacking sticky bars. */
+.rk-research-paginated .localnav{position:static}
 .localnav a{flex:none;text-decoration:none;color:var(--ink2);font-size:.86rem;font-weight:600;padding:.45rem .7rem;border-radius:7px}
 .localnav a:hover{background:var(--soft);color:var(--accent)}
 .section{margin:0 0 3.5rem}

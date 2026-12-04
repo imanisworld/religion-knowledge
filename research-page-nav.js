@@ -92,7 +92,7 @@
         if (changeUrl) {
           const anchor = cases[index].id || cases[index].querySelector('[id]')?.id;
           if (anchor) history.pushState(null, '', '#' + encodeURIComponent(anchor));
-          nav.nav.scrollIntoView({block:'start', behavior:'auto'});
+          nav.nav.scrollIntoView({block:'start', behavior:'instant'});
         }
       }
       for (const c of [nav, end]) {
@@ -130,8 +130,8 @@
             c.status.textContent = rows.length ? 'Rows ' + (page * TOP + 1) +
               '–' + Math.min(rows.length, (page + 1) * TOP) + ' of ' + rows.length : 'No rows';
           }
-          c.previous.addEventListener('click', () => { page--; render(); c.nav.scrollIntoView({block:'nearest'}); });
-          c.next.addEventListener('click', () => { page++; render(); c.nav.scrollIntoView({block:'nearest'}); });
+          c.previous.addEventListener('click', () => { page--; render(); c.nav.scrollIntoView({block:'nearest', behavior:'instant'}); });
+          c.next.addEventListener('click', () => { page++; render(); c.nav.scrollIntoView({block:'nearest', behavior:'instant'}); });
           render();
           tablePagers.push(render);
         }
@@ -174,7 +174,7 @@
           params.set('topic', anchor);
           history.pushState(null, '', '#' + params.toString());
         } else history.pushState(null, '', '#' + encodeURIComponent(anchor));
-        controls.nav.scrollIntoView({block:'start', behavior:'auto'});
+        controls.nav.scrollIntoView({block:'start', behavior:'instant'});
       }
     }
     function revealHash(scroll = false) {
@@ -191,7 +191,7 @@
         if (index >= 0) cards.set(index);
       }
       if (scroll && target) requestAnimationFrame(() =>
-        target.scrollIntoView({block:'start', behavior:'auto'}));
+        target.scrollIntoView({block:'start', behavior:'instant'}));
       return true;
     }
     for (const c of allControls) {

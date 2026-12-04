@@ -27,6 +27,15 @@ setTimeout(() => {
     select.dispatchEvent(new Event("change", {bubbles:true}));
     setTimeout(() => {
       try {
+        const top = root.querySelector(":scope > .rk-topic-pager");
+        const header = document.querySelector(".rk-sitebar");
+        if (!top || !header) throw Error("Missing header or topic controls");
+        const topicVisible = top.getBoundingClientRect().top >= header.getBoundingClientRect().bottom - 2 &&
+          top.getBoundingClientRect().bottom <= innerHeight + 2;
+        const caseSelect = section.querySelector(".rk-topic-pager select");
+        if (!caseSelect || caseSelect.options.length < 2) throw Error("Case picker missing");
+        caseSelect.value = "1";
+        caseSelect.dispatchEvent(new Event("change", {bubbles:true}));
         const card = [...section.querySelectorAll(".case")].find(c => !c.hidden);
         const para = card?.querySelector("p"), badge = card?.querySelector(".tag");
         const heading = card?.querySelector("h3");
@@ -44,7 +53,12 @@ setTimeout(() => {
         const bg = style(document.body).backgroundColor;
         const expected = theme === "dark" ? "rgb(29, 34, 39)" : "rgb(247, 247, 244)";
         const checks = {
-          visibleCases: !section.hidden && !card.hidden,
+          visibleCases: !section.hidden && !card.hidden && card.id==="faafafine",
+          topicVisible,
+          caseHeadingInViewport: rect(heading).top >= rect(header).bottom - 2 &&
+             rect(heading).bottom <= innerHeight + 2,
+          badgeInViewport: rect(badge).top >= rect(header).bottom - 2 &&
+             rect(badge).bottom <= innerHeight + 2,
           theme: document.documentElement.dataset.theme===theme && bg===expected,
           viewport: document.documentElement.scrollWidth <= width+2 && document.body.scrollWidth <= width+2,
           card: bounded(card) && rect(card).width>=240,
@@ -57,7 +71,7 @@ setTimeout(() => {
           heading: parseFloat(style(heading).fontSize)>=20
         };
         document.body.dataset.genderUiPass = Object.values(checks).every(Boolean) ? "1":"0";
-        document.body.dataset.genderUiDetail=JSON.stringify({checks,viewport:[width,innerHeight],bodyBG:bg,badge:badge.textContent.trim()});
+        document.body.dataset.genderUiDetail=JSON.stringify({checks,viewport:[width,innerHeight],bodyBG:bg,badge:badge.textContent.trim(),heading:heading.textContent,headerBottom:rect(header).bottom,headingTop:rect(heading).top});
       } catch(e){document.body.dataset.genderUiPass="0";document.body.dataset.genderUiDetail=String(e);}
     }, 200);
   } catch(e){document.body.dataset.genderUiPass="0";document.body.dataset.genderUiDetail=String(e);}
@@ -81,7 +95,7 @@ for theme in light dark; do
   for size in 1280,800 390,844; do
     filename="${theme}-${size/,/x}"
     url="http://127.0.0.1:8898/gender-over-time.visual-${theme}.html"
-    "$BROWSER" --headless --no-sandbox --disable-gpu --hide-scrollbars \
+    timeout --kill-after=3s 30s "$BROWSER" --headless --no-sandbox --disable-gpu --hide-scrollbars \
       --window-size="$size" --virtual-time-budget=3300 --dump-dom \
       "$url" >"$TMP/${filename}.html" 2>"$TMP/${filename}.log"
     if ! grep -Fq 'data-gender-ui-pass="1"' "$TMP/${filename}.html"; then
@@ -91,7 +105,7 @@ for theme in light dark; do
       exit 1
     fi
     echo "PASS theme=$theme size=$size"
-    "$BROWSER" --headless --no-sandbox --disable-gpu --hide-scrollbars \
+    timeout --kill-after=3s 30s "$BROWSER" --headless --no-sandbox --disable-gpu --hide-scrollbars \
       --window-size="$size" --virtual-time-budget=3300 \
       --screenshot="gender-visual-screenshots/${filename}.png" "$url" \
       >/dev/null 2>"$TMP/${filename}.png.log"
