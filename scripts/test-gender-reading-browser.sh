@@ -27,7 +27,19 @@ setTimeout(() => {
     select.dispatchEvent(new Event("change", {bubbles:true}));
     setTimeout(() => {
       try {
+        const caseSelect = section.querySelector('.rk-topic-pager select[aria-label="Choose a case"]');
+        if (!caseSelect || caseSelect.options.length < 2) throw Error("Case picker missing");
+        caseSelect.value = "1";
+        caseSelect.dispatchEvent(new Event("change", {bubbles:true}));
         const card = [...section.querySelectorAll(".case")].find(c => !c.hidden);
+        if (card?.id !== "faafafine" || location.hash !== "#faafafine") throw Error("Case selection failed");
+        const picker = caseSelect.closest(".rk-topic-pager");
+        const navBottom = document.querySelector(".rk-sitebar").getBoundingClientRect().bottom;
+        const mobileNav = innerWidth > 820 || (getComputedStyle(document.querySelector(".localnav")).position === "static" &&
+          picker.getBoundingClientRect().top >= navBottom - 2 && picker.getBoundingClientRect().top < innerHeight);
+        // Capture the selected case, not just the topic picker. Instant scrolling
+        // avoids timing-dependent screenshots in headless Chromium.
+        card.querySelector("h3").scrollIntoView({block:"start",behavior:"instant"});
         const para = card?.querySelector("p"), badge = card?.querySelector(".tag");
         const heading = card?.querySelector("h3");
         if (!card || !para || !badge || !heading) throw Error("Case text missing");
@@ -44,7 +56,17 @@ setTimeout(() => {
         const bg = style(document.body).backgroundColor;
         const expected = theme === "dark" ? "rgb(29, 34, 39)" : "rgb(247, 247, 244)";
         const checks = {
-          visibleCases: !section.hidden && !card.hidden,
+          visibleCases: !section.hidden && !card.hidden && card.id==="faafafine",
+          mobileNav,
+          caseInView: (() => {
+            const visible = n => {
+              const r = rect(n), y = Math.max(r.top+2, document.querySelector(".rk-sitebar").getBoundingClientRect().bottom+2);
+              if (y >= Math.min(r.bottom,innerHeight)-1) return false;
+              const hit = document.elementFromPoint((r.left+r.right)/2,y);
+              return hit===n || n.contains(hit);
+            };
+            return visible(heading) && visible(badge) && visible(para);
+          })(),
           theme: document.documentElement.dataset.theme===theme && bg===expected,
           viewport: document.documentElement.scrollWidth <= width+2 && document.body.scrollWidth <= width+2,
           card: bounded(card) && rect(card).width>=240,
@@ -57,7 +79,7 @@ setTimeout(() => {
           heading: parseFloat(style(heading).fontSize)>=20
         };
         document.body.dataset.genderUiPass = Object.values(checks).every(Boolean) ? "1":"0";
-        document.body.dataset.genderUiDetail=JSON.stringify({checks,viewport:[width,innerHeight],bodyBG:bg,badge:badge.textContent.trim()});
+        document.body.dataset.genderUiDetail=JSON.stringify({checks,viewport:[width,innerHeight],bodyBG:bg,badge:badge.textContent.trim(),caseId:card.id,heading:rect(heading).top,picker:rect(picker).top});
       } catch(e){document.body.dataset.genderUiPass="0";document.body.dataset.genderUiDetail=String(e);}
     }, 200);
   } catch(e){document.body.dataset.genderUiPass="0";document.body.dataset.genderUiDetail=String(e);}
