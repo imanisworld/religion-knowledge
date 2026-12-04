@@ -750,3 +750,16 @@ body.rk-reader-page{font-size:18px;line-height:1.65}
 .rk-search-page main > #cf-btn:focus-visible {
   outline:var(--rk-focus-width) solid var(--accent);outline-offset:2px;
 }
+
+/* Shared library directory: compact collection overviews, not new research pages. */
+.rk-collection {scroll-margin-top:calc(var(--rk-nav-h) + 1rem)}
+.rk-collections {scroll-margin-top:calc(var(--rk-nav-h) + 1rem)}
+.rk-collection-jump {display:flex;flex-wrap:wrap;gap:.35rem 1rem;padding:.75rem 0;border-block:1px solid var(--rule)}
+.rk-collection-jump a {display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-weight:600;text-underline-offset:.18em}
+.rk-landing-page .card h3 {margin:0 0 .4rem;font:500 1.26rem/1.25 var(--rk-display);color:var(--ink)}
+.rk-landing-page .card:hover h3,.rk-landing-page .card:focus-visible h3 {color:var(--accent)}
+.rk-collection-jump a:focus-visible,.rk-related-reading a:focus-visible {outline:var(--rk-focus-width) solid var(--accent);outline-offset:2px}
+.rk-related-reading {margin:.35rem 0;max-width:var(--measure,70ch);color:var(--ink2);font-size:.85rem}
+.rk-related-reading summary {cursor:pointer;font-weight:600;color:var(--accent)}
+.rk-related-reading ul {display:flex;flex-wrap:wrap;gap:.3rem 1rem;list-style:none;padding:0;margin:.5rem 0}
+.rk-related-reading a {color:var(--accent);text-underline-offset:.18em}

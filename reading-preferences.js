@@ -11,6 +11,24 @@
     header.classList.add('rk-has-reader-menu');
     menu.setAttribute('aria-controls','rail');
   }
+  const related=JSON.parse(document.getElementById('rk-related-pages')?.textContent||'[]');
+  if(related.length){
+    const details=document.createElement('details');
+    details.className='rk-related-reading';
+    const summary=document.createElement('summary');summary.textContent='Related reading';
+    const list=document.createElement('ul');
+    for(const item of related){
+      const li=document.createElement('li'),a=document.createElement('a');
+      a.href=item.href;a.textContent=item.title;li.append(a);list.append(li);
+    }
+    details.append(summary,list);
+    const about=main.querySelector('.reader-about');
+    if(about)about.append(details);
+    else {
+      const bar=main.querySelector('#tools');
+      if(bar)bar.after(details);else main.append(details);
+    }
+  }
   const key = 'religion-reader-preferences-v1';
   const groups = [
     {id:'text', title:'Text size', options:[['standard','Standard'],['large','Large'],['larger','Extra large']]},

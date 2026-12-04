@@ -188,7 +188,7 @@ jobs:
         run: |
           if [[ "$EVENT_NAME" == pull_request ]]; then
             changed="$(git diff --name-only HEAD^1 HEAD)"
-            if ! grep -Eq '^(site-shell\.css|reader-chapters\.(js|css)|research-page-nav\.(js|css)|reading-preferences\.js|scripts/(public-reader-ui\.mjs|build-reader-site\.mjs|capture-review-screenshots\.sh))$' <<< "$changed"; then
+            if ! grep -Eq '^(site-shell\.css|reader-chapters\.(js|css)|research-page-nav\.(js|css)|reading-preferences\.js|search\.html|scripts/(library-collections\.mjs|public-reader-ui\.mjs|build-reader-site\.mjs|capture-review-screenshots\.sh))$' <<< "$changed"; then
               echo "No shared UI changes; visual sampling deferred to integrated dev."
               exit 0
             fi

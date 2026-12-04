@@ -281,6 +281,9 @@ let DOC_ORDER = [
   'Gender Over Time','Patterns & Synthesis','Gods, Religions & People','Religions & Traditions'
 ];
 
+const collectionGroups=JSON.parse(document.getElementById('rk-search-groups')?.textContent||'[]');
+const collectionPrefix='collection:';
+const collectionFor=value=>collectionGroups.find(group=>collectionPrefix+group.id===value);
 let INDEX = [];
 let activeDoc = null;
 let debounce = null;
@@ -291,13 +294,13 @@ fetch('./search-index.json')
   .then(r => r.json())
   .then(data => {
     INDEX = data;
-    DOC_ORDER = DOC_ORDER.filter(doc => INDEX.some(rec => rec.doc === doc));
+    DOC_ORDER = (collectionGroups.length ? collectionGroups.flatMap(group=>group.documents) : DOC_ORDER).filter(doc => INDEX.some(rec => rec.doc === doc));
     document.getElementById('loading').style.display = 'none';
     buildFilters();
     const params = new URLSearchParams(location.search);
     const qp = params.get('q');
     const dp = params.get('doc');
-    if (dp && DOC_ORDER.includes(dp)) { activeDoc = dp; }
+    if (dp && (DOC_ORDER.includes(dp)||collectionFor(dp))) { activeDoc = dp; }
     if (qp) {
       document.getElementById('q').value = qp;
       runSearch(qp);
@@ -314,7 +317,17 @@ fetch('./search-index.json')
 function buildFilters() {
   const select = document.getElementById('document-filter');
   select.replaceChildren(new Option('All research collections',''));
-  for (const doc of DOC_ORDER) select.add(new Option(doc,doc));
+  if(collectionGroups.length){
+    for(const group of collectionGroups){
+      const docs=group.documents.filter(doc=>DOC_ORDER.includes(doc));
+      if(!docs.length)continue;
+      const optgroup=document.createElement('optgroup');
+      optgroup.label=group.title;
+      optgroup.append(new Option('All '+group.title,collectionPrefix+group.id));
+      for(const doc of docs)optgroup.append(new Option(doc,doc));
+      select.append(optgroup);
+    }
+  }else for (const doc of DOC_ORDER) select.add(new Option(doc,doc));
   select.disabled = false;
   select.addEventListener('change', () => {
     activeDoc = select.value || null;
@@ -387,12 +400,14 @@ function updateUrl(q) {
 function runSearch(raw) {
   const terms = tokenize(raw);
   updateUrl(raw);
-  const pool = activeDoc ? INDEX.filter(r => r.doc === activeDoc) : INDEX;
+  const selectedCollection=collectionFor(activeDoc);
+  const selectedLabel=selectedCollection?.title||activeDoc;
+  const pool = activeDoc ? INDEX.filter(r => selectedCollection ? selectedCollection.documents.includes(r.doc) : r.doc === activeDoc) : INDEX;
 
   let results;
   if (!terms.length) {
     results = [];
-    setStatus(pool.length + ' entries' + (activeDoc ? ' in ' + activeDoc : ' across ' + DOC_ORDER.length + ' documents') + ' — type to search');
+    setStatus(pool.length + ' entries' + (activeDoc ? ' in ' + selectedLabel : ' across ' + DOC_ORDER.length + ' documents') + ' — type to search');
   } else {
     const scored = pool
       .map(r => ({ r, s: scoreRecord(r, terms) }))
@@ -403,7 +418,7 @@ function runSearch(raw) {
     setStatus(count === 0 ? '' :
       count + ' result' + (count === 1 ? '' : 's') +
       ' for “' + raw.trim() + '”' +
-      (activeDoc ? ' in ' + activeDoc : ''));
+      (activeDoc ? ' in ' + selectedLabel : ''));
   }
 
   const list = document.getElementById('results');
