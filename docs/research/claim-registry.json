@@ -5511,5 +5511,187 @@
       }
     ],
     "notes": "Kim’s translated passage and interpretation inspected in batch 02, pp. 47–48. Some lines are lost or reconstructed. This establishes a literary motif, not an annual resurrection rite or a universal religious objective. Source review and limitations recorded in research/traditions/RESEARCH_STATUS.md and linked batches. Draft integration; no specialist approval."
+  },
+  {
+    "claim_id": "TRAD-AKSUMP-001",
+    "claim_text": "In the translations of RIÉ 185 and RIÉ 270 by Binyam and Krebs, Ezana identifies himself as the son of the invincible deity Mahrem, rendered as Ares in Greek.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "RIÉ 185 (DAE 7); RIÉ 270 (DAE 4)",
+        "locator": "opening titulary, as transcribed and translated by Binyam and Krebs"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Yonatan Binyam and Verena Krebs, “Ethiopia” and the World, 330–1500 CE (Cambridge University Press, 2024)",
+        "locator": "pp. 14–15; doi:10.1017/9781009106115",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 07; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_aksumite_paganism"
+      }
+    ],
+    "notes": "Scholarly transcription and translated opening of the royal inscriptions read in online text, pp. 14–15; original stone and critical edition not independently inspected. Royal language documents a specific claim to divine affiliation. See research/traditions/2026-12-04-teachings-evidence-batch-07.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-AKSUMP-002",
+    "claim_text": "Binyam and Krebs interpret Ezana’s association with Mahrem as part of royal religious statecraft and caution that the surviving evidence is insufficient to reconstruct the full Aksumite pantheon and cosmology.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Yonatan Binyam and Verena Krebs, “Ethiopia” and the World, 330–1500 CE (Cambridge University Press, 2024)",
+        "locator": "pp. 14–16",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 07; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_aksumite_paganism"
+      }
+    ],
+    "notes": "Authorial interpretation read at pp. 14–16. Political function is attributed to the scholars; the inscription does not establish the private beliefs of the king or the entire population. See research/traditions/2026-12-04-teachings-evidence-batch-07.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-AKSUMC-001",
+    "claim_text": "Athanasius preserves a letter from Constantius to the Aksumite rulers Aezanes and Sazanes referring to their churches and requiring Bishop Frumentius to submit to episcopal examination in Egypt.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Athanasius, Apologia ad Constantium, NPNF English translation",
+        "locator": "§31, letter of Constantius against Frumentius"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 07; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_aksumite_christianity"
+      }
+    ],
+    "notes": "Section 31 read directly in English translation, confirming the prior staged dossier. Original language and manuscript tradition remain unchecked. The letter documents ecclesiastical institutions and a demand, not compliance or an exact conversion date. See research/traditions/2026-12-04-teachings-evidence-batch-07.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-AKSUMC-002",
+    "claim_text": "The Greek royal inscription RIÉ 271 invokes the Father, Son and Holy Spirit, attributes the kingdom’s preservation to faith in Christ, and identifies Ezana as Christ’s servant.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "RIÉ 271",
+        "locator": "opening, as transcribed and translated by Binyam and Krebs"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Yonatan Binyam and Verena Krebs, “Ethiopia” and the World, 330–1500 CE (Cambridge University Press, 2024)",
+        "locator": "pp. 18–19; doi:10.1017/9781009106115",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 07; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_aksumite_christianity"
+      }
+    ],
+    "notes": "Online scholarly transcription and translation read at pp.18–19; original inscription and critical edition not independently inspected. This is explicit royal Christian language, not proof of universal conversion. See research/traditions/2026-12-04-teachings-evidence-batch-07.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-AKSUMC-003",
+    "claim_text": "The Metropolitan Museum of Art describes the replacement of disc-and-crescent imagery on Ezana’s coins by the Christian cross.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Metropolitan Museum of Art, Foundations of Aksumite Civilization and Its Christian Legacy (October 2000)",
+        "locator": "paragraph on fourth-century coinage",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 07; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_aksumite_christianity"
+      }
+    ],
+    "notes": "Curatorial essay read directly. The two staged British Museum object pages were inaccessible, and no specific anonymous coin is attributed to Ezana. The timing and pace of the coin transition remain uncertain. See research/traditions/2026-12-04-teachings-evidence-batch-07.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-KONGOC-001",
+    "claim_text": "Metropolitan Museum curators identify a letter dated June 8, 1517 from Afonso I of Kongo to Manuel I of Portugal requesting Christian devotional objects, including a silver cross and small altarpieces.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Mario Pereira and Kristen Windmuller-Luna, Kongo Christian Art: Cross-Cultural Interaction in the Atlantic World (Metropolitan Museum of Art, 2015)",
+        "locator": "1517 letter discussion and caption; Arquivo Nacional da Torre do Tombo",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 07; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_kongo_christianity"
+      }
+    ],
+    "notes": "Museum essay and archival caption read directly. Original Portuguese letter and transcription not inspected. The request attests royal patronage; delivery of the requested objects remains unestablished. See research/traditions/2026-12-04-teachings-evidence-batch-07.md. Independent specialist review pending."
+  },
+  {
+    "claim_id": "TRAD-KONGOC-002",
+    "claim_text": "The Metropolitan Museum interprets Kongo crucifixes as devotional objects that could also convey authority and protection, relating the Christian cross to the Kongo cosmological diagram dikenga dia Kongo.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Metropolitan Museum of Art, Crucifix, 2025.807.19",
+        "locator": "object catalogue; image unavailable"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Metropolitan Museum of Art, Crucifix, ca. 17th century, accession 2025.807.19",
+        "locator": "object description and interpretation",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted source audit, group 07; release review pending",
+    "public_locations": [
+      {
+        "file": "traditions.html",
+        "anchor": "#trad_kongo_christianity"
+      }
+    ],
+    "notes": "Collection description read directly; object image unavailable. The ritual functions and symbolism are attributed curatorial interpretations. They do not establish that every Kongo Christian held identical beliefs or that the symbols had identical origins. See research/traditions/2026-12-04-teachings-evidence-batch-07.md. Independent specialist review pending."
   }
 ]

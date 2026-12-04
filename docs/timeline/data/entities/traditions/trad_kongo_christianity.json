@@ -10,10 +10,10 @@
     "Central Africa"
   ],
   "dating": {
-    "dating_summary": "Baptism of Nzinga a Nkuwu (as João I) 3 May 1491 was a MISSIONIZATION event that did not durably hold (he apostatized c. 1494-95); durable STATE_ADOPTION dates to Afonso I's reign from 1509, combined with documented terminological/visual SYNCRETISM continuing through the 17th century Kimpasi society and the Cardoso 1624 catechism.",
+    "dating_summary": "The Kongo court adopted Christianity in the context of Portuguese contact and missionization in the late fifteenth century. Afonso I’s royal patronage is documented by a dated 1517 letter as described by Met curators. Locally made devotional art reflects subsequent adaptation of Christian and Kongo religious forms.",
     "earliest_archaeological_evidence": {
       "range": null,
-      "note": "Elaborate hybrid crucifixes and other Kongo Christian visual-art objects survive from the 16th-18th centuries (Cécile Fromont, The Art of Conversion, UNC Press 2014) but this research pass did not verify a specific earliest-dated excavated example."
+      "note": "The Met catalogues a Kongo crucifix dated approximately the seventeenth century (2025.807.19) and describes earlier locally produced examples. This is a dated collection object, not proof of an earliest excavated Christian artifact."
     },
     "earliest_written_attestation": {
       "range": {
@@ -21,7 +21,7 @@
         "latest": 1491,
         "precision": "YEAR"
       },
-      "note": "Baptism of Nzinga a Nkuwu as João I, 3 May 1491, with son Nzinga a Mbemba (later Afonso I) and court officials baptized alongside him."
+      "note": "Baptism of Nzinga a Nkuwu as João I, 3 May 1491, with son Nzinga a Mbemba (later Afonso I) and court officials baptized alongside him. The Met’s 2015 contextual essay supports the 1491 royal conversion at year-level precision; the exact baptism date and list of participants in this working record have not been independently verified."
     },
     "surviving_manuscript_date": {
       "range": {
@@ -66,5 +66,29 @@
       "claim_id": "claim_kongo_syncretism_translation"
     }
   ],
-  "notes": "Afonso I (r. 1509-1542) declared traditional \"idol\" worship illegal, burned at least one traditional shrine, built churches/schools, used Christian primogeniture doctrine to strengthen his own succession claim. Cécile Fromont documents the pre-existing Kongo dikenga/yowa cross-shaped cosmogram (four moments of the sun: kala/tukula/luvemba/musoni) as a genuine point of visual-cosmological convergence with the Christian crucifix, not a one-sided imposition."
+  "notes": "Afonso I (r. 1509-1542) declared traditional \"idol\" worship illegal, burned at least one traditional shrine, built churches/schools, used Christian primogeniture doctrine to strengthen his own succession claim. Cécile Fromont documents the pre-existing Kongo dikenga/yowa cross-shaped cosmogram (four moments of the sun: kala/tukula/luvemba/musoni) as a genuine point of visual-cosmological convergence with the Christian crucifix, not a one-sided imposition. The Met interprets Kongo devotional art as also serving protective, social and ancestral functions. The 1517 letter is read here through curatorial description only; the Portuguese original and the 1624 catechism remain unexamined. Earlier claims about suppression and succession need source-specific review.",
+  "source_links": [
+    {
+      "label": "Pereira and Windmuller-Luna, Kongo Christian Art (2015)",
+      "url": "https://www.metmuseum.org/exhibitions/listings/2015/kongo/blog/posts/kongo-christian-art",
+      "supports": "Museum essay and archival caption read directly. Original Portuguese letter and transcription not inspected. The request attests royal patronage; delivery of the requested objects remains unestablished."
+    },
+    {
+      "label": "Metropolitan Museum of Art, Crucifix, ca. 17th century (2025.807.19)",
+      "url": "https://www.metmuseum.org/art/collection/search/844679",
+      "supports": "Collection description read directly; object image unavailable. The ritual functions and symbolism are attributed curatorial interpretations. They do not establish that every Kongo Christian held identical beliefs or that the symbols had identical origins."
+    }
+  ],
+  "public_profile_facts": [
+    {
+      "statement": "Metropolitan Museum curators identify a letter dated June 8, 1517 from Afonso I of Kongo to Manuel I of Portugal requesting Christian devotional objects, including a silver cross and small altarpieces.",
+      "source_url": "https://www.metmuseum.org/exhibitions/listings/2015/kongo/blog/posts/kongo-christian-art",
+      "evidence_scope": "Museum essay and archival caption read directly. Original Portuguese letter and transcription not inspected. The request attests royal patronage; delivery of the requested objects remains unestablished."
+    },
+    {
+      "statement": "The Metropolitan Museum interprets Kongo crucifixes as devotional objects that could also convey authority and protection, relating the Christian cross to the Kongo cosmological diagram dikenga dia Kongo.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/844679",
+      "evidence_scope": "Collection description read directly; object image unavailable. The ritual functions and symbolism are attributed curatorial interpretations. They do not establish that every Kongo Christian held identical beliefs or that the symbols had identical origins."
+    }
+  ]
 }

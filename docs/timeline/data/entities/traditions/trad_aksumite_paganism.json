@@ -8,14 +8,14 @@
     "Horn of Africa/Aksum"
   ],
   "dating": {
-    "dating_summary": "Attested almost entirely from epigraphy and coinage at the very end of the tradition's history (Ezana's own pre-conversion inscriptions, likely 330s CE, and the Monumentum Adulitanum, original date uncertain 2nd-3rd c. CE, surviving only via a 6th-century copy) — no scriptural corpus, no earlier evidence of comparable specificity survives.",
+    "dating_summary": "Aksumite state religion is documented through royal inscriptions and coinage, including Ezana’s fourth-century monuments. The surviving evidence principally concerns court practice; the wider population’s cosmology and the tradition’s origins remain uncertain.",
     "earliest_archaeological_evidence": {
       "range": {
         "earliest": 270,
         "latest": 300,
         "precision": "DECADE"
       },
-      "note": "Aksumite coinage bearing disc-and-crescent symbolism from King Endubis, c. 270-300 CE, is the primary chronological anchor for early Aksumite religious material culture."
+      "note": "Endubis coin 1989,0518.6 is catalogued c.270–300 CE with disc-and-crescent imagery; the direct British Museum page was inaccessible in both checks. The range is a working object-date lead, not a verified origin date for worship."
     },
     "earliest_written_attestation": {
       "range": {
@@ -23,7 +23,7 @@
         "latest": 339,
         "precision": "DECADE"
       },
-      "note": "Ezana's own pre-Christian Ge'ez inscriptions (catalogued RIÉ 185 I/II = DAE 6-7), likely 330s CE, name the triad Mahrem/Astar/Beher(or Meder) directly."
+      "note": "Ezana’s fourth-century inscriptions provide named royal religious evidence. The 330s range remains a working estimate, not a date established by the inspected translation. RIÉ 185 and RIÉ 270 associate kingship with Mahrem/Ares."
     },
     "surviving_manuscript_date": {
       "range": null,
@@ -45,5 +45,24 @@
     }
   },
   "relationships": [],
-  "notes": "Mahrem (war god; Aksumite kings styled themselves \"son of the invincible Mahrem\"); Astar (astral character disputed — Venus-analog vs. sun/moon deity, sources disagree); Beher/Meder (sea/sky, earth). Comparison of Mahrem to South Arabian Almaqah is repeatedly made in secondary literature but the degree of identity is explicitly uncertain — do not assert equivalence."
+  "notes": "Mahrem (war god; Aksumite kings styled themselves \"son of the invincible Mahrem\"); Astar (astral character disputed — Venus-analog vs. sun/moon deity, sources disagree); Beher/Meder (sea/sky, earth). Comparison of Mahrem to South Arabian Almaqah is repeatedly made in secondary literature but the degree of identity is explicitly uncertain — do not assert equivalence. Binyam and Krebs (2024), pp.14–15, interpret royal divine affiliation as a strategy of political legitimation; their account emphasizes that the evidence is too sparse to reconstruct the full pantheon or cosmology. Earlier notes on deity domains and the Monumentum Adulitanum require separate original-text checks.",
+  "source_links": [
+    {
+      "label": "Binyam and Krebs, “Ethiopia” and the World, 330–1500 CE (2024)",
+      "url": "https://www.academia.edu/119002798/_Ethiopia_and_the_World_330_1500_CE",
+      "supports": "Scholarly transcription and translated opening of the royal inscriptions read in online text, pp. 14–15; original stone and critical edition not independently inspected. Royal language documents a specific claim to divine affiliation."
+    }
+  ],
+  "public_profile_facts": [
+    {
+      "statement": "In the translations of RIÉ 185 and RIÉ 270 by Binyam and Krebs, Ezana identifies himself as the son of the invincible deity Mahrem, rendered as Ares in Greek.",
+      "source_url": "https://www.academia.edu/119002798/_Ethiopia_and_the_World_330_1500_CE",
+      "evidence_scope": "Scholarly transcription and translated opening of the royal inscriptions read in online text, pp. 14–15; original stone and critical edition not independently inspected. Royal language documents a specific claim to divine affiliation."
+    },
+    {
+      "statement": "Binyam and Krebs interpret Ezana’s association with Mahrem as part of royal religious statecraft and caution that the surviving evidence is insufficient to reconstruct the full Aksumite pantheon and cosmology.",
+      "source_url": "https://www.academia.edu/119002798/_Ethiopia_and_the_World_330_1500_CE",
+      "evidence_scope": "Authorial interpretation read at pp. 14–16. Political function is attributed to the scholars; the inscription does not establish the private beliefs of the king or the entire population."
+    }
+  ]
 }

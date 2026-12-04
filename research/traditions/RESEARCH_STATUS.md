@@ -34,7 +34,7 @@ Verified the 27 existing tradition filenames on the candidate head. Excluding th
 
 | Group | Existing IDs |
 |---|---|
-| 07 | `trad_aksumite_paganism`, `trad_aksumite_christianity`, `trad_kongo_christianity` |
+| 07 — candidate integrated | `trad_aksumite_paganism`, `trad_aksumite_christianity`, `trad_kongo_christianity` |
 | 08 | `trad_kongo_traditional_religion`, `trad_antonianism`, `trad_ifa_orisa` |
 | 09 | `trad_fon_vodun`, `trad_shona_religion`, `trad_early_israelite_yahwism` |
 | 10 | `trad_mexica_religion`, `trad_inca_state_religion`, `trad_guarani_religion` |
@@ -44,6 +44,12 @@ Verified the 27 existing tradition filenames on the candidate head. Excluding th
 | 14 | `trad_dine_bahane`, `trad_juhoansi_trance_healing`, `trad_xam_cosmology` |
 
 First group reuses the staged Aksumite coin, Frumentius letter, and Kongo royal request dossiers; inspect them before searching. Retain community knowledge boundaries for all Indigenous traditions. Do not silently replace any draft status or transmit unsupported influence claims.
+
+### Group 07 integration checkpoint
+
+Group 07: seven qualified findings integrated into the three existing Aksum/Kongo candidate records; candidate registry 167 (was 160). Both British Museum coin object pages remain blocked, so the original staged coin claims retain their draft and search-snippet status; prior Frumentius and 1517 request drafts also preserved. New direct-readable sources and exact locators are in batch 07. Rufinus composition date removed from surviving-manuscript date field. Six candidate profiles now contain 22 source-linked findings; canonical main/public deployment unchanged. Previous correction head cf809fac passed corpus 47377614002, governance 47377614127 and timeline 47377614114. New group requires its own CI and independent release review. Remaining 21 profiles in groups 08–14; next Kongo traditional religion, Antonianism, Ifá/Orisha. No repeat of completed groups without specific new evidence.
+
+[Batch 07](2026-12-04-teachings-evidence-batch-07.md) records the seven claims and preserved evidence gates.
 
 ### Next actions in order
 1. Completed scoped Ugaritic check in batch 06 (translated council and two ritual texts). Carry forward prior KTU 1.6, broad artifact dates and disputed scribal chronology. Defer wider corpus review and missing page images as explicit gaps; do not redo verified transmission edges without contrary evidence.
