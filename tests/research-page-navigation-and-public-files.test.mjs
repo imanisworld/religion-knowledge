@@ -74,3 +74,11 @@ test('dynamic law routes reset old pagination and preserve scoped topic identity
  assert.equal((page.match(/if\(sequence!==routeSequence\)return/g)||[]).length,3);
  assert.match(page,/routeScoped:true/);
 });
+
+test('single-panel Law references retain bounded table pagination without redundant topic controls',()=>{
+ const js=fs.readFileSync('research-page-nav.js','utf8');
+ const page=fs.readFileSync('religion-law.html','utf8');
+ assert.match(page,/routeScoped:true,allowSingle:true/);
+ assert.match(js,/sections\.length < 2 && !opts\.allowSingle/);
+ assert.match(js,/if \(sections\.length > 1\) \{/);
+});

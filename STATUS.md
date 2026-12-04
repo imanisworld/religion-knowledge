@@ -20,6 +20,8 @@
 
 **Chapter 15 reading handoff (4 Dec 2026):** Added comparative resurrection and immortality research to the existing Corinthians queue, including Greek and Jewish precedents, Paul's conditional resurrection argument, transformed bodies and named scholarly leads (Endsjø, Cook, Wright). Bibliographic and passage verification remains pending; distinguish distinct ancient concepts and avoid inferring direct borrowing from parallels. Reuse the prophecy and chronology work. No public content or claim-status changes.
 
+**2 Corinthians reading handoff (4 Dec 2026):** Added cross-scriptural comparisons (Paul versus earlier Jewish texts and Gospel Jesus traditions; other NT versus Hebrew Bible) and an epistemology research task on belief, knowledge, trust, conviction and responsibility for unbelief. Begin with Exodus 34 and 2 Corinthians 3–4, including supersessionism and authority scholarship, then extend within existing Study Notes/Law & Covenant/Prophecy Audit work. Plato, Teresa Morgan and doxastic voluntarism scholarship are starting leads; compare strong competing historical and theological interpretations. Distinguish direct textual conflicts from context-dependent differences and later harmonizations, and distinguish direct choice of belief from indirect influence. No new findings promoted or public content changed; carry forward both queue additions during concurrent reconciliation.
+
 ---
 
 ## Research accuracy audit checkpoint — 4 December 2026 (US Eastern)
@@ -49,6 +51,8 @@
 ---
 
 ## Website audit checkpoint — 4 December 2026 (US Eastern)
+
+**Law regression correction (4 Dec 2026):** #274 `1dbd5853` passed governance, static navigation tests and existing discovery routes, but [corpus run 47392369653](https://github.com/imanisworld/religion-knowledge/actions/runs/47392369653) failed its new federal roundtrip assertion. The federal reference has one panel and 13 documented rows; the shared pager skipped single panels. Added opt-in row pagination (11 rows per page) without redundant section controls; regression now exercises first/next/previous rows and subsequent state/overview routes. No legal content/classification changed. Preserved current-main `9b893f58` cross-scriptural differences and epistemology queue. Fresh integrated CI required; #280 remains staged and must reconcile. No Law deployment claim.
 
 **Production Search verified (4 Dec 2026):** [Cloudflare deployment 47391640117](https://github.com/imanisworld/religion-knowledge/actions/runs/47391640117) succeeded for checkout `814eaaf24c8a3c8acf4326a8de345d1d6cfbd1b2`, Worker version `d3ecbd79-13f6-4f1e-8964-4476be91e851`; logs report 940 Search entries (128 added). #271 is merged and deployed. Do not redo its indexing, selector, reciprocal links or label changes. Human visual acceptance remains open. #274 retargeted to main; no CI returned for `2d145b93`. Documentation-only checkpoint triggers synchronize validation. Preserve active #278 and #257. AUD-006 remains separate.
 

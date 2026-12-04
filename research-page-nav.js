@@ -45,7 +45,7 @@
     const listeners = new AbortController();
     const selector = opts.selector || ':scope > section';
     const sections = Array.from(root.querySelectorAll(selector));
-    if (sections.length < 2) return null;
+    if (!sections.length || (sections.length < 2 && !opts.allowSingle)) return null;
     sections.forEach((sec, i) => {
       if (!sec.id) sec.id = 'reading-topic-' + (i + 1);
     });
@@ -55,8 +55,11 @@
     const footer = makeNav('Section navigation', titles);
     footer.nav.classList.add('rk-topic-footer');
     const before = opts.insertBefore ? root.querySelector(opts.insertBefore) : null;
-    (before || sections[0]).before(controls.nav);
-    sections[sections.length - 1].after(footer.nav);
+    // A single reference panel needs row pagination, not a redundant topic selector.
+    if (sections.length > 1) {
+      (before || sections[0]).before(controls.nav);
+      sections[sections.length - 1].after(footer.nav);
+    }
 
     const childPagers = new WeakMap();
     const allControls = [controls, footer];
