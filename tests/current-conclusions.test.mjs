@@ -41,7 +41,7 @@ test('mapping fails closed on a missing or changed source and leaves other files
 test('corrected Search results display explicit evidence status and retain the exact section link', () => {
   const entries = JSON.parse(fs.readFileSync('search-index.json','utf8'));
   const corrected = entries.filter(e => e.correctionStatus);
-  assert.deepEqual(corrected.map(e => [e.url,e.correctionStatus]), [['field-guide.html#s12-4','current-disputed']]);
+  assert.deepEqual(corrected.map(e => [e.url,e.correctionStatus]), [["field-guide.html#s12-4","current-disputed"],["field-guide.html#s12-7","current-disputed"],["field-guide.html#s12-10","current-disputed"],["field-guide.html#s12-11","current-disputed"]]);
   const searchPage = fs.readFileSync('search.html','utf8');
   assert.ok(searchPage.includes("rec.correctionStatus === 'current-disputed'"));
   assert.ok(searchPage.includes('Audit correction · disputed interpretation'));
