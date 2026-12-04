@@ -304,7 +304,7 @@ See [detailed findings, evidence and acceptance criteria](docs/ui/website-audit-
 
 
 - [x] Pass 09 batch 02: regenerate and verify six corrected sections, five source-bounded records and Search status.
-- [ ] #301 exact-head integrated CI and dev merge; continue remaining memo dispositions, not repeat triage.
+- [x] #301 exact-head integrated CI passed; merged dev `989a9ee1`.
 
 **Pass 09 correction batch 02 (stacked on #297 `51861ad0`):** bounded current-reading corrections in §§6.3,7,9.2–3,9.5.4,11.2; earlier wording and dated audits retained. Five new source-bounded claims (265 candidate vs parent 260). Luke 23, Acts 15, Gal 2, Tolmie §3 and two chronology summaries checked; original-language, full specialist texts, competing author/date and social-practice gates remain. Extend the existing scoped current-first Search mapping and exact regression fixtures rather than introduce another system. Parent #297 must integrate first; regenerate all derived outputs and validate exact combined revision before dev merge. No repeat of disposition triage or publication. Other pass 09 findings remain queued.
 
@@ -318,3 +318,6 @@ See [detailed findings, evidence and acceptance criteria](docs/ui/website-audit-
 - [ ] Batch 03: integrate after #301; validate seven corrected sections, six new bounded records and exact generated outputs. Remaining pass 09 memo dispositions and source gates remain open.
 
 **Pass 09 correction batch 03 (stacked on #301 `4ed25262`):** seven corrected sections (§§3.4–5,8,8.1,8.5–6,9.6.5) and six source-bounded records (271 candidate; 265 parent). English Amos 5, Jonah 3–4, John 5/10, Deuteronomy 30 read; Reinhartz retrospective and de Boer/Cirafesi abstracts establish competing reported interpretations only. Original readings and dated audits retained. Existing scoped corrected-first Search and exact regression tests extended. Hebrew/legal/composition/chronology specifics not settled; direct Deut 13/17/22 and alternate combined NRSVue page unavailable; existing memo remains open. Parent #301 must merge before this candidate; regenerate all outputs and run exact CI. No production promotion or repeat triage.
+
+
+**Pass 09 batch 02 integrated:** #301 exact revision `4ed25262` passed [corpus](https://github.com/imanisworld/religion-knowledge/actions/runs/47430423736), [governance](https://github.com/imanisworld/religion-knowledge/actions/runs/47430423787), and [preflight](https://github.com/imanisworld/religion-knowledge/actions/runs/47430423750); merged to dev at `989a9ee1`. 265 integrated claims, 2,070 normalized records, 99 review-required, zero warnings. Batch 03 seven corrected sections and six bounded records (271 candidate) committed at `0371c856`; exact source limits, earlier audit preservation and regression mapping recorded. Generated outputs and fresh integrated validation remain open. No production promotion.
