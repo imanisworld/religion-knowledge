@@ -1305,9 +1305,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_0e5305805338d3c2b0a1",
-    "text": "Antiquities 20.200 — the James reference. Mentions James, \"the brother of Jesus who was called Christ.\" <cite index=\"28-1\">Widely accepted as authentic</cite> and the stronger of the two, precisely because it is incidental — Josephus is telling a story about a high priest overstepping his authority, and Jesus appears only to identify which James is meant.",
-    "raw_text": "*Antiquities* 20.200 — the James reference. Mentions James, \"the brother of Jesus who was called Christ.\" <cite index=\"28-1\">Widely accepted as authentic</cite> and the stronger of the two, precisely because it is incidental — Josephus is telling a story about a high priest overstepping his authority, and Jesus appears only to identify which James is meant.",
+    "id": "rk_bd2156552433374175ed",
+    "text": "[Antiquities 20.200](https://adfonteslibrary.org/work-st-josephus-antiquities-20) — the James reference. The received text identifies James through Jesus, who is called Christ, during a narrative about the high priest Ananus. The reference is widely accepted as authentic; the received wording and independent source information remain distinct questions.",
+    "raw_text": "[*Antiquities* 20.200](https://adfonteslibrary.org/work-st-josephus-antiquities-20) — the James reference. The received text identifies James through Jesus, who is called Christ, during a narrative about the high priest Ananus. The reference is widely accepted as authentic; the received wording and independent source information remain distinct questions.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1337,9 +1337,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_b9fc136f05109e24a1c9",
-    "text": "Antiquities 18.63–64 — the Testimonium Flavianum. <cite index=\"28-1\">Contains language, including explicit affirmation of the resurrection and messianic titles, that many scholars regard as later Christian interpolation, while several recent scholars argue a substantial core describing a wise man executed by Pilate is original.</cite>",
-    "raw_text": "*Antiquities* 18.63–64 — the *Testimonium Flavianum*. <cite index=\"28-1\">Contains language, including explicit affirmation of the resurrection and messianic titles, that many scholars regard as later Christian interpolation, while several recent scholars argue a substantial core describing a wise man executed by Pilate is original.</cite>",
+    "id": "rk_1bcad58a76a2d90cfe04",
+    "text": "Antiquities 18.63–64 — the Testimonium Flavianum. The passage's authenticity and transmission are disputed. Proposed explanations include a Josephan core with Christian modifications, greater authenticity, and wholesale later insertion. [T. C. Schmidt (2025)](https://academic.oup.com/book/60034) argues for greater authenticity and eyewitness access; [Steve Mason (2026)](https://doi.org/10.1177/00211400251411327) challenges the eyewitness inference. Assess authorship and the sources of information separately.",
+    "raw_text": "*Antiquities* 18.63–64 — the *Testimonium Flavianum*. The passage's authenticity and transmission are disputed. Proposed explanations include a Josephan core with Christian modifications, greater authenticity, and wholesale later insertion. [T. C. Schmidt (2025)](https://academic.oup.com/book/60034) argues for greater authenticity and eyewitness access; [Steve Mason (2026)](https://doi.org/10.1177/00211400251411327) challenges the eyewitness inference. Assess authorship and the sources of information separately.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1369,9 +1369,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_c1fcf3e838cda65dcb8e",
-    "text": "Do not call it a forgery as though that were settled. <cite index=\"29-1\">Ken Olson and Paul Hopper have argued for wholesale later insertion — solid scholarship by qualified people with no obvious agenda — but they remain a minority, while online mythicism treats \"forgery\" as hard fact rather than minority interpretation.</cite> The point against you is easy to look up.",
-    "raw_text": "**Do not call it a forgery as though that were settled.** <cite index=\"29-1\">Ken Olson and Paul Hopper have argued for wholesale later insertion — solid scholarship by qualified people with no obvious agenda — but they remain a minority, while online mythicism treats \"forgery\" as hard fact rather than minority interpretation.</cite> The point against you is easy to look up.",
+    "id": "rk_33ed3891f0657579c1e9",
+    "text": "Source limitation. Neither full authenticity nor wholesale fabrication should be treated as established solely on the basis of the accessible modern summaries. The original Greek manuscript tradition and arguments for each reconstruction require separate study.",
+    "raw_text": "**Source limitation.** Neither full authenticity nor wholesale fabrication should be treated as established solely on the basis of the accessible modern summaries. The original Greek manuscript tradition and arguments for each reconstruction require separate study.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1401,9 +1401,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_a6703ce4b19fcd511ee2",
-    "text": "One argument from silence worth knowing, from the other direction: <cite index=\"30-1\">no form of the Testimonium is cited by Justin Martyr, Theophilus, Melito, Minucius Felix, Irenaeus, Clement of Alexandria, Julius Africanus, Tertullian, Hippolytus, Origen, Methodius, or Lactantius — all of whom show familiarity with Josephus.</cite> The counter-explanation is also worth knowing: <cite index=\"30-1\">if the original text did nothing more than establish that Jesus existed, and nobody in the first centuries questioned that, there would be no occasion to quote it.</cite>",
-    "raw_text": "**One argument from silence worth knowing, from the other direction:** <cite index=\"30-1\">no form of the Testimonium is cited by Justin Martyr, Theophilus, Melito, Minucius Felix, Irenaeus, Clement of Alexandria, Julius Africanus, Tertullian, Hippolytus, Origen, Methodius, or Lactantius — all of whom show familiarity with Josephus.</cite> The counter-explanation is also worth knowing: <cite index=\"30-1\">if the original text did nothing more than establish that Jesus existed, and nobody in the first centuries questioned that, there would be no occasion to quote it.</cite>",
+    "id": "rk_d1a5b9ffb916464be530",
+    "text": "Early reception. The absence of a quotation from an earlier writer can be relevant to the passage's transmission, but its weight depends on the writer's access, purpose and occasion for quotation. The full early-witness list and its textual context require independent checking before making a categorical argument from silence.",
+    "raw_text": "**Early reception.** The absence of a quotation from an earlier writer can be relevant to the passage's transmission, but its weight depends on the writer's access, purpose and occasion for quotation. The full early-witness list and its textual context require independent checking before making a categorical argument from silence.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -2008,9 +2008,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_b1e08220eaaae4f27640",
-    "text": "Hadith. [sunnah.com](https://sunnah.com) hosts the major collections — Bukhari, Muslim, Abu Dawud, Tirmidhi — with grading notation. The grading system itself is worth understanding: the tradition developed an explicit apparatus for rating transmission chains as sound, good, weak, or fabricated. That is a source-critical method internal to the tradition, and it is more developed than anything the Christian tradition applied to its own texts.",
-    "raw_text": "**Hadith.** [sunnah.com](https://sunnah.com) hosts the major collections — Bukhari, Muslim, Abu Dawud, Tirmidhi — with grading notation. The grading system itself is worth understanding: the tradition developed an explicit apparatus for rating transmission chains as sound, good, weak, or fabricated. That is a source-critical method internal to the tradition, and it is more developed than anything the Christian tradition applied to its own texts.",
+    "id": "rk_9963ef17cf75556c5d1c",
+    "text": "Hadith. [sunnah.com](https://sunnah.com) hosts major collections and provides grading information. Hadith scholarship has developed methods for evaluating chains of transmission and reports, with differences among scholars and traditions. Compare such methods on explicit criteria rather than asserting general superiority over other traditions.",
+    "raw_text": "**Hadith.** [sunnah.com](https://sunnah.com) hosts major collections and provides grading information. Hadith scholarship has developed methods for evaluating chains of transmission and reports, with differences among scholars and traditions. Compare such methods on explicit criteria rather than asserting general superiority over other traditions.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -2039,9 +2039,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_4092beb1c7bee7460633",
-    "text": "The comparison worth holding. The Quranic text was standardized under Uthman within about twenty years of Muhammad's death — much tighter than the New Testament's transmission, and Muslim apologists press this correctly. But the sira and hadith, which supply almost all biographical detail, were compiled one to two centuries later, a gap comparable to or worse than the Gospels'. Ibn Ishaq's biography survives only through Ibn Hisham's later edition.",
-    "raw_text": "**The comparison worth holding.** The Quranic text was standardized under Uthman within about twenty years of Muhammad's death — much tighter than the New Testament's transmission, and Muslim apologists press this correctly. But the *sira* and hadith, which supply almost all biographical detail, were compiled one to two centuries later, a gap comparable to or worse than the Gospels'. Ibn Ishaq's biography survives only through Ibn Hisham's later edition.",
+    "id": "rk_50d2d51ad51b9ba178a5",
+    "text": "Transmission comparison. Marijn van Putten's [2019 manuscript study](https://doi.org/10.1017/S0041977X19000338) identifies shared orthographic features of early manuscripts that support a common written ancestor for the Uthmanic textual tradition. This supports early codification, without establishing every detail of the traditional recension or eliminating variant readings. New Testament canon formation concerns which books a community recognized as scripture; it is a different question from standardizing the wording of a text. Compare dates, variants, transmission and canon boundaries separately. Major surviving hadith collections and sira works were compiled in the eighth and ninth centuries, drawing on earlier traditions of varying dates and transmission histories. Ibn Ishaq's original biography does not survive as a complete independent work: Ibn Hisham preserves its principal continuous recension, and other authors, including al-Tabari, preserve additional material ([Islam Museum, manuscript and transmission overview](https://www.islam.museum/en/work/sira-ibn-ishaq-ibn-hisham/)).",
+    "raw_text": "**Transmission comparison.** Marijn van Putten's [2019 manuscript study](https://doi.org/10.1017/S0041977X19000338) identifies shared orthographic features of early manuscripts that support a common written ancestor for the Uthmanic textual tradition. This supports early codification, without establishing every detail of the traditional recension or eliminating variant readings. New Testament canon formation concerns which books a community recognized as scripture; it is a different question from standardizing the wording of a text. Compare dates, variants, transmission and canon boundaries separately. Major surviving hadith collections and *sira* works were compiled in the eighth and ninth centuries, drawing on earlier traditions of varying dates and transmission histories. Ibn Ishaq's original biography does not survive as a complete independent work: Ibn Hisham preserves its principal continuous recension, and other authors, including al-Tabari, preserve additional material ([Islam Museum, manuscript and transmission overview](https://www.islam.museum/en/work/sira-ibn-ishaq-ibn-hisham/)).",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
