@@ -1,27 +1,27 @@
 {
   "parser_version": "1.2.0",
   "canonical_files": 8,
-  "records": 2024,
+  "records": 2021,
   "warnings": 0,
   "review_required": 106,
   "provenance_counts": {
     "REVIEW_REQUIRED": 106,
     "PRE_CONVENTION": 757,
     "SOURCE": 563,
-    "CLAUDE": 567,
+    "CLAUDE": 564,
     "MY_WORDS": 27,
     "MY_QUESTION": 1,
     "CHATGPT": 3
   },
   "record_type_counts": {
-    "OBSERVATION": 1416,
+    "OBSERVATION": 1412,
     "AUDIT_NOTE": 344,
     "CLAIM": 36,
     "AUDIT_STATUS": 36,
     "CORRECTION": 34,
     "AUDIT_REASONING": 32,
     "AUDIT_SURVIVAL": 1,
-    "QUESTION": 19,
+    "QUESTION": 20,
     "DEFINITION": 106
   },
   "chunks": [
@@ -70,8 +70,8 @@
     {
       "source_file": "Translations.md",
       "file": "records.translations.js",
-      "records": 44,
-      "size_bytes": 72285
+      "records": 41,
+      "size_bytes": 66238
     }
   ]
 }

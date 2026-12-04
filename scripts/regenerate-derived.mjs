@@ -33,6 +33,30 @@ try{
   fs.writeFileSync(path.join(artifact,'manifest.json'),JSON.stringify({revision,stale:Boolean(changed),changed:changed.trim()},null,2)+'\n');
   if(changed)fs.writeFileSync(path.join(artifact,'generated.patch'),git(['diff','--cached','--binary',revision,'--',...paths],env));
  }
+ // Bounded exact-diff transport for read-only CI clients without ZIP access.
+ // Only committed public-derived output paths; no secrets or repository writes.
+ if(changed && process.env.CI==='true'){
+   const names=changed.trim().split('\n').map(s=>s.split('\t'));
+   if(names.every(a=>a.length===2 && a[0]==='M')){
+     const files=names.map(a=>a[1]), textFiles=files.filter(f=>f!=='search-index.json');
+     const patch=textFiles.length?git(['diff','--cached','--no-color','--no-ext-diff','--full-index','--unified=0',revision,'--',...textFiles],env):'';
+     let search=null, transferable=true;
+     if(files.includes('search-index.json')){
+       const old=JSON.parse(git(['show',revision+':search-index.json']));
+       const raw=fs.readFileSync('search-index.json','utf8'),next=JSON.parse(raw);
+       const suffix=raw===JSON.stringify(next)?'':raw===JSON.stringify(next)+'\n'?'\n':null;
+       if(!Array.isArray(old)||!Array.isArray(next)||old.length!==next.length||suffix===null)transferable=false;
+       else search={before:git(['rev-parse',revision+':search-index.json']).trim(),after:git(['rev-parse',':search-index.json'],env).trim(),length:next.length,suffix,edits:next.flatMap((x,i)=>JSON.stringify(x)===JSON.stringify(old[i])?[]:[[i,x]])};
+     }
+     const payload=JSON.stringify({revision,files,patch,search});
+     if(transferable && Buffer.byteLength(payload,'utf8')<=600000){
+       const encoded=Buffer.from(payload,'utf8').toString('base64');
+       console.log('DERIVED_REVIEW_BEGIN '+revision+' '+encoded.length);
+       for(let i=0;i<encoded.length;i+=3000)console.log('DERIVED_REVIEW_CHUNK '+encoded.slice(i,i+3000));
+       console.log('DERIVED_REVIEW_END '+revision);
+     }else console.log('Derived review exceeds bounded text transport; use ZIP artifact.');
+   }
+ }
  if(changed){console.log('Derived outputs differ from '+revision+':\n'+changed);if(check)process.exitCode=1;}
  else console.log('All derived outputs match.');
 }finally{fs.rmSync(tmp,{recursive:true,force:true});}

@@ -8189,5 +8189,201 @@
         "anchor": "US-ME-17-3203"
       }
     ]
+  },
+  {
+    "claim_id": "TR-ESV-001",
+    "claim_text": "Crossway withdrew its ESV permanent-text policy on 28 September 2016.",
+    "claim_type": "historical_date_event",
+    "status": "verified",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Crossway, Statement on the ESV Bible Text, 28 September 2016",
+        "locator": "https://www.crossway.org/articles/crossway-statement-on-the-esv-bible-text/"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "translations.html",
+        "anchor": "#s4"
+      },
+      {
+        "file": "translation-evidence.html",
+        "anchor": "#genesis-desire"
+      }
+    ],
+    "notes": "Publisher statement opened; verifies policy reversal.",
+    "counterargument": "Policy reversal does not establish immediate changes to all readings or what motivated individual committee decisions.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Publisher's dated reversal of policy",
+      "limitations": "Does not establish immediate wording revisions or motivations.",
+      "competing_views": "Policy reversal does not establish immediate changes to all readings or what motivated individual committee decisions.",
+      "reviewer": "AI-assisted bounded source check; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "28 September 2016 publisher statement withdrawing permanent-text decision"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "TR-ESV-002",
+    "claim_text": "Crossway's 2025 ESV update announced revisions to Genesis 3:16 and 4:7, restoring for and and in place of contrary to and but.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Crossway, ESV Bible Translation Update, 11 February 2025",
+        "locator": "https://www.crossway.org/articles/esv-bible-translation-update/; Two Notable Changes"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "translations.html",
+        "anchor": "#s4"
+      },
+      {
+        "file": "translation-evidence.html",
+        "anchor": "#genesis-desire"
+      }
+    ],
+    "notes": "Publisher announcement and comparison consulted; no physical print-edition inventory.",
+    "counterargument": "The announced phased rollout does not establish the wording of every copy; stated linguistic reasons are distinct from inferred motives.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Publisher announcement of wording revisions",
+      "limitations": "No physical edition inventory; motives beyond stated reasons remain open.",
+      "competing_views": "The announced phased rollout does not establish the wording of every copy; stated linguistic reasons are distinct from inferred motives.",
+      "reviewer": "AI-assisted bounded source check; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "2025 update, Two Notable Changes, Genesis 3:16 and 4:7 comparison"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "TR-JUNIA-001",
+    "claim_text": "Burer and Wallace (2001) and Belleville (2005) published competing interpretations of Junia's relation to the apostles in Romans 16:7.",
+    "claim_type": "historical_interpretation",
+    "status": "disputed",
+    "confidence": "contested",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Michael H. Burer and Daniel B. Wallace, Was Junia Really an Apostle? A Re-examination of Rom 16.7, NTS 47(1), 2001, 76–91",
+        "locator": "DOI 10.1017/S0028688501000066; abstract",
+        "stance": "qualifies"
+      },
+      {
+        "citation": "Linda Belleville, A Re-examination of Romans 16.7 in Light of Primary Source Materials, NTS 51(2), 2005, 231–249",
+        "locator": "DOI 10.1017/S0028688505000135; abstract",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "translations.html",
+        "anchor": "#s5"
+      }
+    ],
+    "notes": "Publisher abstracts and reported competing conclusions consulted; no full corpus of Greek examples examined.",
+    "counterargument": "The feminine name, syntactic interpretation and scope of apostle are separate questions; the competing interpretations need not have equal support.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Report of competing interpretations in two published abstracts only",
+      "limitations": "Both Cambridge abstracts opened; full articles and underlying Greek corpus not independently reviewed.",
+      "competing_views": "The feminine name, syntactic interpretation and scope of apostle are separate questions; the competing interpretations need not have equal support.",
+      "reviewer": "AI-assisted bounded source check; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "abstract",
+          "supports_claim": true,
+          "checked_scope": "Burer and Wallace, 2001, publisher abstract's conclusion"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "abstract",
+          "supports_claim": true,
+          "checked_scope": "Belleville, 2005, publisher abstract's conclusion"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "TR-NRSVUE-001",
+    "claim_text": "The National Council of Churches commissioned the Society of Biblical Literature to direct the NRSVue revision.",
+    "claim_type": "historical_date_event",
+    "status": "verified",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "NRSVue preface, 2021, Process of the Revision",
+        "locator": "https://biblia.com/books/nrsvue/article/PREF"
+      },
+      {
+        "source": "Friendship Press, About the NRSVue",
+        "locator": "https://www.friendshippress.org/pages/about-the-nrsvue"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "public_locations": [
+      {
+        "file": "translations.html",
+        "anchor": "#s3"
+      },
+      {
+        "file": "translations.html",
+        "anchor": "#s6"
+      }
+    ],
+    "notes": "Publisher description and preface opened.",
+    "counterargument": "Commissioning history does not establish majority academic usage or accuracy of every rendering.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Commissioning and revision history as reported in publisher preface and description",
+      "limitations": "Does not establish academic usage or every rendering's accuracy.",
+      "competing_views": "Commissioning history does not establish majority academic usage or accuracy of every rendering.",
+      "reviewer": "AI-assisted bounded source check; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "edition_preface",
+          "supports_claim": true,
+          "checked_scope": "Process of the Revision, commissioning description"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "About NRSVue, revision history"
+        }
+      ]
+    }
   }
 ]
