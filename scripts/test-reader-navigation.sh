@@ -56,6 +56,14 @@ setTimeout(() => {
       jump.remove();
     }
     const isLaptop = innerWidth >= 900 && innerHeight >= 640;
+    const selectedLinks = [...document.querySelectorAll('#toc a.here')];
+    const singleCurrent = selectedLinks.length === 1 &&
+      selectedLinks[0].getAttribute('aria-current') === 'location';
+    const topPager = document.querySelector('.reader-section-nav');
+    const bottomPager = document.querySelector('.reader-section-footer');
+    const dockOk = isLaptop ? !!topPager && !!bottomPager :
+      getComputedStyle(topPager).position === 'sticky' &&
+      getComputedStyle(bottomPager).position === 'fixed';
     let laptopOk = true;
     if (isLaptop) {
       const mainBox = page.getBoundingClientRect();
@@ -68,10 +76,10 @@ setTimeout(() => {
         footerBox.bottom <= innerHeight + 5;
     }
     document.body.dataset.readerTopicSmoke =
-      (firstOk && navOk && hashOk && laptopOk) ? 'pass' : 'fail';
+      (firstOk && navOk && hashOk && laptopOk && singleCurrent && dockOk) ? 'pass' : 'fail';
     document.body.dataset.readerTopicDetail = JSON.stringify({
       chapters:chapters.length,blank:blanks.map(s => s.id).slice(0,8),
-      firstOk,navOk,hashOk,laptopOk,compactNavOk,viewport:[innerWidth,innerHeight]
+      firstOk,navOk,hashOk,laptopOk,singleCurrent,dockOk,compactNavOk,viewport:[innerWidth,innerHeight]
     });
   } catch (error) {
     document.body.dataset.readerTopicSmoke = 'fail';

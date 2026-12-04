@@ -108,3 +108,19 @@ test('reader dark theme is legible and light remains the saved-preference defaul
     assert.match(readFileSync(html,'utf8'), /data-theme="light"/);
   }
 });
+
+
+test('reader UI selects exactly one TOC destination and exposes mobile sticky navigation', () => {
+  assert.match(scripts, /const selectedAnchor = exact/);
+  assert.match(scripts, /link\.classList\.toggle\('here', selected\)/);
+  assert.match(scripts, /link\.setAttribute\('aria-current', 'location'\)/);
+  assert.match(scripts, /link\.removeAttribute\('aria-current'\)/);
+  assert.doesNotMatch(scripts, /link\.classList\.toggle\('here', !!target && sectionFromTarget\(target\) === index\)/);
+  assert.match(scripts, /reader-section-heading/);
+  assert.match(scripts, /← Previous/);
+  assert.match(scripts, /Next →/);
+  assert.match(stylesheet, /\.reader-paginated \.reader-section-nav\s*\{[^}]*position:sticky/s);
+  assert.match(stylesheet, /\.reader-paginated \.reader-section-footer\s*\{[^}]*position:fixed/s);
+  assert.match(stylesheet, /padding-bottom:calc\(6rem \+ env\(safe-area-inset-bottom\)\)/);
+  assert.match(stylesheet, /grid-template-columns:auto minmax\(0,1fr\) auto/);
+});

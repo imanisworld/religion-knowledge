@@ -102,14 +102,16 @@
   wrapper.className = 'reader-section-nav';
   wrapper.setAttribute('aria-label', 'Reading section');
   wrapper.innerHTML =
-    '<div class="reader-section-title">Read one section at a time</div>' +
+    '<div class="reader-section-heading">' +
+      '<span class="reader-section-title">Reading section</span>' +
+      '<span class="reader-section-status" role="status" aria-live="polite"></span>' +
+    '</div>' +
     '<div class="reader-section-controls">' +
+      '<button type="button" class="reader-prev" aria-label="Previous reading section">← Previous</button>' +
       '<label for="reader-section-select">Choose a topic</label>' +
       '<select id="reader-section-select" aria-label="Choose a reading section"></select>' +
-      '<button type="button" class="reader-prev">Previous</button>' +
-      '<button type="button" class="reader-next">Next</button>' +
-    '</div>' +
-    '<p class="reader-section-status" role="status" aria-live="polite"></p>';
+      '<button type="button" class="reader-next" aria-label="Next reading section">Next →</button>' +
+    '</div>';
 
   const select = wrapper.querySelector('select');
   let chapterGroup = null;
@@ -132,9 +134,9 @@
   footer.className = 'reader-section-footer';
   footer.setAttribute('aria-label', 'Next or previous section');
   footer.innerHTML =
-    '<button type="button" class="reader-prev">Previous section</button>' +
+    '<button type="button" class="reader-prev" aria-label="Previous reading section">← Previous</button>' +
     '<span class="reader-footer-count" aria-hidden="true"></span>' +
-    '<button type="button" class="reader-next">Next section</button>';
+    '<button type="button" class="reader-next" aria-label="Next reading section">Next →</button>';
   sections[sections.length - 1].after(footer);
 
   const controls = [wrapper, footer];
@@ -184,7 +186,9 @@
     const state = query || auditStatus
       ? (position < 0 ? 'No matching section' : 'Match ' + (position + 1) + ' of ' + hits.length)
       : 'Section ' + (index + 1) + ' of ' + sections.length;
-    wrapper.querySelector('.reader-section-status').textContent = state + ' · ' + names[index];
+    // State is visible once in each stationary pager; the selected topic is
+    // already shown in the selector and the breadcrumb.
+    wrapper.querySelector('.reader-section-status').textContent = state;
     footer.querySelector('.reader-footer-count').textContent = state;
     if (locationLabel) locationLabel.textContent = names[index];
     if (hereLabel) hereLabel.textContent = names[index];
@@ -197,10 +201,24 @@
       });
     });
     if (toc) {
-      toc.querySelectorAll('a[href^="#"]').forEach(link => {
-        const anchor = link.getAttribute('href').slice(1);
-        const target = anchor && document.getElementById(decodeURIComponent(anchor));
-        link.classList.toggle('here', !!target && sectionFromTarget(target) === index);
+      const links = Array.from(toc.querySelectorAll('a[href^="#"]'));
+      const hashId = decodeURIComponent(location.hash.replace(/^#/, ''));
+      const hashTarget = hashId && document.getElementById(hashId);
+      // On explicit topic navigation, highlight its heading. On deep links,
+      // highlight the exact visible TOC entry where possible. Never mark
+      // every child of an active chapter as selected.
+      const exact = !navigate && sectionFromTarget(hashTarget) === index &&
+        links.find(link => decodeURIComponent(link.getAttribute('href').slice(1)) === hashId);
+      const selectedAnchor = exact
+        ? hashId
+        : firstAnchor(index);
+      links.forEach(link => {
+        const anchor = decodeURIComponent(link.getAttribute('href').slice(1));
+        const target = anchor && document.getElementById(anchor);
+        const selected = anchor === selectedAnchor;
+        link.classList.toggle('here', selected);
+        if (selected) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
         const linkedSection = sectionFromTarget(target);
         link.classList.toggle('dim', !!(query || auditStatus) &&
           (linkedSection < 0 || !matching(linkedSection)));

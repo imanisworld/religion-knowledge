@@ -1,5 +1,14 @@
 # Repository To-Do — verified working queue
 
+**Reader UI / ADHD-friendly reading pass — #305 / [PR #306](https://github.com/imanisworld/religion-knowledge/pull/306) (4 Dec 2026):** Shared-reader candidate removes multi-item TOC highlighting, creates a clearer content/panel hierarchy, compacts top controls, and makes phone/short-viewport next/previous navigation persist. No source edits or production release. Avoid overlapping PR.
+
+- [x] Trace screenshot defects to shared renderer JS/CSS; implement one active TOC item with aria-current and more predictable top/bottom pager.
+- [x] Extend existing static and browser smoke guards for selected link and dock placement.
+- [ ] Verify exact PR head with full corpus, governance, preflight and reader browser CI; fix any failures.
+- [ ] Human browser visual/interaction acceptance at desktop/mobile, light/dark, zoom and keyboard; verify no reading content is obscured and direct anchors land correctly.
+- [ ] Reconcile PR with current dev and integration documentation; production release requires separate owner sign-off.
+
+
 **Illness field parity — #245 (4 Dec 2026):** Review on dev `a588c05c`: six evidence cards, 18 body fields, six card URLs, 13 registry claims and nine Search title/anchor pairs matched at recorded wording scope. 20 shared external URLs; four registry-only citation leads remain (Poirier, USCCB Sirach introduction, Zapff, Olanisebe). See [field disposition](research/illness-explanations/FIELD-PARITY.md) for source limits and formatting follow-up. Added regression tests; no public content or evidence-status changes. Original exact head 06e6dea3 passed preflight 47439642845, governance 47439642877 and corpus 47439642975. Reconciled to dev 13c3e305; fresh exact-head CI pending. Do not repeat unchanged parity review.
 
 - [x] Complete bounded Illness field-parity inspection; see module report. Regression integration and four citation/source-scope follow-ups remain open.

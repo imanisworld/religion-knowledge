@@ -130,21 +130,21 @@
    distinct paper/ground surfaces, near-white body text and legible controls. */
 :root[data-theme=dark] body.rk-reader-page {
   color-scheme:dark;
-  --ground:#25262A;
-  --paper:#32343A;
-  --ink:#FBFBFD;
-  --ink2:#E4E6EB;
-  --ink3:#C5C9D2;
-  --rule:#888D98;
-  --accent:#FFC0CF;
-  --accent-soft:#493740;
-  --toolbar-bg:rgba(37,38,42,.97);
-  --rail-bg:#2B2D32;
-  --rail-deep:#24262B;
-  --rail-rule:#686A74;
-  --rail-text:#FCFCFD;
-  --rail-muted:#DBDDE3;
-  --rail-hover:#41424A;
+  --ground:#262A30;
+  --paper:#373D44;
+  --ink:#F7F9FC;
+  --ink2:#E4E9ED;
+  --ink3:#C6CFD8;
+  --rule:#88949F;
+  --accent:#FFD0D8;
+  --accent-soft:#45383D;
+  --toolbar-bg:rgba(38,42,48,.97);
+  --rail-bg:#1D242C;
+  --rail-deep:#222A33;
+  --rail-rule:#56616E;
+  --rail-text:#F8F9FA;
+  --rail-muted:#C6CED6;
+  --rail-hover:#313A45;
 }
 :root[data-theme=dark] body.rk-reader-page #rail {
   background:linear-gradient(180deg,var(--rail-bg),var(--rail-deep));
@@ -360,5 +360,176 @@
   .reader-paginated .reader-about > summary {
     padding:.2rem 0;
     font-size:.76rem;
+  }
+}
+
+
+/* Reader-focus pass #305: one coherent reading workspace.
+   One selected TOC item is set in JS; use an accent line rather than a
+   full-column tint so headings and sibling links remain distinguishable. */
+:root[data-theme=dark] body.rk-reader-page #toc a.here {
+  color:#FFFFFF;
+  background:#394651;
+  border-left-color:#FFD0D8;
+  font-weight:700;
+}
+:root[data-theme=dark] body.rk-reader-page #toc a:not(.here):hover {
+  background:var(--rail-hover);
+}
+:root[data-theme=dark] body.rk-reader-page #search {
+  background:#303842;
+  color:#F7F9FC;
+  border-color:#88949F;
+}
+:root[data-theme=dark] body.rk-reader-page .reader-section-nav,
+:root[data-theme=dark] body.rk-reader-page .reader-section-footer {
+  background:var(--paper);
+}
+:root[data-theme=dark] body.rk-reader-page .reader-section-controls select,
+:root[data-theme=dark] body.rk-reader-page .reader-section-nav button,
+:root[data-theme=dark] body.rk-reader-page .reader-section-footer button {
+  background:var(--ground);
+  border-color:var(--rule);
+  color:var(--ink);
+}
+
+/* Top and bottom controls have the same direction, order and names. */
+.reader-paginated .reader-section-heading {
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  flex-wrap:wrap;
+  gap:.15rem 1rem;
+  margin:0 0 .35rem;
+}
+.reader-paginated .reader-section-heading .reader-section-title {
+  margin:0;
+  color:var(--ink2);
+  font-size:.76rem;
+}
+.reader-paginated .reader-section-heading .reader-section-status {
+  margin:0;
+  font-size:.76rem;
+  color:var(--ink2);
+  font-variant-numeric:tabular-nums;
+}
+.reader-paginated .reader-section-controls {
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr) auto;
+  gap:.45rem;
+  align-items:center;
+}
+.reader-paginated .reader-section-controls label {display:none}
+.reader-paginated .reader-section-controls :is(select,button),
+.reader-paginated .reader-section-footer button {
+  min-height:42px;
+  padding:.4rem .65rem;
+}
+.reader-paginated .reader-section-controls select {
+  grid-row:auto;
+  grid-column:auto;
+  width:100%;
+  min-width:0;
+  font-size:.88rem;
+}
+.reader-paginated .reader-section-controls :is(.reader-prev,.reader-next) {
+  grid-row:auto;
+}
+.reader-paginated .reader-section-nav {
+  background:var(--paper);
+  padding:.5rem .7rem;
+  margin:.25rem 0 .4rem;
+}
+.reader-paginated .reader-section-footer {
+  background:var(--paper);
+  margin:.4rem 0 0;
+  padding:.4rem .7rem;
+  border-radius:8px;
+}
+.reader-paginated #here {display:none}
+.reader-paginated #toc a.here {
+  font-weight:700;
+}
+.reader-paginated :is(.reader-section-nav,.reader-section-footer) :is(button,select):focus-visible,
+.reader-paginated #toc a:focus-visible {
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+}
+
+@media(min-width:900px) and (min-height:640px) {
+  .reader-paginated main > .masthead {
+    padding:.3rem 0 .4rem;
+    margin:0 0 .12rem;
+  }
+  .reader-paginated .masthead h1 {
+    font-size:clamp(1.4rem,2vw,1.75rem);
+    margin:0 0 .18rem;
+  }
+  .reader-paginated .reader-context {margin-bottom:.2rem}
+  .reader-paginated main > #tools {
+    padding:.2rem 0;
+    gap:.25rem;
+  }
+  .reader-paginated #tools .tbtn {padding:.3rem .55rem}
+  .reader-paginated .reader-about {margin:.12rem 0}
+  .reader-paginated .reader-section-nav {
+    margin:.15rem 0 .38rem;
+    padding:.4rem .7rem;
+  }
+  .reader-paginated main > section:not([hidden]) {
+    background:var(--paper);
+    border:1px solid var(--rule);
+    border-radius:8px;
+    padding:.7rem 1rem 1.15rem;
+  }
+  .reader-paginated .reader-section-footer {
+    margin:.38rem 0 0;
+    padding:.3rem .65rem;
+  }
+}
+@media(max-width:899px), (max-height:639px) {
+  /* Normal document scroll on narrow or short viewports, with both pager
+     locations remaining available. Leave room for the bottom dock. */
+  html.reader-paginated body.rk-reader-page main {
+    padding-bottom:calc(6rem + env(safe-area-inset-bottom));
+  }
+  .reader-paginated .reader-section-nav {
+    position:sticky;
+    top:var(--rk-nav-h,56px);
+    z-index:30;
+    box-shadow:0 3px 12px rgba(0,0,0,.09);
+    margin:.35rem 0 .6rem;
+    padding:.5rem .65rem;
+  }
+  .reader-paginated .reader-section-footer {
+    position:fixed;
+    left:0;right:0;bottom:0;
+    z-index:60;
+    max-width:none;
+    width:100%;
+    margin:0;
+    border-radius:0;
+    padding:.45rem max(.65rem,env(safe-area-inset-right))
+      calc(.45rem + env(safe-area-inset-bottom))
+      max(.65rem,env(safe-area-inset-left));
+    box-shadow:0 -3px 15px rgba(0,0,0,.14);
+  }
+  .reader-paginated .reader-section-footer button {min-height:44px}
+}
+@media(max-width:640px) {
+  .reader-paginated .reader-section-controls {
+    grid-template-columns:auto minmax(0,1fr) auto;
+    gap:.3rem;
+  }
+  .reader-paginated .reader-section-controls :is(select,button) {
+    grid-row:auto;grid-column:auto;
+  }
+  .reader-paginated .reader-section-controls button {
+    padding:.5rem .4rem;
+    font-size:.76rem;
+  }
+  .reader-paginated .reader-section-footer button {
+    padding:.4rem .6rem;
+    font-size:.82rem;
   }
 }
