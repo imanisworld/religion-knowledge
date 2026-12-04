@@ -100,7 +100,7 @@ All section numbers below refer to Observations (`Field_Guide_Conversation_Refer
 | c. 1000 | Traditional date for David — **existence firm, scale disputed** |
 | c. 840 | Tel Dan Stele ("House of David") and Mesha Stele (earliest extrabiblical YHWH) |
 | 722 | Assyria destroys the northern kingdom |
-| 701 | Sennacherib besieges Jerusalem — **best-corroborated event in the Hebrew Bible** |
+| 701 | Sennacherib campaigns against Judah — well corroborated by Assyrian inscriptions and biblical accounts; details differ ([Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism)) |
 | c. 622 | Josiah's reform; "book of the law" found in the Temple |
 | 586 | Jerusalem falls; First Temple destroyed; exile |
 | 539 | Cyrus takes Babylon |
@@ -145,8 +145,9 @@ All section numbers below refer to Observations (`Field_Guide_Conversation_Refer
 | c. 115 | Tacitus on Christus executed under Pilate |
 | c. 140 | Marcion's canon — the first known list, declared heretical |
 | c. 180 | Irenaeus argues for exactly four Gospels |
-| 313 | Edict of Milan — Christianity legalised |
-| **325** | **Nicaea — Arian controversy and the Nicene Creed. NOT the canon.** |
+| 311 | Galerius permits Christian worship under conditions |
+| 313 | Constantine and Licinius extend religious toleration ([Lactantius 34–35, 48](https://sourcebooks.fordham.edu/source/edict-milan.asp)) |
+| **325** | **Nicaea — Arian controversy, creed, Easter and discipline; surviving evidence does not establish a decision on the biblical canon.** ([Eusebius, *Life of Constantine* III](https://www.newadvent.org/fathers/25023.htm)) |
 | 367 | Athanasius's 39th Festal Letter — first surviving list matching the 27-book NT |
 | 380 | Edict of Thessalonica — Christianity becomes the state religion |
 | 393 / 397 | Hippo and Carthage ratify regional canon lists |
@@ -178,7 +179,7 @@ All section numbers below refer to Observations (`Field_Guide_Conversation_Refer
 These are the figures to have ready. Every one is a *gap between event and writing*, which is the single most important number in any source discussion.
 
 - **~40 years** — crucifixion (c. 30) to the first Gospel (c. 70)
-- **~20 years** — crucifixion to Paul's earliest letter (c. 50), which contains **no birth narrative, no empty tomb, no biography**
+- **~20 years** — crucifixion to Paul's earliest surviving letter (c. 50). The undisputed letters contain no birth narrative, continuous biography or explicit account of the discovery of an empty tomb. [1 Corinthians 15:3–8](https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A3-8&version=NRSVUE) reports burial, resurrection and appearances; absence of an explicit discovery narrative does not establish absence of an empty-tomb belief.
 - **~60–70 years** — crucifixion to John
 - **~85 years** — crucifixion to Tacitus
 - **150+ years** — the earliest substantial surviving physical New Testament manuscripts are 2nd–3rd century. No surviving physical witness predates that range; textual criticism can nevertheless compare later witnesses and variants to reconstruct an earlier attainable text, so manuscript date is not a hard limit on textual inference.
