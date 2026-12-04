@@ -80,7 +80,7 @@ function extractSections(html, filename, docTitle) {
     // Skip the section if it's mostly nav/metadata (< 30 chars of body text)
     // Reviewed Study Notes carry-forward corrections have a leading current reading and a retained audit.
     // Scope this to explicit reviewed sections; never infer that all legacy audits supersede all prose.
-    const reviewedStudyNote = filename === 'master-notes.html' && ['s3-2', 's3-6', 's6-3', 's7', 's9-2', 's9-3', 's9-5-4', 's11-2'].includes(h.id);
+    const reviewedStudyNote = filename === 'master-notes.html' && ['s3-2', 's3-4', 's3-5', 's3-6', 's6-3', 's7', 's8', 's8-1', 's8-5', 's8-6', 's9-2', 's9-3', 's9-5-4', 's9-6-5', 's11-2'].includes(h.id);
     let studyCurrent = null;
     if (reviewedStudyNote) {
       const auditStart = body.indexOf('<details class="audit"');
@@ -98,7 +98,7 @@ function extractSections(html, filename, docTitle) {
       title: h.title,
       text: text.slice(0, 600),
       flag: current !== null,
-      ...(current !== null ? { correctionStatus: reviewedStudyNote ? (['s9-3', 's9-5-4'].includes(h.id) ? 'current-disputed' : 'current-corrected') : currentConclusionStatus(body) } : {}),
+      ...(current !== null ? { correctionStatus: reviewedStudyNote ? (['s8', 's8-5', 's8-6', 's9-3', 's9-5-4'].includes(h.id) ? 'current-disputed' : 'current-corrected') : currentConclusionStatus(body) } : {}),
     });
   }
   return entries;
