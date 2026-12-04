@@ -4638,12 +4638,16 @@
     "claim_type": "direct_textual",
     "status": "verified_with_qualification",
     "confidence": "high",
-    "last_verified": "2026-10-20",
-    "reviewer": "Internal assistant source check; external independent review pending",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
     "public_locations": [
       {
         "file": "research/illness-explanations/index.md",
         "anchor": "#2-ancient-texts-what-is-actually-attributed-to-whom"
+      },
+      {
+        "file": "illness-explanations.html",
+        "anchor": "#illness-2"
       }
     ],
     "primary_sources": [
@@ -4659,7 +4663,30 @@
         "stance": "qualifies"
       }
     ],
-    "notes": "Staged source draft; not on public site. Text still makes a theological claim. Pre-review 2026-10-20 (internal, not independent): Greek manuscripts are unpunctuated; downgraded from verified because the purpose clause's attachment is disputed. Cross-review 2026-10-20 (owner-posted ChatGPT cross-model review, PR #213 review 5590548738; AI review, not outside specialist review): Purpose-clause wording refined; traditional punctuation remains prominent; ancient manuscript punctuation not collated."
+    "notes": "Staged source draft; not on public site. Text still makes a theological claim. Pre-review 2026-10-20 (internal, not independent): Greek manuscripts are unpunctuated; downgraded from verified because the purpose clause's attachment is disputed. Cross-review 2026-10-20 (owner-posted ChatGPT cross-model review, PR #213 review 5590548738; AI review, not outside specialist review): Purpose-clause wording refined; traditional punctuation remains prominent; ancient manuscript punctuation not collated.\n2026-12-04 bounded citation follow-up: NRSVue John 9:1–3 and Poirier's explicitly proposed alternative punctuation of 9:3–4. No manuscript collation or consensus assessment; Poirier pp. 113 and 115 inspected, not entire work. Earlier staged-publication note is historical; the reader was integrated before this pass. Status and confidence retained.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "NRSVue John 9:1–3 and Poirier's explicitly proposed alternative punctuation of 9:3–4.",
+      "limitations": "No manuscript collation or consensus assessment; Poirier pp. 113 and 115 inspected, not entire work.",
+      "competing_views": "NRSVue retains conventional punctuation; Poirier argues for a different sentence boundary rather than establishing the original punctuation.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "NRSVue John 9:1–3, question and conventional punctuation"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Poirier 2006 pp. 113 and 115; alternative sentence boundary and response to objections"
+        }
+      ]
+    }
   },
   {
     "claim_id": "IL-JOB-001",
@@ -4690,24 +4717,32 @@
     "claim_type": "direct_textual",
     "status": "verified_with_qualification",
     "confidence": "high",
-    "last_verified": "2026-10-20",
-    "reviewer": "Internal assistant source check; external independent review pending",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
     "public_locations": [
       {
         "file": "research/illness-explanations/index.md",
         "anchor": "#2-ancient-texts-what-is-actually-attributed-to-whom"
+      },
+      {
+        "file": "illness-explanations.html",
+        "anchor": "#illness-2"
       }
     ],
     "primary_sources": [
       {
         "source": "Sirach 38, NABRE",
         "locator": "38:1–15 https://bible.usccb.org/bible/sirach/38"
+      },
+      {
+        "source": "Sirach 38:15, NRSVue",
+        "locator": "Verse and Hebrew/Greek footnote https://www.biblegateway.com/passage/?search=Sirach+38%3A15&version=NRSVUE"
       }
     ],
     "secondary_sources": [
       {
         "citation": "USCCB, Introduction to the Wisdom of Ben Sira",
-        "locator": "Composition c. 180 BCE https://bible.usccb.org/bible/sirach/0",
+        "locator": "Early second century BCE; finished by c. 175 BCE https://bible.usccb.org/bible/sirach/0",
         "stance": "discusses"
       },
       {
@@ -4716,7 +4751,44 @@
         "stance": "qualifies"
       }
     ],
-    "notes": "Staged source draft; not on public site. Coexistence of prayer, remedies, physicians, repentance. Pre-review 2026-10-20 (internal, not independent): Downgraded from verified: the Greek is more negative toward the physician than Hebrew Ms B, including at v. 15. The exact v. 15 wording in each tradition has not been checked. Cross-review 2026-10-20 (owner-posted ChatGPT cross-model review, PR #213 review 5590548738; AI review, not outside specialist review): Reviewer reports the NRSVue v. 15 footnote identifies the main text as Hebrew and gives the Greek alternative; Zapff 2011 p. 356 discusses the harsher Greek. Footnote wording not independently retrieved here; Greek rendered as a paraphrase. Zapff's preference for the Hebrew is a scholarly judgment, not an established original."
+    "notes": "Staged source draft; not on public site. Coexistence of prayer, remedies, physicians, repentance. Pre-review 2026-10-20 (internal, not independent): Downgraded from verified: the Greek is more negative toward the physician than Hebrew Ms B, including at v. 15. The exact v. 15 wording in each tradition has not been checked. Cross-review 2026-10-20 (owner-posted ChatGPT cross-model review, PR #213 review 5590548738; AI review, not outside specialist review): Reviewer reports the NRSVue v. 15 footnote identifies the main text as Hebrew and gives the Greek alternative; Zapff 2011 p. 356 discusses the harsher Greek. Footnote wording not independently retrieved here; Greek rendered as a paraphrase. Zapff's preference for the Hebrew is a scholarly judgment, not an established original.\n2026-12-04 bounded citation follow-up: English NABRE 38:1–15, NRSVue 38:15 footnote, USCCB introduction and Zapff's explicitly attributed textual comparison. No Hebrew/Greek manuscript collation; Zapff pp. 356 and 367 only; completion c.175 BCE is USCCB's approximate dating, not an exact date. Earlier staged-publication note is historical; the reader was integrated before this pass. Status and confidence retained.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "English NABRE 38:1–15, NRSVue 38:15 footnote, USCCB introduction and Zapff's explicitly attributed textual comparison.",
+      "limitations": "No Hebrew/Greek manuscript collation; Zapff pp. 356 and 367 only; completion c.175 BCE is USCCB's approximate dating, not an exact date.",
+      "competing_views": "NRSVue footnote reports Hebrew and Greek alternatives; Zapff prefers Hebrew Ms B as nearer the original, a scholarly judgment rather than established original wording.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "NABRE Sirach 38:1–15; medical care, prayer and repentance"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "NRSVue 38:15 main reading and footnote reporting the Greek alternative"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": false,
+          "checked_scope": "Introduction paragraph on Hebrew composition and approximate completion by 175 BCE; date context, not verse wording"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Zapff p. 367 summary and p. 356 discussion of Hebrew Ms B and Greek v. 15"
+        }
+      ]
+    }
   },
   {
     "claim_id": "IL-HIPMED-001",
@@ -4838,12 +4910,16 @@
     "claim_type": "historical_interpretation",
     "status": "verified_with_qualification",
     "confidence": "medium",
-    "last_verified": "2026-10-20",
-    "reviewer": "Internal assistant source check; external independent review pending",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
     "public_locations": [
       {
         "file": "research/illness-explanations/index.md",
         "anchor": "#4-ritual-impurity-is-a-separate-category"
+      },
+      {
+        "file": "illness-explanations.html",
+        "anchor": "#illness-4"
       }
     ],
     "primary_sources": [
@@ -4860,11 +4936,41 @@
       },
       {
         "citation": "Samson O. Olanisebe, Laws of Tzara'at in Leviticus 13–14 and Medical Leprosy Compared, Jewish Bible Quarterly 42.2 (2014), pp. 121–127",
-        "locator": "Abstract https://www.jewishbible.org/articles/laws-of-tzaraat-in-leviticus-13-14-and-medical-leprosy/",
+        "locator": "Section Tzara’at and Leprosy https://www.jewishbible.org/articles/laws-of-tzaraat-in-leviticus-13-14-and-medical-leprosy/",
         "stance": "supports"
       }
     ],
-    "notes": "Staged source draft; not on public site. The taxonomy and contagion interpretation remain open to source review."
+    "notes": "Staged source draft; not on public site. The taxonomy and contagion interpretation remain open to source review.\n2026-12-04 bounded citation follow-up: Leviticus 13–14 in English and Olanisebe's explicit textual comparison of the biblical category and Hansen's disease. No independent Hebrew or medical diagnostic study; Olanisebe's medical/historical causal claims are not adopted. Feder article header/summary accessed; relevant full section not confirmed in this pass. Earlier staged-publication note is historical; the reader was integrated before this pass. Status and confidence retained.",
+    "evidence_review": {
+      "attribution": "scholarly_interpretation",
+      "scope": "Leviticus 13–14 in English and Olanisebe's explicit textual comparison of the biblical category and Hansen's disease.",
+      "limitations": "No independent Hebrew or medical diagnostic study; Olanisebe's medical/historical causal claims are not adopted. Feder article header/summary accessed; relevant full section not confirmed in this pass.",
+      "competing_views": "Traditional translation as leprosy and competing medical/quarantine interpretations do not establish a single modern diagnosis; ritual context remains relevant.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "NRSVue Leviticus 13–14, ritual assessment and separation"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "abstract",
+          "supports_claim": false,
+          "checked_scope": "Article heading and summary; full relevant section not independently confirmed in this pass"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Journal HTML, Tzara’at and Leprosy section; textual/ritual distinction only"
+        }
+      ]
+    }
   },
   {
     "claim_id": "IL-SNOW-001",
