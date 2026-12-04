@@ -90,7 +90,7 @@ function profile(row, ids) {
   ].filter(Boolean).join('');
   return '<article class="tradition-profile" id="'+e(row.id)+'" data-tradition-id="'+e(row.id)+'" tabindex="-1">' +
     '<header class="profile-heading"><p class="kicker">Historical profile · research in progress</p>'+
-    '<h2>'+e(row.name)+'</h2><p class="region">'+e(region)+'</p></header>'+
+    '<h2>'+e(row.name)+'</h2><p class="region">'+e(region)+'</p><p><a href="catalog.html#catalog-'+e(row.id)+'">View this record in the comparative catalog</a></p></header>'+
     '<div class="summary-grid"><div><strong>'+e(periodPreview[1])+'</strong><span>'+e(periodPreview[0])+'</span></div>'+
     '<div><strong>'+e(archaeological || 'Unresolved')+'</strong><span>Archaeological context (if dated)</span></div></div>'+
     '<section><h3>What the timeline establishes</h3><p>'+e(d.dating_summary || 'No historical timeline summary has been reviewed for this tradition.')+'</p>'+
