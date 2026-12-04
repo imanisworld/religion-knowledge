@@ -8527,5 +8527,223 @@
         }
       ]
     }
+  },
+  {
+    "claim_id": "MN-LUK23-001",
+    "claim_text": "Luke 23:15 reports Herod's assessment in Pilate's speech; verses 6–12 do not record Herod independently declaring Jesus innocent.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Luke 23:6–15, NABRE",
+        "locator": "https://bible.usccb.org/bible/luke/23"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s6-3"
+      }
+    ],
+    "notes": "No historical trial reconstruction or Greek collation.",
+    "counterargument": "The narrative's presentation of Herod does not establish an independently verified historical verdict.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Received English trial narrative",
+      "limitations": "No historical trial reconstruction or Greek collation.",
+      "competing_views": "The narrative's presentation of Herod does not establish an independently verified historical verdict.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Luke 23:6–15, NABRE; https://bible.usccb.org/bible/luke/23"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "MN-PAULDATE-001",
+    "claim_text": "The generally accepted Pauline letters precede the canonical Gospels in the conventional composition chronology.",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Dale B. Martin, Yale RLST 152, lecture 2 transcript",
+        "locator": "https://openmedia.yale.edu/projects/iphone/departments/rlst/rlst152/transcript02.html; opening discussion",
+        "stance": "supports"
+      },
+      {
+        "citation": "The Canonization of the New Testament, BYU Religious Studies Center (2023)",
+        "locator": "https://rsc.byu.edu/vol-24-no-1-2023/canonization-new-testament; Letters of Paul and Four Gospels sections",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s7"
+      }
+    ],
+    "notes": "No individual dating or original witness collation; early oral or written Gospel traditions may predate extant Gospels.",
+    "counterargument": "Exact dating of particular letters and Gospel compositions remains debated; reading order is not chronology.",
+    "evidence_review": {
+      "attribution": "historical_reconstruction",
+      "scope": "Conventional ordering in two accessible educational treatments",
+      "limitations": "No individual dating or original witness collation; early oral or written Gospel traditions may predate extant Gospels.",
+      "competing_views": "Exact dating of particular letters and Gospel compositions remains debated; reading order is not chronology.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "https://openmedia.yale.edu/projects/iphone/departments/rlst/rlst152/transcript02.html; opening discussion"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "https://rsc.byu.edu/vol-24-no-1-2023/canonization-new-testament; Letters of Paul and Four Gospels sections"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "MN-ACTS15-001",
+    "claim_text": "Acts 15:19–29 names four requirements for Gentile believers in the received English text, including restrictions concerning idols, blood, strangled animals and sexual conduct.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Acts 15:19–29, NABRE",
+        "locator": "https://bible.usccb.org/bible/acts/15"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s9-2"
+      },
+      {
+        "file": "master-notes.html",
+        "anchor": "#s9-3"
+      }
+    ],
+    "notes": "No Greek variant collation, historical enforcement or universal institutional-separation date established.",
+    "counterargument": "Translation and textual variants may affect formulation; the received text is not proof of universal historical practice.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "James's proposal and the letter as transmitted in NABRE",
+      "limitations": "No Greek variant collation, historical enforcement or universal institutional-separation date established.",
+      "competing_views": "Translation and textual variants may affect formulation; the received text is not proof of universal historical practice.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Acts 15:19–29, NABRE; https://bible.usccb.org/bible/acts/15"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "MN-GAL2-001",
+    "claim_text": "Galatians 2:6–10 reports that Jerusalem leaders added nothing to Paul's presentation and asked him to remember the poor.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Galatians 2:6–10, NABRE",
+        "locator": "https://bible.usccb.org/bible/galatians/2"
+      }
+    ],
+    "secondary_sources": [],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s9-3"
+      }
+    ],
+    "notes": "No independent meeting identification or original-language collation.",
+    "counterargument": "Acts 15 differs in focus; an event-level contradiction requires evaluating whether accounts concern the same meeting and obligations.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Paul's report in the received English passage",
+      "limitations": "No independent meeting identification or original-language collation.",
+      "competing_views": "Acts 15 differs in focus; an event-level contradiction requires evaluating whether accounts concern the same meeting and obligations.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Galatians 2:6–10, NABRE; https://bible.usccb.org/bible/galatians/2"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "MN-GAL328-001",
+    "claim_text": "Tolmie's 2014 review reports published challenges by Martin and Lategan to a pre-Pauline origin of Galatians 3:28.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "D. Francois Tolmie, Tendencies in the interpretation of Galatians 3:28 since 1990, Acta Theologica (2014)",
+        "locator": "https://www.scielo.org.za/j/at/a/FJmL6p4KYbnHtxxcYDrGLHg/?lang=en; §3 Origin",
+        "stance": "supports"
+      }
+    ],
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s9-5-4"
+      }
+    ],
+    "notes": "Original papers and pre-Pauline formula hypothesis not independently adjudicated.",
+    "counterargument": "A pre-Pauline baptismal formula remains an influential proposal; origin and later social practice are distinct.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "The review's report of competing positions",
+      "limitations": "Original papers and pre-Pauline formula hypothesis not independently adjudicated.",
+      "competing_views": "A pre-Pauline baptismal formula remains an influential proposal; origin and later social practice are distinct.",
+      "reviewer": "AI-assisted bounded source check; no independent specialist sign-off",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "https://www.scielo.org.za/j/at/a/FJmL6p4KYbnHtxxcYDrGLHg/?lang=en; §3 Origin"
+        }
+      ]
+    }
   }
 ]
