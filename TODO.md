@@ -220,6 +220,10 @@ See [detailed findings, evidence and acceptance criteria](docs/ui/website-audit-
 
 ## Priority 2 — source-gated Cursing / Cussing / Classism research
 
+**Priority 2 #234 — claimed source-check workstream, 4 Dec 2026:** Pass 15 completed bounded Northampton archive discovery; independent edited-volume note identifies 1698–1751 borough conviction lists. Exact manuscript reference and parish receipts remain access-blocked; archive enquiry is next, no payment/send authorized. See [topic checklist](research/cursing-classism/TODO.md) and #234. Do not duplicate pass 15; remaining topic evidence tasks open, research-only. No public page, claim-registry or production change.
+
+- [x] Complete pass 15 bounded online retrieval; record archive access blocker, retain original-source checks open.
+
 - [x] Record 14 research passes and primary/secondary-source limits in [Issue #234](https://github.com/imanisworld/religion-knowledge/issues/234).
 - [x] Merge **research-only** Buckinghamshire transcription-control material (355 appearances, 32 candidate same-name groups): [PR #246](https://github.com/imanisworld/religion-knowledge/pull/246).
 - [ ] Continue remaining source checks in the [topic-specific checklist](research/cursing-classism/TODO.md), including facsimiles, repeat identities, competing Christian readings, financial outcomes and class comparison.
