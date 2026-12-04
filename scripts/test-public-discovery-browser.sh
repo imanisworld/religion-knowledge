@@ -34,8 +34,8 @@ const timer=setInterval(()=>{
   const selected=select?.value===mode && [...select.options].some(o=>o.value==='Law & Covenant');
   const fits=select && select.getBoundingClientRect().right<=innerWidth+1;
   if(!selected||!fits||arrow.defaultPrevented||labelSize<14){document.body.dataset.discoverySmoke='fail-filter-readability';document.body.dataset.discoveryDetail=JSON.stringify({selected,fits,prevented:arrow.defaultPrevented,labelSize});return;}
-  sessionStorage.setItem('discovery-mode',tradition?'tradition':'deity');
-  a.click();
+  document.body.dataset.discoveryNext=a.getAttribute('href');
+  document.body.dataset.discoverySmoke='pass';
 },100);
 </script>'''
 tradition_probe=r'''<script>
@@ -43,30 +43,30 @@ setTimeout(()=>{
   try{
     const profile=document.getElementById('trad_akan_traditional_religion');
     const link=profile?.querySelector('a[href="catalog.html#catalog-trad_akan_traditional_religion"]');
-    if(sessionStorage.getItem('discovery-mode')!=='tradition'||location.hash!=='#trad_akan_traditional_religion'||profile?.hidden||!link||!profile.getClientRects().length){
+    if(location.hash!=='#trad_akan_traditional_religion'||location.search||profile?.hidden||!link||!profile.getClientRects().length){
       document.body.dataset.discoverySmoke='fail-tradition';return;
     }
-    sessionStorage.setItem('discovery-tradition-visible','yes');
-    link.click();
+    document.body.dataset.discoveryNext=link.getAttribute('href');
+    document.body.dataset.discoverySmoke='pass';
   }catch(e){document.body.dataset.discoverySmoke='fail-tradition-exception';document.body.dataset.discoveryDetail=String(e);}
 },150);
 </script>'''
 catalog_probe=r'''<script>
 setTimeout(()=>{
   try{
-    const mode=sessionStorage.getItem('discovery-mode');
-    const id=mode==='tradition'?'catalog-trad_akan_traditional_religion':'catalog-dty_baal_hadad';
+    const id=location.hash.slice(1);
+    const mode=id==='catalog-trad_akan_traditional_religion'?'tradition':id==='catalog-dty_baal_hadad'?'deity':'invalid';
     const row=document.getElementById(id);
     const group=row?.closest('details.group');
     const visible=!!row && !!group?.open && row.getClientRects().length>0 && !row.closest('tr').hidden;
     const exact=location.hash==='#'+id && !location.search;
-    const roundtrip=mode==='deity'||sessionStorage.getItem('discovery-tradition-visible')==='yes';
+    const knownTarget=mode!=='invalid';
     const fits=document.documentElement.scrollWidth<=innerWidth+2;
     const theme=document.getElementById('theme'),before=document.documentElement.dataset.theme;
     theme?.click();const switched=document.documentElement.dataset.theme!==before;
     theme?.click();const restored=document.documentElement.dataset.theme===before;
-    document.body.dataset.discoverySmoke=(visible&&exact&&roundtrip&&fits&&switched&&restored)?'pass':'fail-catalog';
-    document.body.dataset.discoveryDetail=JSON.stringify({visible,exact,roundtrip,fits,switched,restored,mode});
+    document.body.dataset.discoverySmoke=(visible&&exact&&knownTarget&&fits&&switched&&restored)?'pass':'fail-catalog';
+    document.body.dataset.discoveryDetail=JSON.stringify({visible,exact,knownTarget,fits,switched,restored,mode});
   }catch(e){document.body.dataset.discoverySmoke='fail-catalog-exception';document.body.dataset.discoveryDetail=String(e);}
 },200);
 </script>'''
@@ -83,22 +83,55 @@ for _ in {1..40}; do
   sleep .2
 done
 [[ "$ready" -eq 1 ]] || { echo 'Test server unavailable' >&2; exit 1; }
+# Run one bounded document load per Chromium process. Following the href
+# emitted by each successful DOM probe avoids --dump-dom hanging across
+# multiple document navigations under virtual time.
+run_page() {
+  local size="$1" label="$2" url="$3" dom="$tmp/dom-$1-$2.html" log="$tmp/chrome-$1-$2.log"
+  if ! timeout --kill-after=5s 30s "$BROWSER" --headless --no-sandbox --disable-gpu --hide-scrollbars \
+      --no-first-run --disable-background-networking \
+      --host-resolver-rules='MAP fonts.googleapis.com ~NOTFOUND, MAP fonts.gstatic.com ~NOTFOUND' \
+      --user-data-dir="$tmp/profile-$size-$label" --window-size="$size" --virtual-time-budget=5500 \
+      --dump-dom "$url" >"$dom" 2>"$log"; then
+    echo "Discovery browser process failed or timed out: $size $label" >&2
+    tail -20 "$log" >&2 || true
+    exit 1
+  fi
+  if ! grep -Fq 'data-discovery-smoke="pass"' "$dom"; then
+    echo "Discovery navigation failed: $size $label" >&2
+    grep -o 'data-discovery-[^>]*' "$dom" | head -c 2000 >&2 || true
+    exit 1
+  fi
+}
+next_href() {
+  python3 - "$1" "$2" <<'PY'
+from html.parser import HTMLParser
+from pathlib import Path
+import sys
+class Probe(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.href=None
+    def handle_starttag(self, tag, attrs):
+        if tag=='body':
+            self.href=dict(attrs).get('data-discovery-next')
+p=Probe()
+p.feed(Path(sys.argv[1]).read_text(encoding='utf-8'))
+if p.href!=sys.argv[2]:
+    raise SystemExit(f'Unexpected discovery destination: {p.href!r}')
+print(p.href)
+PY
+}
+origin='http://127.0.0.1:8772/'
 for size in 1280,800 390,844; do
-  for mode in deity tradition; do
-    if [[ "$mode" == deity ]]; then
-      url='http://127.0.0.1:8772/search.html?q=Baal&doc=Gods%2C%20Religions%20%26%20People'
-    else
-      url='http://127.0.0.1:8772/search.html?q=Akan&doc=Religions%20%26%20Traditions'
-    fi
-    "$BROWSER" --headless --no-sandbox --disable-gpu --hide-scrollbars \
-      --user-data-dir="$tmp/profile-$size-$mode" --window-size="$size" --virtual-time-budget=14000 \
-      --dump-dom "$url" >"$tmp/dom-$size-$mode.html" 2>"$tmp/chrome-$size-$mode.log"
-    if ! grep -Fq 'data-discovery-smoke="pass"' "$tmp/dom-$size-$mode.html"; then
-      echo "Discovery navigation failed: $size $mode" >&2
-      grep -o 'data-discovery-[^>]*' "$tmp/dom-$size-$mode.html" | head -c 2000 >&2 || true
-      tail -20 "$tmp/chrome-$size-$mode.log" >&2
-      exit 1
-    fi
-    echo "PUBLIC_DISCOVERY_BROWSER=PASS viewport=$size route=$mode"
-  done
+  run_page "$size" deity-search "$origin"'search.html?q=Baal&doc=Gods%2C%20Religions%20%26%20People'
+  next=$(next_href "$tmp/dom-$size-deity-search.html" 'catalog.html#catalog-dty_baal_hadad')
+  run_page "$size" deity-catalog "$origin$next"
+  echo "PUBLIC_DISCOVERY_BROWSER=PASS viewport=$size route=deity"
+  run_page "$size" tradition-search "$origin"'search.html?q=Akan&doc=Religions%20%26%20Traditions'
+  next=$(next_href "$tmp/dom-$size-tradition-search.html" 'traditions.html#trad_akan_traditional_religion')
+  run_page "$size" tradition-profile "$origin$next"
+  next=$(next_href "$tmp/dom-$size-tradition-profile.html" 'catalog.html#catalog-trad_akan_traditional_religion')
+  run_page "$size" tradition-catalog "$origin$next"
+  echo "PUBLIC_DISCOVERY_BROWSER=PASS viewport=$size route=tradition"
 done
