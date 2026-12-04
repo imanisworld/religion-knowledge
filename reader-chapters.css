@@ -533,3 +533,52 @@
     font-size:.82rem;
   }
 }
+
+
+/* Secondary research filters stay available without dominating reading. */
+.reader-paginated #tools .reader-audit-menu {
+  flex:0 1 auto;
+  min-width:0;
+  max-width:100%;
+}
+.reader-paginated #tools .reader-audit-menu > summary {
+  display:inline-flex;
+  align-items:center;
+  list-style:none;
+  min-height:38px;
+  padding:.35rem .65rem;
+  border:1px solid var(--rule);
+  border-radius:7px;
+  background:var(--paper);
+  color:var(--ink);
+  font:600 .8rem/1.25 var(--rk-body,system-ui,sans-serif);
+  cursor:pointer;
+}
+.reader-paginated #tools .reader-audit-menu > summary::-webkit-details-marker {display:none}
+.reader-paginated #tools .reader-audit-menu > summary::after {
+  content:"⌄";
+  margin-left:.55rem;
+  font-weight:700;
+  color:var(--ink2);
+}
+.reader-paginated #tools .reader-audit-menu[open] > summary::after {content:"⌃"}
+.reader-paginated #tools .reader-audit-menu > summary:focus-visible {
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+}
+.reader-paginated #tools .reader-audit-actions {
+  display:flex;
+  flex-wrap:wrap;
+  gap:.35rem;
+  padding:.45rem 0 .1rem;
+}
+.reader-paginated #tools #focusbtn {
+  margin-left:auto;
+  border-color:var(--rule);
+}
+@media(max-width:640px) {
+  .reader-paginated #tools .reader-audit-actions .tbtn {
+    font-size:.73rem;
+    letter-spacing:0;
+  }
+}
