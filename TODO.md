@@ -1,6 +1,6 @@
 # Repository To-Do — verified working queue
 
-**Reader UI / ADHD-friendly reading pass — #305 / [PR #306](https://github.com/imanisworld/religion-knowledge/pull/306) (4 Dec 2026):** Shared-reader candidate removes multi-item TOC highlighting, creates a clearer content/panel hierarchy, compacts top controls, and makes phone/short-viewport next/previous navigation persist. No source edits or production release. Avoid overlapping PR.
+**Reader UI / ADHD-friendly reading pass — #305 / [PR #306](https://github.com/imanisworld/religion-knowledge/pull/306) (4 Dec 2026):** Shared-reader candidate removes multi-item TOC highlighting, creates a clearer content/panel hierarchy, collapses secondary audit controls, compacts top controls, and makes phone/short-viewport next/previous navigation persist. No source edits or production release. Avoid overlapping PR.
 
 - [x] Trace screenshot defects to shared renderer JS/CSS; implement one active TOC item with aria-current and more predictable top/bottom pager.
 - [x] Extend existing static and browser smoke guards for selected link and dock placement.
