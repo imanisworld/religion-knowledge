@@ -56,6 +56,7 @@
     const controls = makeNav('Choose a section', titles);
     const footer = makeNav('Section navigation', titles);
     footer.nav.classList.add('rk-topic-footer');
+    footer.select.hidden = true;
     const before = opts.insertBefore ? root.querySelector(opts.insertBefore) : null;
     // A single reference panel needs row pagination, not a redundant topic selector.
     if (sections.length > 1) {
@@ -76,6 +77,7 @@
       const nav = makeNav('Choose a case', cases.map(cardName));
       const end = makeNav('Case navigation', cases.map(cardName));
       end.nav.classList.add('rk-topic-footer');
+      end.select.hidden = true;
       cases[0].before(nav.nav);
       cases[cases.length - 1].after(end.nav);
       let index = 0;

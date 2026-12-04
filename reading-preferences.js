@@ -69,7 +69,7 @@
   trigger.textContent = 'Reading settings';
   trigger.addEventListener('click', () => dialog.showModal());
   const toolbar = document.querySelector('#tools');
-  if (toolbar) toolbar.insertBefore(trigger, document.getElementById('focusbtn') || null);
+  if (toolbar) toolbar.insertBefore(trigger, toolbar.querySelector('#focusbtn'));
   else {
     const bar = document.createElement('div');
     bar.className = 'rk-reading-settings-bar';

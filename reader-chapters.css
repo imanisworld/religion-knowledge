@@ -598,3 +598,13 @@
   .reader-paginated .reader-section-nav {position:static}
   html.reader-paginated {scroll-padding-top:calc(var(--rk-nav-h,56px) + .5rem)}
 }
+
+/* Give the actual passage selector room on narrow devices; navigation remains
+   in reading order and the measured scroll offsets adapt automatically. */
+@media(max-width:420px) {
+  .reader-paginated .reader-section-controls {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .reader-paginated .reader-section-controls select {grid-column:1/-1;grid-row:1}
+  .reader-paginated .reader-section-controls .reader-prev {grid-column:1;grid-row:2}
+  .reader-paginated .reader-section-controls .reader-next {grid-column:2;grid-row:2}
+}
+html.reader-paginated {scroll-behavior:auto}

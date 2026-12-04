@@ -113,13 +113,52 @@
   // A URL fragment always wins over saved progress, especially when following
   // a cited passage from another reader. No history/hash is rewritten on load.
   const readerProgressKey = 'religion-reader-topic:' + location.pathname;
+  const positionKey = 'religion-reader-position-v1:' + location.pathname;
+  let restoringPosition = true;
+  let positionTimer;
+  function readPosition() {
+    try {
+      const value = JSON.parse(localStorage.getItem(positionKey) || 'null');
+      return value && typeof value.id === 'string' && Number.isFinite(value.fraction) &&
+        value.fraction >= 0 && value.fraction <= 1 ? value : null;
+    } catch (_) { return null; }
+  }
+  function scrollMetrics(section) {
+    const laptop = window.matchMedia('(min-width:900px) and (min-height:640px)').matches;
+    if (laptop) return {offset:section.scrollTop,range:Math.max(0,section.scrollHeight-section.clientHeight),laptop};
+    const header = document.querySelector('.rk-sitebar')?.getBoundingClientRect().height || 0;
+    const topDock = getComputedStyle(wrapper).position === 'sticky' ? wrapper.getBoundingClientRect().height : 0;
+    const bottomDock = footer.getBoundingClientRect().height;
+    const top = header + topDock + 8;
+    const rect = section.getBoundingClientRect();
+    return {offset:Math.max(0,top-rect.top),range:Math.max(0,rect.height-(innerHeight-top-bottomDock)),laptop,top};
+  }
+  function savePosition() {
+    if (restoringPosition || query || auditStatus || sections[active].hidden) return;
+    const {offset,range} = scrollMetrics(sections[active]);
+    const fraction = range > 0 ? Math.max(0,Math.min(1,offset/range)) : 0;
+    try { localStorage.setItem(positionKey, JSON.stringify({id:sections[active].id,fraction})); } catch (_) {}
+  }
+  function queuePosition() {
+    if (restoringPosition) return;
+    clearTimeout(positionTimer);
+    positionTimer = setTimeout(savePosition,180);
+  }
+  function restorePosition(saved) {
+    if (!saved || saved.id !== sections[active].id || saved.fraction <= 0) return;
+    const section = sections[active];
+    const {range,laptop,top} = scrollMetrics(section);
+    if (laptop) section.scrollTop = saved.fraction*range;
+    else window.scrollTo({top:window.scrollY + section.getBoundingClientRect().top - top + saved.fraction*range,behavior:'instant'});
+  }
   function saveCurrentTopic(index) {
     try { sessionStorage.setItem(readerProgressKey, sections[index].id); } catch (_) {}
   }
   function previousTopicIndex() {
     let id = '';
     try { id = sessionStorage.getItem(readerProgressKey) || ''; } catch (_) {}
-    return id ? sections.findIndex(section => section.id === id) : -1;
+    const savedId = id || readPosition()?.id;
+    return savedId ? sections.findIndex(section => section.id === savedId) : -1;
   }
   sections.forEach((section, i) => {
     section.tabIndex = 0;
@@ -393,16 +432,26 @@
   // Report progress for that region rather than only for the page itself.
   const progressBar = document.querySelector('#progress i');
   sections.forEach(section => section.addEventListener('scroll', () => {
-    if (!progressBar || section.hidden) return;
+    if (section.hidden) return;
+    queuePosition();
+    if (!progressBar) return;
     const remaining = section.scrollHeight - section.clientHeight;
     progressBar.style.width = (remaining > 0 ? section.scrollTop / remaining * 100 : 100) + '%';
   }, { passive: true }));
 
   document.documentElement.classList.add('reader-paginated');
   measurePagers();
-  if (!openHashTarget({ scroll: false })) {
+  const savedPosition = readPosition();
+  const explicitTarget = openHashTarget({ scroll: false });
+  if (!explicitTarget) {
     const previous = previousTopicIndex();
     show(previous >= 0 ? previous : 0);
   }
-  if (location.hash) requestAnimationFrame(() => openHashTarget());
+  window.addEventListener('scroll', queuePosition, {passive:true});
+  window.addEventListener('pagehide', savePosition);
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    if (explicitTarget) openHashTarget();
+    else restorePosition(savedPosition);
+    restoringPosition = false;
+  }));
 })();

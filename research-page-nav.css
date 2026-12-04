@@ -72,3 +72,32 @@
   .rk-topic-pager .rk-pager-status {flex:1 1 100%;text-align:center}
 }
 @media(prefers-reduced-motion:reduce){.rk-topic-pager{scroll-behavior:auto}}
+
+
+/* Match the core reader's visual order; secondary/nested controls stay inline
+   to avoid stacking sticky bars in case- and table-heavy research pages. */
+.rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) {
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr) auto;
+}
+.rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) label {
+  grid-column:1/3;grid-row:1;min-width:0;
+}
+.rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) .rk-pager-status {
+  grid-column:3;grid-row:1;white-space:normal;text-align:right;
+}
+.rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) select {
+  grid-column:2;grid-row:2;width:100%;
+}
+.rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) button:first-of-type {grid-column:1;grid-row:2}
+.rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) button:last-of-type {grid-column:3;grid-row:2}
+.rk-topic-pager.rk-topic-footer {display:flex;justify-content:space-between}
+.rk-topic-pager select[hidden] {display:none!important}
+@media(max-width:420px) {
+  .rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) label {grid-column:1}
+  .rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) .rk-pager-status {grid-column:2}
+  .rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) select {grid-column:1/-1;grid-row:2}
+  .rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) button:first-of-type {grid-column:1;grid-row:3}
+  .rk-topic-pager:not(.rk-table-pager):not(.rk-topic-footer) button:last-of-type {grid-column:2;grid-row:3}
+}
