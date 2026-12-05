@@ -28,7 +28,7 @@ These dated or approximately dated material witnesses preserve accounts from nei
 
 **What it is.** An Egyptian victory monument of Pharaoh Merneptah, granite, discovered by Flinders Petrie at Thebes in 1896, now in the Egyptian Museum in Cairo.
 
-**What it says.** Mostly a victory account over the Libyans. <cite index="54-1">The last three of its 28 lines deal with a separate campaign in Canaan, and a majority of scholars translate a set of hieroglyphs in line 27 as "Israel."</cite> The line claims Israel is laid waste and his seed is not.
+**What it says.** Mostly a victory account over the Libyans. Wikipedia's [Merneptah Stele article](https://en.wikipedia.org/wiki/Merneptah_Stele) describes the last three of its 28 lines as a separate campaign in Canaan and says most scholars read a group of hieroglyphs in line 27 as "Israel." In J. H. Breasted's translation ([*Ancient Records of Egypt*, vol. 3, 1906, §617, p. 264](https://archive.org/details/ancientrecordsof03brea_0)), the Israel line comes just before the line marked 28 and reads "Israel is desolated, his seed is not." Breasted notes (§605) that "his seed is not" is a stock phrase used of other defeated peoples. The line claims Israel is laid waste and his seed is not.
 
 **What it establishes.** The stele is the earliest widely accepted extrabiblical reference to Israel. The determinative classifies Israel as a people, rather than as a city-state; it does not establish a nomadic population ([Biblical Archaeology Review, Merneptah Stela](https://library.biblicalarchaeology.org/sidebar/the-merneptah-stela-israel-enters-history/)). An earlier reading of the fragmentary Berlin pedestal remains disputed ([van der Veen, Theis and Görg, 2010](https://egyptianexpedition.org/articles/israel-in-canaan-long-before-pharaoh-merenptah-a-fresh-look-at-berlin-statue-pedestal-relief-21687/)).
 
@@ -64,11 +64,11 @@ These dated or approximately dated material witnesses preserve accounts from nei
 
 ### 1.4 The Sennacherib Prism — 691 BCE
 
-**What it is.** <cite index="57-1">Three near-identical complete hexagonal clay prisms — the Taylor and Jerusalem Prisms (691 BC) and the ISAC prism (689 BC) — plus at least eight fragmentary prisms in the British Museum.</cite> The Chicago copy is in the Institute for the Study of Ancient Cultures.
+**What it is.** Wikipedia's [article on Sennacherib's Annals](https://en.wikipedia.org/wiki/Sennacherib's_Annals) describes three nearly identical complete hexagonal clay prisms: the Taylor Prism (British Museum) and the Jerusalem Prism (Israel Museum), dated 691 BCE, and the ISAC or Chicago Prism, dated 689 BCE. It also lists at least eight fragmentary prisms in the British Museum. The museums' own catalogue records were not checked in this audit, apart from the Israel Museum display page below. The Chicago copy is in the Institute for the Study of Ancient Cultures.
 
 **What it says.** The Assyrian king's annals of the 701 BCE campaign describe captured cities and Hezekiah confined in Jerusalem. The prism does not explicitly describe a siege of Jerusalem or claim its capture ([Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism)).
 
-**What makes it exceptional.** <cite index="57-1">It gives a different perspective on these events from the Books of Kings, and some passages in 2 Kings 18–19 agree with at least a few of the claims on the prism.</cite> The prism records tribute and confinement. [2 Kings 18](https://bible.usccb.org/bible/2kings/18) also reports tribute; [2 Kings 19](https://bible.usccb.org/bible/2kings/19) describes divine deliverance. The sources corroborate the campaign while differing in details and explanations.
+**What makes it exceptional.** It gives the Assyrian side of a campaign that the [Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism) notes is also described in 2 Kings 18–19, Isaiah 36–37 and 2 Chronicles 32. The prism records tribute and confinement. [2 Kings 18](https://bible.usccb.org/bible/2kings/18) also reports tribute; [2 Kings 19](https://bible.usccb.org/bible/2kings/19) describes divine deliverance. The sources corroborate the campaign while differing in details and explanations.
 
 **The 701 BCE campaign against Judah is well corroborated.** This corroboration concerns the historical campaign, not independent confirmation of every detail or theological explanation.
 
@@ -76,7 +76,7 @@ These dated or approximately dated material witnesses preserve accounts from nei
 
 ## 2. Jewish Texts
 
-### 2.1 Sefaria — the whole Jewish library, free
+### 2.1 Sefaria — a free digital library of Jewish texts
 
 **What it is.** A digital library of Jewish texts, editions, translations and linked resources, including Torah, Talmud and commentary collections.
 
@@ -110,7 +110,7 @@ These dated or approximately dated material witnesses preserve accounts from nei
 
 **What he is.** A Jewish aristocrat and priest who commanded rebel forces in Galilee during the First Revolt, surrendered to the Romans, and then wrote history under Flavian patronage. That patronage matters: he is writing to explain the Jews to a Roman audience and to explain his own defection.
 
-**The two works that matter.** *The Jewish War* (c. 75 CE) and *Antiquities of the Jews* (c. 93 CE). <cite index="35-1">Josephus published the Antiquities eighteen years after the War, in the thirteenth year of Domitian.</cite>
+**The two works that matter.** *The Jewish War* (c. 75 CE) and *Antiquities of the Jews* (c. 93 CE). At the close of the *Antiquities* (20.267), Josephus dates its completion to "the thirteenth year of the reign of Cesar Domitian, … and the fifty sixth year of my own life" ([Whiston translation](https://penelope.uchicago.edu/Josephus/ant-20.html)).
 
 **The two Jesus passages.**
 
