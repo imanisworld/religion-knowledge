@@ -67,6 +67,16 @@
     const childPagers = new WeakMap();
     const allControls = [controls, footer];
     let active = 0;
+    const progressKey = 'religion-specialist-topic-v1:' + location.pathname;
+    const resumeEnabled = !opts.routeScoped && (root.matches('main[data-research-pager]') || opts.disclosures);
+    function saveTopic(anchor) {
+      if(resumeEnabled && anchor && document.getElementById(anchor)){
+        try { localStorage.setItem(progressKey,anchor); } catch (_) {}
+      }
+    }
+    function anchorFor(section){
+      return opts.disclosures ? (section.querySelector('summary h2[id]')?.id || section.id) : section.id;
+    }
     function paginateItems(section) {
       if (childPagers.has(section)) return childPagers.get(section);
       const cases = Array.from(section.querySelectorAll('article.case'));
@@ -95,7 +105,10 @@
         render();
         if (changeUrl) {
           const anchor = cases[index].id || cases[index].querySelector('[id]')?.id;
-          if (anchor) history.pushState(null, '', '#' + encodeURIComponent(anchor));
+          if (anchor) {
+            history.pushState(null, '', '#' + encodeURIComponent(anchor));
+            saveTopic(anchor);
+          }
           nav.nav.scrollIntoView({block:'start', behavior:'auto'});
         }
       }
@@ -173,9 +186,8 @@
       paginateItems(sections[active]);
       refreshTables();
       if (updateUrl) {
-        const anchor = opts.disclosures
-          ? (sections[active].querySelector('summary h2[id]')?.id || sections[active].id)
-          : sections[active].id;
+        const anchor = anchorFor(sections[active]);
+        saveTopic(anchor);
         const params = new URLSearchParams(location.hash.slice(1));
         if (opts.routeScoped && (params.has('doc') || params.has('state'))) {
           params.set('topic', anchor);
@@ -197,6 +209,7 @@
         const index = cards.cases.indexOf(card);
         if (index >= 0) cards.set(index);
       }
+      saveTopic(id);
       if (scroll && target) requestAnimationFrame(() =>
         target.scrollIntoView({block:'start', behavior:'auto'}));
       return true;
@@ -218,12 +231,24 @@
       const cards = paginateItems(sections[i]);
       const card = target.closest('article.case');
       if (cards && card) cards.set(cards.cases.indexOf(card));
+      saveTopic(anchor);
     }, {capture:true,signal:listeners.signal});
     window.addEventListener('hashchange', () => { if(root.isConnected) revealHash(true); }, {signal:listeners.signal});
     window.addEventListener('popstate', () => { if(root.isConnected) revealHash(true); }, {signal:listeners.signal});
     root.classList.add('rk-research-paginated');
     if (opts.disclosures) root.classList.add('rk-disclosure-paginated');
-    if (!revealHash()) show(0);
+    if (!revealHash()) {
+      let resumeId='';
+      if(resumeEnabled&&!location.hash)try { resumeId=localStorage.getItem(progressKey)||''; } catch (_) {}
+      const target=resumeId&&document.getElementById(resumeId);
+      const index=target?sections.findIndex(sec=>sec===target||sec.contains(target)):-1;
+      show(index>=0?index:0);
+      if(index>=0){
+        const card=target.closest('article.case');
+        const cards=paginateItems(sections[index]);
+        if(card&&cards)cards.set(cards.cases.indexOf(card));
+      }
+    }
     const api = {show, refreshTables, dispose(){
       listeners.abort();
       root.classList.remove('rk-research-paginated');

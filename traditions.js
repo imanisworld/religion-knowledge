@@ -12,6 +12,9 @@
   const ids = profiles.map(p => p.id);
   if (!profiles.length || profiles.length !== buttons.length) return;
   let active = 0;
+  const progressKey='religion-tradition-profile-v1:'+location.pathname;
+  function saveProfile(index){try{localStorage.setItem(progressKey,ids[index]);}catch(_){}}
+
 
   function permitted() { return buttons.map((b,i) => !b.hidden ? i : -1).filter(i => i >= 0); }
   function show(index, { hash = false, focus = false } = {}) {
@@ -32,7 +35,10 @@
     prev.disabled = !visible.some(i => i < index);
     next.disabled = !visible.some(i => i > index);
     pane.scrollTop = 0;
-    if (hash) history.pushState({ tradition:ids[index] }, '', '#'+encodeURIComponent(ids[index]));
+    if (hash) {
+      history.pushState({ tradition:ids[index] }, '', '#'+encodeURIComponent(ids[index]));
+      saveProfile(index);
+    }
     if (focus) {
       profiles[index].focus({ preventScroll: true });
       if (window.innerWidth < 850) document.getElementById(ids[index]).scrollIntoView({ block:'start',behavior:'auto' });
@@ -69,6 +75,7 @@
       // A direct link wins over an old search filter.
       if (buttons[index].hidden) { input.value=''; input.dispatchEvent(new Event('input')); }
       show(index);
+      saveProfile(index);
       return true;
     }
     return false;
@@ -76,7 +83,11 @@
   window.addEventListener('hashchange',restore);
   window.addEventListener('popstate',()=>{if(!restore())show(0)});
   document.documentElement.classList.add('traditions-enhanced');
-  if (!restore()) show(0);
+  if (!restore()) {
+    let saved=-1;
+    if(!location.hash)try{saved=ids.indexOf(localStorage.getItem(progressKey));}catch(_){}
+    show(saved>=0?saved:0);
+  }
   // The chooser is compact on phones, open and searchable on laptops.
   if (window.innerWidth < 850) chooser.open = false;
 

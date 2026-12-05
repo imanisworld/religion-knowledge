@@ -221,12 +221,12 @@ main{max-width:860px}
 /* Keep document choices discoverable without horizontal chip scrolling. */
 #filters{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .75rem;overflow:visible;mask-image:none;padding:.65rem 0 .1rem}
 #filters label{font:600 .875rem/1.4 var(--f-body);color:var(--ink2)}
-#document-filter{font:600 .95rem/1.35 var(--f-body);max-width:100%;min-width:0;min-height:42px;padding:.5rem .75rem;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink)}
-#document-filter:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#document-filter,#evidence-filter{font:600 .95rem/1.35 var(--f-body);max-width:100%;min-width:0;min-height:42px;padding:.5rem .75rem;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink)}
+#document-filter:focus-visible,#evidence-filter:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .rdoc{font-family:var(--f-body);font-size:.875rem;letter-spacing:0;text-transform:none;line-height:1.45;display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .5rem}
 .flag-chip{font-family:var(--f-body);font-size:.875rem;line-height:1.35;letter-spacing:0;text-transform:none;margin-left:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
 #status{font-family:var(--f-body);font-size:.875rem;letter-spacing:0}
-@media(max-width:560px){#document-filter{flex:1 1 12rem}}
+@media(max-width:560px){#filters{display:grid;grid-template-columns:1fr;gap:.3rem}#document-filter,#evidence-filter{width:100%}}
 </style><script>try{var __v="religion-knowledge-theme-default-v2";if(!localStorage.getItem(__v)){localStorage.removeItem("religion-knowledge-theme");localStorage.setItem(__v,"1")}var __t=localStorage.getItem("religion-knowledge-theme");document.documentElement.dataset.theme=__t||"light"}catch(e){document.documentElement.dataset.theme="light"}</script><link rel="stylesheet" href="site-shell.css">
 </head><body class="rk-with-sitebar rk-search-page">
 
@@ -256,7 +256,7 @@ main{max-width:860px}
     </svg>
     <input id="q" type="search" placeholder="Search a person, topic, claim, law, or source&#8230;" aria-label="Search the research library" autocomplete="off" spellcheck="false">
   </div>
-  <div id="filters"><label for="document-filter">Search within</label><select id="document-filter" disabled><option value="">All research collections</option></select></div>
+  <div id="filters"><label for="document-filter">Search within</label><select id="document-filter" disabled><option value="">All research collections</option></select><label for="evidence-filter">Evidence label</label><select id="evidence-filter" disabled><option value="">All labels</option></select></div>
 </div>
 
 <main>
@@ -281,8 +281,23 @@ let DOC_ORDER = [
   'Gender Over Time','Patterns & Synthesis','Gods, Religions & People','Religions & Traditions'
 ];
 
+const collectionGroups=JSON.parse(document.getElementById('rk-search-groups')?.textContent||'[]');
+const collectionPrefix='collection:';
+const collectionFor=value=>collectionGroups.find(group=>collectionPrefix+group.id===value);
 let INDEX = [];
 let activeDoc = null;
+let activeEvidence = '';
+const evidenceKinds=[
+  ['current-corrected','Corrected readings',r=>r.correctionStatus==='current-corrected'],
+  ['current-disputed','Disputed interpretations',r=>r.correctionStatus==='current-disputed'],
+  ['catalog-record','Catalog research records',r=>r.discoveryStatus==='catalog-record'],
+  ['tradition-profile','Historical profiles under review',r=>r.discoveryStatus==='tradition-profile'],
+  ['synthesis-pattern','Synthesis patterns',r=>r.discoveryStatus==='synthesis-pattern'],
+  ['flagged','Other flagged records',r=>r.flag&&!r.correctionStatus],
+  ['unlabeled','No explicit index label',r=>!r.flag&&!r.correctionStatus&&!r.discoveryStatus]
+];
+const evidenceFor=value=>evidenceKinds.find(row=>row[0]===value);
+
 let debounce = null;
 
 /* ---- load index ---- */
@@ -291,16 +306,18 @@ fetch('./search-index.json')
   .then(r => r.json())
   .then(data => {
     INDEX = data;
-    DOC_ORDER = DOC_ORDER.filter(doc => INDEX.some(rec => rec.doc === doc));
+    DOC_ORDER = (collectionGroups.length ? collectionGroups.flatMap(group=>group.documents) : DOC_ORDER).filter(doc => INDEX.some(rec => rec.doc === doc));
     document.getElementById('loading').style.display = 'none';
     buildFilters();
     const params = new URLSearchParams(location.search);
     const qp = params.get('q');
     const dp = params.get('doc');
-    if (dp && DOC_ORDER.includes(dp)) { activeDoc = dp; }
-    if (qp) {
-      document.getElementById('q').value = qp;
-      runSearch(qp);
+    if (dp && (DOC_ORDER.includes(dp)||collectionFor(dp))) { activeDoc = dp; }
+    const ep=params.get('evidence');
+    if(evidenceFor(ep))activeEvidence=ep;
+    if (qp || activeDoc || activeEvidence) {
+      document.getElementById('q').value = qp||'';
+      runSearch(qp||'');
     } else {
       setStatus(`${INDEX.length} entries across ${DOC_ORDER.length} documents — type to search`);
     }
@@ -314,7 +331,21 @@ fetch('./search-index.json')
 function buildFilters() {
   const select = document.getElementById('document-filter');
   select.replaceChildren(new Option('All research collections',''));
-  for (const doc of DOC_ORDER) select.add(new Option(doc,doc));
+  if(collectionGroups.length){
+    for(const group of collectionGroups){
+      const docs=group.documents.filter(doc=>DOC_ORDER.includes(doc));
+      if(!docs.length)continue;
+      const optgroup=document.createElement('optgroup');
+      optgroup.label=group.title;
+      optgroup.append(new Option('All '+group.title,collectionPrefix+group.id));
+      for(const doc of docs)optgroup.append(new Option(doc,doc));
+      select.append(optgroup);
+    }
+  }else for (const doc of DOC_ORDER) select.add(new Option(doc,doc));
+  const evidence=document.getElementById('evidence-filter');
+  for(const [key,label,match] of evidenceKinds)if(INDEX.some(match))evidence.add(new Option(label,key));
+  evidence.disabled=false;
+  evidence.addEventListener('change',()=>{activeEvidence=evidence.value;runSearch(document.getElementById('q').value.trim());});
   select.disabled = false;
   select.addEventListener('change', () => {
     activeDoc = select.value || null;
@@ -324,6 +355,7 @@ function buildFilters() {
 
 function syncFilterUI() {
   document.getElementById('document-filter').value = activeDoc || '';
+  document.getElementById('evidence-filter').value=activeEvidence;
 }
 
 /* ---- search ---- */
@@ -380,6 +412,7 @@ function updateUrl(q) {
   const params = new URLSearchParams();
   if (q) params.set('q', q);
   if (activeDoc) params.set('doc', activeDoc);
+  if(activeEvidence)params.set('evidence',activeEvidence);
   const qs = params.toString();
   history.replaceState(null, '', qs ? '?' + qs : location.pathname);
 }
@@ -387,12 +420,17 @@ function updateUrl(q) {
 function runSearch(raw) {
   const terms = tokenize(raw);
   updateUrl(raw);
-  const pool = activeDoc ? INDEX.filter(r => r.doc === activeDoc) : INDEX;
+  const selectedCollection=collectionFor(activeDoc);
+  const selectedLabel=selectedCollection?.title||activeDoc;
+  const documentPool = activeDoc ? INDEX.filter(r => selectedCollection ? selectedCollection.documents.includes(r.doc) : r.doc === activeDoc) : INDEX;
+  const selectedEvidence=evidenceFor(activeEvidence);
+  const pool=selectedEvidence?documentPool.filter(selectedEvidence[2]):documentPool;
+  const filtersActive=!!(activeDoc||activeEvidence);
 
   let results;
   if (!terms.length) {
-    results = [];
-    setStatus(pool.length + ' entries' + (activeDoc ? ' in ' + activeDoc : ' across ' + DOC_ORDER.length + ' documents') + ' — type to search');
+    results = filtersActive ? pool : [];
+    setStatus(pool.length + ' entries' + (activeDoc ? ' in ' + selectedLabel : ' across ' + DOC_ORDER.length + ' documents') + (selectedEvidence?' · '+selectedEvidence[1]:'') + (filtersActive?'':' — type to search'));
   } else {
     const scored = pool
       .map(r => ({ r, s: scoreRecord(r, terms) }))
@@ -403,14 +441,14 @@ function runSearch(raw) {
     setStatus(count === 0 ? '' :
       count + ' result' + (count === 1 ? '' : 's') +
       ' for “' + raw.trim() + '”' +
-      (activeDoc ? ' in ' + activeDoc : ''));
+      (activeDoc ? ' in ' + selectedLabel : ''));
   }
 
   const list = document.getElementById('results');
   const empty = document.getElementById('empty');
   const hint = document.getElementById('kbhint');
 
-  empty.style.display = (!terms.length || results.length > 0) ? 'none' : 'block';
+  empty.style.display = ((!terms.length&&!filtersActive) || results.length > 0) ? 'none' : 'block';
   hint.style.display = terms.length ? 'none' : 'flex';
 
   list.innerHTML = '';
@@ -427,7 +465,7 @@ function runSearch(raw) {
       : rec.url;
     const li = document.createElement('li');
     li.innerHTML = `<a class="rcard" href="${escapeHtml(destUrl)}" data-idx="${idx}">
-      <div class="rdoc">${escapeHtml(rec.doc)}${rec.correctionStatus === 'current-disputed' ? '<span class="flag-chip">Audit correction · disputed interpretation</span>' : rec.correctionStatus === 'current-corrected' ? (rec.url === 'field-guide.html#s12-2' ? '<span class="flag-chip">Audit correction · chronology corrected</span>' : '<span class="flag-chip">Audit correction · corrected reading</span>') : rec.discoveryStatus === 'catalog-record' ? '<span class="flag-chip">Research record · evidence limits apply</span>' : rec.discoveryStatus === 'tradition-profile' ? '<span class="flag-chip">Historical profile · research in progress</span>' : rec.flag ? '<span class="flag-chip">&#9873; flagged</span>' : ''}</div>
+      <div class="rdoc">${escapeHtml(rec.doc)}${rec.correctionStatus === 'current-disputed' ? '<span class="flag-chip">Audit correction · disputed interpretation</span>' : rec.correctionStatus === 'current-corrected' ? (rec.url === 'field-guide.html#s12-2' ? '<span class="flag-chip">Audit correction · chronology corrected</span>' : '<span class="flag-chip">Audit correction · corrected reading</span>') : rec.discoveryStatus === 'catalog-record' ? '<span class="flag-chip">Research record · evidence limits apply</span>' : rec.discoveryStatus === 'tradition-profile' ? '<span class="flag-chip">Historical profile · research in progress</span>' : rec.discoveryStatus === 'synthesis-pattern' ? '<span class="flag-chip">Synthesis · '+escapeHtml(rec.evidenceQualifier)+'</span>' : rec.flag ? '<span class="flag-chip">&#9873; flagged</span>' : ''}</div>
       <div class="rtitle">${highlightText(rec.title, terms)}</div>
       <div class="rsnip">${highlightText(snip, terms)}</div>
     </a>`;
