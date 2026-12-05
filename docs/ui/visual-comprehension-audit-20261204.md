@@ -7,12 +7,12 @@ Owner direction #311. Baseline integrated dev ee01f5ea. All 23 public pages insp
 | index.html | Collection manifest, titles and descriptions | Grouped navigation and links to verified visual views, not charts of page counts | Retain |
 | catalog.html | Public entity, region, evidence dates, overview; existing table | Preserve existing table; structured evidence-date filtering, no origin inference | #317 |
 | traditions.html | 27 historical profiles, written/manuscript dates, region | Compact source-date comparison, explicit unknowns; keep full profile | #317 |
-| comparisons.html | Timeline/law/gender/study/source directory | Shared hub linking actual table and chart anchors | Link after conversions |
+| comparisons.html | Timeline/law/gender/study/source directory | Shared hub linking actual table and chart anchors; 7 existing translation/covenant destinations and new synthesis comparison | Implemented, CI pending |
 | history.html | §2 chronology, §§3–5 witnesses/manuscripts/canon, §12.2 table; 7 tables | #318 composition chart/table; distinguish witnesses, composition, events and reception | #318; other chronology review |
 | religion-law.html | Dynamic state/document routes and structured overview fields | Existing comparative legal matrices; retain legal text, rationale, enforceability and context separately | Existing #296 |
 | gender-over-time.html | Biblical imagery, research matrix and five historical layers; 2 tables | Reuse matrix; compare scoped cases with culture, period, classification and evidence limits, not count genders | Existing; source/community gate |
 | illness-explanations.html | #illness-2 six evidence cards and exact canonical four-column table | Native four-column comparison of source, statement, establishes and does not establish | Pilot; CI pending |
-| patterns-synthesis.html | 11 pattern sections, confidence qualifiers, #body table | Pattern/qualifier/limits index; no numeric confidence or universal causal-cycle chart | Candidate |
+| patterns-synthesis.html | 11 pattern sections, confidence qualifiers, #body table | Pattern/summary/original qualifier table with full source sections and limits linked; no numeric confidence chart | Implemented, CI pending |
 | translations.html | §§1,4,5 philosophies, ESV and divergences; no tables | Link existing translation ledger; compare verified editions and wording | #282 source gate |
 | translation-evidence.html | Ledger, passage cases, life-stage and consent; 3 tables | Existing ledger; extend only verified verse/edition/date comparisons | Existing; #282 |
 | prophecy-audit.html | 65-case evidence matrix, Matthew quotations; 2 tables | Original context, later interpretation and limits; no percentage of proved/disproved predictions | Existing |
@@ -37,3 +37,5 @@ Owner direction #311. Baseline integrated dev ee01f5ea. All 23 public pages insp
 5. Keep this inventory aligned with the public-page manifest; test rejects missing/duplicate pages. This is a presentation checklist, not independent historical verification.
 
 Fresh exact-head CI and target-section visual review pending. Full manual keyboard/zoom/font, source and administrative release gates remain. #319 and #313 retain their integration slots; no production release.
+
+Continuation: first pilot at 5f1e69ed passed all five workflows, exact 24-field/link parity, both desktop/mobile target browser tests and 92/92 entry-view PNG integrity. Entry samples did not show the table itself. Full capture plan now retains all baseline pages and adds targeted Illness and Synthesis comparison samples in both themes/widths. Comparison hub now links seven existing translation/covenant tables and the new 11-row synthesis comparison; raw source and Search extraction unchanged. Sources & Primary Texts remains gated by #313 corrections; audited its existing headings/fields but did not project unmerged wording. Coordinate #322/#323 and #313/#319/#320 slots before merge. Fresh exact-head checks and section visual acceptance pending.

@@ -50,3 +50,27 @@ export function withEvidenceComparison(html,file) {
   const table='<div class="rk-table stack rk-evidence-comparison" role="region" aria-label="Ancient illness explanations and evidence limits" tabindex="0" '+marker+'><table role="table"><caption>Compare the accounts and what each source can establish.</caption><thead role="rowgroup"><tr role="row">'+evidenceColumns.map(label=>'<th role="columnheader" scope="col">'+label+'</th>').join('')+'</tr></thead><tbody role="rowgroup">'+rows.join('')+'</tbody></table></div>';
   return html.replace(matches[0][0],()=>table);
 }
+
+
+export function withSynthesisComparison(html,file){
+  if(file!=='patterns-synthesis.html')return html;
+  const marker='id="pattern-comparison"';
+  if(html.includes(marker))return html;
+  const method=/<section class="method">[\s\S]*?<\/section>/g;
+  const methods=[...html.matchAll(method)];
+  if(methods.length!==1)throw Error('Expected one synthesis method section');
+  const patterns=[...html.matchAll(/<section class="pattern" id="([a-z][a-z-]*)">([\s\S]*?)<\/section>/g)];
+  const seen=new Set();
+  const labels=['Pattern','Summary','Existing confidence qualifier'];
+  const rows=patterns.map(([,id,body])=>{
+    const title=body.match(/<h2>([\s\S]*?)<\/h2>/)?.[1];
+    const qualifier=body.match(/<span class="confidence[^"]*">([\s\S]*?)<\/span>/)?.[1];
+    const summary=body.match(/<p>([\s\S]*?)<\/p>/)?.[1];
+    if(seen.has(id)||!title||!qualifier||!summary)throw Error('Missing synthesis comparison field '+id);
+    seen.add(id);
+    return '<tr role="row">'+['<a href="#'+id+'">'+title+'</a>',summary,qualifier].map((value,i)=>'<td role="cell" data-label="'+labels[i]+'">'+value+'</td>').join('')+'</tr>';
+  });
+  if(!rows.length||rows.length!==(html.match(/<section class="pattern"\s/g)||[]).length)throw Error('Synthesis comparison coverage drift');
+  const table='<h3 '+marker+'>Compare the patterns</h3><p>These are summaries and existing qualitative labels, not numerical scores or independently verified new claims. Open a pattern for its full context and limitations.</p><div class="rk-table stack table-wrap" role="region" aria-label="Synthesis pattern comparison" tabindex="0"><table role="table"><caption>Patterns and original confidence qualifiers</caption><thead role="rowgroup"><tr role="row">'+labels.map(label=>'<th role="columnheader" scope="col">'+label+'</th>').join('')+'</tr></thead><tbody role="rowgroup">'+rows.join('')+'</tbody></table></div>';
+  return html.replace(methods[0][0],()=>methods[0][0].replace('</section>',()=>table+'</section>'));
+}

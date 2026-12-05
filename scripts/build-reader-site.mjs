@@ -5,7 +5,7 @@ import { buildSearchIndex } from './build-search-index.mjs';
 import { buildPublicCatalog } from './build-public-catalog.mjs';
 import { buildTraditionsPage } from './build-traditions-profiles.mjs';
 import { buildRoadmapPage } from './build-public-roadmap.mjs';
-import { withReadingPreferences, withLibraryNavigation, withEvidenceComparison } from './public-reader-ui.mjs';
+import { withReadingPreferences, withLibraryNavigation, withEvidenceComparison, withSynthesisComparison } from './public-reader-ui.mjs';
 import { pages, publicPageFiles, validateSearchCoverage, renderCollectionSections, renderCollectionJump } from './library-collections.mjs';
 
 const READERS = pages.filter(p=>!p.generated).map(p=>[p.href,p.title,p.description]);
@@ -418,7 +418,7 @@ const builtPages = fs.readdirSync(output).filter(name=>name.endsWith('.html')).s
 if (JSON.stringify(builtPages)!==JSON.stringify([...publicPageFiles].sort())) throw Error('Uncategorized or missing public library page');
 for (const file of builtPages) {
   const target=path.join(output,file);
-  fs.writeFileSync(target,withEvidenceComparison(withLibraryNavigation(fs.readFileSync(target,'utf8'),file),file),'utf8');
+  fs.writeFileSync(target,withSynthesisComparison(withEvidenceComparison(withLibraryNavigation(fs.readFileSync(target,'utf8'),file),file),file),'utf8');
 }
 const searchIndexJson = JSON.stringify(searchIndex);
 fs.writeFileSync(path.join(output, 'search-index.json'), searchIndexJson, 'utf8');
