@@ -11243,5 +11243,80 @@
         }
       ]
     }
+  },
+  {
+    "claim_id": "FG-SLAVERY-001",
+    "claim_text": "Leviticus 25:44-46 permits acquiring slaves from surrounding nations and resident aliens as inheritable property; in the American debate both proslavery (Stringfellow 1850) and abolitionist (Douglass 1845) writers appealed to Christianity, so the premise that a secular framework was required to recognize slavery as wrong is not established.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Leviticus 25:44-46, NRSVue (BibleGateway)",
+        "locator": "vv. 44-46"
+      },
+      {
+        "source": "Frederick Douglass, Narrative of the Life of Frederick Douglass (1845), Project Gutenberg ebook 23",
+        "locator": "Appendix, opening paragraph"
+      },
+      {
+        "source": "Thornton Stringfellow, A Brief Examination of Scripture Testimony on the Institution of Slavery (1850), archive.org briefexamination00stri",
+        "locator": "see HF-PROSLAVERY-001"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Mark A. Noll, The Civil War as a Theological Crisis (University of North Carolina Press, 2006)",
+        "locator": "not read (archive.org loan-only; open review at repository.lsu.edu blocked by a browser challenge)",
+        "stance": "context"
+      }
+    ],
+    "counterargument": "One abolitionist counterexample does not measure the relative weight of religious and secular arguments in abolition; Noll's account of the hermeneutical advantage of proslavery literalism was not read.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "field-guide.html",
+        "anchor": "#s3-2"
+      }
+    ],
+    "notes": "Observations O2. Audit block 'Biblical Slavery: Texts, Both Sides, and the \"Secular Framework\" Question' (Overstated).",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Lev 25:44-46; Douglass Appendix; Stringfellow via prior batch",
+      "limitations": "Noll not read; no survey of abolitionist argument.",
+      "competing_views": "Noll's thesis recorded as unverified.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Lev 25:44-46 NRSVue"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Appendix opening paragraph"
+        },
+        {
+          "kind": "primary",
+          "index": 2,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "Scripture arguments (batch 06)"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "not_accessed",
+          "supports_claim": false,
+          "checked_scope": "Not read"
+        }
+      ]
+    }
   }
 ]

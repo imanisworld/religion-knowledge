@@ -341,6 +341,28 @@ Reference for Bible reading and thoughtful conversation. Each entry identifies a
 
 •  Haynes, Stephen R. Noah's Curse: The Biblical Justification of American Slavery (2002).
 
+#### ⚑ AUDIT — Biblical Slavery: Texts, Both Sides, and the "Secular Framework" Question
+
+`CHECKED 5 DEC 2026`
+
+**AS RECORDED:** §3.2: "Undisputed Paul vs. disputed letters (Colossians, Ephesians) — documented theological reversal within the same corpus." "Both sides claimed divine authority." Also the conversation prompts: "why did it take 1,800 years and a secular human rights framework to recognize slavery as wrong?" and "The pro-slavery reading was exegetically stronger than the abolitionist reading — that is why it took a war to end it, not a Bible study."
+
+**STATUS: Overstated** — the texts and the "both sides" point hold, but the "secular framework" and "took a war" prompts go beyond the evidence.
+
+**AUDIT**
+
+- **Leviticus 25:44–46** ([NRSVue](https://www.biblegateway.com/passage/?search=Leviticus+25%3A44-46&version=NRSVUE)). Israelites may acquire male and female slaves "from the nations around you" and from resident aliens, and keep them "as a possession for your children after you." The same passage forbids ruling over fellow Israelites "with harshness." **Holds.**
+- **"Documented theological reversal."** The relationship between Galatians 3:28 and the household codes, including the authorship of Colossians and Ephesians, is already audited at [§12.6](#a-galatians-3-28-household-codes-authorship-overstated-for-colossians-real-paul-framing-complicated-by-1-corinthians-7). That audit's conclusion governs here.
+- **Both sides used the Bible.** **Holds.** On the proslavery side, Thornton Stringfellow's *A Brief Examination of Scripture Testimony on the Institution of Slavery* (1850) argues from Genesis 9, Leviticus 25 and the household codes; it was checked at passage level for Historical Framework §10 (registry HF-PROSLAVERY-001). On the abolitionist side, Frederick Douglass, *Narrative* (1845), Appendix ([Project Gutenberg](https://www.gutenberg.org/ebooks/23)), distinguishes "the Christianity of this land" from "the Christianity of Christ": "I love the pure, peaceable, and impartial Christianity of Christ: I therefore hate the corrupt, slaveholding, women-whipping, cradle-plundering, partial and hypocritical Christianity of this land."
+- **"A secular human rights framework."** Douglass's attack on slavery in the passage read is made in explicitly Christian terms. One counterexample does not settle how far religious and secular arguments each drove abolition, but it shows the prompt's premise, that a secular framework was required, is not established by the sources checked.
+- **"Exegetically stronger … took a war."** Mark A. Noll [HISTORIAN, EVANGELICAL], *The Civil War as a Theological Crisis* (University of North Carolina Press, 2006), is the cited source. The book is loan-only on archive.org, and the open-access review checked (Peter A. Huff, *Civil War Book Review* 10.1, 2008, doi:10.31390/cwbr.10.1.9) was blocked by the host. Noll's argument was therefore not verified. The causal claim that war rather than argument ended slavery is the project's own inference.
+
+**CORRECTED:** *Leviticus 25:44–46 permits Israelites to acquire slaves from surrounding nations and resident aliens as inheritable property, while forbidding harsh rule over fellow Israelites. The relationship between Galatians 3:28 and the household codes is assessed in §12.6. In the American debate both sides appealed to the Bible: Thornton Stringfellow (1850) argued from scripture for slavery, and Frederick Douglass (1845) condemned "the corrupt, slaveholding … Christianity of this land" in the name of "the Christianity of Christ." Because Christian abolitionists made explicitly religious arguments, the claim that a secular framework was required to recognize slavery as wrong is not established. Mark Noll's account of why the proslavery reading was hard to answer in its own time is cited but was not read here. Whether war rather than argument ended slavery is a historical judgment that needs its own evidence.*
+
+**WHY IT LOOKED RIGHT** ⟨INFERENCE⟩**:** The proslavery proof-texts are real, explicit and easy to quote. The abolitionist case often argued from the character of Christianity rather than from single verses, so it is easy to undercount as a biblical argument.
+
+---
+
 ## 3.3 The Curse of Ham (Genesis 9:20-27)
 
 **The text: **Noah gets drunk and passes out uncovered in his tent. Ham "saw his father's nakedness" and told his brothers Shem and Japheth, who cover Noah without looking. On waking, Noah curses — not Ham, but Ham's son **Canaan**: "a servant of servants shall he be unto his brethren." Shem and Japheth are blessed, with Canaan named as their servant. Nothing in the text mentions skin color, blackness, or race in any form.
