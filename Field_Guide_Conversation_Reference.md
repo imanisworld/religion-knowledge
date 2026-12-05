@@ -2056,6 +2056,34 @@ The subordination, silencing, and sexualization of women is structurally embedde
 
 •  Leviticus 27:1-7 — the law of vow valuation states explicit prices: an adult male (20-60 years) is valued at 50 shekels of silver, an adult female at 30. A child male (5-20) is worth 20, a female child 10. The valuation is explicit — a stated monetary differential, a person priced by sex.
 
+#### ⚑ AUDIT — Women in the Law Codes: Checking the Verses
+
+`CHECKED 5 DEC 2026`
+
+**AS RECORDED:** §15.1: Deuteronomy 22:13–21 — "Her lack of virginity is framed as a property defect, not a moral failing." Deuteronomy 22:28–29 — "The rapist gets a wife." Leviticus 12 — "a woman is ritually unclean for 33 days after bearing a son, 66 days after bearing a daughter." Numbers 31:17–18 — "The virgin girls are kept and distributed among the soldiers."
+
+**STATUS: Overstated** — the asymmetries are real and the Leviticus 27 prices are exact. Three summaries go beyond the text, and one gives the wrong numbers.
+
+**AUDIT** (all quotations NRSVue, [BibleGateway](https://www.biblegateway.com/passage/?search=Deuteronomy+22%3A13-29%3B+Exodus+22%3A16-17%3B+Leviticus+12%3A2-5%3B+Numbers+31%3A17-27%3B+Leviticus+27%3A3-7&version=NRSVUE))
+
+- **Deuteronomy 22:21 gives a moral reason.** She is stoned "because she committed a disgraceful act in Israel by prostituting herself in her father's house. So you shall purge the evil from your midst." The text frames this as a moral offence. "Property defect, not a moral failing" contradicts it.
+  - The economic and honour dimension is real. A husband whose false charge is exposed pays her father a hundred shekels (22:19), and the stoning takes place at the father's door.
+  - The supportable statement is that the law treats her sexual history as both a moral offence and an injury to her father's household.
+  - "No equivalent punishment exists for men" holds for premarital sex. For adultery, 22:22 puts both parties to death.
+- **Deuteronomy 22:28–29.** The man "seizes her and lies with her"; he pays her father fifty shekels, and "Because he violated her, he shall not be permitted to divorce her as long as he lives." The entry omits the no-divorce clause.
+  - Whether "seizes" (Hebrew *tāpaś*) here means rape or a coerced or consensual encounter is debated.
+  - The parallel law in Exodus 22:16–17 uses "seduces" and lets the father refuse the marriage. Deuteronomy gives no such option.
+  - Scholarly treatments of this debate were not read here. The audit records the textual contrast only.
+- **Leviticus 12:2–5 gives two periods.** After a son, she "shall be unclean seven days," then "Her time of blood purification shall be thirty-three days." After a daughter, "two weeks," then "sixty-six days." The totals are 40 and 80 days. The doubling holds; the entry's 33 and 66 are only the second periods, not the time she is "unclean."
+- **Numbers 31:17–18.** "Keep alive for yourselves" holds. The plunder, "both human and animal," is divided "into two parts, between the warriors who went out to battle and all the congregation" (31:26–27). The captives were not distributed among the soldiers alone.
+- **Leviticus 27:3–5.** 50 and 30 shekels for ages twenty to sixty, and 20 and 10 for ages five to twenty. **Holds.**
+
+**CORRECTED:** *Deuteronomy 22:13–21 stones a bride found not to be a virgin "because she committed a disgraceful act in Israel." The text gives a moral reason, alongside the injury to her father's household; it has no counterpart for men's premarital sex. Deuteronomy 22:28–29 makes a man who "seizes" an unbetrothed virgin pay her father fifty shekels, marry her, and never divorce her. Unlike Exodus 22:16–17, the father has no right to refuse. Leviticus 12 sets 7 + 33 days after a son and 14 + 66 after a daughter. Numbers 31 keeps the virgin girls alive and divides the captives between the warriors and the congregation.*
+
+**WHY IT LOOKED RIGHT** ⟨INFERENCE⟩**:** "Women as property" is a defensible reading of the system as a whole, so each verse was summarized through that frame. That pulled the summaries past what each verse says: a moral rationale became "not a moral failing," and a division between warriors and congregation became "among the soldiers." The Leviticus figures were remembered as the familiar 33/66 pair rather than read.
+
+---
+
 ## 15.2 The Prophets — Sexual Violence as Theology
 
 This is already documented in the Study Notes but belongs here for completeness.

@@ -11483,5 +11483,89 @@
         }
       ]
     }
+  },
+  {
+    "claim_id": "FG-WOMENLAW-001",
+    "claim_text": "Deuteronomy 22:21 gives a moral reason for stoning a non-virgin bride ('a disgraceful act in Israel'); Deuteronomy 22:28-29 adds a no-divorce clause and, unlike Exodus 22:16-17, no paternal refusal; Leviticus 12 sets 7+33 days after a son and 14+66 after a daughter; Numbers 31:26-27 divides captives between warriors and congregation; Leviticus 27:3-5 values persons at 50/30 and 20/10 shekels by sex.",
+    "claim_type": "direct_textual",
+    "status": "verified",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Deuteronomy 22:13-29, NRSVue (BibleGateway)",
+        "locator": "vv. 19, 21-22, 28-29"
+      },
+      {
+        "source": "Exodus 22:16-17, NRSVue (BibleGateway)",
+        "locator": "vv. 16-17"
+      },
+      {
+        "source": "Leviticus 12:2-5, NRSVue (BibleGateway)",
+        "locator": "vv. 2-5"
+      },
+      {
+        "source": "Numbers 31:17-27, NRSVue (BibleGateway)",
+        "locator": "vv. 17-18, 26-27"
+      },
+      {
+        "source": "Leviticus 27:3-5, NRSVue (BibleGateway)",
+        "locator": "vv. 3-5"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Whether Deut 22:28 tapas denotes rape or a non-forcible encounter is debated; scholarly treatments not read in this check.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "field-guide.html",
+        "anchor": "#s15-1"
+      }
+    ],
+    "notes": "Observations O5. Audit block 'Women in the Law Codes: Checking the Verses' (Overstated). Text-only check in one English translation; no secondary literature read.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Five passages at passage level in NRSVue",
+      "limitations": "English translation only; Hebrew not checked; no secondary literature on Deut 22:28 read.",
+      "competing_views": "Rape vs seduction reading of Deut 22:28 recorded as open.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Deut 22:19-29"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Exod 22:16-17"
+        },
+        {
+          "kind": "primary",
+          "index": 2,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Lev 12:2-5"
+        },
+        {
+          "kind": "primary",
+          "index": 3,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Num 31:17-27"
+        },
+        {
+          "kind": "primary",
+          "index": 4,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Lev 27:3-5"
+        }
+      ]
+    }
   }
 ]

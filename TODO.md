@@ -221,11 +221,12 @@ Remaining work (not yet corrected or certified):
   - O2 (PR #324): §3.2 slavery audited (Overstated). **Open:** Noll 2006 (loan-only; review blocked). **Decision needed:** split `records.field-guide.js` into two chunks. The cap was raised to 2.1 MB (generator comment); about 97 KB of headroom remains.
   - O3 (PR #324): §12.13 census *eleph* audited (Holds; the philology concession is withdrawn). **Open:** Wenham ~72,000 (search excerpt only), Hoffmeier 2005:153–59, Flanders 2018, Davies 1995. Chunk headroom is about 79 KB.
   - O4 (PR #324): §14.5 resurrection audited (Overstated; minimal-facts list corrected from Habermas 2012). **Open:** Habermas–Licona 2004 and Wright 2003 not re-read. Chunk headroom is about 61 KB, roughly three more audits; **the chunk split is now close to blocking.**
+  - O5 (PR #324): §15.1 law codes audited (Overstated; Lev 12 numbers corrected; Deut 22:21 moral rationale). **Open:** secondary literature on the Deut 22:28 rape-vs-seduction reading. Chunk headroom is about 45 KB (~2 audits).
   - **Handoff (5 Dec 2026, end of session):**
     - Branch `claude/research-queue-20261205`, draft PR #324 to dev, stacked on frozen #313 (e847309).
-    - Batches done: S2a, S2b, S3, T1, N1, N2, N3, O1, O2, O3, O4. Registry 276→316. Memos are in `docs/research/*-20261205.md`.
-    - Next: Observations §15–17; about 57 sections still have no audit block.
-    - Field-guide record chunk headroom is about 61 KB; split the chunk before many more audits.
+    - Batches done: S2a, S2b, S3, T1, N1, N2, N3, O1, O2, O3, O4, O5. Registry 276→317. Memos are in `docs/research/*-20261205.md`.
+    - Next: Observations §15.2–17 (blocked after about two more audits until the field-guide chunk is split); about 57 sections still have no audit block.
+    - Field-guide record chunk headroom is about 45 KB; split the chunk before many more audits.
     - PR-body governance race: one stale red Claim Registry run per push is expected (see PR comments); the latest `edited` run is the authoritative one.
     - Environment hosts added this session: Study Notes and #282 sources, plus repository.lsu.edu, which still blocks automated access.
     - No merges or promotion; #313 stays frozen pending owner validation.
