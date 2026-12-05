@@ -5,40 +5,10 @@ import { buildSearchIndex } from './build-search-index.mjs';
 import { buildPublicCatalog } from './build-public-catalog.mjs';
 import { buildTraditionsPage } from './build-traditions-profiles.mjs';
 import { buildRoadmapPage } from './build-public-roadmap.mjs';
-import { withReadingPreferences } from './public-reader-ui.mjs';
+import { withReadingPreferences, withLibraryNavigation } from './public-reader-ui.mjs';
+import { pages, publicPageFiles, validateSearchCoverage, renderCollectionSections, renderCollectionJump } from './library-collections.mjs';
 
-const RESEARCH_READERS = [
-  ['master-notes.html', 'Study Notes', 'The full study — audits, corrections, and the reading in progress.'],
-  ['field-guide.html', 'Observations', 'Reading and conversation reference: claims, context, questions, and sources.'],
-  ['history.html', 'Historical Framework', 'Chronology, empires, textual history, and canon formation.'],
-  ['sources.html', 'Sources & Primary Texts', 'Named scholars, publications, and primary-text citations.'],
-  ['other-side.html', 'The Strongest Case', 'The strongest traditional and apologetic cases, stated fairly.'],
-  ['translations.html', 'Translations', 'Translation history and the choices behind disputed renderings.'],
-  ['translation-evidence.html', 'Translation Evidence', 'What changed in Bible translations, how it changed, why, and what the evidence establishes.'],
-  ['prophecy-audit.html', 'Biblical Prophecy Audit', 'Trace earlier passages, later fulfillment claims, and external historical evidence.'],
-  ['illness-explanations.html', 'Illness Explanations', 'Ancient illness, spirits, divine punishment, medicine, contagion, and evidence limits.'],
-  ['method-reference.html', 'Method & Reference', 'Survey method, open audit queue, reading timeline.'],
-  ['glossary.html', 'Glossary', 'Terms and definitions used across the study.'],
-  ['law-covenant.html', 'Law & Covenant', 'Torah, the biblical covenants, Second Temple Judaism, and the scholarly debate over Paul and the law.'],
-  ['cited-persons.html', 'Cited Persons', 'Who the cited scholars, theologians, historians, and other sources are — including relevant context and flags.'],
-  ['religion-law.html', 'Religion & Law', 'U.S. and comparative law research separating legal text, historical influence, current rationale, and enforceability.'],
-  ['gender-over-time.html', 'Gender Over Time', 'Sex, gender systems, intersex history, religious roles, reproduction, law, and social classification across cultures and time.'],
-  ['patterns-synthesis.html', 'Patterns & Synthesis', 'Recurring patterns across religion, institutions, gender, colonialism, transmission, historical change, and evidence — with limits kept visible.'],
-];
-const PERSONAL_PAGES = [
-  ['personal-belief-history.html', 'Personal Belief History', 'A reconstruction log for what I actually believed at different stages, with unknowns preserved.'],
-];
-const DISCOVERY_PAGES = [
-  ['catalog.html', 'Gods, Religions & People', 'Find gods, religions, cultures, stories, and the people cited in this research.'],
-  ['traditions.html', 'Religions & Traditions', 'Explore 27 historical profiles with documented periods, types of evidence, and research limitations.'],
-  ['comparisons.html', 'Comparison Tables', 'See timelines and tables comparing history, law, gender, and biblical texts.'],
-  ['search.html', 'Search the Library', 'Look up a name, word, place, or question across the research.'],
-  ['roadmap.html', 'Research Roadmap & Updates', 'See recent releases, current reviews, and planned research.'],
-];
-// The catalog is generated from Timeline data at build time; it is not a committed reader file.
-const GENERATED_PAGES = new Set(['catalog.html','traditions.html','roadmap.html']);
-const READERS = [...RESEARCH_READERS, ...PERSONAL_PAGES, ...DISCOVERY_PAGES]
-  .filter(([file]) => !GENERATED_PAGES.has(file));
+const READERS = pages.filter(p=>!p.generated).map(p=>[p.href,p.title,p.description]);
 
 // The deployed site is the full product, mirroring the repo layout so the
 // app's relative paths (../data/…, ../master-notes.html) work unchanged:
@@ -121,28 +91,6 @@ function parseArgs(argv) {
 }
 
 function buildIndexHtml(identity) {
-  const cardsFor = (items) => items.map(([file, title, blurb]) => `
-      <a class="card" href="${file}">
-        <h2>${title}</h2>
-        <p>${blurb}</p>
-      </a>`).join('');
-  const pick = (files) => files.map((file) => {
-    const record = RESEARCH_READERS.find(([name]) => name === file);
-    if (!record) throw new Error(`Missing homepage reader: ${file}`);
-    return record;
-  });
-  const topicCards = cardsFor(pick([
-    'history.html', 'religion-law.html', 'gender-over-time.html', 'patterns-synthesis.html',
-  ]));
-  const bibleCards = cardsFor(pick([
-    'translations.html', 'translation-evidence.html', 'prophecy-audit.html', 'illness-explanations.html', 'master-notes.html', 'field-guide.html', 'other-side.html', 'law-covenant.html',
-  ]));
-  const referenceCards = cardsFor(pick([
-    'sources.html', 'cited-persons.html', 'method-reference.html', 'glossary.html',
-  ]));
-  const personalCards = cardsFor(PERSONAL_PAGES);
-  const discoveryCards = cardsFor(DISCOVERY_PAGES);
-
   return `<!DOCTYPE html>
 <html lang="en" data-theme="light"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -395,41 +343,10 @@ main>.hero>p{font-size:1.08rem;line-height:1.72;max-width:64ch}
     <h1>Religion Knowledge</h1>
     <p>Explore how religions, beliefs, and biblical texts changed over time. Choose a topic below or search for something specific.</p>
   </div>
-  <section aria-labelledby="explore-title">
-    <div class="section-head discovery-head">
-      <div><p class="section-label">Start here</p><h2 id="explore-title">Explore the research</h2></div>
-      <p>Find people, religions, gods, and side-by-side comparisons.</p>
-    </div>
-    <div class="grid">${discoveryCards}</div>
-  </section>
-  <section aria-labelledby="topics-title">
-    <div class="section-head research-head">
-      <div><p class="section-label">Understand the context</p><h2 id="topics-title">History and society</h2></div>
-      <p>Start with history, then explore law, gender, and themes shared across cultures.</p>
-    </div>
-    <div class="grid">${topicCards}</div>
-  </section>
-  <section aria-labelledby="bible-title">
-    <div class="section-head research-head">
-      <div><p class="section-label">Read more deeply</p><h2 id="bible-title">Bible and religious texts</h2></div>
-      <p>Follow the translation choices, study notes, questions, and different interpretations.</p>
-    </div>
-    <div class="grid">${bibleCards}</div>
-  </section>
-  <section aria-labelledby="evidence-title">
-    <div class="section-head research-head">
-      <div><p class="section-label">Check the evidence</p><h2 id="evidence-title">Sources and definitions</h2></div>
-      <p>Find the publications, people, methods, and terms behind the research.</p>
-    </div>
-    <div class="grid">${referenceCards}</div>
-  </section>
-  <section aria-labelledby="personal-title">
-    <div class="section-head personal-head">
-      <div><p class="section-label">Personal record</p><h2 id="personal-title">Belief history</h2></div>
-      <p>A separate record of remembered beliefs, including what is still unknown.</p>
-    </div>
-    <div class="grid compact-grid">${personalCards}</div>
-  </section>
+  <div id="collections" class="rk-collections">
+    ${renderCollectionJump()}
+    ${renderCollectionSections()}
+  </div>
 </main>
 <footer class="release-identity" aria-label="Source version">${sourceIdentityLabel(identity)} · <a href="release.json">Build information</a></footer>
 <script>
@@ -495,6 +412,14 @@ for (const file of fs.readdirSync(output).filter(name => name.endsWith('.html'))
 
 // Build search index from the reader HTML files already copied to dist
 const searchIndex = buildSearchIndex(output, { includePublicDiscovery: true });
+validateSearchCoverage(searchIndex);
+// Apply navigation after extraction so new UI copy cannot enter Search evidence snippets.
+const builtPages = fs.readdirSync(output).filter(name=>name.endsWith('.html')).sort();
+if (JSON.stringify(builtPages)!==JSON.stringify([...publicPageFiles].sort())) throw Error('Uncategorized or missing public library page');
+for (const file of builtPages) {
+  const target=path.join(output,file);
+  fs.writeFileSync(target,withLibraryNavigation(fs.readFileSync(target,'utf8'),file),'utf8');
+}
 const searchIndexJson = JSON.stringify(searchIndex);
 fs.writeFileSync(path.join(output, 'search-index.json'), searchIndexJson, 'utf8');
 fs.writeFileSync(path.join(output, 'release.json'), JSON.stringify({schemaVersion:1,...identity,searchEntries:searchIndex.length},null,2)+'\n','utf8');
