@@ -230,7 +230,8 @@ Remaining work (not yet corrected or certified):
     - Next: Observations §15.2, §15.4–17 (blocked until the field-guide chunk is split); other documents are not chunk-limited; about 57 sections still have no audit block.
     - Field-guide record chunk headroom is about 29 KB (Field Guide audits paused); split the chunk before many more audits.
     - PR-body governance race: one stale red Claim Registry run per push is expected (see PR comments); the latest `edited` run is the authoritative one.
-    - Environment hosts added this session: Study Notes and #282 sources, plus repository.lsu.edu, which still blocks automated access.
+    - Environment hosts added this session: Study Notes and #282 sources, plus repository.lsu.edu, which still blocks automated access. Later: tidsskrift.dk, brill.com (CloudFront 403 to automated requests), www.garyhabermas.com and www.sebts.edu.
+    - Checked and still inaccessible: O'Neill, *HTR* 81.4 (1988), which shows only a first-page image on Cambridge, so T1 stays at bibliographic-record level.
     - No merges or promotion; #313 stays frozen pending owner validation.
   - Other Side §2.2 open leads: the Augustine/Gregory faith-hope-love association; the Klepper/Bonaventure attribution (the chapter summary does not mention Bonaventure).
 - [ ] **Batch 08 checkpoint (4 Dec 2026):** #266 partial passes from reachable primary texts on PR #313 (`docs/research/accuracy-source-gates-batch08-20261204.md`). Covered: parallels (Justin, Tertullian, Euripides, *Vishnu Purana*), the conflict narrative (Draper, White), Urban II versions, Douglass and gender mediation (Jerome *Ep.* 108, Perpetua). Six registry entries (292 candidate). Gates stay open: specialist literature on Mithraic chronology and the dating of the Puranas, historiographical full texts, crusade-motivation scholarship, Perpetua authorship, Schmidt appendix, Ibn Ishaq, Errington.
