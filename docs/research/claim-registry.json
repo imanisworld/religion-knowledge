@@ -10519,5 +10519,98 @@
         }
       ]
     }
+  },
+  {
+    "claim_id": "LC-4QMMT-001",
+    "claim_text": "Martin Abegg (BAR 20:6, 1994) argues that 4QMMT and Paul use the same phrase, 'works of the law'; his footnote 3 states that MMT's closing line uses the passive (niphal) of hashab with lamed, 'as righteousness', echoing Psalm 106:31 (Phinehas).",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Psalm 106:30-31, NRSVue (BibleGateway)",
+        "locator": "v. 31 'reckoned to him as righteousness'"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Martin Abegg Jr., \"Paul, 'Works of the Law' and MMT,\" Biblical Archaeology Review 20:6 (Nov/Dec 1994)",
+        "locator": "https://library.biblicalarchaeology.org/article/paul-works-of-the-law-and-mmt/ (opening paragraph, footnotes 1-3, endnotes 1-7)",
+        "stance": "supports"
+      }
+    ],
+    "counterargument": "Abegg's Pauline connection follows Eisenman and Wise (his endnote 7); other readers (e.g., Dunn, Wright) and specialists on MMT's halakha (Schiffman, cited in his endnotes 5-6) frame the relationship differently. Not adjudicated.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "law-covenant.html",
+        "anchor": "#s3-1"
+      }
+    ],
+    "notes": "Replaces sole reliance on Wikipedia for the 4QMMT quotation. The English wording 'will be accounted to you as righteousness' and the c. 150 BCE date remain unchecked against a critical edition (Qimron-Strugnell DJD X; Wise-Abegg-Cook 1996 is loan-only on archive.org).",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Abegg's thesis statement and footnote on MMT's Hebrew construction; Psalm 106:31 wording",
+      "limitations": "Article body paywalled; only the opening paragraph, footnotes and endnotes were read. No critical edition of 4QMMT consulted.",
+      "competing_views": "Alternative readings of MMT's relation to Paul noted, not reviewed.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Ps 106:30-31 NRSVue"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Opening paragraph, footnotes 1-3, endnotes 1-7"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "LC-DISPENSATION-001",
+    "claim_text": "The Scofield Reference Bible's notes define a dispensation as a period in which humanity is tested by a specific revelation, date the dispensation of Law from Sinai to Calvary, and distinguish Israel as God's 'earthly wife' from the Church as 'the Lamb's heavenly bride'.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "C. I. Scofield, The Scofield Reference Bible, New and Improved Edition (Oxford University Press; copyright 1909, 1917), archive.org scofieldreferenc0000revc_c2p1",
+        "locator": "notes on Gen 1 (definition of dispensation); note at Ex 19:8 (Fifth Dispensation: Law); note on Hos 2 (Israel/Church); Psalms introduction ('the earthly people of God' vs 'the church, a heavenly people')"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Later (revised and progressive) dispensationalists modify Scofield's sharp Israel/Church dualism; covenant theologians reject the scheme. The 1909 first edition's wording was not compared.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "law-covenant.html",
+        "anchor": "#s6"
+      }
+    ],
+    "notes": "Adds a primary source for the Dispensationalism row; Wikipedia overview retained as background for the Darby attribution, which was not checked against Darby's writings.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Scofield's own study notes, 1917 edition, OCR text",
+      "limitations": "OCR full text of a 1917-edition printing; page numbers unreliable in OCR, so notes are cited by biblical location. Darby attribution unverified.",
+      "competing_views": "Revised/progressive dispensationalism and covenant theology not reviewed here.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "Notes on Gen 1, Ex 19:8, Hos 2, Psalms introduction"
+        }
+      ]
+    }
   }
 ]
