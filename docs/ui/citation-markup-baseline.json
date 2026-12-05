@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "baselineRevision": "ee01f5eab8ed26d202aafafcf1c2423f9d06d679",
+  "reason": "Exact existing leaks only; remove corresponding entries with verified source corrections. Production requires zero.",
+  "allowances": [
+    {
+      "file": "The_Other_Side.md",
+      "fingerprint": "1c7a47222fa152bd4dea911af04ceed31748356c1f79d5f83a5d15e82589e932",
+      "count": 1
+    },
+    {
+      "file": "The_Other_Side.md",
+      "fingerprint": "38fa5e92358e6750a0ad920f5422c99fad0f0b13863629573c6422360abd4495",
+      "count": 1
+    },
+    {
+      "file": "The_Other_Side.md",
+      "fingerprint": "890916ac52d9694c280960733dc90acab5dd15422771af2850be2b9af94dfc4f",
+      "count": 1
+    },
+    {
+      "file": "The_Other_Side.md",
+      "fingerprint": "1101af4edb17cb28be8ad89279157f71464827415928645f5c1288424079fb88",
+      "count": 1
+    },
+    {
+      "file": "The_Other_Side.md",
+      "fingerprint": "abc341a57e52d9a8923d91c20545890dcb2433e545e3bd24bcb98611f760364c",
+      "count": 1
+    },
+    {
+      "file": "other-side.html",
+      "fingerprint": "1c7a47222fa152bd4dea911af04ceed31748356c1f79d5f83a5d15e82589e932",
+      "count": 1
+    },
+    {
+      "file": "other-side.html",
+      "fingerprint": "38fa5e92358e6750a0ad920f5422c99fad0f0b13863629573c6422360abd4495",
+      "count": 1
+    },
+    {
+      "file": "other-side.html",
+      "fingerprint": "890916ac52d9694c280960733dc90acab5dd15422771af2850be2b9af94dfc4f",
+      "count": 1
+    },
+    {
+      "file": "other-side.html",
+      "fingerprint": "1101af4edb17cb28be8ad89279157f71464827415928645f5c1288424079fb88",
+      "count": 1
+    },
+    {
+      "file": "other-side.html",
+      "fingerprint": "abc341a57e52d9a8923d91c20545890dcb2433e545e3bd24bcb98611f760364c",
+      "count": 1
+    },
+    {
+      "file": "data/normalized/generated/records.other-side.js",
+      "fingerprint": "2cb4c277da1ba8a4b50f75d59701e565023c6baf67bd2490a3333245da50c73e",
+      "count": 2
+    },
+    {
+      "file": "data/normalized/generated/records.other-side.js",
+      "fingerprint": "7d1f644c0aff02ccd425ba4d69acc9f2327a4aca41898bf3838367d9bd923b05",
+      "count": 2
+    },
+    {
+      "file": "data/normalized/generated/records.other-side.js",
+      "fingerprint": "ed1c86d2a072fe1fb9ccf4e386849c99d0b5c0f755cca9ad527d6751baa9c6e1",
+      "count": 2
+    },
+    {
+      "file": "data/normalized/generated/records.other-side.js",
+      "fingerprint": "b21293427ebb8f0d3dc249279ed50081aa8ed287cca7d3ede5c7d8bd667aad3a",
+      "count": 2
+    },
+    {
+      "file": "data/normalized/generated/records.other-side.js",
+      "fingerprint": "813aa1e24cbc15b571dc04ce12fe493f5acd0dc8a16fa3c1d9faec374cb6e1f0",
+      "count": 2
+    }
+  ]
+}

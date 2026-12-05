@@ -6,6 +6,7 @@ import hashlib
 import http.client
 import ipaddress
 import json
+import os
 import re
 import socket
 import ssl
@@ -14,6 +15,7 @@ from collections import defaultdict
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, urldefrag
+from citation_markup import check as check_citation_markup
 
 RULES = {
     "formulaic-contrast": re.compile(r"\b(?:it|this|that|the point|the claim|the issue)\s+(?:is|was)\s+not\s+[^.!?;]{1,160}(?:[.!?;—–,]\s*(?:(?:it|this|that)\s+(?:is|was)\b|but\b)|\s+but\s+(?:it|this|that)\s+(?:is|was)\b)", re.I),
@@ -243,10 +245,20 @@ def main():
     p.add_argument("--network",action="store_true",help="trusted dev checkout only; no claim verification")
     p.add_argument("--start",type=int,default=0)
     p.add_argument("--limit",type=int,default=300,help="0 means all remaining URLs")
+    p.add_argument("--citation-baseline",type=Path,default=Path("docs/ui/citation-markup-baseline.json"))
+    p.add_argument("--strict-citation-markup",action="store_true",help="require zero known or new citation-tool markup")
     args=p.parse_args()
     if args.start<0 or args.limit<0:
         p.error("start and limit must be nonnegative")
     report=inventory(args.root)
+    strict_citations=(args.strict_citation_markup or os.environ.get("GITHUB_BASE_REF")=="main" or os.environ.get("GITHUB_REF")=="refs/heads/main")
+    report["citationMarkup"]=check_citation_markup(args.root,args.citation_baseline,strict_citations)
+    if not report["citationMarkup"]["passed"]:
+        args.output.parent.mkdir(parents=True,exist_ok=True)
+        args.output.write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+        print("CITATION_MARKUP_FAILED="+json.dumps(report["citationMarkup"]),file=sys.stderr)
+        raise SystemExit("Unexpected citation-tool markup or stale allowance; correct source and regenerate, prune only verified resolved allowances.")
+    print("CITATION_MARKUP_CHECK="+json.dumps({"total":report["citationMarkup"]["total"],"strict":strict_citations,"passed":True}))
     if args.baseline:
         old=json.loads(args.baseline.read_text())
         ids={f["id"] for f in old["editorial"]}
