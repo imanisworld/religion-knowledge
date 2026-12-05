@@ -5757,13 +5757,18 @@
     "primary_sources": [],
     "secondary_sources": [
       {
-        "citation": "Islam Museum, The Sira of Ibn Ishaq in Ibn Hisham's recension",
+        "citation": "Islam Museum, The Sira of Ibn Ishaq in Ibn Hisham's recension (page self-labelled as an AI-assisted draft not yet read by a human editor)",
         "locator": "https://www.islam.museum/en/work/sira-ibn-ishaq-ibn-hisham/; transmission overview",
+        "stance": "supports"
+      },
+      {
+        "citation": "William Muir, The Life of Mahomet, vol. 1 (London, 1858), introduction",
+        "locator": "https://archive.org/details/india.history.resource.110632; pp. xc–xciii",
         "stance": "supports"
       }
     ],
-    "last_verified": "2026-12-04",
-    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
     "public_locations": [
       {
         "file": "Historical_Framework.md",
@@ -5782,8 +5787,31 @@
         "anchor": "#s5"
       }
     ],
-    "notes": "Museum summary rechecked; no independent comparison of recension and quotation witnesses.",
-    "counterargument": "The original independent work is not extant as a whole; later preservation does not establish the date or reliability of every individual tradition."
+    "notes": "Museum page rechecked 2026-12-05 and found to be self-labelled as an unreviewed AI-assisted draft; Muir 1858 (written at the urging of the Christian apologist C. G. Pfander, per his preface) added as an independent nineteenth-century source for the transmission outline. Modern specialist scholarship on the recensions not reached; no independent comparison of recension and quotation witnesses.",
+    "counterargument": "The original independent work is not extant as a whole; later preservation does not establish the date or reliability of every individual tradition.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Transmission outline of Ibn Ishaq's Sira through Ibn Hisham and al-Tabari",
+      "limitations": "One unreviewed AI-assisted museum draft and one 1858 secondary work (archive.org OCR); no modern specialist study read.",
+      "competing_views": "Muir records contemporary and later critics' differing judgments of Ibn Ishaq's reliability; reliability of individual traditions is a separate question.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Work page summary; draft label"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Introduction, Ibn Ishaq and Ibn Hisham entries; note on Tabari quoting Ibn Ishaq"
+        }
+      ]
+    }
   },
   {
     "claim_id": "HF-ORIGEN-001",
@@ -9386,6 +9414,2262 @@
           "access": "passage",
           "supports_claim": true,
           "checked_scope": "Deuteronomy 30:1–6, NABRE; https://bible.usccb.org/bible/deuteronomy/30"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-THESSALONICA-001",
+    "claim_text": "Theodosian Code 16.1.2, dated 27 February 380 and addressed to the people of Constantinople, requires the faith associated with Damasus of Rome and Peter of Alexandria, defined as one deity of Father, Son and Holy Spirit, and labels others heretics.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Codex Theodosianus 16.1.2 (Cunctos populos)",
+        "locator": "https://droitromain.univ-grenoble-alpes.fr/Constitutiones/CTh16.html; 16.1.2 pr. and 1, date clause"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "The edition's text and date clause were read online; the critical edition apparatus was not checked. Whether the law was originally a local Constantinopolitan measure or an empire-wide establishment of religion is an interpretive question not settled by this text.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s8"
+      }
+    ],
+    "notes": "Latin text read directly at the Grenoble Droit romain site; no modern scholarly interpretation of the edict's scope was read in this batch.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Wording, addressee and date of CTh 16.1.2",
+      "limitations": "Online Latin text only; critical edition apparatus and the scholarly debate on scope (e.g. local versus empire-wide) not reviewed.",
+      "competing_views": "Characterizing the edict as making Nicene Christianity the state religion is a common summary; its original scope is debated and not adjudicated here.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Full text of CTh 16.1.2 including date clause"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-THEOCODE-001",
+    "claim_text": "Theodosian Code 16.10.10 (24 February 391), 16.10.11 (16 June 391) and 16.10.12 (8 November 392) prohibit pagan sacrifice and temple cult; 16.10.12 extends the prohibition to private household rites.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Codex Theodosianus 16.10.10–12",
+        "locator": "https://droitromain.univ-grenoble-alpes.fr/Constitutiones/CTh16.html; date clauses and 16.10.12 pr., 1–2"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "St Andrews Encyclopaedia of Theology, Christianity and Graeco-Roman Paganism",
+        "locator": "https://www.saet.ac.uk/Christianity/ChristianityandGraecoRomanPaganism; discussion of Theodosius and uneven enforcement",
+        "stance": "qualifies"
+      }
+    ],
+    "counterargument": "Legislation is not evidence of uniform enforcement or of the end of pagan worship.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s8"
+      }
+    ],
+    "notes": "Latin text read directly; translations are the project's own, and the critical edition apparatus was not checked.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Dates and prohibitions of CTh 16.10.10–12",
+      "limitations": "Online Latin text; no critical apparatus; enforcement not established by legislation.",
+      "competing_views": "Enforcement and persistence of worship varied by region (St Andrews entry).",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Texts and date clauses of 16.10.10, 16.10.11 (date clause) and 16.10.12"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": false,
+          "checked_scope": "Previously opened in batch 03; qualifies enforcement, not the dates"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-APOSTLEDEATH-001",
+    "claim_text": "Early texts report particular deaths: 1 Clement 5 for Peter and Paul, Acts 12:2 for James the brother of John, John 21:18–19 as a foretelling of Peter's death, and Josephus Antiquities 20.200 for the stoning of James the brother of Jesus.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "1 Clement 5",
+        "locator": "https://www.newadvent.org/fathers/1010.htm; ch. 5 (Roberts–Donaldson translation)"
+      },
+      {
+        "source": "Acts 12:1–3",
+        "locator": "https://www.biblegateway.com/passage/?search=Acts+12%3A1-3&version=NRSVUE"
+      },
+      {
+        "source": "John 21:18–19",
+        "locator": "https://bible.usccb.org/bible/john/21"
+      },
+      {
+        "source": "Josephus, Antiquities 20.200",
+        "locator": "https://penelope.uchicago.edu/Josephus/ant-20.html; book 20 ch. 9 §1 (Whiston translation)"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "The texts report deaths; they do not describe an offer to recant or the content of claimed eyewitness experience. 1 Clement's date is debated, and the translation's 'suffered martyrdom' renders a Greek verb meaning to bear witness. John 21 is a narrative prediction, not an independent death record.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s10"
+      }
+    ],
+    "notes": "English translations read; Greek texts and later martyrdom traditions for other apostles not checked.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "What four early passages report about specific deaths",
+      "limitations": "English translations only; Greek wording of 1 Clement 5 and textual history of Antiquities 20.200 not collated; dates of composition not adjudicated.",
+      "competing_views": "Apologetic arguments treat these as evidence of sincere eyewitness testimony; critical readers question dating, genre and what the deaths show about belief content. The project's reading of what the texts omit is marked as inference.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "1 Clement ch. 5"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Acts 12:1–3"
+        },
+        {
+          "kind": "primary",
+          "index": 2,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "John 21:15–23"
+        },
+        {
+          "kind": "primary",
+          "index": 3,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Antiquities book 20 ch. 9 §1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-PROSLAVERY-001",
+    "claim_text": "Thornton Stringfellow's 1850 Brief Examination of Scripture Testimony on the Institution of Slavery argues for slavery from Genesis 9:25–27, Genesis 16, Exodus 12:44, Leviticus 25:44–46, Ephesians and Colossians household instructions, 1 Timothy 6:1, Titus 2 and Philemon.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Thornton Stringfellow, A Brief Examination of Scripture Testimony on the Institution of Slavery (Washington: Congressional Globe Office, 1850)",
+        "locator": "https://archive.org/details/briefexamination00stri; Library of Congress copy, OCR text"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "One author's argument does not represent all proslavery Christians, and opposing Christian readings of the same passages existed.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s10"
+      }
+    ],
+    "notes": "Located the cited passages in the OCR text of the Library of Congress copy; page numbers not recorded because the OCR text is unpaginated.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Scripture passages cited in one 1850 proslavery essay",
+      "limitations": "OCR text of one digitized copy; page locators and the essay's publication history (Religious Herald original) not checked.",
+      "competing_views": "Abolitionist Christians read the same and other passages differently; see the Library of Congress exhibit cited in HF-ABOLITION-001.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "Searched full OCR text for each cited passage"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-SERAPEUM-002",
+    "claim_text": "Ammianus Marcellinus 22.16.12–13 says the Serapeum had invaluable libraries and that 700,000 Ptolemaic books burned in the Alexandrine war under Caesar; Socrates Scholasticus, Ecclesiastical History 5.16, reports Theophilus's destruction of the Serapeum without mentioning books or a library.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Ammianus Marcellinus, Res Gestae 22.16.12–13",
+        "locator": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ammian/22*.html (Loeb 1940 translation)"
+      },
+      {
+        "source": "Socrates Scholasticus, Ecclesiastical History 5.16",
+        "locator": "https://www.newadvent.org/fathers/26015.htm (NPNF translation), whole chapter"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Gjert Vestrheim, The Destruction of the Alexandrian Library, Eos 103.2 (2016)",
+        "locator": "https://eos.ptf.edu.pl/index.php/eos/article/view/203; abstract",
+        "stance": "discusses"
+      }
+    ],
+    "counterargument": "Ammianus's wording does not settle whether a library still existed in the Serapeum in his own day; the 2022 Klio article cited in HF-SERAPEUM-001 argues for a collection destroyed with the temple. Silence in Socrates is not proof of absence.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s9"
+      }
+    ],
+    "notes": "English translations read; Latin and Greek texts and other witnesses (Rufinus, Eunapius, Aphthonius) not checked; Vestrheim full article not read.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "What two ancient accounts say about the Serapeum and libraries",
+      "limitations": "Translations only; other ancient witnesses and the full Vestrheim and Klio articles not read.",
+      "competing_views": "Vestrheim (abstract) rejects a Serapeum library; the Klio 2022 article (abstract, prior batch) argues for one destroyed in 391.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "22.16.12–13"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Book 5 ch. 16 complete"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "abstract",
+          "supports_claim": false,
+          "checked_scope": "Abstract only"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-XMAS-002",
+    "claim_text": "The Roman Chronography of 354 lists 25 December as the birth of Christ in Bethlehem in its martyrs' commemorations and as N(atalis) Invicti with 30 races in its civic calendar.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Chronography of 354, Depositio Martyrum",
+        "locator": "https://www.tertullian.org/fathers/chronography_of_354_12_depositions_martyrs.htm (after MGH Chronica Minora I, pp. 71–72)"
+      },
+      {
+        "source": "Chronography of 354, calendar for December",
+        "locator": "https://www.tertullian.org/fathers/chronography_of_354_06_calendar.htm"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Co-occurrence in one calendar does not show which observance influenced the other; 'Invicti' is read as Sol Invictus by convention, the word 'Sol' is not in the entry.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s9"
+      }
+    ],
+    "notes": "Online transcription of the MGH text; manuscript tradition and dating of individual lists not checked.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Two 25 December entries in the Chronography of 354",
+      "limitations": "Online transcription; compilation history and dates of the component lists not reviewed.",
+      "competing_views": "Calculation and religious-influence hypotheses both remain (HF-XMAS-001).",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Depositio Martyrum opening entry"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "December calendar table"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-CRUSADE4-001",
+    "claim_text": "Geoffrey of Villehardouin records the Zara agreement over the debt to Venice and the appeal of the Byzantine prince Alexius; Innocent III rebuked his legate and condemned the crusaders' violence in Constantinople.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Geoffrey of Villehardouin, Memoirs or Chronicle of the Fourth Crusade",
+        "locator": "https://sourcebooks.fordham.edu/basis/villehardouin.asp (Marzials translation); Zara agreement and Alexius episodes"
+      },
+      {
+        "source": "Innocent III, letter to Peter, cardinal priest of St Marcellus",
+        "locator": "https://sourcebooks.fordham.edu/source/1204innocent.asp (adapted from Brundage)"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Villehardouin was a participant and leader, not an independent observer; the Innocent III text is an abridged adaptation and his later acceptance of the Latin empire is noted by the sourcebook editor.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s10"
+      }
+    ],
+    "notes": "English translations from the Internet Medieval Sourcebook; Old French and Latin originals, the letter's date and register number not checked. Byzantine accounts (Niketas Choniates) not read.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "What two Western primary sources report about the Fourth Crusade's diversion and aftermath",
+      "limitations": "Translations and an abridged adaptation; Choniates and Robert de Clari not read.",
+      "competing_views": "Modern interpretations of the diversion's causes were not reviewed in this batch.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Zara agreement and Alexius episodes"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Full adapted letter"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "TR-ESV-003",
+    "claim_text": "The ESV Text Edition 2025, as served online by BibleGateway, renders Genesis 3:16 and 4:7 with 'for' and 'and', and footnotes both verses 'Or to, or toward, or against'.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "ESV Text Edition 2025, Genesis 3:16 and 4:7 with footnotes (BibleGateway)",
+        "locator": "https://www.biblegateway.com/passage/?search=Genesis+3%3A16%3BGenesis+4%3A7&version=ESV"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Online text only; printed copies may differ during the publisher's phased rollout. The footnote shows the publisher keeps an adversative option open; it does not settle the meaning of the Hebrew.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "translations.html",
+        "anchor": "#s4"
+      }
+    ],
+    "notes": "Online edition read 2026-12-04; no print copy checked. Complements TR-ESV-002 (publisher announcement).",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Wording and footnotes of two verses in one online edition",
+      "limitations": "No print inventory; lexical meaning of 'el and teshuqah not adjudicated.",
+      "competing_views": "Lexical studies (Macintosh 2016; Condren 2024) not read in full.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Genesis 3:16 and 4:7 text and footnotes; page labelled Text Edition: 2025"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "TR-JUNIA-002",
+    "claim_text": "Current editions divide on Romans 16:7: NRSVue reads 'prominent among the apostles', ESV (Text Edition 2025) and NET read 'well known to the apostles', KJV reads 'of note among the apostles'; NET's note cites Burer and Wallace for the elative reading.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Romans 16:7 in NRSVue, ESV, NET and KJV with notes (BibleGateway parallel)",
+        "locator": "https://www.biblegateway.com/passage/?search=Romans+16%3A7&version=NRSVUE%3BESV%3BNET%3BKJV"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Edition choices record each committee's decision; they are not evidence for which Greek reading is correct. See TR-JUNIA-001 for the competing scholarly arguments.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "translations.html",
+        "anchor": "#s5"
+      }
+    ],
+    "notes": "Online texts read 2026-12-04; print editions not checked.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Wording and notes of Romans 16:7 in four online editions",
+      "limitations": "Online texts only; the underlying Greek arguments are not adjudicated.",
+      "competing_views": "Burer and Wallace (2001) vs Belleville (2005); full articles not read (TR-JUNIA-001).",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Romans 16:7 text and footnotes in NRSVue, ESV, NET, KJV; ESV page labelled Text Edition: 2025"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "TR-NRSVUE-002",
+    "claim_text": "The NRSVue preface states a bounded gender-language policy: masculine-oriented language is removed when this does not alter passages reflecting ancient patriarchal culture, and 'he' or 'him' is retained only occasionally, for example in several legal texts in Leviticus and Deuteronomy.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "SBL, Preface to the NRSV Updated Edition, as reproduced on BibleGateway's NRSVue version page",
+        "locator": "https://www.biblegateway.com/versions/New-Revised-Standard-Version-Updated-Edition-NRSVue-Bible/"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Third-party reproduction; the printed preface wording was not compared. A stated policy does not show how consistently it was applied in each passage.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "translations.html",
+        "anchor": "#s3"
+      }
+    ],
+    "notes": "BibleGateway reproduction read 2026-12-04; biblia.com preface redirected to a sign-in host and was not read.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Stated gender-language policy in the NRSVue preface",
+      "limitations": "Third-party reproduction; application in individual passages not checked.",
+      "competing_views": "Critics and supporters of inclusive-language translation were not surveyed.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Preface section on gender language, including the Leviticus and Deuteronomy example"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-PARALLEL-001",
+    "claim_text": "Second-century Christian writers Justin Martyr and Tertullian described resemblances between Christian practice or claims and the cults of Bacchus and Mithras, and attributed them to demonic imitation.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Justin Martyr, First Apology 21, 54, 66 (ANF translation)",
+        "locator": "https://www.newadvent.org/fathers/0126.htm"
+      },
+      {
+        "source": "Justin Martyr, Dialogue with Trypho 70 (ANF translation)",
+        "locator": "https://www.newadvent.org/fathers/01286.htm"
+      },
+      {
+        "source": "Tertullian, Prescription against Heretics 40 (ANF translation)",
+        "locator": "https://www.newadvent.org/fathers/0311.htm"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "These are hostile outsider descriptions, not Mithraic sources; they establish that the comparison is ancient, not the direction of any influence.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s9"
+      }
+    ],
+    "notes": "English translations only; Greek and Latin not collated. Specialist scholarship on Mithraic chronology not read.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Ancient Christian testimony about pagan parallels",
+      "limitations": "Translations; outsider testimony; no Mithraic texts or archaeology reviewed.",
+      "competing_views": "Borrowing, independent development and shared-milieu explanations not adjudicated.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "First Apology chs. 21, 54, 66"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Dialogue ch. 70"
+        },
+        {
+          "kind": "primary",
+          "index": 2,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Prescription ch. 40"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-PARALLEL-002",
+    "claim_text": "Euripides' Bacchae presents Dionysus as son of Zeus born of Semele, and the Vishnu Purana (Wilson trans.) presents Krishna as the eighth child of the married couple Devaki and Vasudeva, born at midnight after Kamsa killed her six earlier sons.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Euripides, Bacchae 1–3, T. A. Buckley translation (1850), Perseus",
+        "locator": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0092%3Acard%3D1"
+      },
+      {
+        "source": "Vishnu Purana, trans. H. H. Wilson, ed. F. Hall, vol. 4 (1868), Book IV ch. 15, Book V chs. 1, 3, pp. 110, 248–249, 269",
+        "locator": "https://archive.org/details/in.gov.ignca.9110"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Narrative content only; the dating of the Puranic text and the inference that neither is a virginal conception are not themselves source claims.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s9"
+      }
+    ],
+    "notes": "Archive.org OCR text of the 1868 edition; Sanskrit not consulted; Puranic dating not checked.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Birth narratives of Dionysus and Krishna in two primary texts",
+      "limitations": "Translations; OCR; no dating or transmission analysis.",
+      "competing_views": "Comparative-mythology arguments about Christian dependence not read.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Bacchae prologue"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Vishnu Purana IV.15, V.1, V.3 passages"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-CONFLICT-001",
+    "claim_text": "Draper's History of the Conflict between Religion and Science (preface Dec 1873) framed the history of science as a conflict of two powers; White's History of the Warfare of Science with Theology (introduction 1894–1895) explicitly reframed it as science against dogmatic theology rather than religion.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "J. W. Draper, History of the Conflict between Religion and Science, preface (Project Gutenberg #1185)",
+        "locator": "https://www.gutenberg.org/ebooks/1185"
+      },
+      {
+        "source": "A. D. White, History of the Warfare of Science with Theology in Christendom, introduction (Project Gutenberg #505)",
+        "locator": "https://www.gutenberg.org/ebooks/505"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Shows the framing's nineteenth-century sources and their disagreement; does not evaluate the historical accuracy of either book.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s9"
+      }
+    ],
+    "notes": "Gutenberg e-texts; first-edition pagination not checked. Historiographical assessments (BJHS Themes 2024 etc.) not read in full.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Statements of thesis in two nineteenth-century books",
+      "limitations": "Prefatory statements only; the books' case studies not checked.",
+      "competing_views": "Historians' critiques of the conflict thesis not read in full.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Draper preface"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "White introduction"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-ABOLITION-002",
+    "claim_text": "In the appendix to his 1845 Narrative, Frederick Douglass distinguished 'the Christianity of this land' from 'the Christianity of Christ', condemning slaveholding Christianity while affirming the latter.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Frederick Douglass, Narrative of the Life of Frederick Douglass, Appendix, dated Lynn, Mass., 28 April 1845 (Project Gutenberg #23)",
+        "locator": "https://www.gutenberg.org/ebooks/23"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "One author's statement; not a representative sample of Black abolitionist religious views.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s10"
+      }
+    ],
+    "notes": "Gutenberg e-text; first-edition comparison not made.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Douglass's stated religious distinction",
+      "limitations": "Single author.",
+      "competing_views": "Other Black abolitionist and non-religious arguments not surveyed here.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Appendix opening paragraphs"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-CLERMONT-001",
+    "claim_text": "Urban II's 1095 Clermont speech survives in differing later chronicle versions; Fulcher's version stresses aid to eastern Christians and remission of sins, Robert the Monk's stresses the Holy Sepulchre and taking the land.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Internet Medieval Sourcebook, Urban II: Speech at Council of Clermont, 1095, Six Versions (Fulcher after Thatcher; Robert the Monk after Munro)",
+        "locator": "https://sourcebooks.fordham.edu/source/urban2-5vers.asp"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Chronicle reconstructions, not a transcript; editorial dating of Robert is the Sourcebook editor's estimate.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s10"
+      }
+    ],
+    "notes": "Sourcebook adaptations of older translations; Latin not collated.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Content of two speech versions",
+      "limitations": "Adapted translations; later reconstructions.",
+      "competing_views": "Modern assessments of crusader motivation not read.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Fulcher and Robert versions with editor's notes"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-GENDERSRC-001",
+    "claim_text": "Paula's life is narrated in Jerome's memorial Letter 108; the Passion of Perpetua frames a first-person section the narrator attributes to Perpetua's own hand, which ends inviting another to write the rest.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Jerome, Letter 108 to Eustochium (NPNF2 vol. 6)",
+        "locator": "https://www.newadvent.org/fathers/3001108.htm"
+      },
+      {
+        "source": "Passion of Perpetua and Felicitas (ANF vol. 3)",
+        "locator": "https://www.newadvent.org/fathers/0324.htm"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Illustrates mediation in two cases; no representative sample or causal estimate of preservation bias.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s12"
+      }
+    ],
+    "notes": "English translations; authenticity of Perpetua's section not reviewed; other sources on Paula not surveyed.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Narrative framing of two sources about women",
+      "limitations": "Two cases; translations.",
+      "competing_views": "Scholarship on Perpetua's authorship not read.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Letter 108 heading"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Passion chs. 1–5 framing"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SRC-MERNEPTAH-002",
+    "claim_text": "In Breasted's 1906 translation of the Merneptah Stele, the Israel line ('Israel is desolated, his seed is not') precedes the line marked 28, and Breasted treats 'his seed is not' as a stock phrase used of other defeated peoples.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "J. H. Breasted, Ancient Records of Egypt, vol. 3 (Chicago, 1906), §§605, 617, p. 264",
+        "locator": "https://archive.org/details/ancientrecordsof03brea_0"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "A 1906 translation; modern readings of the Israel name-group and line division were not collated. Wikipedia's summary of scholarly majority is a tertiary statement.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "sources.html",
+        "anchor": "#s1-1"
+      }
+    ],
+    "notes": "archive.org OCR of the 1906 edition; superscript line markers partly lost in OCR.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Translation and translator's note",
+      "limitations": "1906 translation; OCR; no hieroglyphic collation.",
+      "competing_views": "Minority readings of the name-group were not reviewed.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "§605 note and §617 closing lines"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SRC-SENNACHERIB-002",
+    "claim_text": "The Taylor Prism is dated 691 BCE and the Oriental Institute (Chicago) Prism 689 BCE (Luckenbill 1924); the Israel Museum dates its Jerusalem Prism to 691 BCE; Wikipedia additionally describes the three as nearly identical, with at least eight fragmentary prisms in the British Museum.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "D. D. Luckenbill, The Annals of Sennacherib (Oriental Institute Publications 2, Chicago, 1924), ch. III 'The Sources'",
+        "locator": "https://archive.org/details/oip2_20220624; pp. 20–21"
+      },
+      {
+        "source": "Israel Museum, special display: the Assyrian campaign to Judah told by the Sennacherib Prism",
+        "locator": "https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Wikipedia, Sennacherib's Annals (consulted 2026-12-05)",
+        "locator": "https://en.wikipedia.org/wiki/Sennacherib's_Annals",
+        "stance": "supports"
+      }
+    ],
+    "counterargument": "The near-identity of the texts and the fragment count rest on an encyclopedia summary; British Museum catalogue records were not checked.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "sources.html",
+        "anchor": "#s1-4"
+      }
+    ],
+    "notes": "Dates replaced from Wikipedia with the 1924 Oriental Institute edition and the Israel Museum object label; Wikipedia retained only for near-identity and fragment count.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Prism dates and holdings",
+      "limitations": "1924 OCR edition; Wikipedia used for two points.",
+      "competing_views": "None identified; catalogue records may refine dates.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "The Sources: Taylor Prism (691) and Oriental Institute Prism (689)"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Object label: Neo-Assyrian Period, 691 BCE, IMJ 71.72.249"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Description section: near-identity and fragments"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SRC-JOSEPHUS-003",
+    "claim_text": "Josephus dates the completion of the Antiquities to the thirteenth year of Domitian and the fifty-sixth year of his own life (Ant. 20.267).",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Josephus, Antiquities 20.267, Whiston translation (LacusCurtius/Penelope)",
+        "locator": "https://penelope.uchicago.edu/Josephus/ant-20.html"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Conversion of regnal year to a CE date and the War's publication date are not established by this passage.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "sources.html",
+        "anchor": "#s2-3"
+      }
+    ],
+    "notes": "English translation; Greek not collated.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Author's own dating statement",
+      "limitations": "Translation only.",
+      "competing_views": "None for the statement itself.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Ant. 20.267 closing paragraph"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "OS-QUADRIGA-001",
+    "claim_text": "Aquinas (Summa Theologiae I q.1 a.10) names four senses of Scripture — historical or literal, allegorical, tropological or moral, anagogical — and holds that all are founded on the literal, from which alone argument can be drawn.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Thomas Aquinas, Summa Theologiae I, q. 1, a. 10 (Fathers of the English Dominican Province translation, New Advent)",
+        "locator": "https://www.newadvent.org/summa/1001.htm#article10"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "One thirteenth-century systematizer; the scheme varied by period and author (Aquinas himself cites Augustine's different fourfold division).",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "other-side.html",
+        "anchor": "#s2-2"
+      }
+    ],
+    "notes": "English translation; Latin not collated.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Aquinas's statement of the four senses and their foundation",
+      "limitations": "Translation; one author.",
+      "competing_views": "Klepper (2016) traces threefold and fourfold schemes from Origen onward; full chapter not read.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Article 10: objections, corpus, reply to objection 1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "OS-PLENIOR-001",
+    "claim_text": "The Pontifical Biblical Commission's 1993 document defines the sensus plenior as a deeper meaning intended by God but not clearly expressed by the human author, cites Matthew 1:23's use of Isaiah 7:14 as an example, and warns that without biblical or doctrinal control it can lead to subjective interpretations.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Pontifical Biblical Commission, The Interpretation of the Bible in the Church (1993), II.B.3, and preface (archive.org copy)",
+        "locator": "https://archive.org/details/InterpretationOfTheBible"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "The Commission's preface states it is not an organ of the teaching office; its definition is one Catholic scholarly statement, not a universal Christian position.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "other-side.html",
+        "anchor": "#s2-2"
+      }
+    ],
+    "notes": "archive.org OCR of a published English text; Vatican site not reachable from this environment.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Definition, example and caution in II.B.3",
+      "limitations": "OCR copy; one institutional statement.",
+      "competing_views": "Protestant and critical discussions of sensus plenior (e.g., R. E. Brown 1955) not read.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "II.B.3 The Fuller Sense; preface"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SRC-MESHA-002",
+    "claim_text": "The Louvre's collection record for the Mesha Stele (AO 5066), a basalt stele from Dhiban, dates it to 830–805 BCE (ninth century BCE).",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Musée du Louvre, collection record, Stèle de Mesha, AO 5066",
+        "locator": "https://collections.louvre.fr/ark:/53355/cl010120339"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "A museum date range is an institutional estimate; other scholarly datings (e.g., c. 840 BCE) exist and were not adjudicated.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "sources.html",
+        "anchor": "#s1-2"
+      }
+    ],
+    "notes": "Section heading changed from 'c. 840 BCE' to 'ninth century BCE' to match the record; original heading preserved in the S2b memo.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Museum record: date, material, findspot",
+      "limitations": "Catalogue record only.",
+      "competing_views": "Alternative scholarly datings not reviewed.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Record header: date, findspot, inventory, material"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SRC-SENNACHERIB-003",
+    "claim_text": "In Luckenbill's 1924 translation, Sennacherib's prism says he shut Hezekiah up 'like a caged bird' in Jerusalem and threw up earthworks against him, without claiming the city's capture; the Israel Museum describes the prism as mentioning no explicit siege of Jerusalem.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "D. D. Luckenbill, The Annals of Sennacherib (OIP 2, 1924), introduction and Oriental Institute Prism translation",
+        "locator": "https://archive.org/details/oip2_20220624; pp. 11–12"
+      },
+      {
+        "source": "Israel Museum, special display page",
+        "locator": "https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Luckenbill calls the episode a siege; the Israel Museum says no explicit siege is mentioned. The difference is one of terminology for a blockade with earthworks; Akkadian wording not collated.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "sources.html",
+        "anchor": "#s1-4"
+      }
+    ],
+    "notes": "1924 translation (OCR); modern translations (e.g., Cogan) not compared.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "What the prism says about Jerusalem",
+      "limitations": "1924 translation; Akkadian not collated.",
+      "competing_views": "Siege versus blockade wording (Luckenbill vs Israel Museum).",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Introduction pp. 11–12 with quoted translation"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Display text on siege"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "LC-4QMMT-001",
+    "claim_text": "Martin Abegg (BAR 20:6, 1994) argues that 4QMMT and Paul use the same phrase, 'works of the law'; his footnote 3 states that MMT's closing line uses the passive (niphal) of hashab with lamed, 'as righteousness', echoing Psalm 106:31 (Phinehas).",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Psalm 106:30-31, NRSVue (BibleGateway)",
+        "locator": "v. 31 'reckoned to him as righteousness'"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Martin Abegg Jr., \"Paul, 'Works of the Law' and MMT,\" Biblical Archaeology Review 20:6 (Nov/Dec 1994)",
+        "locator": "https://library.biblicalarchaeology.org/article/paul-works-of-the-law-and-mmt/ (opening paragraph, footnotes 1-3, endnotes 1-7)",
+        "stance": "supports"
+      }
+    ],
+    "counterargument": "Abegg's Pauline connection follows Eisenman and Wise (his endnote 7); other readers (e.g., Dunn, Wright) and specialists on MMT's halakha (Schiffman, cited in his endnotes 5-6) frame the relationship differently. Not adjudicated.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "law-covenant.html",
+        "anchor": "#s3-1"
+      }
+    ],
+    "notes": "Replaces sole reliance on Wikipedia for the 4QMMT quotation. The English wording 'will be accounted to you as righteousness' and the c. 150 BCE date remain unchecked against a critical edition (Qimron-Strugnell DJD X; Wise-Abegg-Cook 1996 is loan-only on archive.org).",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Abegg's thesis statement and footnote on MMT's Hebrew construction; Psalm 106:31 wording",
+      "limitations": "Article body paywalled; only the opening paragraph, footnotes and endnotes were read. No critical edition of 4QMMT consulted.",
+      "competing_views": "Alternative readings of MMT's relation to Paul noted, not reviewed.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Ps 106:30-31 NRSVue"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Opening paragraph, footnotes 1-3, endnotes 1-7"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "LC-DISPENSATION-001",
+    "claim_text": "The Scofield Reference Bible's notes define a dispensation as a period in which humanity is tested by a specific revelation, date the dispensation of Law from Sinai to Calvary, and distinguish Israel as God's 'earthly wife' from the Church as 'the Lamb's heavenly bride'.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "C. I. Scofield, The Scofield Reference Bible, New and Improved Edition (Oxford University Press; copyright 1909, 1917), archive.org scofieldreferenc0000revc_c2p1",
+        "locator": "notes on Gen 1 (definition of dispensation); note at Ex 19:8 (Fifth Dispensation: Law); note on Hos 2 (Israel/Church); Psalms introduction ('the earthly people of God' vs 'the church, a heavenly people')"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Later (revised and progressive) dispensationalists modify Scofield's sharp Israel/Church dualism; covenant theologians reject the scheme. The 1909 first edition's wording was not compared.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "law-covenant.html",
+        "anchor": "#s6"
+      }
+    ],
+    "notes": "Adds a primary source for the Dispensationalism row; Wikipedia overview retained as background for the Darby attribution, which was not checked against Darby's writings.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Scofield's own study notes, 1917 edition, OCR text",
+      "limitations": "OCR full text of a 1917-edition printing; page numbers unreliable in OCR, so notes are cited by biblical location. Darby attribution unverified.",
+      "competing_views": "Revised/progressive dispensationalism and covenant theology not reviewed here.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "Notes on Gen 1, Ex 19:8, Hos 2, Psalms introduction"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "TR-NKJV-001",
+    "claim_text": "NKJV footnotes identify readings of the critical (NU) and Majority (M) Greek texts, e.g. at Matthew 17:21 ('NU omits v. 21') and Revelation 22:19 ('NU, M tree of life').",
+    "claim_type": "direct_textual",
+    "status": "verified",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "New King James Version (1982), BibleGateway",
+        "locator": "Matt 17:21 footnote; Rev 22:19 footnotes"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "BibleGateway's online footnotes may differ in selection from print NKJV editions; the print preface explaining NU/M was not read.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "translations.html",
+        "anchor": "#s2"
+      }
+    ],
+    "notes": "Translations T1 batch.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Two footnotes in the online NKJV",
+      "limitations": "Online edition only; the NKJV preface was not read.",
+      "competing_views": "None: a descriptive claim.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Matt 17:21 and Rev 22:19 with footnotes"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "TR-HARPAGMOS-001",
+    "claim_text": "Roy W. Hoover, 'The Harpagmos Enigma: A Philological Solution', HTR 64.1 (1971): 95-119, builds on Werner Jaeger's argument that harpagmos in a double-accusative idiom lacks the literal sense of robbery; J. C. O'Neill responded in HTR 81.4 (1988): 445-449.",
+    "claim_type": "scholarly_consensus",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Philippians 2:5-11 (ESV, NRSVue, SBLGNT, NIV), BibleGateway",
+        "locator": "Phil 2:6"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Roy W. Hoover, \"The Harpagmos Enigma: A Philological Solution,\" Harvard Theological Review 64.1 (1971): 95-119, doi:10.1017/S0017816000018058",
+        "locator": "opening paragraph (Crossref abstract and Cambridge Core landing page); footnote excerpts",
+        "stance": "context"
+      },
+      {
+        "citation": "J. C. O'Neill, \"Hoover on Harpagmos Reviewed, with a Modest Proposal Concerning Philippians 2:6,\" Harvard Theological Review 81.4 (1988): 445-449, doi:10.1017/S0017816000010208",
+        "locator": "Crossref record only",
+        "stance": "context"
+      }
+    ],
+    "counterargument": "O'Neill's 1988 response is titled as a review with an alternative proposal; its content was not read. Other readings (e.g., Wanamaker 1987, listed among citing works) not reviewed.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "translations.html",
+        "anchor": "#s5"
+      }
+    ],
+    "notes": "Translations T1 batch. O'Neill's position not read; the title indicates a review of Hoover with an alternative proposal.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Bibliographic records and Hoover's opening paragraph",
+      "limitations": "Hoover's conclusion and O'Neill's argument not read.",
+      "competing_views": "Responses identified, not evaluated.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": false,
+          "checked_scope": "Context only; the rendering comparison"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "abstract",
+          "supports_claim": true,
+          "checked_scope": "Opening paragraph on Jaeger's idiom argument"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "metadata",
+          "supports_claim": false,
+          "checked_scope": "Author, title, volume, pages (existence of the response only; content not read)"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SN-FUGITIVE-001",
+    "claim_text": "Deuteronomy 23:15-16 forbids handing an escaped slave back to his master, whereas the Laws of Hammurabi make harbouring a fugitive palace slave a capital offence (§16) and reward a captor who returns a fugitive slave (§17).",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Deuteronomy 23:15-16, ESV (BibleGateway)",
+        "locator": "vv. 15-16 and note a"
+      },
+      {
+        "source": "Laws of Hammurabi, trans. C. H. W. Johns, The Oldest Code of Laws in the World (T. & T. Clark, 1903), archive.org oldestcodeoflaws00hammiala",
+        "locator": "§§15-20"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Yitzhak Y. Melamed, \"The Commandment Not to Return a Runaway Slave to His Master,\" TheTorah.com (23 Aug 2023)",
+        "locator": "https://www.thetorah.com/article/the-commandment-not-to-return-a-runaway-slave-to-his-master (subtitle; quotation of Tigay, Deuteronomy, 215; notes on LH §§15-20, LI §§12-13, LE §50)",
+        "stance": "supports"
+      }
+    ],
+    "counterargument": "Whether Deut 23:15-16 concerns only foreign slaves fleeing into Israel or also Israelite slaves is debated; the 'unique among ANE laws' claim depends on a survey of treaties and law collections not reviewed here.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s9-6-6"
+      }
+    ],
+    "notes": "Study Notes N1/N3. Quotation corrected to ESV 'give up'. Uniqueness now documented via Melamed quoting Tigay (N3, after host access was added).",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "ESV text and Hammurabi §§15-20",
+      "limitations": "1903 Hammurabi translation; Tigay and other law collections known only through Melamed's quotation and notes.",
+      "competing_views": "Scope of the Deuteronomic law not adjudicated.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Deut 23:15-16 ESV"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "§§15-20"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "Article text and notes; Tigay quotation"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SN-CENTRAL-001",
+    "claim_text": "Kings makes cult centralization a major evaluative theme and portrays Hezekiah and Josiah as centralizing reformers.",
+    "claim_type": "scholarly_consensus",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Matthieu Richelle, \"Cult Centralization in the Books of Kings,\" in The Oxford Handbook of the Books of Kings, ed. Steven L. McKenzie and Matthieu Richelle (Oxford, 2024), 311-325, doi:10.1093/oxfordhb/9780197610374.013.22",
+        "locator": "chapter abstract",
+        "stance": "supports"
+      }
+    ],
+    "counterargument": "Whether the Hezekiah and Josiah reforms are historical is debated (the abstract itself frames this as an open question).",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s9-6-2"
+      }
+    ],
+    "notes": "Study Notes N1. Citation now names author and volume.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Abstract",
+      "limitations": "Chapter body paywalled.",
+      "competing_views": "Historicity debate noted, not adjudicated.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "abstract",
+          "supports_claim": true,
+          "checked_scope": "Abstract: centralization theme; Hezekiah and Josiah reforms"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SN-APOSYN-001",
+    "claim_text": "The Greek adjective aposynagogos ('put out of the synagogue') occurs in the New Testament only in John (9:22; 12:42; 16:2).",
+    "claim_type": "linguistic",
+    "status": "verified",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "SBL Greek New Testament (2010), BibleGateway word search",
+        "locator": "John 9:22 (ἀποσυνάγωγος); 12:42 (ἀποσυνάγωγοι); 16:2 (ἀποσυναγώγους)"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "The lexical fact is not disputed; what the expulsion passages reflect historically (Martyn's community reconstruction) is disputed and is handled in the existing §8 audit.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s8"
+      }
+    ],
+    "notes": "Study Notes N2. Holds; no text change. Searched three inflected forms; other case forms not searched separately.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Form searches across SBLGNT",
+      "limitations": "Search by three attested forms; a lemma search was not available.",
+      "competing_views": "Historical interpretation is separate.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Search results and verse text for each form"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SN-GAL328BIB-001",
+    "claim_text": "The Galatians 3:28 audit's cited works exist as described: Betz, Galatians (Hermeneia; Fortress, 1979); Meeks, 'The Image of the Androgyne', History of Religions 13.3 (1974): 165-208; MacDonald, There Is No Male and Female (Fortress, 1987).",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Wayne A. Meeks, \"The Image of the Androgyne,\" History of Religions 13.3 (1974): 165-208, doi:10.1086/462701",
+        "locator": "Crossref record",
+        "stance": "context"
+      },
+      {
+        "citation": "Hans Dieter Betz, Galatians (Hermeneia; Philadelphia: Fortress, 1979), archive.org galatianscomment0000betz",
+        "locator": "catalogue record",
+        "stance": "context"
+      },
+      {
+        "citation": "Dennis R. MacDonald, There Is No Male and Female (Philadelphia: Fortress, 1987), archive.org thereisnomalefem0000macd",
+        "locator": "catalogue record",
+        "stance": "context"
+      }
+    ],
+    "counterargument": "Bibliographic existence does not verify the positions attributed to these authors; their arguments were not read.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s9-5-4"
+      }
+    ],
+    "notes": "Study Notes N2. Merkle's Southeastern Theological Review article was not found in Crossref and remains unverified; Schemm's JBMW article has no exact locator in the text.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Bibliographic records only",
+      "limitations": "No content read.",
+      "competing_views": "Not assessed.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "catalogue",
+          "supports_claim": true,
+          "checked_scope": "Author, title, journal, volume, issue, pages, year"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "catalogue",
+          "supports_claim": true,
+          "checked_scope": "Title, publisher, year"
+        },
+        {
+          "kind": "secondary",
+          "index": 2,
+          "access": "catalogue",
+          "supports_claim": true,
+          "checked_scope": "Title, author, publisher, year"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SN-GAL328ORIGIN-001",
+    "claim_text": "Tolmie's 2014 survey describes the pre-Pauline baptismal formula as the scholarly consensus for Galatians 3:28 in 1990-2014, challenged by a small number of studies including Troy W. Martin (2003) and Bernard C. Lategan (2012), who proposes that Paul formulated the statement himself.",
+    "claim_type": "scholarly_consensus",
+    "status": "verified",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "D. Francois Tolmie, \"Tendencies in the interpretation of Galatians 3:28 since 1990,\" Acta Theologica (2014), doi:10.4314/actat.v33i2s.6",
+        "locator": "§3 (origin of the verse)",
+        "stance": "supports"
+      }
+    ],
+    "counterargument": "Martin links the antitheses to circumcision in the Galatian situation; Lategan argues a pre-Pauline formula would undercut the statement's novelty.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s9-5-4"
+      }
+    ],
+    "notes": "Study Notes N3. Crossref lists vol. 33 issue 2s; the SciELO page header shows 'Acta theol. 34'. Volume numbering not reconciled.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Tolmie §3",
+      "limitations": "Martin and Lategan not read directly.",
+      "competing_views": "Recorded from Tolmie's survey.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "§3 text"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SN-JOHNCOMM-001",
+    "claim_text": "Reinhartz describes becoming less convinced by Martyn's expulsion hypothesis on historical, literary and ethical grounds; de Boer accepts Martyn's argument on John 9:22; Cirafesi reads John's aposynagogos passages through expulsions from public assemblies.",
+    "claim_type": "scholarly_consensus",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Adele Reinhartz, \"Reflections on My Journey with John,\" Ancient Jew Review (24 Feb 2018)",
+        "locator": "https://www.ancientjewreview.com/read/2018/2/24/reflections-on-my-journey-with-john-a-retrospective-from-adele-reinhartz",
+        "stance": "supports"
+      },
+      {
+        "citation": "Martinus C. de Boer, \"Expulsion from the Synagogue: J. L. Martyn's History and Theology in the Fourth Gospel Revisited,\" NTS 66 (2020): 367-391, doi:10.1017/S0028688519000535",
+        "locator": "abstract",
+        "stance": "supports"
+      },
+      {
+        "citation": "Wally V. Cirafesi, \"Rethinking John and 'the Synagogue' in Light of Expulsion from Public Assemblies in Antiquity,\" JBL 142.4 (2023): 677-697, doi:10.15699/jbl.1424.2023.7",
+        "locator": "abstract (Crossref)",
+        "stance": "supports"
+      }
+    ],
+    "counterargument": "Martyn's reconstruction retains defenders; this entry records positions, not which is right.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s8"
+      }
+    ],
+    "notes": "Study Notes N3: each source checked against the corrected reading of the John community audit; all support it.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Reinhartz retrospective; de Boer and Cirafesi abstracts",
+      "limitations": "Full articles by de Boer and Cirafesi not read.",
+      "competing_views": "Three positions recorded.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "Retrospective text on Martyn and her critique"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "abstract",
+          "supports_claim": true,
+          "checked_scope": "Abstract"
+        },
+        {
+          "kind": "secondary",
+          "index": 2,
+          "access": "abstract",
+          "supports_claim": true,
+          "checked_scope": "Abstract"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SN-READORDER-001",
+    "claim_text": "Paul's letters precede the canonical Gospels in the usual composition chronology (oldest, 1 Thessalonians, c. 50 CE; Gospels some 20-30 years later).",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Dale Martin, Yale RLST 152, Introduction to New Testament History and Literature, Lecture 2 transcript",
+        "locator": "https://openmedia.yale.edu/projects/iphone/departments/rlst/rlst152/transcript02.html",
+        "stance": "supports"
+      },
+      {
+        "citation": "BYU Religious Studies Center, \"The Canonization of the New Testament\"",
+        "locator": "https://rsc.byu.edu/vol-24-no-1-2023/canonization-new-testament (writing began 'about twenty years after Jesus's death')",
+        "stance": "context"
+      }
+    ],
+    "counterargument": "Dates are scholarly estimates; a minority argues for earlier Gospel dates.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s7"
+      }
+    ],
+    "notes": "Study Notes N3. Martin: 'the gospels are actually all written after the letters of Paul were written by 20 or 30 years'; 1 Thessalonians 'dated to around the year 50'. The BYU chapter gives the start of Christian writing but no letter/Gospel ordering in the passage read.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Lecture transcript; canonization chapter opening sections",
+      "limitations": "Educational summaries, not dating studies.",
+      "competing_views": "Early-Gospel-dating minority not reviewed.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "Lecture transcript, passage on oldest writings"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": false,
+          "checked_scope": "Opening sections; supports early start of Christian writing only"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SN-KINGAMOS-001",
+    "claim_text": "The Stanford King Institute records that King used Amos's 'justice will roll down like waters' at his June 1963 Detroit Freedom Rally address at Cobo Hall, before the March on Washington.",
+    "claim_type": "historical_date_event",
+    "status": "verified",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Martin Luther King, Jr. Research and Education Institute, Stanford, \"I Have a Dream\"",
+        "locator": "https://kinginstitute.stanford.edu/i-have-dream (paragraph on the Detroit Freedom Rally, citing King, Address at Freedom Rally, 72)",
+        "stance": "supports"
+      }
+    ],
+    "counterargument": "None on the documentary point.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s3-4"
+      }
+    ],
+    "notes": "Study Notes N3. Supports the existing Amos audit's statement that the Institute discusses the Amos language in King's earlier 1963 address.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Institute encyclopedia entry",
+      "limitations": "Speech transcripts not read.",
+      "competing_views": "None.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "Entry text"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "FG-HAM-001",
+    "claim_text": "Genesis 9:25 curses Canaan with servitude without mentioning skin colour; Genesis Rabbah 36:7 contains traditions in which Ham 'emerged darkened' and Canaan will be 'ugly and darkened'; Ibn Khaldun rejected the curse as an explanation of black skin, noting the Pentateuch mentions only servitude.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Genesis 9:25, KJV (BibleGateway)",
+        "locator": "v. 25"
+      },
+      {
+        "source": "Genesis Rabbah 36:7, The Sefaria Midrash Rabbah (2022)",
+        "locator": "https://www.sefaria.org/Bereshit_Rabbah.36.7 (R. Hiyya bar Abba; Rav Huna in the name of Rav Yosef)"
+      },
+      {
+        "source": "Ibn Khaldun, Muqaddimah, trans. W. M. de Slane, Les prolegomenes d'Ibn Khaldoun, part 1 (1863), archive.org bub_gb_JTs8AAAAMAAJ",
+        "locator": "p. 173"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "David M. Goldenberg, The Curse of Ham (Princeton University Press, 2003)",
+        "locator": "not read",
+        "stance": "context"
+      }
+    ],
+    "counterargument": "How early and how strongly colour-coding enters the tradition is debated (already flagged in §3.3); the 'earliest source' claim rests on Goldenberg.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "field-guide.html",
+        "anchor": "#s3-3"
+      }
+    ],
+    "notes": "Observations O1. Audit block 'Curse of Ham: Checking the Primary Texts' (Holds).",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Three primary texts at passage level",
+      "limitations": "Translations only; Goldenberg not re-read; Ibn Khaldun via 1863 French translation.",
+      "competing_views": "Degree/timing of colour-coding noted.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Gen 9:25 KJV"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "GenR 36:7 English text"
+        },
+        {
+          "kind": "primary",
+          "index": 2,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Passage on Ham and black colour, p. 173"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "not_accessed",
+          "supports_claim": false,
+          "checked_scope": "Not read"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "FG-EPLEY-001",
+    "claim_text": "Epley et al. (PNAS 2009) found that people's own views correlated more strongly with estimates of God's views than of other people's, that manipulating own views shifted estimates of God's views, and that reasoning about God's beliefs resembled self-referential reasoning; the study does not show that scripture, tradition or community play no role or that the process is unconscious.",
+    "claim_type": "scholarly_consensus",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Nicholas Epley, Benjamin A. Converse, Alexa Delbosc, George A. Monteleone and John T. Cacioppo, \"Believers' estimates of God's beliefs are more egocentric than estimates of other people's beliefs,\" PNAS 106.51 (2009): 21533-21538, doi:10.1073/pnas.0908374106",
+        "locator": "abstract (Crossref)",
+        "stance": "supports"
+      }
+    ],
+    "counterargument": "Shared-cause explanation (religious formation shapes both own views and God-image) is weakened but not eliminated by the manipulation studies; no replications or responses reviewed.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "field-guide.html",
+        "anchor": "#s4-2"
+      }
+    ],
+    "notes": "Observations O1. Audit block 'What the Epley Study Shows' (Overstated). Original wording preserved under AS RECORDED.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Abstract",
+      "limitations": "Full paper not read (pnas.org not reachable).",
+      "competing_views": "Shared-cause reading stated as inference.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "abstract",
+          "supports_claim": true,
+          "checked_scope": "Full abstract"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "FG-SLAVERY-001",
+    "claim_text": "Leviticus 25:44-46 permits acquiring slaves from surrounding nations and resident aliens as inheritable property; in the American debate both proslavery (Stringfellow 1850) and abolitionist (Douglass 1845) writers appealed to Christianity, so the premise that a secular framework was required to recognize slavery as wrong is not established.",
+    "claim_type": "historical_interpretation",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Leviticus 25:44-46, NRSVue (BibleGateway)",
+        "locator": "vv. 44-46"
+      },
+      {
+        "source": "Frederick Douglass, Narrative of the Life of Frederick Douglass (1845), Project Gutenberg ebook 23",
+        "locator": "Appendix, opening paragraph"
+      },
+      {
+        "source": "Thornton Stringfellow, A Brief Examination of Scripture Testimony on the Institution of Slavery (1850), archive.org briefexamination00stri",
+        "locator": "see HF-PROSLAVERY-001"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Mark A. Noll, The Civil War as a Theological Crisis (University of North Carolina Press, 2006)",
+        "locator": "not read (archive.org loan-only; open review at repository.lsu.edu blocked by a browser challenge)",
+        "stance": "context"
+      }
+    ],
+    "counterargument": "One abolitionist counterexample does not measure the relative weight of religious and secular arguments in abolition; Noll's account of the hermeneutical advantage of proslavery literalism was not read.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "field-guide.html",
+        "anchor": "#s3-2"
+      }
+    ],
+    "notes": "Observations O2. Audit block 'Biblical Slavery: Texts, Both Sides, and the \"Secular Framework\" Question' (Overstated).",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Lev 25:44-46; Douglass Appendix; Stringfellow via prior batch",
+      "limitations": "Noll not read; no survey of abolitionist argument.",
+      "competing_views": "Noll's thesis recorded as unverified.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Lev 25:44-46 NRSVue"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Appendix opening paragraph"
+        },
+        {
+          "kind": "primary",
+          "index": 2,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "Scripture arguments (batch 06)"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "not_accessed",
+          "supports_claim": false,
+          "checked_scope": "Not read"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "FG-ELEPH-001",
+    "claim_text": "Petrie (1906) read the Numbers census eleph as 'families' and reached totals of 5,550 and 5,730 people; Humphreys (1998) reached about 20,000. The tribal totals in Numbers 1 (598 eleph plus 5,550) equal the stated total of 603,550 only if eleph means 1,000, so the writer of Numbers 1 counted eleph as a thousand.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Numbers 1:21-46, JPS Tanakh Gender-Sensitive Edition (Sefaria)",
+        "locator": "https://www.sefaria.org/Numbers.1.20-46"
+      },
+      {
+        "source": "W. M. Flinders Petrie, Researches in Sinai (London: John Murray, 1906), archive.org researchesinsina00petruoft",
+        "locator": "pp. 211-213"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Aaron Adair, 'Counting on the Census Numbers: Mathematical Approaches to the elep in Numbers', HIPHIL Novum 10.1 (2025)",
+        "locator": "Eq. 6 section 'Simply 1,000'; nn. 2-8; Conclusions",
+        "stance": "supports"
+      },
+      {
+        "citation": "Colin J. Humphreys, 'The Number of People in the Exodus from Egypt', Vetus Testamentum 48.2 (1998): 196-213, doi:10.1163/1568533982721550",
+        "locator": "introduction (search excerpt only)",
+        "stance": "opposes"
+      },
+      {
+        "citation": "James K. Hoffmeier, Ancient Israel in Sinai (Oxford University Press, 2005)",
+        "locator": "153-59 (not read)",
+        "stance": "opposes"
+      }
+    ],
+    "counterargument": "Petrie argued the hundreds digits are non-random and agree between the two lists; Humphreys built a model on this and Rendsburg called it 'most convincing' (cited via Adair). Adair (2025) is recent and unanswered in print.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "field-guide.html",
+        "anchor": "#s12-13"
+      }
+    ],
+    "notes": "Observations O3. Audit block 'Census Eleph: Checking the Figures and the Arithmetic' (Holds). Wenham's ~72,000 seen only in a search excerpt of Humphreys' introduction; not verified. Flanders (Biblica 2018) and Davies (VT 1995) cited via Adair, not read.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Numbers 1 figures; Petrie pp. 211-213; Adair 2025 full article",
+      "limitations": "Humphreys, Wenham, Mendenhall, Hoffmeier, Flanders and Davies not read in full; English translation of Numbers.",
+      "competing_views": "Petrie/Humphreys digit-distribution case recorded with Rendsburg's endorsement.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Num 1:21-43 tribal totals and 1:46 grand total"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Original form of census, totals 5,550 and 5,730"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "Full article PDF"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "search_excerpt",
+          "supports_claim": false,
+          "checked_scope": "Introduction listing competing estimates"
+        },
+        {
+          "kind": "secondary",
+          "index": 2,
+          "access": "not_accessed",
+          "supports_claim": false,
+          "checked_scope": "Not read"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "FG-RESMIN-001",
+    "claim_text": "Habermas's core minimal facts are three (crucifixion; the disciples' experiences they believed were appearances; Paul's experience); he wavers on James and has never counted the empty tomb as a minimal fact. In the appearance texts, Matthew has the women meet Jesus near the tomb before the Galilee appearance, and Paul's Cephas-first order agrees with Luke 24:34, while the 500 and James are absent from the Gospels.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Mark 16:8; Matthew 28:8-17; Luke 24:33-49; John 20:19, 21:1; 1 Corinthians 15:5-8, NRSVue (BibleGateway)",
+        "locator": "verses as listed; NRSVue note on Mark 16:8"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Gary R. Habermas, 'The Minimal Facts Approach to the Resurrection of Jesus', Southeastern Theological Review 3.1 (2012): 15-26 (author's web reprint, garyhabermas.com)",
+        "locator": "discussion of Licona's bedrock; pp. 25-26 on James and the empty tomb",
+        "stance": "context"
+      },
+      {
+        "citation": "Gary R. Habermas and Michael R. Licona, The Case for the Resurrection of Jesus (Kregel, 2004)",
+        "locator": "not read",
+        "stance": "opposes"
+      },
+      {
+        "citation": "N. T. Wright, The Resurrection of the Son of God (Fortress, 2003)",
+        "locator": "not read",
+        "stance": "opposes"
+      }
+    ],
+    "counterargument": "Inference to best explanation from the experiences, Paul's change and (if accepted) the empty tomb, as argued by Habermas-Licona and Wright; harmonizers read peripheral discrepancies as signs of independent testimony.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "field-guide.html",
+        "anchor": "#s14-5"
+      }
+    ],
+    "notes": "Observations O4. Audit block 'Resurrection: The Minimal Facts and the Appearance Lists' (Overstated). Habermas read in the author's web reprint, not the printed journal; page markers in the reprint. The 'two-thirds to three-quarters' empty-tomb figure is Habermas's own report of his survey, not independently checked.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Six NT passages at passage level; Habermas 2012 full article (web reprint)",
+      "limitations": "English translation only; Habermas-Licona 2004 and Wright 2003 not re-read; Habermas's scholarly-survey data not checked.",
+      "competing_views": "Traditional inference-to-best-explanation case and harmonization recorded.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Listed verses and Mark 16:8 note"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "Full article web reprint"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "not_accessed",
+          "supports_claim": false,
+          "checked_scope": "Not read"
+        },
+        {
+          "kind": "secondary",
+          "index": 2,
+          "access": "not_accessed",
+          "supports_claim": false,
+          "checked_scope": "Not read"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "FG-WOMENLAW-001",
+    "claim_text": "Deuteronomy 22:21 gives a moral reason for stoning a non-virgin bride ('a disgraceful act in Israel'); Deuteronomy 22:28-29 adds a no-divorce clause and, unlike Exodus 22:16-17, no paternal refusal; Leviticus 12 sets 7+33 days after a son and 14+66 after a daughter; Numbers 31:26-27 divides captives between warriors and congregation; Leviticus 27:3-5 values persons at 50/30 and 20/10 shekels by sex.",
+    "claim_type": "direct_textual",
+    "status": "verified",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Deuteronomy 22:13-29, NRSVue (BibleGateway)",
+        "locator": "vv. 19, 21-22, 28-29"
+      },
+      {
+        "source": "Exodus 22:16-17, NRSVue (BibleGateway)",
+        "locator": "vv. 16-17"
+      },
+      {
+        "source": "Leviticus 12:2-5, NRSVue (BibleGateway)",
+        "locator": "vv. 2-5"
+      },
+      {
+        "source": "Numbers 31:17-27, NRSVue (BibleGateway)",
+        "locator": "vv. 17-18, 26-27"
+      },
+      {
+        "source": "Leviticus 27:3-5, NRSVue (BibleGateway)",
+        "locator": "vv. 3-5"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Whether Deut 22:28 tapas denotes rape or a non-forcible encounter is debated; scholarly treatments not read in this check.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "field-guide.html",
+        "anchor": "#s15-1"
+      }
+    ],
+    "notes": "Observations O5. Audit block 'Women in the Law Codes: Checking the Verses' (Overstated). Text-only check in one English translation; no secondary literature read.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Five passages at passage level in NRSVue",
+      "limitations": "English translation only; Hebrew not checked; no secondary literature on Deut 22:28 read.",
+      "competing_views": "Rape vs seduction reading of Deut 22:28 recorded as open.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Deut 22:19-29"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Exod 22:16-17"
+        },
+        {
+          "kind": "primary",
+          "index": 2,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Lev 12:2-5"
+        },
+        {
+          "kind": "primary",
+          "index": 3,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Num 31:17-27"
+        },
+        {
+          "kind": "primary",
+          "index": 4,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Lev 27:3-5"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "FG-COR14-001",
+    "claim_text": "1 Corinthians is an undisputed Pauline letter, but the authenticity of 1 Cor 14:34-35 is disputed: some ancient witnesses place the verses after 14:40 (NRSVue note), Payne argues for interpolation, and Niccum notes that no manuscript omits them. 1 Cor 11:11-12 qualifies the hierarchy of 11:7-9.",
+    "claim_type": "manuscript_textual_critical",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "1 Corinthians 11:5, 11:7-12, 14:33-40, NRSVue with textual note (BibleGateway)",
+        "locator": "note to 14:35"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Philip B. Payne, 'Fuldensis, Sigla for Variants in Vaticanus, and 1 Cor 14.34-5', New Testament Studies 41 (1995): 240-262",
+        "locator": "abstract",
+        "stance": "supports"
+      },
+      {
+        "citation": "Curt Niccum, 'The Voice of the Manuscripts on the Silence of Women: The External Evidence for 1 Cor 14.34-5', New Testament Studies 43 (1997): 242-255",
+        "locator": "opening paragraph",
+        "stance": "opposes"
+      }
+    ],
+    "counterargument": "Niccum: external evidence recognizes no omission; readings that keep the verses limit the silence to particular speech.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "field-guide.html",
+        "anchor": "#s15-3"
+      }
+    ],
+    "notes": "Observations O6. Audit block '1 Corinthians 14:34-35: Undisputed Letter, Disputed Verses' (Overstated). Fee cited via Niccum, not read. Niccum's conclusion not read.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "NRSVue text and note; two NTS articles at abstract/opening level",
+      "limitations": "No critical apparatus (NA28) consulted directly; Fee and full Niccum/Payne articles not read.",
+      "competing_views": "Interpolation (Payne, Fee) vs authenticity (Niccum) both recorded.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Verses and textual note"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "abstract",
+          "supports_claim": true,
+          "checked_scope": "Abstract"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "abstract",
+          "supports_claim": true,
+          "checked_scope": "Opening paragraph shown as abstract"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SN-GAL328ROB-001",
+    "claim_text": "The Southeastern Theological Review 13.1 article 'Male and Female in Galatians 3:28' cited in Study Notes §9.5.4 is by Daniel Wayne Roberts (STR 13.1, Spring 2022, 1-23), not Benjamin L. Merkle; it argues that Gal 3:28 quotes Gen 1:27 and that Paul did not mean to erase gender distinction but to speak of unity in Christ.",
+    "claim_type": "direct_textual",
+    "status": "verified",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Daniel Wayne Roberts, 'Male and Female in Galatians 3:28: A Short Biblical Theology of Unity', Southeastern Theological Review 13.1 (Spring 2022): 1-23, full issue PDF at sebts.edu",
+        "locator": "contents page; abstract; pp. 2-3, 12",
+        "stance": "context"
+      }
+    ],
+    "counterargument": "The paraphrase fits Roberts's argument; the [EVANGELICAL, COMPLEMENTARIAN] camp label is not established for him (affiliation given as Cameron Avenue Church of Christ).",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s9-5-4"
+      }
+    ],
+    "notes": "Closes the N2 open item on 'Merkle STR 13.1': misattribution. Merkle is the journal editor; the PDF file name carries his name. Schemm JBMW locator still open. Recorded as a dated source-check note in the §9.5.4 audit; original wording preserved.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Full article in the issue PDF",
+      "limitations": "Author's camp identification not established.",
+      "competing_views": "Not applicable (attribution check).",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "Contents page, byline, abstract, argument"
         }
       ]
     }

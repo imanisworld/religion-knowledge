@@ -28,7 +28,7 @@ These dated or approximately dated material witnesses preserve accounts from nei
 
 **What it is.** An Egyptian victory monument of Pharaoh Merneptah, granite, discovered by Flinders Petrie at Thebes in 1896, now in the Egyptian Museum in Cairo.
 
-**What it says.** Mostly a victory account over the Libyans. <cite index="54-1">The last three of its 28 lines deal with a separate campaign in Canaan, and a majority of scholars translate a set of hieroglyphs in line 27 as "Israel."</cite> The line claims Israel is laid waste and his seed is not.
+**What it says.** Mostly a victory account over the Libyans. Wikipedia's [Merneptah Stele article](https://en.wikipedia.org/wiki/Merneptah_Stele) describes the last three of its 28 lines as a separate campaign in Canaan and says most scholars read a group of hieroglyphs in line 27 as "Israel." In J. H. Breasted's translation ([*Ancient Records of Egypt*, vol. 3, 1906, §617, p. 264](https://archive.org/details/ancientrecordsof03brea_0)), the Israel line comes just before the line marked 28 and reads "Israel is desolated, his seed is not." Breasted notes (§605) that "his seed is not" is a stock phrase used of other defeated peoples. The line claims Israel is laid waste and his seed is not.
 
 **What it establishes.** The stele is the earliest widely accepted extrabiblical reference to Israel. The determinative classifies Israel as a people, rather than as a city-state; it does not establish a nomadic population ([Biblical Archaeology Review, Merneptah Stela](https://library.biblicalarchaeology.org/sidebar/the-merneptah-stela-israel-enters-history/)). An earlier reading of the fragmentary Berlin pedestal remains disputed ([van der Veen, Theis and Görg, 2010](https://egyptianexpedition.org/articles/israel-in-canaan-long-before-pharaoh-merenptah-a-fresh-look-at-berlin-statue-pedestal-relief-21687/)).
 
@@ -36,9 +36,9 @@ These dated or approximately dated material witnesses preserve accounts from nei
 
 → [Text and translation (Bible Dudes)](https://bibledudes.com/biblical-studies/finds/merneptah-translation.php) · [Background (Wikipedia)](https://en.wikipedia.org/wiki/Merneptah_Stele)
 
-### 1.2 The Mesha Stele / Moabite Stone — c. 840 BCE
+### 1.2 The Mesha Stele / Moabite Stone — ninth century BCE
 
-**What it is.** A ninth-century BCE Moabite inscription from Dhiban, preserved in the Louvre ([collection AO 5066](https://collections.louvre.fr/ark:/53355/cl010120339)).
+**What it is.** A ninth-century BCE Moabite inscription on basalt from Dhiban, preserved in the Louvre ([collection AO 5066](https://collections.louvre.fr/ark:/53355/cl010120339)). The Louvre record dates it to 830–805 BCE.
 
 **What it says.** Mesha attributes Israelite domination to Chemosh's anger and the recovery of territory to Chemosh's support. The text also recounts construction and military actions ([translated inscription, Livius](https://www.livius.org/sources/content/anet/320-the-stela-of-mesha/)).
 
@@ -64,19 +64,19 @@ These dated or approximately dated material witnesses preserve accounts from nei
 
 ### 1.4 The Sennacherib Prism — 691 BCE
 
-**What it is.** <cite index="57-1">Three near-identical complete hexagonal clay prisms — the Taylor and Jerusalem Prisms (691 BC) and the ISAC prism (689 BC) — plus at least eight fragmentary prisms in the British Museum.</cite> The Chicago copy is in the Institute for the Study of Ancient Cultures.
+**What it is.** D. D. Luckenbill's edition of the Chicago prism, [*The Annals of Sennacherib* (Oriental Institute Publications 2, 1924), pp. 20–21](https://archive.org/details/oip2_20220624), lists the Taylor Prism, dated 691 BCE, and the Oriental Institute (Chicago) Prism, dated 689 BCE. The [Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism) dates its Jerusalem Prism (IMJ 71.72.249) to 691 BCE. Wikipedia's [article on Sennacherib's Annals](https://en.wikipedia.org/wiki/Sennacherib's_Annals) describes the three complete prisms as nearly identical and lists at least eight fragmentary prisms in the British Museum; those two points were not checked against a museum catalogue. The Chicago copy is in the Institute for the Study of Ancient Cultures.
 
-**What it says.** The Assyrian king's annals of the 701 BCE campaign describe captured cities and Hezekiah confined in Jerusalem. The prism does not explicitly describe a siege of Jerusalem or claim its capture ([Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism)).
+**What it says.** The Assyrian king's annals of the 701 BCE campaign describe captured cities and Hezekiah confined in Jerusalem. The prism does not explicitly describe a siege of Jerusalem or claim its capture ([Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism)). Luckenbill's translation reads: "Himself, like a caged bird I shut up in Jerusalem, his royal city. Earthworks I threw up against him," and his introduction calls the episode a siege (pp. 11–12). The two descriptions differ on whether to call it a siege. Neither has the prism claim that the city was taken.
 
-**What makes it exceptional.** <cite index="57-1">It gives a different perspective on these events from the Books of Kings, and some passages in 2 Kings 18–19 agree with at least a few of the claims on the prism.</cite> The prism records tribute and confinement. [2 Kings 18](https://bible.usccb.org/bible/2kings/18) also reports tribute; [2 Kings 19](https://bible.usccb.org/bible/2kings/19) describes divine deliverance. The sources corroborate the campaign while differing in details and explanations.
+**What makes it exceptional.** It gives the Assyrian side of a campaign that the [Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism) notes is also described in 2 Kings 18–19, Isaiah 36–37 and 2 Chronicles 32. The prism records tribute and confinement. [2 Kings 18](https://bible.usccb.org/bible/2kings/18) also reports tribute; [2 Kings 19](https://bible.usccb.org/bible/2kings/19) describes divine deliverance. The sources corroborate the campaign while differing in details and explanations.
 
 **The 701 BCE campaign against Judah is well corroborated.** This corroboration concerns the historical campaign, not independent confirmation of every detail or theological explanation.
 
-→ [Translation (Livius.org)](https://www.livius.org/sources/content/anet/287-the-sennacherib-prism/) · [Background (Wikipedia)](https://en.wikipedia.org/wiki/Sennacherib's_Annals)
+→ [Partial translation, col. ii 37–49 (Livius.org; the Judah passage is not included)](https://www.livius.org/sources/content/anet/287-the-sennacherib-prism/) · [Full 1924 edition and translation (Luckenbill, archive.org)](https://archive.org/details/oip2_20220624) · [Background (Wikipedia)](https://en.wikipedia.org/wiki/Sennacherib's_Annals)
 
 ## 2. Jewish Texts
 
-### 2.1 Sefaria — the whole Jewish library, free
+### 2.1 Sefaria — a free digital library of Jewish texts
 
 **What it is.** A digital library of Jewish texts, editions, translations and linked resources, including Torah, Talmud and commentary collections.
 
@@ -110,7 +110,7 @@ These dated or approximately dated material witnesses preserve accounts from nei
 
 **What he is.** A Jewish aristocrat and priest who commanded rebel forces in Galilee during the First Revolt, surrendered to the Romans, and then wrote history under Flavian patronage. That patronage matters: he is writing to explain the Jews to a Roman audience and to explain his own defection.
 
-**The two works that matter.** *The Jewish War* (c. 75 CE) and *Antiquities of the Jews* (c. 93 CE). <cite index="35-1">Josephus published the Antiquities eighteen years after the War, in the thirteenth year of Domitian.</cite>
+**The two works that matter.** *The Jewish War* (c. 75 CE) and *Antiquities of the Jews* (c. 93 CE). At the close of the *Antiquities* (20.267), Josephus dates its completion to "the thirteenth year of the reign of Cesar Domitian, … and the fifty sixth year of my own life" ([Whiston translation](https://penelope.uchicago.edu/Josephus/ant-20.html)).
 
 **The two Jesus passages.**
 
@@ -181,7 +181,7 @@ One useful reading sequence for comparing early Christian literary and theologic
 
 **Hadith.** [sunnah.com](https://sunnah.com) hosts major collections and provides grading information. Hadith scholarship has developed methods for evaluating chains of transmission and reports, with differences among scholars and traditions. Compare such methods on explicit criteria rather than asserting general superiority over other traditions.
 
-**Transmission comparison.** Marijn van Putten's [2019 manuscript study](https://doi.org/10.1017/S0041977X19000338) identifies shared orthographic features of early manuscripts that support a common written ancestor for the Uthmanic textual tradition. This supports early codification, without establishing every detail of the traditional recension or eliminating variant readings. New Testament canon formation concerns which books a community recognized as scripture; it is a different question from standardizing the wording of a text. Compare dates, variants, transmission and canon boundaries separately. Major surviving hadith collections and *sira* works were compiled in the eighth and ninth centuries, drawing on earlier traditions of varying dates and transmission histories. Ibn Ishaq's original biography does not survive as a complete independent work: Ibn Hisham preserves its principal continuous recension, and other authors, including al-Tabari, preserve additional material ([Islam Museum, manuscript and transmission overview](https://www.islam.museum/en/work/sira-ibn-ishaq-ibn-hisham/)).
+**Transmission comparison.** Marijn van Putten's [2019 manuscript study](https://doi.org/10.1017/S0041977X19000338) identifies shared orthographic features of early manuscripts that support a common written ancestor for the Uthmanic textual tradition. This supports early codification, without establishing every detail of the traditional recension or eliminating variant readings. New Testament canon formation concerns which books a community recognized as scripture; it is a different question from standardizing the wording of a text. Compare dates, variants, transmission and canon boundaries separately. Major surviving hadith collections and *sira* works were compiled in the eighth and ninth centuries, drawing on earlier traditions of varying dates and transmission histories. Ibn Ishaq's original biography does not survive as a complete independent work: Ibn Hisham preserves its principal continuous recension, and other authors, including al-Tabari, preserve additional material ([Islam Museum, manuscript and transmission overview](https://www.islam.museum/en/work/sira-ibn-ishaq-ibn-hisham/)). That museum page labels itself a draft "written with AI help" and "not yet read by a human editor," so it is a lead, not an authority. William Muir's [*Life of Mahomet*, vol. 1 (1858), introduction, pp. xc–xciii](https://archive.org/details/india.history.resource.110632) gives the same outline: Ibn Ishaq (d. AH 151) is not extant as a separate work, his materials are "largely available in Ibn Hisham's biography," and al-Tabari quotes Ibn Ishaq for a story that Ibn Hisham omits. Muir's preface says he began the work at the urging of C. G. Pfander, whom he describes as a Christian apologist "in the controversy with the Mahometans"; his account is cited here only for the transmission outline. Modern specialist scholarship on the recensions was not reached.
 
 ## 6. Source Verification
 

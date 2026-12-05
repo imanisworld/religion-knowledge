@@ -1,0 +1,28 @@
+# Accuracy audit #258–#266 — remaining source gates, batch 06
+
+4 December 2026. Baseline dev `7665218`. AI-assisted source check; not independent specialist review.
+
+## Queue reconciliation
+
+Every wording correction listed in [#258](https://github.com/imanisworld/religion-knowledge/issues/258), [#259](https://github.com/imanisworld/religion-knowledge/issues/259), [#260](https://github.com/imanisworld/religion-knowledge/issues/260), [#263](https://github.com/imanisworld/religion-knowledge/issues/263) and [#266](https://github.com/imanisworld/religion-knowledge/issues/266) is already in `Historical_Framework.md` (merged through #268, #272 and #276). Some issue checkboxes are stale: #263 shows all items unchecked, and several #260/#266 items remain unticked although #276 implemented them. This batch does not repeat those corrections. It addresses source gates those issues left open, using primary texts read in full or at passage level.
+
+## Gates addressed
+
+| Gate | Source actually read | Change made |
+|---|---|---|
+| #263 Theodosian legislation (L314–319, search excerpt only before) | *Codex Theodosianus* 16.1.2 and 16.10.10–12, Latin text at the [Grenoble Droit romain site](https://droitromain.univ-grenoble-alpes.fr/Constitutiones/CTh16.html), including date clauses. 16.1.2 (*Cunctos populos*): 27 Feb 380, Thessalonica, addressed *ad populum urbis Constantinopolitanae*; requires the religion handed down by Peter and followed by Damasus and Peter of Alexandria (one deity of Father, Son and Holy Spirit); others to be called heretics. No reference to pagan cult. 16.10.10: 24 Feb 391, Milan, bans sacrifice and temple visits with fines for officials. 16.10.11: 16 Jun 391, Aquileia, to Egyptian officials. 16.10.12: 8 Nov 392, Constantinople, to Rufinus; bans sacrifice everywhere and private household cult (*larem igne, mero genium, penates odore*); haruspicy treated on the model of treason. | §8 bullets: added Code locators, dates, addressee and the 392 extension to household rites. Existing "state religion" summary and the St Andrews enforcement caveat retained. New registry entries HF-THESSALONICA-001, HF-THEOCODE-001. |
+| #266 apostle deaths (L351) — "primary evidence and independent critique remain gates" | [1 Clement 5](https://www.newadvent.org/fathers/1010.htm) (Roberts–Donaldson translation): Peter and Paul "suffered martyrdom"; Paul "under the prefects". [Acts 12:1–3 NRSVue](https://www.biblegateway.com/passage/?search=Acts+12%3A1-3&version=NRSVUE): Herod had James the brother of John killed with the sword. [John 21:18–19 NABRE](https://bible.usccb.org/bible/john/21): narrative presents Peter's manner of death as foretold. [Josephus, *Ant.* 20.9.1 §§197–203 (Whiston)](https://penelope.uchicago.edu/Josephus/ant-20.html): Ananus convened a Sanhedrin, accused James the brother of Jesus and others as lawbreakers, had them stoned; objectors complained to Agrippa and Albinus. | §10 apostles paragraph: added these four witnesses, plus a marked ⟨INFERENCE⟩ that none describes an offer to recant or the content of claimed witness. Registry HF-APOSTLEDEATH-001. |
+| #266 proslavery examples (L357) — "verify direct historical proslavery examples and cited verses" | Thornton Stringfellow, [*A Brief Examination of Scripture Testimony on the Institution of Slavery*](https://archive.org/details/briefexamination00stri) (Washington: Congressional Globe Office, 1850; Library of Congress copy, OCR text read via archive.org stream). Located his arguments from Gen 9:25–27 ("Cursed be Canaan"), Gen 16 (Hagar), Exod 12:44, Lev 25:44–46, the Ephesian and Colossian household instructions, 1 Tim 6:1, Titus 2 and Philemon (Onesimus). | §10 slavery paragraph: added this as a direct documented example. Registry HF-PROSLAVERY-001. |
+| #263 Josephus *Ant.* 20.200 | Whiston translation read (above). | No change. Existing §3 wording and HF-JOSEPHUS-001 hold. The Greek text and textual tradition were not collated. |
+
+## Limits and leads not resolved
+
+- 1 Clement: "suffered martyrdom" translates a form of *martyreō* (to bear witness); the Greek and the letter's date were not checked. Later martyrdom traditions for the other apostles were not reviewed.
+- Theodosian Code: online Latin text, no critical apparatus; translations are the project's. The scholarly debate over whether *Cunctos populos* was a local Constantinopolitan measure or an empire-wide establishment was not read (lead: R. M. Errington, "Christian Accounts of the Religious Legislation of Theodosius I," *Klio* 79.2 (1997): 398–443, [doi:10.1524/klio.1997.79.2.398](https://doi.org/10.1524/klio.1997.79.2.398); bibliographic record confirmed via Crossref, article and its position not read), so the existing "state religion" summary was left unchanged.
+- Stringfellow: OCR text, unpaginated; original *Religious Herald* publication not checked. One author is an example, not a representative sample.
+- Not claimed in this batch and still open: Mithras/Dionysus/Krishna parallels, gender-evidence conclusions (#260/#266 L475), Schmidt 2025 James appendix, Fourth Crusade direct source, Ibn Ishaq recension.
+- docsouth.unc.edu (alternative Stringfellow copy) was unreachable from this environment.
+
+## Validation
+
+`node scripts/regenerate-derived.mjs` regenerated `history.html`, `search-index.json`, `records.history.js` and the manifest; `validate-claim-registry`, `validate-evidence-delta`, `validate:reader-sync`, the registry carry-forward check (276 → 280, no existing entry changed) and the full `node --test` suite (154/154) passed locally. Exact-head CI pending. No production promotion.

@@ -44,5 +44,40 @@ class QualityTest(unittest.TestCase):
         self.assertEqual(audit.clean_url("https://bible.usccb.org/bible/1corinthians/15)**"),"https://bible.usccb.org/bible/1corinthians/15")
         self.assertEqual(audit.clean_url("https://example.org/work_(edition))**"),"https://example.org/work_(edition)")
 
+    def test_citation_tool_markup_and_valid_cite(self):
+        from citation_markup import inspect
+        for value in ['<cite index="9-1">copied text</cite>',
+                      '&lt;cite index=&quot;9-1&quot;&gt;copy&lt;/cite&gt;',
+                      '(cite index="9-1">unfinished',
+                      '<CITE\n INDEX="9-1">copy</CITE>',
+                      r'<cite index=\"9-1\">serialized</cite>']:
+            self.assertEqual(len(inspect(value,"page.html")),1,value)
+        self.assertEqual(inspect('<cite>Book</cite><cite data-index="1">Source</cite><cite title="index=1">Title</cite>',"page.html"),[])
+        self.assertEqual(len(inspect('<cite index="1-1">x<cite index="2-1">y</cite>',"page.html")),2)
+
+    def test_citation_markup_baseline_and_release_gate(self):
+        from citation_markup import inspect, evaluate
+        original = '<cite index="1-1">legacy</cite>'
+        findings=inspect(original,"legacy.html")
+        allowance=[{"file":"legacy.html","fingerprint":findings[0]["fingerprint"],"count":1}]
+        self.assertTrue(evaluate(findings,allowance)["passed"])
+        self.assertFalse(evaluate(findings,allowance,strict=True)["passed"])
+        self.assertFalse(evaluate(inspect(original*2,"legacy.html"),allowance)["passed"])
+        self.assertFalse(evaluate(inspect(original.replace("legacy","changed"),"legacy.html"),allowance)["passed"])
+        self.assertFalse(evaluate(inspect(original,"new.html"),allowance)["passed"])
+        self.assertFalse(evaluate([],allowance)["passed"]) # Remove stale allowance with correction.
+        self.assertTrue(evaluate([],[],strict=True)["passed"])
+        with self.assertRaises(ValueError):
+            evaluate(findings,allowance*2)
+
+    def test_citation_markup_public_files(self):
+        from citation_markup import scan_public
+        with tempfile.TemporaryDirectory() as tmp:
+            root=pathlib.Path(tmp)
+            for name in ["page.html","source.md","search-index.json","records.js"]:
+                (root/name).write_text('<cite index="1-1">leak</cite>',encoding="utf-8")
+            (root/"private.txt").write_text('<cite index="1-1">not scanned</cite>',encoding="utf-8")
+            self.assertEqual({x["file"] for x in scan_public(root)},{"page.html","source.md","search-index.json","records.js"})
+
 if __name__=="__main__":
     unittest.main()

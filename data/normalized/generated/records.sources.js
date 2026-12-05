@@ -217,9 +217,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_85711c5c75137b69e0a1",
-    "text": "What it says. Mostly a victory account over the Libyans. <cite index=\"54-1\">The last three of its 28 lines deal with a separate campaign in Canaan, and a majority of scholars translate a set of hieroglyphs in line 27 as \"Israel.\"</cite> The line claims Israel is laid waste and his seed is not.",
-    "raw_text": "**What it says.** Mostly a victory account over the Libyans. <cite index=\"54-1\">The last three of its 28 lines deal with a separate campaign in Canaan, and a majority of scholars translate a set of hieroglyphs in line 27 as \"Israel.\"</cite> The line claims Israel is laid waste and his seed is not.",
+    "id": "rk_03b6369aa010ad4b4fa0",
+    "text": "What it says. Mostly a victory account over the Libyans. Wikipedia's [Merneptah Stele article](https://en.wikipedia.org/wiki/Merneptah_Stele) describes the last three of its 28 lines as a separate campaign in Canaan and says most scholars read a group of hieroglyphs in line 27 as \"Israel.\" In J. H. Breasted's translation ([Ancient Records of Egypt, vol. 3, 1906, §617, p. 264](https://archive.org/details/ancientrecordsof03brea_0)), the Israel line comes just before the line marked 28 and reads \"Israel is desolated, his seed is not.\" Breasted notes (§605) that \"his seed is not\" is a stock phrase used of other defeated peoples. The line claims Israel is laid waste and his seed is not.",
+    "raw_text": "**What it says.** Mostly a victory account over the Libyans. Wikipedia's [Merneptah Stele article](https://en.wikipedia.org/wiki/Merneptah_Stele) describes the last three of its 28 lines as a separate campaign in Canaan and says most scholars read a group of hieroglyphs in line 27 as \"Israel.\" In J. H. Breasted's translation ([*Ancient Records of Egypt*, vol. 3, 1906, §617, p. 264](https://archive.org/details/ancientrecordsof03brea_0)), the Israel line comes just before the line marked 28 and reads \"Israel is desolated, his seed is not.\" Breasted notes (§605) that \"his seed is not\" is a stock phrase used of other defeated peoples. The line claims Israel is laid waste and his seed is not.",
     "provenance_type": "SOURCE",
     "representation_type": "PARAPHRASE",
     "speaker": null,
@@ -345,16 +345,16 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_fa8f4d9c505e952ef250",
-    "text": "What it is. A ninth-century BCE Moabite inscription from Dhiban, preserved in the Louvre ([collection AO 5066](https://collections.louvre.fr/ark:/53355/cl010120339)).",
-    "raw_text": "**What it is.** A ninth-century BCE Moabite inscription from Dhiban, preserved in the Louvre ([collection AO 5066](https://collections.louvre.fr/ark:/53355/cl010120339)).",
+    "id": "rk_a7408f2dae1474358cc3",
+    "text": "What it is. A ninth-century BCE Moabite inscription on basalt from Dhiban, preserved in the Louvre ([collection AO 5066](https://collections.louvre.fr/ark:/53355/cl010120339)). The Louvre record dates it to 830–805 BCE.",
+    "raw_text": "**What it is.** A ninth-century BCE Moabite inscription on basalt from Dhiban, preserved in the Louvre ([collection AO 5066](https://collections.louvre.fr/ark:/53355/cl010120339)). The Louvre record dates it to 830–805 BCE.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
     "topics": [
       "Sources & Primary Texts",
       "1. Ancient Near Eastern Inscriptions",
-      "1.2 The Mesha Stele / Moabite Stone — c. 840 BCE"
+      "1.2 The Mesha Stele / Moabite Stone — ninth century BCE"
     ],
     "subtopics": [],
     "record_type": "OBSERVATION",
@@ -362,7 +362,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "position_status": null,
     "original_date": null,
     "source_file": "Sources_and_Primary_Texts.md",
-    "source_section": "Sources & Primary Texts > 1. Ancient Near Eastern Inscriptions > 1.2 The Mesha Stele / Moabite Stone — c. 840 BCE",
+    "source_section": "Sources & Primary Texts > 1. Ancient Near Eastern Inscriptions > 1.2 The Mesha Stele / Moabite Stone — ninth century BCE",
     "source_reference": "paragraph:12",
     "parent_id": null,
     "related_ids": [],
@@ -377,7 +377,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_c77bd3e2ed8c980caa5d",
+    "id": "rk_a4c32c2fe55a6810df0e",
     "text": "What it says. Mesha attributes Israelite domination to Chemosh's anger and the recovery of territory to Chemosh's support. The text also recounts construction and military actions ([translated inscription, Livius](https://www.livius.org/sources/content/anet/320-the-stela-of-mesha/)).",
     "raw_text": "**What it says.** Mesha attributes Israelite domination to Chemosh's anger and the recovery of territory to Chemosh's support. The text also recounts construction and military actions ([translated inscription, Livius](https://www.livius.org/sources/content/anet/320-the-stela-of-mesha/)).",
     "provenance_type": "SOURCE",
@@ -386,7 +386,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "topics": [
       "Sources & Primary Texts",
       "1. Ancient Near Eastern Inscriptions",
-      "1.2 The Mesha Stele / Moabite Stone — c. 840 BCE"
+      "1.2 The Mesha Stele / Moabite Stone — ninth century BCE"
     ],
     "subtopics": [],
     "record_type": "OBSERVATION",
@@ -394,7 +394,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "position_status": null,
     "original_date": null,
     "source_file": "Sources_and_Primary_Texts.md",
-    "source_section": "Sources & Primary Texts > 1. Ancient Near Eastern Inscriptions > 1.2 The Mesha Stele / Moabite Stone — c. 840 BCE",
+    "source_section": "Sources & Primary Texts > 1. Ancient Near Eastern Inscriptions > 1.2 The Mesha Stele / Moabite Stone — ninth century BCE",
     "source_reference": "paragraph:13",
     "parent_id": null,
     "related_ids": [],
@@ -409,7 +409,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_e22393fdf60de41a3029",
+    "id": "rk_9857463f283c413089f2",
     "text": "Comparative interpretation.  The Mesha inscription and [2 Kings 3](https://bible.usccb.org/bible/2kings/3) both interpret conflict through divine action, from different perspectives. This is a thematic comparison, not evidence of identical theological systems, direct literary dependence or a universal regional practice.",
     "raw_text": "**Comparative interpretation.** ⟨INFERENCE⟩ The Mesha inscription and [2 Kings 3](https://bible.usccb.org/bible/2kings/3) both interpret conflict through divine action, from different perspectives. This is a thematic comparison, not evidence of identical theological systems, direct literary dependence or a universal regional practice.",
     "provenance_type": "CLAUDE",
@@ -418,7 +418,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "topics": [
       "Sources & Primary Texts",
       "1. Ancient Near Eastern Inscriptions",
-      "1.2 The Mesha Stele / Moabite Stone — c. 840 BCE"
+      "1.2 The Mesha Stele / Moabite Stone — ninth century BCE"
     ],
     "subtopics": [],
     "record_type": "OBSERVATION",
@@ -426,7 +426,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "position_status": null,
     "original_date": null,
     "source_file": "Sources_and_Primary_Texts.md",
-    "source_section": "Sources & Primary Texts > 1. Ancient Near Eastern Inscriptions > 1.2 The Mesha Stele / Moabite Stone — c. 840 BCE",
+    "source_section": "Sources & Primary Texts > 1. Ancient Near Eastern Inscriptions > 1.2 The Mesha Stele / Moabite Stone — ninth century BCE",
     "source_reference": "paragraph:14",
     "parent_id": null,
     "related_ids": [],
@@ -441,7 +441,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_fd0e7e3c4242b160dc24",
+    "id": "rk_41ff0dc5e98d54fdbd81",
     "text": "Further evidence. The inscription names Omri and Israel and refers to YHWH's vessels taken from Nebo. It is an early explicit extrabiblical witness to YHWH. Earlier Egyptian geographical lists contain Yhwʒ; the relationship to the deity's name requires interpretation ([Daniel E. Fleming, Yahweh before Israel, ch. 2, 2020](https://www.cambridge.org/core/books/abs/yahweh-before-israel/yhw-of-shasuland/119116DC7806AE299828B5D58EA06539)). The chapter summary, not the full monograph or original inscriptions, was consulted.",
     "raw_text": "**Further evidence.** The inscription names Omri and Israel and refers to YHWH's vessels taken from Nebo. It is an early explicit extrabiblical witness to YHWH. Earlier Egyptian geographical lists contain Yhwʒ; the relationship to the deity's name requires interpretation ([Daniel E. Fleming, *Yahweh before Israel*, ch. 2, 2020](https://www.cambridge.org/core/books/abs/yahweh-before-israel/yhw-of-shasuland/119116DC7806AE299828B5D58EA06539)). The chapter summary, not the full monograph or original inscriptions, was consulted.",
     "provenance_type": "CLAUDE",
@@ -450,7 +450,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "topics": [
       "Sources & Primary Texts",
       "1. Ancient Near Eastern Inscriptions",
-      "1.2 The Mesha Stele / Moabite Stone — c. 840 BCE"
+      "1.2 The Mesha Stele / Moabite Stone — ninth century BCE"
     ],
     "subtopics": [],
     "record_type": "OBSERVATION",
@@ -458,7 +458,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "position_status": null,
     "original_date": null,
     "source_file": "Sources_and_Primary_Texts.md",
-    "source_section": "Sources & Primary Texts > 1. Ancient Near Eastern Inscriptions > 1.2 The Mesha Stele / Moabite Stone — c. 840 BCE",
+    "source_section": "Sources & Primary Texts > 1. Ancient Near Eastern Inscriptions > 1.2 The Mesha Stele / Moabite Stone — ninth century BCE",
     "source_reference": "paragraph:15",
     "parent_id": null,
     "related_ids": [],
@@ -473,7 +473,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_bb6138d3c6f48ef1e93a",
+    "id": "rk_d81fb46bae4b53b6cc28",
     "text": "Historical relevance. The Mesha inscription and 2 Kings 3 describe conflict between Moab and Israel, though their details and outcomes differ. This convergence supports the broad historical setting; each account's claims and divine explanations require separate evaluation.",
     "raw_text": "**Historical relevance.** The Mesha inscription and 2 Kings 3 describe conflict between Moab and Israel, though their details and outcomes differ. This convergence supports the broad historical setting; each account's claims and divine explanations require separate evaluation.",
     "provenance_type": "CLAUDE",
@@ -482,7 +482,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "topics": [
       "Sources & Primary Texts",
       "1. Ancient Near Eastern Inscriptions",
-      "1.2 The Mesha Stele / Moabite Stone — c. 840 BCE"
+      "1.2 The Mesha Stele / Moabite Stone — ninth century BCE"
     ],
     "subtopics": [],
     "record_type": "OBSERVATION",
@@ -490,7 +490,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "position_status": null,
     "original_date": null,
     "source_file": "Sources_and_Primary_Texts.md",
-    "source_section": "Sources & Primary Texts > 1. Ancient Near Eastern Inscriptions > 1.2 The Mesha Stele / Moabite Stone — c. 840 BCE",
+    "source_section": "Sources & Primary Texts > 1. Ancient Near Eastern Inscriptions > 1.2 The Mesha Stele / Moabite Stone — ninth century BCE",
     "source_reference": "paragraph:16",
     "parent_id": null,
     "related_ids": [],
@@ -505,7 +505,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_de2b56eded3178262235",
+    "id": "rk_04d81bbf10a498ff8f93",
     "text": "→ [Full translation and commentary (Livius.org)](https://www.livius.org/sources/content/anet/320-the-stela-of-mesha/)",
     "raw_text": "→ [Full translation and commentary (Livius.org)](https://www.livius.org/sources/content/anet/320-the-stela-of-mesha/)",
     "provenance_type": "CLAUDE",
@@ -514,7 +514,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "topics": [
       "Sources & Primary Texts",
       "1. Ancient Near Eastern Inscriptions",
-      "1.2 The Mesha Stele / Moabite Stone — c. 840 BCE"
+      "1.2 The Mesha Stele / Moabite Stone — ninth century BCE"
     ],
     "subtopics": [],
     "record_type": "OBSERVATION",
@@ -522,7 +522,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "position_status": null,
     "original_date": null,
     "source_file": "Sources_and_Primary_Texts.md",
-    "source_section": "Sources & Primary Texts > 1. Ancient Near Eastern Inscriptions > 1.2 The Mesha Stele / Moabite Stone — c. 840 BCE",
+    "source_section": "Sources & Primary Texts > 1. Ancient Near Eastern Inscriptions > 1.2 The Mesha Stele / Moabite Stone — ninth century BCE",
     "source_reference": "paragraph:17",
     "parent_id": null,
     "related_ids": [],
@@ -697,9 +697,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_b7d303a02a7b04378341",
-    "text": "What it is. <cite index=\"57-1\">Three near-identical complete hexagonal clay prisms — the Taylor and Jerusalem Prisms (691 BC) and the ISAC prism (689 BC) — plus at least eight fragmentary prisms in the British Museum.</cite> The Chicago copy is in the Institute for the Study of Ancient Cultures.",
-    "raw_text": "**What it is.** <cite index=\"57-1\">Three near-identical complete hexagonal clay prisms — the Taylor and Jerusalem Prisms (691 BC) and the ISAC prism (689 BC) — plus at least eight fragmentary prisms in the British Museum.</cite> The Chicago copy is in the Institute for the Study of Ancient Cultures.",
+    "id": "rk_970c7351509d99b13fa0",
+    "text": "What it is. D. D. Luckenbill's edition of the Chicago prism, [The Annals of Sennacherib (Oriental Institute Publications 2, 1924), pp. 20–21](https://archive.org/details/oip2_20220624), lists the Taylor Prism, dated 691 BCE, and the Oriental Institute (Chicago) Prism, dated 689 BCE. The [Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism) dates its Jerusalem Prism (IMJ 71.72.249) to 691 BCE. Wikipedia's [article on Sennacherib's Annals](https://en.wikipedia.org/wiki/Sennacherib's_Annals) describes the three complete prisms as nearly identical and lists at least eight fragmentary prisms in the British Museum; those two points were not checked against a museum catalogue. The Chicago copy is in the Institute for the Study of Ancient Cultures.",
+    "raw_text": "**What it is.** D. D. Luckenbill's edition of the Chicago prism, [*The Annals of Sennacherib* (Oriental Institute Publications 2, 1924), pp. 20–21](https://archive.org/details/oip2_20220624), lists the Taylor Prism, dated 691 BCE, and the Oriental Institute (Chicago) Prism, dated 689 BCE. The [Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism) dates its Jerusalem Prism (IMJ 71.72.249) to 691 BCE. Wikipedia's [article on Sennacherib's Annals](https://en.wikipedia.org/wiki/Sennacherib's_Annals) describes the three complete prisms as nearly identical and lists at least eight fragmentary prisms in the British Museum; those two points were not checked against a museum catalogue. The Chicago copy is in the Institute for the Study of Ancient Cultures.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -729,9 +729,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_cca0c3b73343d9602446",
-    "text": "What it says. The Assyrian king's annals of the 701 BCE campaign describe captured cities and Hezekiah confined in Jerusalem. The prism does not explicitly describe a siege of Jerusalem or claim its capture ([Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism)).",
-    "raw_text": "**What it says.** The Assyrian king's annals of the 701 BCE campaign describe captured cities and Hezekiah confined in Jerusalem. The prism does not explicitly describe a siege of Jerusalem or claim its capture ([Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism)).",
+    "id": "rk_7e230dc8a09e3b113332",
+    "text": "What it says. The Assyrian king's annals of the 701 BCE campaign describe captured cities and Hezekiah confined in Jerusalem. The prism does not explicitly describe a siege of Jerusalem or claim its capture ([Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism)). Luckenbill's translation reads: \"Himself, like a caged bird I shut up in Jerusalem, his royal city. Earthworks I threw up against him,\" and his introduction calls the episode a siege (pp. 11–12). The two descriptions differ on whether to call it a siege. Neither has the prism claim that the city was taken.",
+    "raw_text": "**What it says.** The Assyrian king's annals of the 701 BCE campaign describe captured cities and Hezekiah confined in Jerusalem. The prism does not explicitly describe a siege of Jerusalem or claim its capture ([Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism)). Luckenbill's translation reads: \"Himself, like a caged bird I shut up in Jerusalem, his royal city. Earthworks I threw up against him,\" and his introduction calls the episode a siege (pp. 11–12). The two descriptions differ on whether to call it a siege. Neither has the prism claim that the city was taken.",
     "provenance_type": "SOURCE",
     "representation_type": "PARAPHRASE",
     "speaker": null,
@@ -761,9 +761,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_c344f71fae1fb223105f",
-    "text": "What makes it exceptional. <cite index=\"57-1\">It gives a different perspective on these events from the Books of Kings, and some passages in 2 Kings 18–19 agree with at least a few of the claims on the prism.</cite> The prism records tribute and confinement. [2 Kings 18](https://bible.usccb.org/bible/2kings/18) also reports tribute; [2 Kings 19](https://bible.usccb.org/bible/2kings/19) describes divine deliverance. The sources corroborate the campaign while differing in details and explanations.",
-    "raw_text": "**What makes it exceptional.** <cite index=\"57-1\">It gives a different perspective on these events from the Books of Kings, and some passages in 2 Kings 18–19 agree with at least a few of the claims on the prism.</cite> The prism records tribute and confinement. [2 Kings 18](https://bible.usccb.org/bible/2kings/18) also reports tribute; [2 Kings 19](https://bible.usccb.org/bible/2kings/19) describes divine deliverance. The sources corroborate the campaign while differing in details and explanations.",
+    "id": "rk_467a078391b2e125f39f",
+    "text": "What makes it exceptional. It gives the Assyrian side of a campaign that the [Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism) notes is also described in 2 Kings 18–19, Isaiah 36–37 and 2 Chronicles 32. The prism records tribute and confinement. [2 Kings 18](https://bible.usccb.org/bible/2kings/18) also reports tribute; [2 Kings 19](https://bible.usccb.org/bible/2kings/19) describes divine deliverance. The sources corroborate the campaign while differing in details and explanations.",
+    "raw_text": "**What makes it exceptional.** It gives the Assyrian side of a campaign that the [Israel Museum](https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism) notes is also described in 2 Kings 18–19, Isaiah 36–37 and 2 Chronicles 32. The prism records tribute and confinement. [2 Kings 18](https://bible.usccb.org/bible/2kings/18) also reports tribute; [2 Kings 19](https://bible.usccb.org/bible/2kings/19) describes divine deliverance. The sources corroborate the campaign while differing in details and explanations.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -825,9 +825,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_ce6ac0c8e54fb32ceb65",
-    "text": "→ [Translation (Livius.org)](https://www.livius.org/sources/content/anet/287-the-sennacherib-prism/) · [Background (Wikipedia)](https://en.wikipedia.org/wiki/Sennacherib's_Annals)",
-    "raw_text": "→ [Translation (Livius.org)](https://www.livius.org/sources/content/anet/287-the-sennacherib-prism/) · [Background (Wikipedia)](https://en.wikipedia.org/wiki/Sennacherib's_Annals)",
+    "id": "rk_46568508b9534bc16f70",
+    "text": "→ [Partial translation, col. ii 37–49 (Livius.org; the Judah passage is not included)](https://www.livius.org/sources/content/anet/287-the-sennacherib-prism/) · [Full 1924 edition and translation (Luckenbill, archive.org)](https://archive.org/details/oip2_20220624) · [Background (Wikipedia)](https://en.wikipedia.org/wiki/Sennacherib's_Annals)",
+    "raw_text": "→ [Partial translation, col. ii 37–49 (Livius.org; the Judah passage is not included)](https://www.livius.org/sources/content/anet/287-the-sennacherib-prism/) · [Full 1924 edition and translation (Luckenbill, archive.org)](https://archive.org/details/oip2_20220624) · [Background (Wikipedia)](https://en.wikipedia.org/wiki/Sennacherib's_Annals)",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -857,7 +857,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_37b4314778301d0fb711",
+    "id": "rk_c7898a89cd4a7af246d9",
     "text": "What it is. A digital library of Jewish texts, editions, translations and linked resources, including Torah, Talmud and commentary collections.",
     "raw_text": "**What it is.** A digital library of Jewish texts, editions, translations and linked resources, including Torah, Talmud and commentary collections.",
     "provenance_type": "CLAUDE",
@@ -866,7 +866,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "topics": [
       "Sources & Primary Texts",
       "2. Jewish Texts",
-      "2.1 Sefaria — the whole Jewish library, free"
+      "2.1 Sefaria — a free digital library of Jewish texts"
     ],
     "subtopics": [],
     "record_type": "OBSERVATION",
@@ -874,7 +874,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "position_status": null,
     "original_date": null,
     "source_file": "Sources_and_Primary_Texts.md",
-    "source_section": "Sources & Primary Texts > 2. Jewish Texts > 2.1 Sefaria — the whole Jewish library, free",
+    "source_section": "Sources & Primary Texts > 2. Jewish Texts > 2.1 Sefaria — a free digital library of Jewish texts",
     "source_reference": "paragraph:28",
     "parent_id": null,
     "related_ids": [],
@@ -889,7 +889,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_92c2cdb87f1af35d0ae6",
+    "id": "rk_82e3640542f7284fb458",
     "text": "How to use it. Check the displayed source and translation editions, available commentary and passage references. [Sefaria's help documentation](https://help.sefaria.org/hc/en-us/articles/18613903906716-How-to-Choose-Between-Bilingual-or-Monolingual-Views) explains that translations are not available for every text. Commentary coverage also varies.",
     "raw_text": "**How to use it.** Check the displayed source and translation editions, available commentary and passage references. [Sefaria's help documentation](https://help.sefaria.org/hc/en-us/articles/18613903906716-How-to-Choose-Between-Bilingual-or-Monolingual-Views) explains that translations are not available for every text. Commentary coverage also varies.",
     "provenance_type": "CLAUDE",
@@ -898,7 +898,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "topics": [
       "Sources & Primary Texts",
       "2. Jewish Texts",
-      "2.1 Sefaria — the whole Jewish library, free"
+      "2.1 Sefaria — a free digital library of Jewish texts"
     ],
     "subtopics": [],
     "record_type": "OBSERVATION",
@@ -906,7 +906,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "position_status": null,
     "original_date": null,
     "source_file": "Sources_and_Primary_Texts.md",
-    "source_section": "Sources & Primary Texts > 2. Jewish Texts > 2.1 Sefaria — the whole Jewish library, free",
+    "source_section": "Sources & Primary Texts > 2. Jewish Texts > 2.1 Sefaria — a free digital library of Jewish texts",
     "source_reference": "paragraph:29",
     "parent_id": null,
     "related_ids": [],
@@ -921,7 +921,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_d20960adbbff210215f2",
+    "id": "rk_7830f5e78a9d9f668ac3",
     "text": "Specific things to look up here:\nMakkot 23b — R. Simlai's enumeration of 613 commandments; compare subsequent enumeration traditions\nMakkot 24a — the gematria derivation (Torah = 611, plus two heard at Sinai)\nLeviticus 18 and 19 — compare Hebrew wording and interpretive classifications (Historical Framework §11)\nMaimonides, Sefer HaMitzvot — the enumeration and the fourteen governing principles",
     "raw_text": "**Specific things to look up here:**\n- *Makkot* 23b — R. Simlai's enumeration of 613 commandments; compare subsequent enumeration traditions\n- *Makkot* 24a — the gematria derivation (Torah = 611, plus two heard at Sinai)\n- Leviticus 18 and 19 — compare Hebrew wording and interpretive classifications (Historical Framework §11)\n- Maimonides, *Sefer HaMitzvot* — the enumeration and the fourteen governing principles",
     "provenance_type": "CLAUDE",
@@ -930,7 +930,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "topics": [
       "Sources & Primary Texts",
       "2. Jewish Texts",
-      "2.1 Sefaria — the whole Jewish library, free"
+      "2.1 Sefaria — a free digital library of Jewish texts"
     ],
     "subtopics": [],
     "record_type": "OBSERVATION",
@@ -938,7 +938,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "position_status": null,
     "original_date": null,
     "source_file": "Sources_and_Primary_Texts.md",
-    "source_section": "Sources & Primary Texts > 2. Jewish Texts > 2.1 Sefaria — the whole Jewish library, free",
+    "source_section": "Sources & Primary Texts > 2. Jewish Texts > 2.1 Sefaria — a free digital library of Jewish texts",
     "source_reference": "paragraph:30",
     "parent_id": null,
     "related_ids": [],
@@ -953,7 +953,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_58db1c992989f2e78a9f",
+    "id": "rk_502466a6aeb801c5e3a8",
     "text": "→ [Sefaria](https://www.sefaria.org/texts) · [Josephus on Sefaria](https://www.sefaria.org/The_Antiquities_of_the_Jews)",
     "raw_text": "→ [Sefaria](https://www.sefaria.org/texts) · [Josephus on Sefaria](https://www.sefaria.org/The_Antiquities_of_the_Jews)",
     "provenance_type": "CLAUDE",
@@ -962,7 +962,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "topics": [
       "Sources & Primary Texts",
       "2. Jewish Texts",
-      "2.1 Sefaria — the whole Jewish library, free"
+      "2.1 Sefaria — a free digital library of Jewish texts"
     ],
     "subtopics": [],
     "record_type": "OBSERVATION",
@@ -970,7 +970,7 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "position_status": null,
     "original_date": null,
     "source_file": "Sources_and_Primary_Texts.md",
-    "source_section": "Sources & Primary Texts > 2. Jewish Texts > 2.1 Sefaria — the whole Jewish library, free",
+    "source_section": "Sources & Primary Texts > 2. Jewish Texts > 2.1 Sefaria — a free digital library of Jewish texts",
     "source_reference": "paragraph:31",
     "parent_id": null,
     "related_ids": [],
@@ -1241,9 +1241,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_22fe13ce36ed28f7ffec",
-    "text": "The two works that matter. The Jewish War (c. 75 CE) and Antiquities of the Jews (c. 93 CE). <cite index=\"35-1\">Josephus published the Antiquities eighteen years after the War, in the thirteenth year of Domitian.</cite>",
-    "raw_text": "**The two works that matter.** *The Jewish War* (c. 75 CE) and *Antiquities of the Jews* (c. 93 CE). <cite index=\"35-1\">Josephus published the Antiquities eighteen years after the War, in the thirteenth year of Domitian.</cite>",
+    "id": "rk_4d83fdb47157315c4bbb",
+    "text": "The two works that matter. The Jewish War (c. 75 CE) and Antiquities of the Jews (c. 93 CE). At the close of the Antiquities (20.267), Josephus dates its completion to \"the thirteenth year of the reign of Cesar Domitian, … and the fifty sixth year of my own life\" ([Whiston translation](https://penelope.uchicago.edu/Josephus/ant-20.html)).",
+    "raw_text": "**The two works that matter.** *The Jewish War* (c. 75 CE) and *Antiquities of the Jews* (c. 93 CE). At the close of the *Antiquities* (20.267), Josephus dates its completion to \"the thirteenth year of the reign of Cesar Domitian, … and the fifty sixth year of my own life\" ([Whiston translation](https://penelope.uchicago.edu/Josephus/ant-20.html)).",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -2039,9 +2039,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_50d2d51ad51b9ba178a5",
-    "text": "Transmission comparison. Marijn van Putten's [2019 manuscript study](https://doi.org/10.1017/S0041977X19000338) identifies shared orthographic features of early manuscripts that support a common written ancestor for the Uthmanic textual tradition. This supports early codification, without establishing every detail of the traditional recension or eliminating variant readings. New Testament canon formation concerns which books a community recognized as scripture; it is a different question from standardizing the wording of a text. Compare dates, variants, transmission and canon boundaries separately. Major surviving hadith collections and sira works were compiled in the eighth and ninth centuries, drawing on earlier traditions of varying dates and transmission histories. Ibn Ishaq's original biography does not survive as a complete independent work: Ibn Hisham preserves its principal continuous recension, and other authors, including al-Tabari, preserve additional material ([Islam Museum, manuscript and transmission overview](https://www.islam.museum/en/work/sira-ibn-ishaq-ibn-hisham/)).",
-    "raw_text": "**Transmission comparison.** Marijn van Putten's [2019 manuscript study](https://doi.org/10.1017/S0041977X19000338) identifies shared orthographic features of early manuscripts that support a common written ancestor for the Uthmanic textual tradition. This supports early codification, without establishing every detail of the traditional recension or eliminating variant readings. New Testament canon formation concerns which books a community recognized as scripture; it is a different question from standardizing the wording of a text. Compare dates, variants, transmission and canon boundaries separately. Major surviving hadith collections and *sira* works were compiled in the eighth and ninth centuries, drawing on earlier traditions of varying dates and transmission histories. Ibn Ishaq's original biography does not survive as a complete independent work: Ibn Hisham preserves its principal continuous recension, and other authors, including al-Tabari, preserve additional material ([Islam Museum, manuscript and transmission overview](https://www.islam.museum/en/work/sira-ibn-ishaq-ibn-hisham/)).",
+    "id": "rk_174e97ecf1eac9a6d765",
+    "text": "Transmission comparison. Marijn van Putten's [2019 manuscript study](https://doi.org/10.1017/S0041977X19000338) identifies shared orthographic features of early manuscripts that support a common written ancestor for the Uthmanic textual tradition. This supports early codification, without establishing every detail of the traditional recension or eliminating variant readings. New Testament canon formation concerns which books a community recognized as scripture; it is a different question from standardizing the wording of a text. Compare dates, variants, transmission and canon boundaries separately. Major surviving hadith collections and sira works were compiled in the eighth and ninth centuries, drawing on earlier traditions of varying dates and transmission histories. Ibn Ishaq's original biography does not survive as a complete independent work: Ibn Hisham preserves its principal continuous recension, and other authors, including al-Tabari, preserve additional material ([Islam Museum, manuscript and transmission overview](https://www.islam.museum/en/work/sira-ibn-ishaq-ibn-hisham/)). That museum page labels itself a draft \"written with AI help\" and \"not yet read by a human editor,\" so it is a lead, not an authority. William Muir's [Life of Mahomet, vol. 1 (1858), introduction, pp. xc–xciii](https://archive.org/details/india.history.resource.110632) gives the same outline: Ibn Ishaq (d. AH 151) is not extant as a separate work, his materials are \"largely available in Ibn Hisham's biography,\" and al-Tabari quotes Ibn Ishaq for a story that Ibn Hisham omits. Muir's preface says he began the work at the urging of C. G. Pfander, whom he describes as a Christian apologist \"in the controversy with the Mahometans\"; his account is cited here only for the transmission outline. Modern specialist scholarship on the recensions was not reached.",
+    "raw_text": "**Transmission comparison.** Marijn van Putten's [2019 manuscript study](https://doi.org/10.1017/S0041977X19000338) identifies shared orthographic features of early manuscripts that support a common written ancestor for the Uthmanic textual tradition. This supports early codification, without establishing every detail of the traditional recension or eliminating variant readings. New Testament canon formation concerns which books a community recognized as scripture; it is a different question from standardizing the wording of a text. Compare dates, variants, transmission and canon boundaries separately. Major surviving hadith collections and *sira* works were compiled in the eighth and ninth centuries, drawing on earlier traditions of varying dates and transmission histories. Ibn Ishaq's original biography does not survive as a complete independent work: Ibn Hisham preserves its principal continuous recension, and other authors, including al-Tabari, preserve additional material ([Islam Museum, manuscript and transmission overview](https://www.islam.museum/en/work/sira-ibn-ishaq-ibn-hisham/)). That museum page labels itself a draft \"written with AI help\" and \"not yet read by a human editor,\" so it is a lead, not an authority. William Muir's [*Life of Mahomet*, vol. 1 (1858), introduction, pp. xc–xciii](https://archive.org/details/india.history.resource.110632) gives the same outline: Ibn Ishaq (d. AH 151) is not extant as a separate work, his materials are \"largely available in Ibn Hisham's biography,\" and al-Tabari quotes Ibn Ishaq for a story that Ibn Hisham omits. Muir's preface says he began the work at the urging of C. G. Pfander, whom he describes as a Christian apologist \"in the controversy with the Mahometans\"; his account is cited here only for the transmission outline. Modern specialist scholarship on the recensions was not reached.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",

@@ -1016,9 +1016,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_d95471876c6ba1988e71",
-    "text": "The Quadriga (fourfold sense). A dominant medieval Christian method, developed over centuries. <cite index=\"65-1\">Four layers: the literal or historical, the tropological or moral, the allegorical or doctrinal, and the anagogical or ultimate/eschatological.</cite> <cite index=\"63-1\">The allegorical layer includes typology — events, persons, or statements seen as prefiguring later ones.</cite> Origen elaborated a threefold scheme — literal, allegorical, and moral — rather than the later Quadriga itself; subsequent exegetes developed threefold and fourfold arrangements, with Bonaventure among the mature medieval systematizers (Deeana Copeland Klepper, “Theories of interpretation: the quadriga and its successors,” The New Cambridge History of the Bible, 2016). <cite index=\"65-1\">The later fourfold pattern was also grounded in associations Augustine and Gregory the Great made between faith, hope, love, and the meaning of the text.</cite>",
-    "raw_text": "**The Quadriga (fourfold sense).** A dominant medieval Christian method, developed over centuries. <cite index=\"65-1\">Four layers: the literal or historical, the tropological or moral, the allegorical or doctrinal, and the anagogical or ultimate/eschatological.</cite> <cite index=\"63-1\">The allegorical layer includes typology — events, persons, or statements seen as prefiguring later ones.</cite> Origen elaborated a threefold scheme — literal, allegorical, and moral — rather than the later Quadriga itself; subsequent exegetes developed threefold and fourfold arrangements, with Bonaventure among the mature medieval systematizers (Deeana Copeland Klepper, “Theories of interpretation: the quadriga and its successors,” *The New Cambridge History of the Bible*, 2016). <cite index=\"65-1\">The later fourfold pattern was also grounded in associations Augustine and Gregory the Great made between faith, hope, love, and the meaning of the text.</cite>",
+    "id": "rk_f9c6a88708029e58f7f2",
+    "text": "The Quadriga (fourfold sense). A dominant medieval Christian method, developed over centuries. Thomas Aquinas, [Summa Theologiae I, q. 1, a. 10](https://www.newadvent.org/summa/1001.htm#article10), names the four senses: \"historical or literal, allegorical, tropological or moral, and anagogical.\" He explains the three spiritual senses this way. The allegorical sense applies \"so far as the things of the Old Law signify the things of the New Law.\" The moral sense concerns what \"we ought to do.\" The anagogical sense concerns what relates to \"eternal glory.\" Origen elaborated a threefold scheme — literal, allegorical, and moral — rather than the later Quadriga itself; subsequent exegetes developed threefold and fourfold arrangements, with Bonaventure among the mature medieval systematizers (Deeana Copeland Klepper, “Theories of interpretation: the quadriga and its successors,” The New Cambridge History of the Bible, 2016). The schemes were not uniform: in the Summa article cited above, Aquinas also quotes a different fourfold division from Augustine, \"history, etiology, analogy and allegory.\"",
+    "raw_text": "**The Quadriga (fourfold sense).** A dominant medieval Christian method, developed over centuries. Thomas Aquinas, [*Summa Theologiae* I, q. 1, a. 10](https://www.newadvent.org/summa/1001.htm#article10), names the four senses: \"historical or literal, allegorical, tropological or moral, and anagogical.\" He explains the three spiritual senses this way. The allegorical sense applies \"so far as the things of the Old Law signify the things of the New Law.\" The moral sense concerns what \"we ought to do.\" The anagogical sense concerns what relates to \"eternal glory.\" Origen elaborated a threefold scheme — literal, allegorical, and moral — rather than the later Quadriga itself; subsequent exegetes developed threefold and fourfold arrangements, with Bonaventure among the mature medieval systematizers (Deeana Copeland Klepper, “Theories of interpretation: the quadriga and its successors,” *The New Cambridge History of the Bible*, 2016). The schemes were not uniform: in the *Summa* article cited above, Aquinas also quotes a different fourfold division from Augustine, \"history, etiology, analogy and allegory.\"",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1048,9 +1048,9 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_00d9cbdb5cc5f04e7aa9",
-    "text": "Note what defenders themselves emphasize: <cite index=\"68-1\">a proper understanding treats the literal sense as primary — the foundation and bedrock, since any hermeneutic that neglects grammar and history is immediately unmoored.</cite> That concession is useful to you. Even the tradition's advocates hold that allegory is supposed to be built on the literal sense, not a substitute for it when the literal sense becomes inconvenient.",
-    "raw_text": "Note what defenders themselves emphasize: <cite index=\"68-1\">a proper understanding treats the literal sense as primary — the foundation and bedrock, since any hermeneutic that neglects grammar and history is immediately unmoored.</cite> That concession is useful to you. Even the tradition's advocates hold that allegory is supposed to be *built on* the literal sense, not a substitute for it when the literal sense becomes inconvenient.",
+    "id": "rk_95648db8d3b3a33852ee",
+    "text": "Note what defenders themselves emphasize: Aquinas writes that the spiritual sense \"is based on the literal, and presupposes it,\" and that \"all the senses are founded on one — the literal — from which alone can any argument be drawn.\" That concession is useful to you. Even the tradition's advocates hold that allegory is supposed to be built on the literal sense, not a substitute for it when the literal sense becomes inconvenient.",
+    "raw_text": "Note what defenders themselves emphasize: Aquinas writes that the spiritual sense \"is based on the literal, and presupposes it,\" and that \"all the senses are founded on one — the literal — from which alone can any argument be drawn.\" That concession is useful to you. Even the tradition's advocates hold that allegory is supposed to be *built on* the literal sense, not a substitute for it when the literal sense becomes inconvenient.",
     "provenance_type": "CLAUDE",
     "representation_type": "SUMMARY",
     "speaker": "Claude",
@@ -1144,11 +1144,11 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "parser_version": "1.2.0"
   },
   {
-    "id": "rk_b1bdbc6ef5f7352628c4",
-    "text": "Sensus plenior. A fuller meaning intended by God that the human author did not know he was writing. <cite index=\"67-1\">Used when later scripture refers to earlier scripture in ways that do not simply repeat the literal or original sense — especially where New Testament authors read the Old Testament as fulfilled in Christ, on the claim that they interpreted correctly and never contradicted the original meaning.</cite> This is the framework covering Isaiah 7:14. The last clause is the load-bearing one and it is an assertion, not a finding.",
-    "raw_text": "**Sensus plenior.** A fuller meaning intended by God that the human author did not know he was writing. <cite index=\"67-1\">Used when later scripture refers to earlier scripture in ways that do not simply repeat the literal or original sense — especially where New Testament authors read the Old Testament as fulfilled in Christ, on the claim that they interpreted correctly and never contradicted the original meaning.</cite> This is the framework covering Isaiah 7:14. The last clause is the load-bearing one and it is an assertion, not a finding.",
+    "id": "rk_1cbebb82048d4bdcd986",
+    "text": "Sensus plenior. A fuller meaning intended by God that the human author did not know he was writing. The Pontifical Biblical Commission, The Interpretation of the Bible in the Church (1993, part II.B.3; [archive.org copy](https://archive.org/details/InterpretationOfTheBible)), defines it as \"a deeper meaning of the text, intended by God but not clearly expressed by the human author.\" Its first example is Matthew 1:23, which uses the Septuagint's parthenos (\"virgin\") for Isaiah 7:14. The Commission warns that without control \"by an explicit biblical text or by an authentic doctrinal tradition,\" an appeal to a fuller sense \"could lead to subjective interpretations.\" Its preface notes that the Commission \"is not an organ of the teaching office.\" This is the framework covering Isaiah 7:14.  The load-bearing step is the claim that God intended the later meaning; that is a theological assertion, not a historical finding.",
+    "raw_text": "**Sensus plenior.** A fuller meaning intended by God that the human author did not know he was writing. The Pontifical Biblical Commission, *The Interpretation of the Bible in the Church* (1993, part II.B.3; [archive.org copy](https://archive.org/details/InterpretationOfTheBible)), defines it as \"a deeper meaning of the text, intended by God but not clearly expressed by the human author.\" Its first example is Matthew 1:23, which uses the Septuagint's *parthenos* (\"virgin\") for Isaiah 7:14. The Commission warns that without control \"by an explicit biblical text or by an authentic doctrinal tradition,\" an appeal to a fuller sense \"could lead to subjective interpretations.\" Its preface notes that the Commission \"is not an organ of the teaching office.\" This is the framework covering Isaiah 7:14. ⟨INFERENCE⟩ The load-bearing step is the claim that God intended the later meaning; that is a theological assertion, not a historical finding.",
     "provenance_type": "CLAUDE",
-    "representation_type": "SUMMARY",
+    "representation_type": "INFERENCE",
     "speaker": "Claude",
     "topics": [
       "The Strongest Case",
@@ -1167,10 +1167,10 @@ window.RELIGION_KNOWLEDGE_RECORDS = (window.RELIGION_KNOWLEDGE_RECORDS || []).co
     "related_ids": [],
     "tags": [],
     "citation": null,
-    "attribution_confidence": "DOCUMENT_DEFAULT",
+    "attribution_confidence": "PROVEN",
     "attribution_evidence": {
-      "method": "document_provenance",
-      "value": "The Strongest Case provenance explicitly states: Written by Claude; rankings/judgments are Claude's where marked."
+      "method": "explicit_marker",
+      "value": "⟨INFERENCE⟩"
     },
     "review_required": false,
     "parser_version": "1.2.0"
