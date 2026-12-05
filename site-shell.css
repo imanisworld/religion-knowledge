@@ -523,7 +523,7 @@ body.rk-with-sitebar{
     border-radius:0;
     background:transparent;
   }
-  .rk-with-sitebar .rk-table.stack caption{padding:0 0 .7rem;border:0}
+  .rk-with-sitebar .rk-table.stack caption{display:block;box-sizing:border-box;width:100%;min-width:0;max-width:100%;padding:0 0 .7rem;border:0;white-space:normal;overflow-wrap:normal;word-break:normal}
   /* The sideways-scroll hint does not apply once the table stacks. */
   .rk-with-sitebar .table-hint{display:none}
   .rk-with-sitebar .rk-table.stack thead{
@@ -770,3 +770,15 @@ body.rk-reader-page{font-size:18px;line-height:1.65}
 .rk-bookmarks li{display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding:.4rem 0}
 .rk-bookmarks a{color:var(--accent);overflow-wrap:anywhere;min-width:0}
 .rk-bookmarks button{flex:none;min-height:var(--rk-control-height)}
+
+/* Shared exact-field comparisons, using existing mobile stacked rows. */
+.rk-with-sitebar .rk-evidence-comparison {max-width:100%}
+.rk-with-sitebar .rk-evidence-comparison td {overflow-wrap:anywhere}
+.rk-with-sitebar .rk-evidence-comparison td a:focus-visible {outline:2px solid var(--accent);outline-offset:2px}
+@media(min-width:641px){
+  .rk-with-sitebar .rk-evidence-comparison table {table-layout:fixed}
+  .rk-with-sitebar .rk-evidence-comparison th:first-child {width:19%}
+  .rk-with-sitebar .rk-evidence-comparison th:nth-child(2) {width:35%}
+  .rk-with-sitebar .rk-evidence-comparison th:nth-child(3),.rk-with-sitebar .rk-evidence-comparison th:nth-child(4) {width:23%}
+  .rk-with-sitebar .rk-evidence-comparison td:first-child {min-width:0}
+}

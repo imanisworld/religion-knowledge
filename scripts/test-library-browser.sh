@@ -14,7 +14,7 @@ import sys
 root=Path('dist/reader-site').resolve()
 tmp=Path(sys.argv[1])
 for p in root.iterdir():
-    if p.name not in ('master-notes.html','index.html','patterns-synthesis.html'):
+    if p.name not in ('master-notes.html','index.html','patterns-synthesis.html','illness-explanations.html'):
         (tmp/p.name).symlink_to(p)
 study=r'''<script>
 setTimeout(()=>{
@@ -55,6 +55,13 @@ setTimeout(()=>{
 pattern=r'''<script>
 setTimeout(()=>{
  try{
+  function checkCaption(block){
+  const caption=block.querySelector('caption');
+  const table=block.querySelector('table');
+  const rect=caption.getBoundingClientRect(), width=table.getBoundingClientRect().width;
+  const lineHeight=parseFloat(getComputedStyle(caption).lineHeight)||parseFloat(getComputedStyle(caption).fontSize)*1.7;
+  return innerWidth>640||(rect.width>=width*.85&&rect.height<=lineHeight*4+16&&rect.width>150);
+ }
   const select=document.querySelector('.rk-topic-pager select');
   if(!select)throw Error('Missing specialist selector');
   const stage=new URLSearchParams(location.search).get('stage');
@@ -68,12 +75,42 @@ setTimeout(()=>{
     if(!saved||document.querySelector('.rk-active-topic')?.id!==saved)throw Error('Specialist topic did not resume');
   }else if(stage==='explicit'){
     if(document.querySelector('.rk-active-topic')?.id!=='cause')throw Error('Explicit link lost precedence');
+  }else if(stage==='comparison'){
+    const block=document.querySelector('#pattern-comparison + p + .rk-table');
+    const rows=[...block.querySelectorAll('tbody tr')];
+    const visible=rows.filter(row=>!row.hidden&&row.getClientRects().length>0);
+    if(rows.length!==11||visible.length!==11||!checkCaption(block)||document.documentElement.scrollWidth>innerWidth+2)throw Error(JSON.stringify({rows:rows.length,visible:visible.length,caption:checkCaption(block),viewport:innerWidth}));
   }else throw Error('Unknown probe stage');
   document.body.dataset.librarySmoke='pass';
  }catch(e){document.body.dataset.librarySmoke='fail';document.body.dataset.libraryDetail=String(e)}
 },150);
 </script>'''
-for name,probe in [('master-notes.html',study),('index.html',home),('patterns-synthesis.html',pattern)]:
+illness=r'''<script>
+setTimeout(()=>{
+ try{
+  function checkCaption(block){
+  const caption=block.querySelector('caption');
+  const table=block.querySelector('table');
+  const rect=caption.getBoundingClientRect(), width=table.getBoundingClientRect().width;
+  const lineHeight=parseFloat(getComputedStyle(caption).lineHeight)||parseFloat(getComputedStyle(caption).fontSize)*1.7;
+  return innerWidth>640||(rect.width>=width*.85&&rect.height<=lineHeight*4+16&&rect.width>150);
+ }
+  const block=document.querySelector('[data-rk-evidence-comparison="illness-2"]');
+  const rows=[...block.querySelectorAll('tbody tr')];
+  const labels=['Text and setting','What the source says','What this establishes','What it does not establish'];
+  const correct=rows.length===6&&rows.every(row=>row.cells.length===4&&[...row.cells].every((cell,i)=>cell.dataset.label===labels[i]));
+  const visible=block.getClientRects().length>0&&!block.closest('[hidden]');
+  const fits=document.documentElement.scrollWidth<=innerWidth+2;
+  const stacked=innerWidth>640||getComputedStyle(rows[0]).display==='block';
+  const link=rows[0].querySelector('a');link.focus({preventScroll:true});
+  const focus=document.activeElement===link;
+  const caption=checkCaption(block);
+  if(!correct||!visible||!fits||!stacked||!focus||!caption)throw Error(JSON.stringify({correct,visible,fits,stacked,focus,caption,viewport:innerWidth}));
+  document.body.dataset.librarySmoke='pass';
+ }catch(e){document.body.dataset.librarySmoke='fail';document.body.dataset.libraryDetail=String(e)}
+},150);
+</script>'''
+for name,probe in [('master-notes.html',study),('index.html',home),('patterns-synthesis.html',pattern),('illness-explanations.html',illness)]:
     text=(root/name).read_text(encoding='utf8')
     assert text.count('</body>')==1
     (tmp/name).write_text(text.replace('</body>',probe+'</body>'),encoding='utf8')
@@ -111,4 +148,6 @@ for size in 1280,800 390,844; do
   run_page "$size" choose-topic 'patterns-synthesis.html?stage=select'
   run_page "$size" resume-topic 'patterns-synthesis.html?stage=resume'
   run_page "$size" explicit-link 'patterns-synthesis.html?stage=explicit#cause'
+  run_page "$size" synthesis-comparison 'patterns-synthesis.html?stage=comparison#pattern-comparison'
+  run_page "$size" evidence-comparison 'illness-explanations.html#illness-2'
 done
