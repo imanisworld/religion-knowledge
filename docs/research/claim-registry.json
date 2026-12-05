@@ -10309,5 +10309,85 @@
         }
       ]
     }
+  },
+  {
+    "claim_id": "OS-QUADRIGA-001",
+    "claim_text": "Aquinas (Summa Theologiae I q.1 a.10) names four senses of Scripture — historical or literal, allegorical, tropological or moral, anagogical — and holds that all are founded on the literal, from which alone argument can be drawn.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Thomas Aquinas, Summa Theologiae I, q. 1, a. 10 (Fathers of the English Dominican Province translation, New Advent)",
+        "locator": "https://www.newadvent.org/summa/1001.htm#article10"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "One thirteenth-century systematizer; the scheme varied by period and author (Aquinas himself cites Augustine's different fourfold division).",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "other-side.html",
+        "anchor": "#s2-2"
+      }
+    ],
+    "notes": "English translation; Latin not collated.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Aquinas's statement of the four senses and their foundation",
+      "limitations": "Translation; one author.",
+      "competing_views": "Klepper (2016) traces threefold and fourfold schemes from Origen onward; full chapter not read.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Article 10: objections, corpus, reply to objection 1"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "OS-PLENIOR-001",
+    "claim_text": "The Pontifical Biblical Commission's 1993 document defines the sensus plenior as a deeper meaning intended by God but not clearly expressed by the human author, cites Matthew 1:23's use of Isaiah 7:14 as an example, and warns that without biblical or doctrinal control it can lead to subjective interpretations.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Pontifical Biblical Commission, The Interpretation of the Bible in the Church (1993), II.B.3, and preface (archive.org copy)",
+        "locator": "https://archive.org/details/InterpretationOfTheBible"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "The Commission's preface states it is not an organ of the teaching office; its definition is one Catholic scholarly statement, not a universal Christian position.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "other-side.html",
+        "anchor": "#s2-2"
+      }
+    ],
+    "notes": "archive.org OCR of a published English text; Vatican site not reachable from this environment.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Definition, example and caution in II.B.3",
+      "limitations": "OCR copy; one institutional statement.",
+      "competing_views": "Protestant and critical discussions of sensus plenior (e.g., R. E. Brown 1955) not read.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "II.B.3 The Fuller Sense; preface"
+        }
+      ]
+    }
   }
 ]
