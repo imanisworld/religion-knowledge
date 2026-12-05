@@ -223,9 +223,10 @@ Remaining work (not yet corrected or certified):
   - O4 (PR #324): §14.5 resurrection audited (Overstated; minimal-facts list corrected from Habermas 2012). **Open:** Habermas–Licona 2004 and Wright 2003 not re-read. Chunk headroom is about 61 KB, roughly three more audits; **the chunk split is now close to blocking.**
   - O5 (PR #324): §15.1 law codes audited (Overstated; Lev 12 numbers corrected; Deut 22:21 moral rationale). **Open:** secondary literature on the Deut 22:28 rape-vs-seduction reading. Chunk headroom is about 45 KB (~2 audits).
   - O6 (PR #324): §15.3 1 Cor 14:34–35 audited (Overstated; interpolation dispute recorded). **Open:** NA28 apparatus, Fee, full Payne/Niccum. **BLOCKER:** field-guide chunk headroom is about 29 KB. Field Guide audits are paused until `records.field-guide.js` is split (owner/#281).
+  - N4 (PR #324): the N2 "Merkle STR 13.1" item is closed. The author is Daniel Wayne Roberts (Merkle is the editor); a note was added in §9.5.4. **Open:** Roberts' camp label; Schemm's *JBMW* locator.
   - **Handoff (5 Dec 2026, end of session):**
     - Branch `claude/research-queue-20261205`, draft PR #324 to dev, stacked on frozen #313 (e847309).
-    - Batches done: S2a, S2b, S3, T1, N1, N2, N3, O1, O2, O3, O4, O5, O6. Registry 276→318. Memos are in `docs/research/*-20261205.md`.
+    - Batches done: S2a, S2b, S3, T1, N1, N2, N3, O1, O2, O3, O4, O5, O6, N4. Registry 276→319. Memos are in `docs/research/*-20261205.md`.
     - Next: Observations §15.2, §15.4–17 (blocked until the field-guide chunk is split); other documents are not chunk-limited; about 57 sections still have no audit block.
     - Field-guide record chunk headroom is about 29 KB (Field Guide audits paused); split the chunk before many more audits.
     - PR-body governance race: one stale red Claim Registry run per push is expected (see PR comments); the latest `edited` run is the authoritative one.

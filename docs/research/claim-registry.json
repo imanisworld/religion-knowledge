@@ -11632,5 +11632,46 @@
         }
       ]
     }
+  },
+  {
+    "claim_id": "SN-GAL328ROB-001",
+    "claim_text": "The Southeastern Theological Review 13.1 article 'Male and Female in Galatians 3:28' cited in Study Notes §9.5.4 is by Daniel Wayne Roberts (STR 13.1, Spring 2022, 1-23), not Benjamin L. Merkle; it argues that Gal 3:28 quotes Gen 1:27 and that Paul did not mean to erase gender distinction but to speak of unity in Christ.",
+    "claim_type": "direct_textual",
+    "status": "verified",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Daniel Wayne Roberts, 'Male and Female in Galatians 3:28: A Short Biblical Theology of Unity', Southeastern Theological Review 13.1 (Spring 2022): 1-23, full issue PDF at sebts.edu",
+        "locator": "contents page; abstract; pp. 2-3, 12",
+        "stance": "context"
+      }
+    ],
+    "counterargument": "The paraphrase fits Roberts's argument; the [EVANGELICAL, COMPLEMENTARIAN] camp label is not established for him (affiliation given as Cameron Avenue Church of Christ).",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s9-5-4"
+      }
+    ],
+    "notes": "Closes the N2 open item on 'Merkle STR 13.1': misattribution. Merkle is the journal editor; the PDF file name carries his name. Schemm JBMW locator still open. Recorded as a dated source-check note in the §9.5.4 audit; original wording preserved.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Full article in the issue PDF",
+      "limitations": "Author's camp identification not established.",
+      "competing_views": "Not applicable (attribution check).",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "Contents page, byline, abstract, argument"
+        }
+      ]
+    }
   }
 ]
