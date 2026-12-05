@@ -10717,5 +10717,110 @@
         }
       ]
     }
+  },
+  {
+    "claim_id": "SN-FUGITIVE-001",
+    "claim_text": "Deuteronomy 23:15-16 forbids handing an escaped slave back to his master, whereas the Laws of Hammurabi make harbouring a fugitive palace slave a capital offence (§16) and reward a captor who returns a fugitive slave (§17).",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Deuteronomy 23:15-16, ESV (BibleGateway)",
+        "locator": "vv. 15-16 and note a"
+      },
+      {
+        "source": "Laws of Hammurabi, trans. C. H. W. Johns, The Oldest Code of Laws in the World (T. & T. Clark, 1903), archive.org oldestcodeoflaws00hammiala",
+        "locator": "§§15-20"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "TheTorah.com, \"The Commandment Not to Return a Runaway Slave to His Master\"",
+        "locator": "https://www.thetorah.com/article/the-commandment-not-to-return-a-runaway-slave-to-his-master",
+        "stance": "supports"
+      }
+    ],
+    "counterargument": "Whether Deut 23:15-16 concerns only foreign slaves fleeing into Israel or also Israelite slaves is debated; the 'unique among ANE laws' claim depends on a survey of treaties and law collections not reviewed here.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s9-6-6"
+      }
+    ],
+    "notes": "Study Notes N1. Quotation corrected from 'hand over' to the ESV's 'give up' and attributed; original preserved in the N1 memo. TheTorah.com host not reachable from this environment.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "ESV text and Hammurabi §§15-20",
+      "limitations": "1903 translation; no modern edition (e.g., Roth) checked. The uniqueness claim is not verified.",
+      "competing_views": "Scope of the Deuteronomic law not adjudicated.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Deut 23:15-16 ESV"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "§§15-20"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "not_accessed",
+          "supports_claim": false,
+          "checked_scope": "Host not reachable"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SN-CENTRAL-001",
+    "claim_text": "Kings makes cult centralization a major evaluative theme and portrays Hezekiah and Josiah as centralizing reformers.",
+    "claim_type": "scholarly_consensus",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Matthieu Richelle, \"Cult Centralization in the Books of Kings,\" in The Oxford Handbook of the Books of Kings, ed. Steven L. McKenzie and Matthieu Richelle (Oxford, 2024), 311-325, doi:10.1093/oxfordhb/9780197610374.013.22",
+        "locator": "chapter abstract",
+        "stance": "supports"
+      }
+    ],
+    "counterargument": "Whether the Hezekiah and Josiah reforms are historical is debated (the abstract itself frames this as an open question).",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s9-6-2"
+      }
+    ],
+    "notes": "Study Notes N1. Citation now names author and volume.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Abstract",
+      "limitations": "Chapter body paywalled.",
+      "competing_views": "Historicity debate noted, not adjudicated.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "abstract",
+          "supports_claim": true,
+          "checked_scope": "Abstract: centralization theme; Hezekiah and Josiah reforms"
+        }
+      ]
+    }
   }
 ]
