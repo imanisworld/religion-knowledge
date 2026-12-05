@@ -9625,7 +9625,7 @@
     "public_locations": [
       {
         "file": "history.html",
-        "anchor": "#s10"
+        "anchor": "#s9"
       }
     ],
     "notes": "English translations read; Latin and Greek texts and other witnesses (Rufinus, Eunapius, Aphthonius) not checked; Vestrheim full article not read.",
@@ -9683,7 +9683,7 @@
     "public_locations": [
       {
         "file": "history.html",
-        "anchor": "#s10"
+        "anchor": "#s9"
       }
     ],
     "notes": "Online transcription of the MGH text; manuscript tradition and dating of individual lists not checked.",
@@ -9878,6 +9878,301 @@
           "access": "passage",
           "supports_claim": true,
           "checked_scope": "Preface section on gender language, including the Leviticus and Deuteronomy example"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-PARALLEL-001",
+    "claim_text": "Second-century Christian writers Justin Martyr and Tertullian described resemblances between Christian practice or claims and the cults of Bacchus and Mithras, and attributed them to demonic imitation.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Justin Martyr, First Apology 21, 54, 66 (ANF translation)",
+        "locator": "https://www.newadvent.org/fathers/0126.htm"
+      },
+      {
+        "source": "Justin Martyr, Dialogue with Trypho 70 (ANF translation)",
+        "locator": "https://www.newadvent.org/fathers/01286.htm"
+      },
+      {
+        "source": "Tertullian, Prescription against Heretics 40 (ANF translation)",
+        "locator": "https://www.newadvent.org/fathers/0311.htm"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "These are hostile outsider descriptions, not Mithraic sources; they establish that the comparison is ancient, not the direction of any influence.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s9"
+      }
+    ],
+    "notes": "English translations only; Greek and Latin not collated. Specialist scholarship on Mithraic chronology not read.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Ancient Christian testimony about pagan parallels",
+      "limitations": "Translations; outsider testimony; no Mithraic texts or archaeology reviewed.",
+      "competing_views": "Borrowing, independent development and shared-milieu explanations not adjudicated.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "First Apology chs. 21, 54, 66"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Dialogue ch. 70"
+        },
+        {
+          "kind": "primary",
+          "index": 2,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Prescription ch. 40"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-PARALLEL-002",
+    "claim_text": "Euripides' Bacchae presents Dionysus as son of Zeus born of Semele, and the Vishnu Purana (Wilson trans.) presents Krishna as the eighth child of the married couple Devaki and Vasudeva, born at midnight after Kamsa killed her six earlier sons.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Euripides, Bacchae 1–3, T. A. Buckley translation (1850), Perseus",
+        "locator": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0092%3Acard%3D1"
+      },
+      {
+        "source": "Vishnu Purana, trans. H. H. Wilson, ed. F. Hall, vol. 4 (1868), Book IV ch. 15, Book V chs. 1, 3, pp. 110, 248–249, 269",
+        "locator": "https://archive.org/details/in.gov.ignca.9110"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Narrative content only; the dating of the Puranic text and the inference that neither is a virginal conception are not themselves source claims.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s9"
+      }
+    ],
+    "notes": "Archive.org OCR text of the 1868 edition; Sanskrit not consulted; Puranic dating not checked.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Birth narratives of Dionysus and Krishna in two primary texts",
+      "limitations": "Translations; OCR; no dating or transmission analysis.",
+      "competing_views": "Comparative-mythology arguments about Christian dependence not read.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Bacchae prologue"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Vishnu Purana IV.15, V.1, V.3 passages"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-CONFLICT-001",
+    "claim_text": "Draper's History of the Conflict between Religion and Science (preface Dec 1873) framed the history of science as a conflict of two powers; White's History of the Warfare of Science with Theology (introduction 1894–1895) explicitly reframed it as science against dogmatic theology rather than religion.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "J. W. Draper, History of the Conflict between Religion and Science, preface (Project Gutenberg #1185)",
+        "locator": "https://www.gutenberg.org/ebooks/1185"
+      },
+      {
+        "source": "A. D. White, History of the Warfare of Science with Theology in Christendom, introduction (Project Gutenberg #505)",
+        "locator": "https://www.gutenberg.org/ebooks/505"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Shows the framing's nineteenth-century sources and their disagreement; does not evaluate the historical accuracy of either book.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s9"
+      }
+    ],
+    "notes": "Gutenberg e-texts; first-edition pagination not checked. Historiographical assessments (BJHS Themes 2024 etc.) not read in full.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Statements of thesis in two nineteenth-century books",
+      "limitations": "Prefatory statements only; the books' case studies not checked.",
+      "competing_views": "Historians' critiques of the conflict thesis not read in full.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Draper preface"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "White introduction"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-ABOLITION-002",
+    "claim_text": "In the appendix to his 1845 Narrative, Frederick Douglass distinguished 'the Christianity of this land' from 'the Christianity of Christ', condemning slaveholding Christianity while affirming the latter.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Frederick Douglass, Narrative of the Life of Frederick Douglass, Appendix, dated Lynn, Mass., 28 April 1845 (Project Gutenberg #23)",
+        "locator": "https://www.gutenberg.org/ebooks/23"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "One author's statement; not a representative sample of Black abolitionist religious views.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s10"
+      }
+    ],
+    "notes": "Gutenberg e-text; first-edition comparison not made.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Douglass's stated religious distinction",
+      "limitations": "Single author.",
+      "competing_views": "Other Black abolitionist and non-religious arguments not surveyed here.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Appendix opening paragraphs"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-CLERMONT-001",
+    "claim_text": "Urban II's 1095 Clermont speech survives in differing later chronicle versions; Fulcher's version stresses aid to eastern Christians and remission of sins, Robert the Monk's stresses the Holy Sepulchre and taking the land.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Internet Medieval Sourcebook, Urban II: Speech at Council of Clermont, 1095, Six Versions (Fulcher after Thatcher; Robert the Monk after Munro)",
+        "locator": "https://sourcebooks.fordham.edu/source/urban2-5vers.asp"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Chronicle reconstructions, not a transcript; editorial dating of Robert is the Sourcebook editor's estimate.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s10"
+      }
+    ],
+    "notes": "Sourcebook adaptations of older translations; Latin not collated.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Content of two speech versions",
+      "limitations": "Adapted translations; later reconstructions.",
+      "competing_views": "Modern assessments of crusader motivation not read.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Fulcher and Robert versions with editor's notes"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "HF-GENDERSRC-001",
+    "claim_text": "Paula's life is narrated in Jerome's memorial Letter 108; the Passion of Perpetua frames a first-person section the narrator attributes to Perpetua's own hand, which ends inviting another to write the rest.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Jerome, Letter 108 to Eustochium (NPNF2 vol. 6)",
+        "locator": "https://www.newadvent.org/fathers/3001108.htm"
+      },
+      {
+        "source": "Passion of Perpetua and Felicitas (ANF vol. 3)",
+        "locator": "https://www.newadvent.org/fathers/0324.htm"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Illustrates mediation in two cases; no representative sample or causal estimate of preservation bias.",
+    "last_verified": "2026-12-04",
+    "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "history.html",
+        "anchor": "#s12"
+      }
+    ],
+    "notes": "English translations; authenticity of Perpetua's section not reviewed; other sources on Paula not surveyed.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Narrative framing of two sources about women",
+      "limitations": "Two cases; translations.",
+      "competing_views": "Scholarship on Perpetua's authorship not read.",
+      "reviewer": "AI-assisted bounded source check 2026-12-04; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Letter 108 heading"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Passion chs. 1–5 framing"
         }
       ]
     }

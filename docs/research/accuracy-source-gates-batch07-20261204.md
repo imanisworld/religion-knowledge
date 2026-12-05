@@ -19,3 +19,8 @@ Mithras/Dionysus/Krishna parallels; gender-evidence conclusion (L475, no represe
 ## Validation
 
 Regenerated `history.html` and the normalized history records; `validate-claim-registry`, `validate-evidence-delta`, `validate:reader-sync`, registry carry-forward (276 → 283, no existing entry changed) and `node --test` 161/161 passed locally after rebuilding `dist/`. Exact-head CI pending. No production promotion.
+
+## Correction (batch 08, 4 Dec 2026)
+
+The gate table above calls the Library and Christmas paragraphs "§10". They are in `Historical_Framework.md` §9 ("Common skeptical claims"); only the Fourth Crusade paragraph is in §10. The public anchors for HF-SERAPEUM-002 and HF-XMAS-002 were corrected from `history.html#s10` to `#s9` on PR #313 before merge. The table above is kept as originally written.
+
