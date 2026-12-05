@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { pages } from '../scripts/library-collections.mjs';
 
 const html = readFileSync('illness-explanations.html', 'utf8');
 const source = readFileSync('research/illness-explanations/index.md', 'utf8');
@@ -38,7 +39,8 @@ test('illness module is registered in library, build, and Search', () => {
   assert.equal(links.length, 9);
   assert.ok(links.every(x => x.url.startsWith('illness-explanations.html#illness-')));
   const siteScript = readFileSync('scripts/build-reader-site.mjs', 'utf8');
-  assert.ok(siteScript.includes("'illness-explanations.html'"));
+  assert.ok(pages.some(p=>p.href==='illness-explanations.html' && p.searchKey==='Illness Explanations' && !p.generated));
+  assert.ok(readFileSync('dist/reader-site/illness-explanations.html','utf8').includes('id="illness-2"'));
   // Public HTML is retained, while internal source-control files are intentionally absent.
   assert.ok(!siteScript.includes("'research/illness-explanations'"));
   assert.ok(!readFileSync('scripts/build-reader-site.mjs','utf8').includes("copyDirectory("));
