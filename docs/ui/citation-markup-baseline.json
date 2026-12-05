@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "baselineRevision": "ee01f5eab8ed26d202aafafcf1c2423f9d06d679",
+  "reason": "Exact existing leaks only; remove corresponding entries with verified source corrections. Production requires zero.",
+  "allowances": []
+}
