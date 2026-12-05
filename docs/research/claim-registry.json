@@ -10736,8 +10736,8 @@
     ],
     "secondary_sources": [
       {
-        "citation": "TheTorah.com, \"The Commandment Not to Return a Runaway Slave to His Master\"",
-        "locator": "https://www.thetorah.com/article/the-commandment-not-to-return-a-runaway-slave-to-his-master",
+        "citation": "Yitzhak Y. Melamed, \"The Commandment Not to Return a Runaway Slave to His Master,\" TheTorah.com (23 Aug 2023)",
+        "locator": "https://www.thetorah.com/article/the-commandment-not-to-return-a-runaway-slave-to-his-master (subtitle; quotation of Tigay, Deuteronomy, 215; notes on LH §§15-20, LI §§12-13, LE §50)",
         "stance": "supports"
       }
     ],
@@ -10750,11 +10750,11 @@
         "anchor": "#s9-6-6"
       }
     ],
-    "notes": "Study Notes N1. Quotation corrected from 'hand over' to the ESV's 'give up' and attributed; original preserved in the N1 memo. TheTorah.com host not reachable from this environment.",
+    "notes": "Study Notes N1/N3. Quotation corrected to ESV 'give up'. Uniqueness now documented via Melamed quoting Tigay (N3, after host access was added).",
     "evidence_review": {
       "attribution": "source_report",
       "scope": "ESV text and Hammurabi §§15-20",
-      "limitations": "1903 translation; no modern edition (e.g., Roth) checked. The uniqueness claim is not verified.",
+      "limitations": "1903 Hammurabi translation; Tigay and other law collections known only through Melamed's quotation and notes.",
       "competing_views": "Scope of the Deuteronomic law not adjudicated.",
       "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
       "sources": [
@@ -10775,9 +10775,9 @@
         {
           "kind": "secondary",
           "index": 0,
-          "access": "not_accessed",
-          "supports_claim": false,
-          "checked_scope": "Host not reachable"
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "Article text and notes; Tigay quotation"
         }
       ]
     }
@@ -10924,6 +10924,206 @@
           "access": "catalogue",
           "supports_claim": true,
           "checked_scope": "Title, author, publisher, year"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SN-GAL328ORIGIN-001",
+    "claim_text": "Tolmie's 2014 survey describes the pre-Pauline baptismal formula as the scholarly consensus for Galatians 3:28 in 1990-2014, challenged by a small number of studies including Troy W. Martin (2003) and Bernard C. Lategan (2012), who proposes that Paul formulated the statement himself.",
+    "claim_type": "scholarly_consensus",
+    "status": "verified",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "D. Francois Tolmie, \"Tendencies in the interpretation of Galatians 3:28 since 1990,\" Acta Theologica (2014), doi:10.4314/actat.v33i2s.6",
+        "locator": "§3 (origin of the verse)",
+        "stance": "supports"
+      }
+    ],
+    "counterargument": "Martin links the antitheses to circumcision in the Galatian situation; Lategan argues a pre-Pauline formula would undercut the statement's novelty.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s9-5-4"
+      }
+    ],
+    "notes": "Study Notes N3. Crossref lists vol. 33 issue 2s; the SciELO page header shows 'Acta theol. 34'. Volume numbering not reconciled.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Tolmie §3",
+      "limitations": "Martin and Lategan not read directly.",
+      "competing_views": "Recorded from Tolmie's survey.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "§3 text"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SN-JOHNCOMM-001",
+    "claim_text": "Reinhartz describes becoming less convinced by Martyn's expulsion hypothesis on historical, literary and ethical grounds; de Boer accepts Martyn's argument on John 9:22; Cirafesi reads John's aposynagogos passages through expulsions from public assemblies.",
+    "claim_type": "scholarly_consensus",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Adele Reinhartz, \"Reflections on My Journey with John,\" Ancient Jew Review (24 Feb 2018)",
+        "locator": "https://www.ancientjewreview.com/read/2018/2/24/reflections-on-my-journey-with-john-a-retrospective-from-adele-reinhartz",
+        "stance": "supports"
+      },
+      {
+        "citation": "Martinus C. de Boer, \"Expulsion from the Synagogue: J. L. Martyn's History and Theology in the Fourth Gospel Revisited,\" NTS 66 (2020): 367-391, doi:10.1017/S0028688519000535",
+        "locator": "abstract",
+        "stance": "supports"
+      },
+      {
+        "citation": "Wally V. Cirafesi, \"Rethinking John and 'the Synagogue' in Light of Expulsion from Public Assemblies in Antiquity,\" JBL 142.4 (2023): 677-697, doi:10.15699/jbl.1424.2023.7",
+        "locator": "abstract (Crossref)",
+        "stance": "supports"
+      }
+    ],
+    "counterargument": "Martyn's reconstruction retains defenders; this entry records positions, not which is right.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s8"
+      }
+    ],
+    "notes": "Study Notes N3: each source checked against the corrected reading of the John community audit; all support it.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Reinhartz retrospective; de Boer and Cirafesi abstracts",
+      "limitations": "Full articles by de Boer and Cirafesi not read.",
+      "competing_views": "Three positions recorded.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "Retrospective text on Martyn and her critique"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "abstract",
+          "supports_claim": true,
+          "checked_scope": "Abstract"
+        },
+        {
+          "kind": "secondary",
+          "index": 2,
+          "access": "abstract",
+          "supports_claim": true,
+          "checked_scope": "Abstract"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SN-READORDER-001",
+    "claim_text": "Paul's letters precede the canonical Gospels in the usual composition chronology (oldest, 1 Thessalonians, c. 50 CE; Gospels some 20-30 years later).",
+    "claim_type": "historical_date_event",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Dale Martin, Yale RLST 152, Introduction to New Testament History and Literature, Lecture 2 transcript",
+        "locator": "https://openmedia.yale.edu/projects/iphone/departments/rlst/rlst152/transcript02.html",
+        "stance": "supports"
+      },
+      {
+        "citation": "BYU Religious Studies Center, \"The Canonization of the New Testament\"",
+        "locator": "https://rsc.byu.edu/vol-24-no-1-2023/canonization-new-testament (writing began 'about twenty years after Jesus's death')",
+        "stance": "context"
+      }
+    ],
+    "counterargument": "Dates are scholarly estimates; a minority argues for earlier Gospel dates.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s7"
+      }
+    ],
+    "notes": "Study Notes N3. Martin: 'the gospels are actually all written after the letters of Paul were written by 20 or 30 years'; 1 Thessalonians 'dated to around the year 50'. The BYU chapter gives the start of Christian writing but no letter/Gospel ordering in the passage read.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Lecture transcript; canonization chapter opening sections",
+      "limitations": "Educational summaries, not dating studies.",
+      "competing_views": "Early-Gospel-dating minority not reviewed.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "Lecture transcript, passage on oldest writings"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": false,
+          "checked_scope": "Opening sections; supports early start of Christian writing only"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SN-KINGAMOS-001",
+    "claim_text": "The Stanford King Institute records that King used Amos's 'justice will roll down like waters' at his June 1963 Detroit Freedom Rally address at Cobo Hall, before the March on Washington.",
+    "claim_type": "historical_date_event",
+    "status": "verified",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Martin Luther King, Jr. Research and Education Institute, Stanford, \"I Have a Dream\"",
+        "locator": "https://kinginstitute.stanford.edu/i-have-dream (paragraph on the Detroit Freedom Rally, citing King, Address at Freedom Rally, 72)",
+        "stance": "supports"
+      }
+    ],
+    "counterargument": "None on the documentary point.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s3-4"
+      }
+    ],
+    "notes": "Study Notes N3. Supports the existing Amos audit's statement that the Institute discusses the Amos language in King's earlier 1963 address.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Institute encyclopedia entry",
+      "limitations": "Speech transcripts not read.",
+      "competing_views": "None.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "Entry text"
         }
       ]
     }
