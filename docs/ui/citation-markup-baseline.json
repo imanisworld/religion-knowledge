@@ -4,46 +4,6 @@
   "reason": "Exact existing leaks only; remove corresponding entries with verified source corrections. Production requires zero.",
   "allowances": [
     {
-      "file": "Sources_and_Primary_Texts.md",
-      "fingerprint": "1257ae9f6dcdb5b8d783101295dece2c9dd8c4397bd8f19d79912c3e48adbb20",
-      "count": 1
-    },
-    {
-      "file": "Sources_and_Primary_Texts.md",
-      "fingerprint": "ba8c1239c39665e4015583eb14caeb28c5c3004f36be0b4d11353974dfe99829",
-      "count": 1
-    },
-    {
-      "file": "Sources_and_Primary_Texts.md",
-      "fingerprint": "977ea616f9bec5d5fd9c15e1d3376bce0ebd4ddaef0c59732c4e9faeb0e2cbdd",
-      "count": 1
-    },
-    {
-      "file": "Sources_and_Primary_Texts.md",
-      "fingerprint": "6a72afc893fecb3f682cdf83d0812f97eab983900df9699c86ea243958cc7931",
-      "count": 1
-    },
-    {
-      "file": "sources.html",
-      "fingerprint": "1257ae9f6dcdb5b8d783101295dece2c9dd8c4397bd8f19d79912c3e48adbb20",
-      "count": 1
-    },
-    {
-      "file": "sources.html",
-      "fingerprint": "ba8c1239c39665e4015583eb14caeb28c5c3004f36be0b4d11353974dfe99829",
-      "count": 1
-    },
-    {
-      "file": "sources.html",
-      "fingerprint": "977ea616f9bec5d5fd9c15e1d3376bce0ebd4ddaef0c59732c4e9faeb0e2cbdd",
-      "count": 1
-    },
-    {
-      "file": "sources.html",
-      "fingerprint": "6a72afc893fecb3f682cdf83d0812f97eab983900df9699c86ea243958cc7931",
-      "count": 1
-    },
-    {
       "file": "The_Other_Side.md",
       "fingerprint": "1c7a47222fa152bd4dea911af04ceed31748356c1f79d5f83a5d15e82589e932",
       "count": 1
@@ -92,26 +52,6 @@
       "file": "other-side.html",
       "fingerprint": "abc341a57e52d9a8923d91c20545890dcb2433e545e3bd24bcb98611f760364c",
       "count": 1
-    },
-    {
-      "file": "data/normalized/generated/records.sources.js",
-      "fingerprint": "27d28822e709f833ee5388f16f636fc5bd124b93d9fcbc4a898d9763740844bb",
-      "count": 2
-    },
-    {
-      "file": "data/normalized/generated/records.sources.js",
-      "fingerprint": "157ace0d25448404e7368d3d4a1f44f13f54948c98205e1d64764ce82b910474",
-      "count": 2
-    },
-    {
-      "file": "data/normalized/generated/records.sources.js",
-      "fingerprint": "a83491ead691f5b315b1ba4dd9970b5a03117ccd39d492bbeef79a8266e665b0",
-      "count": 2
-    },
-    {
-      "file": "data/normalized/generated/records.sources.js",
-      "fingerprint": "c171405666d8a2b82b5f2674b56022f76eb92239f9d71af5a58feffc1e6b0279",
-      "count": 2
     },
     {
       "file": "data/normalized/generated/records.other-side.js",

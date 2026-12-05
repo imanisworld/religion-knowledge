@@ -1,11 +1,11 @@
 {
   "parser_version": "1.2.0",
   "canonical_files": 8,
-  "records": 2112,
+  "records": 2113,
   "warnings": 0,
-  "review_required": 99,
+  "review_required": 100,
   "provenance_counts": {
-    "REVIEW_REQUIRED": 99,
+    "REVIEW_REQUIRED": 100,
     "PRE_CONVENTION": 749,
     "SOURCE": 669,
     "CLAUDE": 564,
@@ -14,7 +14,7 @@
     "CHATGPT": 3
   },
   "record_type_counts": {
-    "OBSERVATION": 1394,
+    "OBSERVATION": 1395,
     "AUDIT_NOTE": 408,
     "CLAIM": 51,
     "AUDIT_STATUS": 51,
@@ -47,7 +47,7 @@
       "source_file": "Historical_Framework.md",
       "file": "records.history.js",
       "records": 137,
-      "size_bytes": 262935
+      "size_bytes": 279572
     },
     {
       "source_file": "Method_and_Reference.md",
@@ -59,7 +59,7 @@
       "source_file": "Sources_and_Primary_Texts.md",
       "file": "records.sources.js",
       "records": 69,
-      "size_bytes": 115781
+      "size_bytes": 117539
     },
     {
       "source_file": "The_Other_Side.md",
@@ -70,8 +70,8 @@
     {
       "source_file": "Translations.md",
       "file": "records.translations.js",
-      "records": 41,
-      "size_bytes": 66238
+      "records": 42,
+      "size_bytes": 71275
     }
   ]
 }
