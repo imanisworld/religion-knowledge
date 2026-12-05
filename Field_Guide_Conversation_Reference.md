@@ -1942,6 +1942,36 @@ Religious claims sometimes concern observable events and sometimes concern matte
 
 •  Ludemann, Gerd. The Resurrection of Jesus: History, Experience, Theology (1994).
 
+#### ⚑ AUDIT — Resurrection: The Minimal Facts and the Appearance Lists
+
+`CHECKED 5 DEC 2026`
+
+**AS RECORDED:** §14.5: the minimal-facts approach "Argues that even skeptical historians accept: Jesus died by crucifixion, disciples believed they saw him risen, Paul and James converted after seeing the risen Jesus, the tomb was empty." Also: "Matthew — appearances in Galilee." "Paul … lists appearances in an order inconsistent with the Gospels, includes an appearance to 500 people that no Gospel records."
+
+**STATUS: Overstated** — the main point holds: the sources are believers' texts, and they diverge on where and to whom Jesus appeared. But the entry misstates Habermas's list, and two of its text summaries need correcting.
+
+**AUDIT**
+
+- **What Habermas counts.** Gary R. Habermas [CONSERVATIVE-EVANGELICAL], "The Minimal Facts Approach to the Resurrection of Jesus," *Southeastern Theological Review* 3.1 (2012): 15–26 ([author's web reprint](https://www.garyhabermas.com/articles/southeastern_theological_review/minimal-facts-methodology_08-02-2012.htm)).
+  - He gives "my three chief Minimal Facts": Jesus died by crucifixion; "Jesus' disciples had experiences that they believed were appearances of the resurrected Jesus"; and Saul of Tarsus had a similar experience.
+  - **James:** "I go back and forth on whether to count the testimony of James … I fluctuate on this one." He notes that he and Licona did count it in *The Case for the Resurrection of Jesus* (2004).
+  - **Empty tomb:** "I have never counted the empty tomb as a Minimal Fact; it is very obvious that it does not enjoy the near-unanimity of scholarship." Instead, he reports that "between two-thirds and three-quarters of the critical scholars who comment on this matter" favor it.
+  - The entry's four-item list, with the empty tomb as something "even skeptical historians accept," is therefore wrong on Habermas's own terms.
+- **The counter holds as stated.** Habermas himself phrases the core fact as experiences the disciples *believed* were appearances. The real dispute is over which explanation of those experiences is best. The strongest traditional case is the inference-to-best-explanation argument: the experiences, Paul's change and (for those who accept it) the empty tomb together are said to fit a resurrection better than visions or grief. Habermas–Licona (2004) and N. T. Wright (2003) make that argument; neither book was re-read here.
+- **The Gospel texts** (NRSVue, [BibleGateway](https://www.biblegateway.com/passage/?search=Mark+16%3A8%3B+Matthew+28%3A8-17%3B+Luke+24%3A33-49%3B+John+20%3A19%3B+John+21%3A1%3B+1+Corinthians+15%3A5-8&version=NRSVUE)):
+  - **Mark 16:8.** The women "said nothing to anyone." The NRSVue note says "Some of the most ancient authorities bring the book to a close at the end of 16.8." **Holds.**
+  - **Matthew 28.** Before the Galilee mountain appearance (28:16–17), Jesus meets the women as they leave the tomb (28:9–10). "Appearances in Galilee" omits that Jerusalem-area appearance.
+  - **Luke 24:49.** "Stay here in the city." **Holds.**
+  - **John 20:19 and 21:1.** Jerusalem, then the Sea of Tiberias. **Holds.**
+  - **1 Corinthians 15:5–8.** Cephas, the twelve, more than five hundred, James, all the apostles, Paul. The five hundred and the appearance to James appear in no Gospel. Paul's Cephas-first order agrees with Luke 24:34 ("he has appeared to Simon"). The real differences are omissions: Paul names no women, and the Gospels name no appearance to James or to the five hundred.
+- **"Would not hold up in court"** is a rhetorical comparison, not a sourced finding. Harmonizers answer that witnesses who disagree on peripheral details are often treated as independent rather than collusive. The question in §14.5 should be put without the courtroom claim.
+
+**CORRECTED:** *The resurrection sources are believers' writings, and they disagree about where Jesus appeared and to whom. Mark's oldest manuscripts end at 16:8 with no appearance. Matthew has the women meet Jesus near the tomb, then a Galilee appearance. Luke keeps the disciples in Jerusalem. John has Jerusalem, then Galilee. Paul lists Cephas, the twelve, five hundred, James and himself, and names no women. Habermas's core minimal facts are three: the crucifixion, the disciples' experiences they believed were appearances, and Paul's experience. He wavers on James and explicitly excludes the empty tomb. The argument runs from these experiences to the best explanation of them, and that inference, not the facts list, is what is disputed.*
+
+**WHY IT LOOKED RIGHT** ⟨INFERENCE⟩**:** Popular summaries of the minimal facts merge Habermas's core list with his secondary items (James, the empty tomb), so the list in circulation is longer and more contested than the one he defends. The Gospel summaries reduced each account to its main location and lost the details that do not fit that pattern.
+
+---
+
 ## 14.6 "Changed Lives / Look What Belief Does for People"
 
 **What it is: **Pointing to the psychological and social benefits of religious belief as evidence of its truth.

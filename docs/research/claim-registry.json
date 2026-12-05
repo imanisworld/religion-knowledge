@@ -11406,5 +11406,82 @@
         }
       ]
     }
+  },
+  {
+    "claim_id": "FG-RESMIN-001",
+    "claim_text": "Habermas's core minimal facts are three (crucifixion; the disciples' experiences they believed were appearances; Paul's experience); he wavers on James and has never counted the empty tomb as a minimal fact. In the appearance texts, Matthew has the women meet Jesus near the tomb before the Galilee appearance, and Paul's Cephas-first order agrees with Luke 24:34, while the 500 and James are absent from the Gospels.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Mark 16:8; Matthew 28:8-17; Luke 24:33-49; John 20:19, 21:1; 1 Corinthians 15:5-8, NRSVue (BibleGateway)",
+        "locator": "verses as listed; NRSVue note on Mark 16:8"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Gary R. Habermas, 'The Minimal Facts Approach to the Resurrection of Jesus', Southeastern Theological Review 3.1 (2012): 15-26 (author's web reprint, garyhabermas.com)",
+        "locator": "discussion of Licona's bedrock; pp. 25-26 on James and the empty tomb",
+        "stance": "context"
+      },
+      {
+        "citation": "Gary R. Habermas and Michael R. Licona, The Case for the Resurrection of Jesus (Kregel, 2004)",
+        "locator": "not read",
+        "stance": "opposes"
+      },
+      {
+        "citation": "N. T. Wright, The Resurrection of the Son of God (Fortress, 2003)",
+        "locator": "not read",
+        "stance": "opposes"
+      }
+    ],
+    "counterargument": "Inference to best explanation from the experiences, Paul's change and (if accepted) the empty tomb, as argued by Habermas-Licona and Wright; harmonizers read peripheral discrepancies as signs of independent testimony.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "field-guide.html",
+        "anchor": "#s14-5"
+      }
+    ],
+    "notes": "Observations O4. Audit block 'Resurrection: The Minimal Facts and the Appearance Lists' (Overstated). Habermas read in the author's web reprint, not the printed journal; page markers in the reprint. The 'two-thirds to three-quarters' empty-tomb figure is Habermas's own report of his survey, not independently checked.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Six NT passages at passage level; Habermas 2012 full article (web reprint)",
+      "limitations": "English translation only; Habermas-Licona 2004 and Wright 2003 not re-read; Habermas's scholarly-survey data not checked.",
+      "competing_views": "Traditional inference-to-best-explanation case and harmonization recorded.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Listed verses and Mark 16:8 note"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "Full article web reprint"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "not_accessed",
+          "supports_claim": false,
+          "checked_scope": "Not read"
+        },
+        {
+          "kind": "secondary",
+          "index": 2,
+          "access": "not_accessed",
+          "supports_claim": false,
+          "checked_scope": "Not read"
+        }
+      ]
+    }
   }
 ]
