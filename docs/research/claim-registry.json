@@ -10176,5 +10176,137 @@
         }
       ]
     }
+  },
+  {
+    "claim_id": "SRC-MERNEPTAH-002",
+    "claim_text": "In Breasted's 1906 translation of the Merneptah Stele, the Israel line ('Israel is desolated, his seed is not') precedes the line marked 28, and Breasted treats 'his seed is not' as a stock phrase used of other defeated peoples.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "J. H. Breasted, Ancient Records of Egypt, vol. 3 (Chicago, 1906), §§605, 617, p. 264",
+        "locator": "https://archive.org/details/ancientrecordsof03brea_0"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "A 1906 translation; modern readings of the Israel name-group and line division were not collated. Wikipedia's summary of scholarly majority is a tertiary statement.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "sources.html",
+        "anchor": "#s1-1"
+      }
+    ],
+    "notes": "archive.org OCR of the 1906 edition; superscript line markers partly lost in OCR.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Translation and translator's note",
+      "limitations": "1906 translation; OCR; no hieroglyphic collation.",
+      "competing_views": "Minority readings of the name-group were not reviewed.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "§605 note and §617 closing lines"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SRC-SENNACHERIB-002",
+    "claim_text": "Three nearly identical complete prisms of Sennacherib's annals are held in the British Museum (Taylor, 691 BCE), the Israel Museum (Jerusalem, 691 BCE) and the Institute for the Study of Ancient Cultures (Chicago, 689 BCE), with at least eight fragmentary prisms in the British Museum.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Israel Museum, special display: the Assyrian campaign to Judah told by the Sennacherib Prism",
+        "locator": "https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "source": "Wikipedia, Sennacherib's Annals (consulted 2026-12-05)",
+        "locator": "https://en.wikipedia.org/wiki/Sennacherib's_Annals"
+      }
+    ],
+    "counterargument": "Holdings and dates rest on an encyclopedia summary; the British Museum and ISAC catalogue records were not reachable or not checked.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "sources.html",
+        "anchor": "#s1-4"
+      }
+    ],
+    "notes": "Tertiary summary plus one museum page; catalogue verification pending.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Prism holdings and dates",
+      "limitations": "Encyclopedia source for counts and dates.",
+      "competing_views": "None identified; catalogue records may refine dates.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Annals article, description section"
+        },
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Display page: inscription and biblical parallels"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SRC-JOSEPHUS-003",
+    "claim_text": "Josephus dates the completion of the Antiquities to the thirteenth year of Domitian and the fifty-sixth year of his own life (Ant. 20.267).",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Josephus, Antiquities 20.267, Whiston translation (LacusCurtius/Penelope)",
+        "locator": "https://penelope.uchicago.edu/Josephus/ant-20.html"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Conversion of regnal year to a CE date and the War's publication date are not established by this passage.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "sources.html",
+        "anchor": "#s2-3"
+      }
+    ],
+    "notes": "English translation; Greek not collated.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "Author's own dating statement",
+      "limitations": "Translation only.",
+      "competing_views": "None for the statement itself.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Ant. 20.267 closing paragraph"
+        }
+      ]
+    }
   }
 ]
