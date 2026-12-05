@@ -9,3 +9,7 @@ Validation: tests for ordinary cite tags, raw/escaped/malformed markup, multiple
 ## #313 integration checkpoint
 
 Dev `c73c8680` passed corpus 47465089890, governance 47465089922 and link audit 47465089921. The committed Sources Markdown (`e22f5466`), reader HTML (`8fd8c176`) and normalized records (`954a16b8`) contain zero indexed citation-tool opening signatures. Removed their 12 allowance entries (16 occurrences); the unchanged Other Side Markdown, reader HTML and normalized records retain 5, 5 and 10 openings respectively. All 15 corresponding allowance entries remain unchanged (20 occurrences). The built site artifact 15907819468 is listed; its ZIP bytes were not independently inspected here. Fresh candidate corpus CI must validate the full packaged output with exact fingerprint/count matching, no unexpected findings and no stale allowances before dev integration. Strict production remains blocked until the Other Side fixes and all remaining allowances are cleared. No publication approval.
+
+## #324 reconciliation candidate
+
+Research handoff `692dbc1` has zero indexed citation-tool openings in both the Other Side and Sources canonical Markdown, reader HTML and generated normalized records. Removed the remaining 15 Other Side allowances (20 occurrences) in this candidate; strict production scanning now requires zero. Fresh complete packaged-output audit, regression tests and derived-output checks are required before merge. Existing source limitations and the Field Guide chunk split follow-up remain open; no production approval.

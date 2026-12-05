@@ -222,11 +222,46 @@ Remaining work (not yet corrected or certified):
 
 - [ ] Implement bounded corrections from #258–#260, #263 and #266, reconciling overlapping claims across source Markdown and registry; preserve existing attribution and source uncertainty. Verify sources at the level required by research governance before changing claim status. Rebuild affected reader/search/app artifacts as applicable and pass CI through a PR. Track implementation separately from audit completion; do not close issues on issue creation or search-only evidence.
 - [ ] **Sources audit S1 checkpoint (5 Dec 2026):** four unattributed `<cite>` passages in Sources_and_Primary_Texts.md were replaced with sourced statements and the 39 links were checked (`docs/research/sources-audit-batch-s1-20261205.md`, PR #313). **Open:**
-  - the same defect in The_Other_Side.md (3 passages);
+  - ~~the same defect in The_Other_Side.md (3 passages)~~ fixed in S2a (`claude/research-queue-20261205`);
   - British Museum and ISAC prism records;
   - the Sinaiticus John 7–8 leaf;
   - passage-level checks of the remaining cited pages;
-  - adding a `<cite`/`</cite>` raw-markup check to the corpus or site-quality tests.
+  - ~~adding a raw-markup check~~ added as `tests/leaked-citation-markup.test.mjs` (S2a).
+  - S2b (PR #324): passage-level support checked for the reachable Sources citations. **Open:**
+    - a modern Merneptah edition (line count and the Israel reading);
+    - the British Museum catalogue for the prism fragments;
+    - Tel Dan (thejewishmuseum.org), Schmidt 2025 and Mason 2026;
+    - modern Ibn Ishaq recension scholarship. The islam.museum page is an unreviewed AI draft. Both project citations of it (Sources §5, Historical Framework §6) now carry that note and Muir (S2b); no others exist outside Cited Persons.
+  - S3 (PR #324): Wikipedia-only citations in Law_and_Covenant.md now have primary or specialist sources. **Open:** a 4QMMT critical edition (DJD X) for the English wording and the c. 150 BCE date; the Scofield 1909 first edition; Darby's own writings. Cited_Persons.md Wikipedia links are left to the PR #212 review.
+  - T1 (PR #324): Translations.md §2/§5 factual claims checked; five hold. **Open:** the NKJV print preface; Hoover's full argument and O'Neill's 1988 response (Cambridge access); the RSV-burning reports (#282). Next in the audit order: Study Notes, then Observations.
+  - N1 (PR #324): Study Notes §9.6.2/§9.6.6 citations checked; the Deut 23:15 misquote is corrected. **Open:** ~~TheTorah.com~~ (read in N3); a modern Hammurabi edition and treaty clauses; passage-level support for the remaining audit-block citations (Yale, BYU, Reinhartz, de Boer, Cirafesi, Tolmie, King Institute).
+  - N2 (PR #324): *aposynagogos* and the Gal 3:28 bibliography checked. **Open:** Merkle STR 13.1; Schemm JBMW locator; the content of the attributed positions.
+  - N3 (PR #324): the cited Study Notes sources were checked; all support their claims (BYU only in part). **Open:** Tigay and the law collections directly; the full texts of de Boer and Cirafesi. Next: the Observations audit.
+  - O1 (PR #324): Observations §3.3 (Holds) and §4.2 (Overstated) audited. **Open:** about 58 unaudited Observations sections, including §3.2 slavery, §12.13 the census *eleph*, §14.5 the resurrection, and §15–17; the full Epley paper; Goldenberg.
+  - O2 (PR #324): §3.2 slavery audited (Overstated). **Open:** Noll 2006 (loan-only; review blocked). **Decision needed:** split `records.field-guide.js` into two chunks. The cap was raised to 2.1 MB (generator comment); about 97 KB of headroom remains.
+  - O3 (PR #324): §12.13 census *eleph* audited (Holds; the philology concession is withdrawn). **Open:** Wenham ~72,000 (search excerpt only), Hoffmeier 2005:153–59, Flanders 2018, Davies 1995. Chunk headroom is about 79 KB.
+  - O4 (PR #324): §14.5 resurrection audited (Overstated; minimal-facts list corrected from Habermas 2012). **Open:** Habermas–Licona 2004 and Wright 2003 not re-read. Chunk headroom is about 61 KB, roughly three more audits; **the chunk split is now close to blocking.**
+  - O5 (PR #324): §15.1 law codes audited (Overstated; Lev 12 numbers corrected; Deut 22:21 moral rationale). **Open:** secondary literature on the Deut 22:28 rape-vs-seduction reading. Chunk headroom is about 45 KB (~2 audits).
+  - O6 (PR #324): §15.3 1 Cor 14:34–35 audited (Overstated; interpolation dispute recorded). **Open:** NA28 apparatus, Fee, full Payne/Niccum. **BLOCKER:** field-guide chunk headroom is about 29 KB. Field Guide audits are paused until `records.field-guide.js` is split (owner/#281).
+  - N4 (PR #324): the N2 "Merkle STR 13.1" item is closed. The author is Daniel Wayne Roberts (Merkle is the editor); a note was added in §9.5.4. **Open:** Roberts' camp label. Schemm lead, seen in a search excerpt only (Galaxie index, not opened): Peter R. Schemm Jr., "Galatians 3:28 — Prooftext or Context?", *JBMW* 8.1 (Spring 2003). Confirm against the journal before adding it to §9.5.4.
+  - **Handoff (5 Dec 2026, end of session):**
+    - Branch `claude/research-queue-20261205`, draft PR #324 to dev, stacked on frozen #313 (e847309). Last research commit 741bd72. CI on it: Claim Registry Validation and integration-contract passed; `validate` was still running at handoff.
+    - Batches done: S2a, S2b, S3, T1, N1, N2, N3, O1, O2, O3, O4, O5, O6, N4. Registry 276→319. Memos are in `docs/research/*-20261205.md`.
+    - Next: Observations §15.2, §15.4–17 (blocked until the field-guide chunk is split); other documents are not chunk-limited; about 57 sections still have no audit block.
+    - Field-guide record chunk headroom is about 29 KB (Field Guide audits paused); split the chunk before many more audits.
+    - **Owner decision pending (asked 5 Dec 2026):**
+      - Option 1: split `records.field-guide.js` on this branch. That needs `generate-records.mjs`, `app/index.html` and `validate-app-data.mjs` changes, plus app/browser tests.
+      - Option 2: leave the split to #281 and move to documents that are not chunk-limited.
+      - Until the owner answers, add no Field Guide audits. At 2,071,256 bytes, one more audit (16–19 KB each) could exceed the 2.1 MB cap.
+    - Lessons from this queue ⟨INFERENCE⟩:
+      - Check an author's own statement before summarizing their method; the minimal-facts list in circulation was longer than Habermas's own.
+      - Check bylines on the article page, not on file names or search titles; the Merkle/Roberts error came from an issue PDF named after the editor.
+      - Re-read verse numbers rather than recalling them (Lev 12: 33/66 versus 7+33 and 14+66).
+    - PR-body governance race: one stale red Claim Registry run per push is expected (see PR comments); the latest `edited` run is the authoritative one.
+    - Environment hosts added this session: Study Notes and #282 sources, plus repository.lsu.edu, which still blocks automated access. Later: tidsskrift.dk, brill.com (CloudFront 403 to automated requests), www.garyhabermas.com and www.sebts.edu.
+    - Checked and still inaccessible: O'Neill, *HTR* 81.4 (1988), which shows only a first-page image on Cambridge, so T1 stays at bibliographic-record level.
+    - No merges or promotion; #313 stays frozen pending owner validation.
+  - Other Side §2.2 open leads: the Augustine/Gregory faith-hope-love association; the Klepper/Bonaventure attribution (the chapter summary does not mention Bonaventure).
 - [ ] **Batch 08 checkpoint (4 Dec 2026):** #266 partial passes from reachable primary texts on PR #313 (`docs/research/accuracy-source-gates-batch08-20261204.md`). Covered: parallels (Justin, Tertullian, Euripides, *Vishnu Purana*), the conflict narrative (Draper, White), Urban II versions, Douglass and gender mediation (Jerome *Ep.* 108, Perpetua). Six registry entries (292 candidate). Gates stay open: specialist literature on Mithraic chronology and the dating of the Puranas, historiographical full texts, crusade-motivation scholarship, Perpetua authorship, Schmidt appendix, Ibn Ishaq, Errington.
 - [ ] **Batch 07 checkpoint (4 Dec 2026):** #266 Serapeum/library (Ammianus 22.16.12–13, Socrates HE 5.16, Vestrheim abstract), Christmas (Chronography of 354 entries) and Fourth Crusade (Villehardouin; Innocent III letter) checked at passage level in `docs/research/accuracy-source-gates-batch07-20261204.md` on PR #313; three registry entries (283 candidate). Still open in #266: Mithras/Dionysus/Krishna parallels, gender evidence, science–religion historiography full text.
 - [ ] **Batch 06 checkpoint (4 Dec 2026):** all #258–#266 wording corrections were already merged via #268/#272/#276 (some issue checkboxes are stale). Source gates closed at passage level in `docs/research/accuracy-source-gates-batch06-20261204.md` on PR #313: Theodosian Code 16.1.2 and 16.10.10–12 Latin text and dates; apostle-death witnesses (1 Clement 5, Acts 12:2, John 21:18–19, Josephus Ant. 20.200); Stringfellow 1850 proslavery scripture citations. Four registry entries (280 candidate). Still open: Mithras/Dionysus/Krishna parallels, gender evidence, Schmidt James appendix, Fourth Crusade direct source, Ibn Ishaq recension, Errington 1997 on the scope of CTh 16.1.2.

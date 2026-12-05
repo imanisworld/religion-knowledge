@@ -341,6 +341,28 @@ Reference for Bible reading and thoughtful conversation. Each entry identifies a
 
 •  Haynes, Stephen R. Noah's Curse: The Biblical Justification of American Slavery (2002).
 
+#### ⚑ AUDIT — Biblical Slavery: Texts, Both Sides, and the "Secular Framework" Question
+
+`CHECKED 5 DEC 2026`
+
+**AS RECORDED:** §3.2: "Undisputed Paul vs. disputed letters (Colossians, Ephesians) — documented theological reversal within the same corpus." "Both sides claimed divine authority." Also the conversation prompts: "why did it take 1,800 years and a secular human rights framework to recognize slavery as wrong?" and "The pro-slavery reading was exegetically stronger than the abolitionist reading — that is why it took a war to end it, not a Bible study."
+
+**STATUS: Overstated** — the texts and the "both sides" point hold, but the "secular framework" and "took a war" prompts go beyond the evidence.
+
+**AUDIT**
+
+- **Leviticus 25:44–46** ([NRSVue](https://www.biblegateway.com/passage/?search=Leviticus+25%3A44-46&version=NRSVUE)). Israelites may acquire male and female slaves "from the nations around you" and from resident aliens, and keep them "as a possession for your children after you." The same passage forbids ruling over fellow Israelites "with harshness." **Holds.**
+- **"Documented theological reversal."** The relationship between Galatians 3:28 and the household codes, including the authorship of Colossians and Ephesians, is already audited at [§12.6](#a-galatians-3-28-household-codes-authorship-overstated-for-colossians-real-paul-framing-complicated-by-1-corinthians-7). That audit's conclusion governs here.
+- **Both sides used the Bible.** **Holds.** On the proslavery side, Thornton Stringfellow's *A Brief Examination of Scripture Testimony on the Institution of Slavery* (1850) argues from Genesis 9, Leviticus 25 and the household codes; it was checked at passage level for Historical Framework §10 (registry HF-PROSLAVERY-001). On the abolitionist side, Frederick Douglass, *Narrative* (1845), Appendix ([Project Gutenberg](https://www.gutenberg.org/ebooks/23)), distinguishes "the Christianity of this land" from "the Christianity of Christ": "I love the pure, peaceable, and impartial Christianity of Christ: I therefore hate the corrupt, slaveholding, women-whipping, cradle-plundering, partial and hypocritical Christianity of this land."
+- **"A secular human rights framework."** Douglass's attack on slavery in the passage read is made in explicitly Christian terms. One counterexample does not settle how far religious and secular arguments each drove abolition, but it shows the prompt's premise, that a secular framework was required, is not established by the sources checked.
+- **"Exegetically stronger … took a war."** Mark A. Noll [HISTORIAN, EVANGELICAL], *The Civil War as a Theological Crisis* (University of North Carolina Press, 2006), is the cited source. The book is loan-only on archive.org, and the open-access review checked (Peter A. Huff, *Civil War Book Review* 10.1, 2008, doi:10.31390/cwbr.10.1.9) was blocked by the host. Noll's argument was therefore not verified. The causal claim that war rather than argument ended slavery is the project's own inference.
+
+**CORRECTED:** *Leviticus 25:44–46 permits Israelites to acquire slaves from surrounding nations and resident aliens as inheritable property, while forbidding harsh rule over fellow Israelites. The relationship between Galatians 3:28 and the household codes is assessed in §12.6. In the American debate both sides appealed to the Bible: Thornton Stringfellow (1850) argued from scripture for slavery, and Frederick Douglass (1845) condemned "the corrupt, slaveholding … Christianity of this land" in the name of "the Christianity of Christ." Because Christian abolitionists made explicitly religious arguments, the claim that a secular framework was required to recognize slavery as wrong is not established. Mark Noll's account of why the proslavery reading was hard to answer in its own time is cited but was not read here. Whether war rather than argument ended slavery is a historical judgment that needs its own evidence.*
+
+**WHY IT LOOKED RIGHT** ⟨INFERENCE⟩**:** The proslavery proof-texts are real, explicit and easy to quote. The abolitionist case often argued from the character of Christianity rather than from single verses, so it is easy to undercount as a biblical argument.
+
+---
+
 ## 3.3 The Curse of Ham (Genesis 9:20-27)
 
 **The text: **Noah gets drunk and passes out uncovered in his tent. Ham "saw his father's nakedness" and told his brothers Shem and Japheth, who cover Noah without looking. On waking, Noah curses — not Ham, but Ham's son **Canaan**: "a servant of servants shall he be unto his brethren." Shem and Japheth are blessed, with Canaan named as their servant. Nothing in the text mentions skin color, blackness, or race in any form.
@@ -366,6 +388,27 @@ Reference for Bible reading and thoughtful conversation. Each entry identifies a
 •  Haynes, Stephen R. *Noah's Curse: The Biblical Justification of American Slavery*. Oxford University Press, 2002.
 
 •  Whitford, David M. *The Curse of Ham in the Early Modern Era: The Bible and the Justifications for Slavery*. Ashgate, 2009.
+
+#### ⚑ AUDIT — Curse of Ham: Checking the Primary Texts
+
+`CHECKED 5 DEC 2026`
+
+**AS RECORDED:** §3.3: "The earliest source that ties the punishment to blackness is *Genesis Rabbah* 36:7 … R. Hiya's tradition has Ham 'come forth black-skinned.' … Ibn Khaldun [dissenting, 14th c., *Muqaddimah*] rejected the racialized reading outright as 'the legends of the story-tellers,' pointing out that the Torah itself says nothing about blackness — only servitude."
+
+**STATUS: Holds** — the primary texts say what the entry reports. Two details depend on the translation, and one rests on a study not re-read here.
+
+**AUDIT**
+
+- **Genesis 9:25** ([KJV](https://www.biblegateway.com/passage/?search=Genesis+9%3A25&version=KJV)): "Cursed be Canaan; a servant of servants shall he be unto his brethren." There is no reference to skin colour.
+- ***Genesis Rabbah* 36:7** ([Sefaria, *The Sefaria Midrash Rabbah*, 2022](https://www.sefaria.org/Bereshit_Rabbah.36.7)). Rabbi Ḥiyya bar Abba says that "Ḥam emerged darkened." A second tradition, Rav Huna in the name of Rav Yosef, has Noah say that Canaan "will be ugly and darkened." The entry's "black-skinned" is another translator's rendering of the same passage. The second tradition, which applies darkening to Canaan, was not mentioned in the original entry.
+- **Ibn Khaldun, *Muqaddimah*** (de Slane's French translation, *Les prolégomènes d'Ibn Khaldoun*, part 1, 1863, p. 173, [archive.org](https://archive.org/details/bub_gb_JTs8AAAAMAAJ)). He says that some writers held that black people descend from Ham and became black through Noah's curse. He answers that the Pentateuch records the curse "without any mention of black colour" ("il n'y est fait aucune mention de la couleur noire"), only that Ham's descendants will be slaves. He attributes skin colour to climate. The English phrase "the legends of the story-tellers" comes from a different translation and was not checked.
+- **Not re-read:** David M. Goldenberg [JUDAIC STUDIES], *The Curse of Ham* (Princeton, 2003). The claims that *Genesis Rabbah* is the *earliest* source, its 4th–5th century date, and the roles of al-Tabari and al-Ya'qubi depend on his study. The strongest traditional reading ⟨INFERENCE⟩ agrees with the entry's core point: read plainly, the curse falls on Canaan, not on any race.
+
+**CORRECTED:** *Genesis 9:25 curses Canaan with servitude and says nothing about skin colour. Genesis Rabbah 36:7 contains two traditions linking the episode to darkness. In the 2022 Sefaria translation, Ḥam "emerged darkened" (R. Ḥiyya bar Abba), and Canaan "will be ugly and darkened" (Rav Huna in the name of Rav Yosef); other translations render this "black-skinned." Ibn Khaldun rejected the idea that Noah's curse explains black skin, noting that the Pentateuch mentions only servitude, and attributed skin colour to climate. The claim that Genesis Rabbah is the earliest such source, and the roles of al-Tabari and al-Ya'qubi, rest on Goldenberg's study.*
+
+**WHY IT LOOKED RIGHT** ⟨INFERENCE⟩**:** Secondary literature quotes these sources in one familiar English translation, so a single rendering ("black-skinned," "legends of the story-tellers") comes to look like the original wording.
+
+---
 
 # 4. FEAR, BELIEF, AND HUMAN PSYCHOLOGY
 
@@ -446,6 +489,29 @@ Reference for Bible reading and thoughtful conversation. Each entry identifies a
 •  Epley, Nicholas et al. "Believers' estimates of God's beliefs are more egocentric than estimates of other people's beliefs." PNAS 106(51), 2009.
 
 •  Barrett, Justin. Why Would Anyone Believe in God? (2004) — cognitive science of religion, from a believing scholar.
+
+#### ⚑ AUDIT — What the Epley Study Shows
+
+`CHECKED 5 DEC 2026`
+
+**AS RECORDED:** §4.2: "Believers' estimates of God's beliefs track their own preferences via unconscious egocentric projection — not scripture, tradition, or community consensus. When their own views changed, their perception of God's views changed correspondingly." Also: "Cannot be corrected through appeals to honesty. The mechanism is unconscious," and "'God told me X is wrong' is empirically indistinguishable from 'I think X is wrong and experience that as divine.'"
+
+**STATUS: Overstated** — the study supports a narrower finding than the entry states.
+
+**AUDIT**
+
+Source: Nicholas Epley, Benjamin A. Converse, Alexa Delbosc, George A. Monteleone and John T. Cacioppo [SOCIAL PSYCHOLOGY / NEUROSCIENCE], "Believers' estimates of God's beliefs are more egocentric than estimates of other people's beliefs," *PNAS* 106.51 (2009): 21533–21538, [doi:10.1073/pnas.0908374106](https://doi.org/10.1073/pnas.0908374106). Only the published abstract was read; the full paper was not reachable from this environment.
+
+- **What the abstract reports.** In Studies 1–4, people's own views on social and ethical issues correlated more strongly with their estimates of God's views than with their estimates of other people's views. In Studies 5–6, changing people's own views changed their estimates of God's views, but changed their estimates of other people's views less consistently. In Study 7, a brain-imaging study, reasoning about God's beliefs resembled reasoning about one's own beliefs more than reasoning about another person's. The authors conclude that the "compass appears especially dependent on one's own existing beliefs."
+- **What it does not report.** The abstract does not test scripture, tradition or community as rival sources of belief, so "not scripture, tradition, or community consensus" goes beyond it. It does not describe the process as unconscious. It does not show that every "God told me" claim is indistinguishable from personal preference.
+- **Strongest religious reading** ⟨INFERENCE⟩**.** A believer's views and their picture of God's views may share a cause, such as long religious formation, so the correlations alone do not show which comes first. Studies 5–6 weaken that reply, because they changed people's views experimentally; they show a short-term effect, not the origin of lifelong belief.
+- **Not checked.** No published response or replication was read. Justin Barrett's *Why Would Anyone Believe in God?* (2004), also cited in §4.2, was not checked.
+
+**CORRECTED:** *Epley and colleagues (2009) found that people's own views on social and ethical issues correlated more strongly with what they thought God believes than with what they thought other people believe, and that changing people's own views shifted their estimates of God's views. A brain-imaging study found that reasoning about God's beliefs resembled reasoning about one's own. This supports the conclusion that estimates of God's beliefs are especially anchored in a person's own views. It does not show that scripture, tradition or community play no role, does not establish that the process is unconscious, and does not make every "God told me" claim indistinguishable from personal preference.*
+
+**WHY IT LOOKED RIGHT** ⟨INFERENCE⟩**:** The paper's own closing line, that the moral compass is "especially dependent on one's own existing beliefs," is easy to round up to "dependent only on one's own beliefs," and the brain-imaging result makes the stronger version feel physically proven.
+
+---
 
 # 5. JESUS — MOTIVE AND CONSISTENCY ACROSS GOSPELS
 
@@ -1399,6 +1465,29 @@ James Luther Mays, *Micah: A Commentary* (Old Testament Library, Westminster, 19
 
 **Reference: **Numbers 1, 26. Full citation trail in Study Notes' *eleph* audit, §1.8.
 
+#### ⚑ AUDIT — Census *Eleph*: Checking the Figures and the Arithmetic
+
+`CHECKED 5 DEC 2026`
+
+**AS RECORDED:** §12.13: "Scholars applying the same *eleph*-as-unit method to the same text disagree with each other by an order of magnitude, landing anywhere from about 5,550 to 72,000." And: "Don't contest the *eleph* philology — it's a real semantic question, just not a solution."
+
+**STATUS: Holds** — the spread is real and the census totals are not historical. The advice not to contest the philology concedes too much: there is a published grammatical case against the reading, and the census itself adds up only if *eleph* means 1,000.
+
+**AUDIT**
+
+- **The low end (5,550)** is W. M. Flinders Petrie [EGYPTOLOGIST], *Researches in Sinai* (London: John Murray, 1906), pp. 211–213 ([archive.org, University of Toronto copy](https://archive.org/details/researchesinsina00petruoft)). Petrie reads *alaf* as "families" or tents and the hundreds as "the total inhabitants of those tents." He reaches totals of "5,550 and 5,730 in the two census lists." Petrie's 5,550 is a whole population, not a count of fighting men.
+- **The upper figures** (Mendenhall and Humphreys about 20,000; Wenham about 72,000) come from the introduction of Colin J. Humphreys [PHYSICIST, conservative-sympathetic], "The Number of People in the Exodus from Egypt," *Vetus Testamentum* 48.2 (1998): 196–213 ([doi:10.1163/1568533982721550](https://doi.org/10.1163/1568533982721550)). That introduction was seen here only as a search excerpt. Humphreys' own estimate of about 20,000 is confirmed by Adair (below). Wenham's 72,000 has not been read in Wenham or in Humphreys' full text.
+- **The text's own arithmetic.** Numbers 1:21–43 gives twelve tribal totals ([JPS via Sefaria](https://www.sefaria.org/Numbers.1.20-46)). Read as *eleph* plus hundreds, they come to 598 *eleph* and 5,550 men. Numbers 1:46 gives the grand total as 603,550, that is 603 *eleph* and 550. The two agree only if 5 *eleph* = 5,000, so the writer of Numbers 1 counted *eleph* as 1,000. Aaron Adair [PHYSICS, statistical analysis], "Counting on the Census Numbers: Mathematical Approaches to the *elep* in Numbers," *HIPHIL Novum* 10.1 (2025) ([open access](https://tidsskrift.dk/hiphilnovum/article/download/152021/199081/345499)), sets out this equation ("603elep + 550 = 598elep + 5550"). He concludes that the census data "are not likely to be historical or based on a pre-CBH relic, and instead they appear to be artificially generated, especially by P."
+- **Grammar.** Adair notes that the unit reading must explain away the conjunction *waw* ("46 *eleph* and 500") and the singular *eleph*. He cites Denise Flanders, "A Thousand Times No, אלף Does not Mean 'Contingent' in the Deuteronomistic History," *Biblica* 99.4 (2018): 484–506. Flanders was not read here.
+- **Strongest case for the reading.** Petrie argued that the hundreds digits are too unevenly distributed to be invented, and that the hundreds agree closely between the two lists (pp. 212–213). Humphreys built a mathematical model on that basis. Gary Rendsburg called Humphreys' mathematics "most convincing" (as cited by Adair, n. 8; not read here). Adair's statistical tests reject the model; his paper is recent and has not yet drawn published responses.
+- **Not re-read:** James K. Hoffmeier [CONSERVATIVE-EVANGELICAL], *Ancient Israel in Sinai* (Oxford, 2005), 153–59. The page range is confirmed only through secondary citation (search excerpt). Eryl W. Davies, "A Mathematical Conundrum," *Vetus Testamentum* 45.4 (1995): 449–469, is cited by Adair but was not read here.
+
+**CORRECTED:** *Petrie's family reading gives a total of about 5,550 people. Later unit readings run to about 20,000 (Humphreys), and higher estimates (reported for Wenham as about 72,000) have not been checked here. The method does not converge. It also runs against Numbers 1 itself: the tribal totals (598* eleph *plus 5,550) equal the stated grand total of 603,550 only if* eleph *means 1,000. The philology is a legitimate question about other passages, but Numbers 1 shows its own writer meant "thousand." Treat the totals as literary, not demographic.*
+
+**WHY IT LOOKED RIGHT** ⟨INFERENCE⟩**:** Conceding the philology looked like fairness to the other side. Checking the arithmetic inside the chapter takes a few minutes and settles what the writer of Numbers 1 meant, but that check sits in a 2025 statistics paper rather than in the standard summaries, so the concession went untested.
+
+---
+
 ## 12.14 Is Hatred a Sin?
 
 **Commonly used for: **"The Bible says hatred is a sin" — a claimed universal moral rule against hating anyone.
@@ -1853,6 +1942,36 @@ Religious claims sometimes concern observable events and sometimes concern matte
 
 •  Ludemann, Gerd. The Resurrection of Jesus: History, Experience, Theology (1994).
 
+#### ⚑ AUDIT — Resurrection: The Minimal Facts and the Appearance Lists
+
+`CHECKED 5 DEC 2026`
+
+**AS RECORDED:** §14.5: the minimal-facts approach "Argues that even skeptical historians accept: Jesus died by crucifixion, disciples believed they saw him risen, Paul and James converted after seeing the risen Jesus, the tomb was empty." Also: "Matthew — appearances in Galilee." "Paul … lists appearances in an order inconsistent with the Gospels, includes an appearance to 500 people that no Gospel records."
+
+**STATUS: Overstated** — the main point holds: the sources are believers' texts, and they diverge on where and to whom Jesus appeared. But the entry misstates Habermas's list, and two of its text summaries need correcting.
+
+**AUDIT**
+
+- **What Habermas counts.** Gary R. Habermas [CONSERVATIVE-EVANGELICAL], "The Minimal Facts Approach to the Resurrection of Jesus," *Southeastern Theological Review* 3.1 (2012): 15–26 ([author's web reprint](https://www.garyhabermas.com/articles/southeastern_theological_review/minimal-facts-methodology_08-02-2012.htm)).
+  - He gives "my three chief Minimal Facts": Jesus died by crucifixion; "Jesus' disciples had experiences that they believed were appearances of the resurrected Jesus"; and Saul of Tarsus had a similar experience.
+  - **James:** "I go back and forth on whether to count the testimony of James … I fluctuate on this one." He notes that he and Licona did count it in *The Case for the Resurrection of Jesus* (2004).
+  - **Empty tomb:** "I have never counted the empty tomb as a Minimal Fact; it is very obvious that it does not enjoy the near-unanimity of scholarship." Instead, he reports that "between two-thirds and three-quarters of the critical scholars who comment on this matter" favor it.
+  - The entry's four-item list, with the empty tomb as something "even skeptical historians accept," is therefore wrong on Habermas's own terms.
+- **The counter holds as stated.** Habermas himself phrases the core fact as experiences the disciples *believed* were appearances. The real dispute is over which explanation of those experiences is best. The strongest traditional case is the inference-to-best-explanation argument: the experiences, Paul's change and (for those who accept it) the empty tomb together are said to fit a resurrection better than visions or grief. Habermas–Licona (2004) and N. T. Wright (2003) make that argument; neither book was re-read here.
+- **The Gospel texts** (NRSVue, [BibleGateway](https://www.biblegateway.com/passage/?search=Mark+16%3A8%3B+Matthew+28%3A8-17%3B+Luke+24%3A33-49%3B+John+20%3A19%3B+John+21%3A1%3B+1+Corinthians+15%3A5-8&version=NRSVUE)):
+  - **Mark 16:8.** The women "said nothing to anyone." The NRSVue note says "Some of the most ancient authorities bring the book to a close at the end of 16.8." **Holds.**
+  - **Matthew 28.** Before the Galilee mountain appearance (28:16–17), Jesus meets the women as they leave the tomb (28:9–10). "Appearances in Galilee" omits that Jerusalem-area appearance.
+  - **Luke 24:49.** "Stay here in the city." **Holds.**
+  - **John 20:19 and 21:1.** Jerusalem, then the Sea of Tiberias. **Holds.**
+  - **1 Corinthians 15:5–8.** Cephas, the twelve, more than five hundred, James, all the apostles, Paul. The five hundred and the appearance to James appear in no Gospel. Paul's Cephas-first order agrees with Luke 24:34 ("he has appeared to Simon"). The real differences are omissions: Paul names no women, and the Gospels name no appearance to James or to the five hundred.
+- **"Would not hold up in court"** is a rhetorical comparison, not a sourced finding. Harmonizers answer that witnesses who disagree on peripheral details are often treated as independent rather than collusive. The question in §14.5 should be put without the courtroom claim.
+
+**CORRECTED:** *The resurrection sources are believers' writings, and they disagree about where Jesus appeared and to whom. Mark's oldest manuscripts end at 16:8 with no appearance. Matthew has the women meet Jesus near the tomb, then a Galilee appearance. Luke keeps the disciples in Jerusalem. John has Jerusalem, then Galilee. Paul lists Cephas, the twelve, five hundred, James and himself, and names no women. Habermas's core minimal facts are three: the crucifixion, the disciples' experiences they believed were appearances, and Paul's experience. He wavers on James and explicitly excludes the empty tomb. The argument runs from these experiences to the best explanation of them, and that inference, not the facts list, is what is disputed.*
+
+**WHY IT LOOKED RIGHT** ⟨INFERENCE⟩**:** Popular summaries of the minimal facts merge Habermas's core list with his secondary items (James, the empty tomb), so the list in circulation is longer and more contested than the one he defends. The Gospel summaries reduced each account to its main location and lost the details that do not fit that pattern.
+
+---
+
 ## 14.6 "Changed Lives / Look What Belief Does for People"
 
 **What it is: **Pointing to the psychological and social benefits of religious belief as evidence of its truth.
@@ -1937,6 +2056,34 @@ The subordination, silencing, and sexualization of women is structurally embedde
 
 •  Leviticus 27:1-7 — the law of vow valuation states explicit prices: an adult male (20-60 years) is valued at 50 shekels of silver, an adult female at 30. A child male (5-20) is worth 20, a female child 10. The valuation is explicit — a stated monetary differential, a person priced by sex.
 
+#### ⚑ AUDIT — Women in the Law Codes: Checking the Verses
+
+`CHECKED 5 DEC 2026`
+
+**AS RECORDED:** §15.1: Deuteronomy 22:13–21 — "Her lack of virginity is framed as a property defect, not a moral failing." Deuteronomy 22:28–29 — "The rapist gets a wife." Leviticus 12 — "a woman is ritually unclean for 33 days after bearing a son, 66 days after bearing a daughter." Numbers 31:17–18 — "The virgin girls are kept and distributed among the soldiers."
+
+**STATUS: Overstated** — the asymmetries are real and the Leviticus 27 prices are exact. Three summaries go beyond the text, and one gives the wrong numbers.
+
+**AUDIT** (all quotations NRSVue, [BibleGateway](https://www.biblegateway.com/passage/?search=Deuteronomy+22%3A13-29%3B+Exodus+22%3A16-17%3B+Leviticus+12%3A2-5%3B+Numbers+31%3A17-27%3B+Leviticus+27%3A3-7&version=NRSVUE))
+
+- **Deuteronomy 22:21 gives a moral reason.** She is stoned "because she committed a disgraceful act in Israel by prostituting herself in her father's house. So you shall purge the evil from your midst." The text frames this as a moral offence. "Property defect, not a moral failing" contradicts it.
+  - The economic and honour dimension is real. A husband whose false charge is exposed pays her father a hundred shekels (22:19), and the stoning takes place at the father's door.
+  - The supportable statement is that the law treats her sexual history as both a moral offence and an injury to her father's household.
+  - "No equivalent punishment exists for men" holds for premarital sex. For adultery, 22:22 puts both parties to death.
+- **Deuteronomy 22:28–29.** The man "seizes her and lies with her"; he pays her father fifty shekels, and "Because he violated her, he shall not be permitted to divorce her as long as he lives." The entry omits the no-divorce clause.
+  - Whether "seizes" (Hebrew *tāpaś*) here means rape or a coerced or consensual encounter is debated.
+  - The parallel law in Exodus 22:16–17 uses "seduces" and lets the father refuse the marriage. Deuteronomy gives no such option.
+  - Scholarly treatments of this debate were not read here. The audit records the textual contrast only.
+- **Leviticus 12:2–5 gives two periods.** After a son, she "shall be unclean seven days," then "Her time of blood purification shall be thirty-three days." After a daughter, "two weeks," then "sixty-six days." The totals are 40 and 80 days. The doubling holds; the entry's 33 and 66 are only the second periods, not the time she is "unclean."
+- **Numbers 31:17–18.** "Keep alive for yourselves" holds. The plunder, "both human and animal," is divided "into two parts, between the warriors who went out to battle and all the congregation" (31:26–27). The captives were not distributed among the soldiers alone.
+- **Leviticus 27:3–5.** 50 and 30 shekels for ages twenty to sixty, and 20 and 10 for ages five to twenty. **Holds.**
+
+**CORRECTED:** *Deuteronomy 22:13–21 stones a bride found not to be a virgin "because she committed a disgraceful act in Israel." The text gives a moral reason, alongside the injury to her father's household; it has no counterpart for men's premarital sex. Deuteronomy 22:28–29 makes a man who "seizes" an unbetrothed virgin pay her father fifty shekels, marry her, and never divorce her. Unlike Exodus 22:16–17, the father has no right to refuse. Leviticus 12 sets 7 + 33 days after a son and 14 + 66 after a daughter. Numbers 31 keeps the virgin girls alive and divides the captives between the warriors and the congregation.*
+
+**WHY IT LOOKED RIGHT** ⟨INFERENCE⟩**:** "Women as property" is a defensible reading of the system as a whole, so each verse was summarized through that frame. That pulled the summaries past what each verse says: a moral rationale became "not a moral failing," and a division between warriors and congregation became "among the soldiers." The Leviticus figures were remembered as the familiar 33/66 pair rather than read.
+
+---
+
 ## 15.2 The Prophets — Sexual Violence as Theology
 
 This is already documented in the Study Notes but belongs here for completeness.
@@ -1958,6 +2105,30 @@ This is already documented in the Study Notes but belongs here for completeness.
 •  1 Corinthians 11:7-9 — "man is the image and glory of God; but woman is the glory of man... woman was created for man." Not disputed. Undisputed Paul.
 
 •  1 Timothy 2:15 — "she will be saved through childbearing — if they continue in faith and love and holiness, with self-control" (σωθήσεται διὰ τῆς τεκνογονίας). Sits directly after the teaching prohibition and the Eve-was-deceived grounding (2:11-14) — salvation language tied to a domestic role. Four real readings exist, none settled: (1) a literal/works-adjacent reading — theologically awkward against Pauline grace theology elsewhere, part of why critical scholarship reads the Pastorals as post-Pauline in the first place; (2) a Genesis 3:16 curse-reversal reading — childbirth pain as curse, endurance through it as redemptive participation (Philip Towner's New International Commentary on the New Testament entry takes this line) [CONSERVATIVE-EVANGELICAL]; (3) a definite-article reading — "the childbearing" pointing to a specific birth, Christ's — grammatically weak, a minority position; (4) a social-control reading — restricting women to a domestic sphere as a corrective against women's visible leadership in earlier, undisputed Pauline communities (Romans 16 names women deacons and an apostle, Junia) [CRITICAL — Elisabeth Schüssler Fiorenza, James D.G. Dunn].
+
+#### ⚑ AUDIT — 1 Corinthians 14:34–35: Undisputed Letter, Disputed Verses
+
+`CHECKED 5 DEC 2026`
+
+**AS RECORDED:** §15.3: 1 Corinthians 14:34–35, "Women should remain silent in the churches… This is undisputed Paul — not deutero-Pauline." 1 Corinthians 11:7–9: "Not disputed. Undisputed Paul."
+
+**STATUS: Overstated** — 1 Corinthians is one of the undisputed letters, but whether verses 14:34–35 belong to it is a live text-critical dispute. The entry also quotes 1 Corinthians 11:7–9 without 11:11–12, which qualifies it in the same passage.
+
+**AUDIT**
+
+- **The manuscript evidence.** The NRSVue footnote to 14:35 reads: "Other ancient authorities put 14.34–35 after 14.40" ([BibleGateway](https://www.biblegateway.com/passage/?search=1+Corinthians+14%3A33-40&version=NRSVUE)). A passage that moves around in the manuscripts is a standard sign of a possible later insertion.
+- **The interpolation case.** Philip B. Payne [EGALITARIAN, text-critical], "Fuldensis, Sigla for Variants in Vaticanus, and 1 Cor 14.34–5," *New Testament Studies* 41 (1995): 240–262 ([doi:10.1017/S0028688500021263](https://doi.org/10.1017/S0028688500021263); abstract read).
+  - Payne cites Codex Fuldensis, a marginal siglum in Vaticanus, and ms. 88* and Vulgate ms. Reginensis, which have the verses "transposed after v. 40." He calls this "an already strong case for interpolation."
+  - Per Niccum's article opening, Gordon Fee [EVANGELICAL, text critic] also holds that vv. 34–35 are an interpolation. Fee was not read here.
+- **The case against.** Curt Niccum, "The Voice of the Manuscripts on the Silence of Women: The External Evidence for 1 Cor 14.34–5," *New Testament Studies* 43 (1997): 242–255 ([doi:10.1017/S0028688500023249](https://doi.org/10.1017/S0028688500023249); opening paragraph read, conclusion not read). He notes that "the external evidence … recognizes no omission": every known manuscript contains the verses somewhere. His full argument was not read.
+- **The internal tension** behind both readings: 1 Corinthians 11:5 assumes women pray and prophesy in worship ("any woman who prays or prophesies with her head unveiled shames her head"). That sits uneasily with a blanket command to be "silent in the churches." Interpreters who keep the verses read the silence as limited to particular speech, such as questioning or judging prophecies. Interpreters who remove them read the tension as evidence of a later insertion.
+- **1 Corinthians 11:7–12** (NRSVue). The entry quotes vv. 7–9 ("woman for the sake of man") but stops before v. 11: "Nevertheless, in the Lord woman is not independent of man or man independent of woman. For just as woman came from man, so man comes through woman." The hierarchy in vv. 7–9 stands, and Paul qualifies it in the same paragraph.
+
+**CORRECTED:** *1 Corinthians is undisputed Paul, but 1 Corinthians 14:34–35 is disputed. Some ancient witnesses place the verses after 14:40, and scholars such as Payne and Fee argue they are a later insertion. Niccum and others answer that no manuscript omits them. If authentic, they stand in tension with 11:5, where women pray and prophesy in worship. 1 Corinthians 11:7–9 grounds a hierarchy in creation, and 11:11–12 immediately qualifies it with mutual dependence "in the Lord."*
+
+**WHY IT LOOKED RIGHT** ⟨INFERENCE⟩**:** The undisputed/deutero-Pauline split is made letter by letter, so a verse inside an undisputed letter looked settled. Interpolation is a separate, verse-level question, and the dating framework does not answer it.
+
+---
 
 ## 15.4 The Theological Tension
 
