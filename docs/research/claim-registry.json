@@ -10612,5 +10612,110 @@
         }
       ]
     }
+  },
+  {
+    "claim_id": "TR-NKJV-001",
+    "claim_text": "NKJV footnotes identify readings of the critical (NU) and Majority (M) Greek texts, e.g. at Matthew 17:21 ('NU omits v. 21') and Revelation 22:19 ('NU, M tree of life').",
+    "claim_type": "direct_textual",
+    "status": "verified",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "New King James Version (1982), BibleGateway",
+        "locator": "Matt 17:21 footnote; Rev 22:19 footnotes"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "BibleGateway's online footnotes may differ in selection from print NKJV editions; the print preface explaining NU/M was not read.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "translations.html",
+        "anchor": "#s2"
+      }
+    ],
+    "notes": "Translations T1 batch.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Two footnotes in the online NKJV",
+      "limitations": "Online edition only; the NKJV preface was not read.",
+      "competing_views": "None: a descriptive claim.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Matt 17:21 and Rev 22:19 with footnotes"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "TR-HARPAGMOS-001",
+    "claim_text": "Roy W. Hoover, 'The Harpagmos Enigma: A Philological Solution', HTR 64.1 (1971): 95-119, builds on Werner Jaeger's argument that harpagmos in a double-accusative idiom lacks the literal sense of robbery; J. C. O'Neill responded in HTR 81.4 (1988): 445-449.",
+    "claim_type": "scholarly_consensus",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "Philippians 2:5-11 (ESV, NRSVue, SBLGNT, NIV), BibleGateway",
+        "locator": "Phil 2:6"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Roy W. Hoover, \"The Harpagmos Enigma: A Philological Solution,\" Harvard Theological Review 64.1 (1971): 95-119, doi:10.1017/S0017816000018058",
+        "locator": "opening paragraph (Crossref abstract and Cambridge Core landing page); footnote excerpts",
+        "stance": "context"
+      },
+      {
+        "citation": "J. C. O'Neill, \"Hoover on Harpagmos Reviewed, with a Modest Proposal Concerning Philippians 2:6,\" Harvard Theological Review 81.4 (1988): 445-449, doi:10.1017/S0017816000010208",
+        "locator": "Crossref record only",
+        "stance": "context"
+      }
+    ],
+    "counterargument": "O'Neill's 1988 response is titled as a review with an alternative proposal; its content was not read. Other readings (e.g., Wanamaker 1987, listed among citing works) not reviewed.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "translations.html",
+        "anchor": "#s5"
+      }
+    ],
+    "notes": "Translations T1 batch. O'Neill's position not read; the title indicates a review of Hoover with an alternative proposal.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Bibliographic records and Hoover's opening paragraph",
+      "limitations": "Hoover's conclusion and O'Neill's argument not read.",
+      "competing_views": "Responses identified, not evaluated.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": false,
+          "checked_scope": "Context only; the rendering comparison"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "abstract",
+          "supports_claim": true,
+          "checked_scope": "Opening paragraph on Jaeger's idiom argument"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "metadata",
+          "supports_claim": false,
+          "checked_scope": "Author, title, volume, pages (existence of the response only; content not read)"
+        }
+      ]
+    }
   }
 ]
