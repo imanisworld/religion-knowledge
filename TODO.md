@@ -219,6 +219,14 @@ Remaining work (not yet corrected or certified):
   - N3 (PR #324): the cited Study Notes sources were checked; all support their claims (BYU only in part). **Open:** Tigay and the law collections directly; the full texts of de Boer and Cirafesi. Next: the Observations audit.
   - O1 (PR #324): Observations §3.3 (Holds) and §4.2 (Overstated) audited. **Open:** about 58 unaudited Observations sections, including §3.2 slavery, §12.13 the census *eleph*, §14.5 the resurrection, and §15–17; the full Epley paper; Goldenberg.
   - O2 (PR #324): §3.2 slavery audited (Overstated). **Open:** Noll 2006 (loan-only; review blocked). **Decision needed:** split `records.field-guide.js` into two chunks. The cap was raised to 2.1 MB (generator comment); about 97 KB of headroom remains.
+  - **Handoff (5 Dec 2026, end of session):**
+    - Branch `claude/research-queue-20261205`, draft PR #324 to dev, stacked on frozen #313 (e847309).
+    - Batches done: S2a, S2b, S3, T1, N1, N2, N3, O1, O2. Registry 276→314. Memos are in `docs/research/*-20261205.md`.
+    - Next: Observations §12.13 (census *eleph*), §14.5 (resurrection) and §15–17; about 57 sections still have no audit block.
+    - Field-guide record chunk headroom is about 97 KB; split the chunk before many more audits.
+    - PR-body governance race: one stale red Claim Registry run per push is expected (see PR comments); the latest `edited` run is the authoritative one.
+    - Environment hosts added this session: Study Notes and #282 sources, plus repository.lsu.edu, which still blocks automated access.
+    - No merges or promotion; #313 stays frozen pending owner validation.
   - Other Side §2.2 open leads: the Augustine/Gregory faith-hope-love association; the Klepper/Bonaventure attribution (the chapter summary does not mention Bonaventure).
 - [ ] **Batch 08 checkpoint (4 Dec 2026):** #266 partial passes from reachable primary texts on PR #313 (`docs/research/accuracy-source-gates-batch08-20261204.md`). Covered: parallels (Justin, Tertullian, Euripides, *Vishnu Purana*), the conflict narrative (Draper, White), Urban II versions, Douglass and gender mediation (Jerome *Ep.* 108, Perpetua). Six registry entries (292 candidate). Gates stay open: specialist literature on Mithraic chronology and the dating of the Puranas, historiographical full texts, crusade-motivation scholarship, Perpetua authorship, Schmidt appendix, Ibn Ishaq, Errington.
 - [ ] **Batch 07 checkpoint (4 Dec 2026):** #266 Serapeum/library (Ammianus 22.16.12–13, Socrates HE 5.16, Vestrheim abstract), Christmas (Chronography of 354 entries) and Fourth Crusade (Villehardouin; Innocent III letter) checked at passage level in `docs/research/accuracy-source-gates-batch07-20261204.md` on PR #313; three registry entries (283 candidate). Still open in #266: Mithras/Dionysus/Krishna parallels, gender evidence, science–religion historiography full text.
