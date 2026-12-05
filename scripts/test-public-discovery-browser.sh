@@ -36,6 +36,15 @@ const timer=setInterval(()=>{
   const correction=document.getElementById('cf-btn');
   const correctionInFlow=!correction||!!correction.closest('main')&&getComputedStyle(correction).position==='static';
   if(!selected||!fits||arrow.defaultPrevented||labelSize<14||!correctionInFlow){document.body.dataset.discoverySmoke='fail-filter-readability';document.body.dataset.discoveryDetail=JSON.stringify({selected,fits,prevented:arrow.defaultPrevented,labelSize});return;}
+  const groupOption=[...select.options].find(o=>o.value==='collection:cultures');
+  select.value=groupOption?.value||'';select.dispatchEvent(new Event('change',{bubbles:true}));
+  const grouped=[...document.querySelectorAll('#results .rdoc')].every(node=>/Gods, Religions & People|Religions & Traditions/.test(node.textContent));
+  const evidence=document.getElementById('evidence-filter');
+  evidence.value=tradition?'tradition-profile':'catalog-record';
+  evidence.dispatchEvent(new Event('change',{bubbles:true}));
+  const filtered=[...document.querySelectorAll('#results .rcard')];
+  const evidenceOk=filtered.length>0&&filtered.every(card=>card.textContent.includes(label))&&new URLSearchParams(location.search).get('evidence')===evidence.value;
+  if(!groupOption||!grouped||!evidenceOk){document.body.dataset.discoverySmoke='fail-collection-evidence-filter';return;}
   document.body.dataset.discoveryNext=a.getAttribute('href');
   document.body.dataset.discoverySmoke='pass';
 },100);

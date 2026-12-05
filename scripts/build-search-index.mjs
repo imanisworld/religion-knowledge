@@ -4,7 +4,7 @@ import { currentConclusionText, currentConclusionStatus } from './current-conclu
  * Run: node scripts/build-search-index.mjs [--output path/to/search-index.json]
  */
 import fs from 'node:fs';
-import { extractPublicDiscovery } from './public-discovery-search.mjs';
+import { extractPublicDiscovery, extractPublicSynthesis } from './public-discovery-search.mjs';
 import path from 'node:path';
 
 const DOC_META = [
@@ -209,6 +209,7 @@ export function buildSearchIndex(baseDir = '.', { includePublicDiscovery = false
     const catalog=fs.readFileSync(path.join(baseDir,'catalog.html'),'utf8');
     const traditions=fs.readFileSync(path.join(baseDir,'traditions.html'),'utf8');
     index.push(...extractPublicDiscovery(catalog,traditions));
+    index.push(...extractPublicSynthesis(fs.readFileSync(path.join(baseDir,'patterns-synthesis.html'),'utf8')));
   }
   return index;
 }
