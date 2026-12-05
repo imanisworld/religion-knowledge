@@ -11318,5 +11318,93 @@
         }
       ]
     }
+  },
+  {
+    "claim_id": "FG-ELEPH-001",
+    "claim_text": "Petrie (1906) read the Numbers census eleph as 'families' and reached totals of 5,550 and 5,730 people; Humphreys (1998) reached about 20,000. The tribal totals in Numbers 1 (598 eleph plus 5,550) equal the stated total of 603,550 only if eleph means 1,000, so the writer of Numbers 1 counted eleph as a thousand.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Numbers 1:21-46, JPS Tanakh Gender-Sensitive Edition (Sefaria)",
+        "locator": "https://www.sefaria.org/Numbers.1.20-46"
+      },
+      {
+        "source": "W. M. Flinders Petrie, Researches in Sinai (London: John Murray, 1906), archive.org researchesinsina00petruoft",
+        "locator": "pp. 211-213"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Aaron Adair, 'Counting on the Census Numbers: Mathematical Approaches to the elep in Numbers', HIPHIL Novum 10.1 (2025)",
+        "locator": "Eq. 6 section 'Simply 1,000'; nn. 2-8; Conclusions",
+        "stance": "supports"
+      },
+      {
+        "citation": "Colin J. Humphreys, 'The Number of People in the Exodus from Egypt', Vetus Testamentum 48.2 (1998): 196-213, doi:10.1163/1568533982721550",
+        "locator": "introduction (search excerpt only)",
+        "stance": "opposes"
+      },
+      {
+        "citation": "James K. Hoffmeier, Ancient Israel in Sinai (Oxford University Press, 2005)",
+        "locator": "153-59 (not read)",
+        "stance": "opposes"
+      }
+    ],
+    "counterargument": "Petrie argued the hundreds digits are non-random and agree between the two lists; Humphreys built a model on this and Rendsburg called it 'most convincing' (cited via Adair). Adair (2025) is recent and unanswered in print.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "field-guide.html",
+        "anchor": "#s12-13"
+      }
+    ],
+    "notes": "Observations O3. Audit block 'Census Eleph: Checking the Figures and the Arithmetic' (Holds). Wenham's ~72,000 seen only in a search excerpt of Humphreys' introduction; not verified. Flanders (Biblica 2018) and Davies (VT 1995) cited via Adair, not read.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Numbers 1 figures; Petrie pp. 211-213; Adair 2025 full article",
+      "limitations": "Humphreys, Wenham, Mendenhall, Hoffmeier, Flanders and Davies not read in full; English translation of Numbers.",
+      "competing_views": "Petrie/Humphreys digit-distribution case recorded with Rendsburg's endorsement.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Num 1:21-43 tribal totals and 1:46 grand total"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Original form of census, totals 5,550 and 5,730"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "full_work",
+          "supports_claim": true,
+          "checked_scope": "Full article PDF"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "search_excerpt",
+          "supports_claim": false,
+          "checked_scope": "Introduction listing competing estimates"
+        },
+        {
+          "kind": "secondary",
+          "index": 2,
+          "access": "not_accessed",
+          "supports_claim": false,
+          "checked_scope": "Not read"
+        }
+      ]
+    }
   }
 ]

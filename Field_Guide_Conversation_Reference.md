@@ -1465,6 +1465,29 @@ James Luther Mays, *Micah: A Commentary* (Old Testament Library, Westminster, 19
 
 **Reference: **Numbers 1, 26. Full citation trail in Study Notes' *eleph* audit, §1.8.
 
+#### ⚑ AUDIT — Census *Eleph*: Checking the Figures and the Arithmetic
+
+`CHECKED 5 DEC 2026`
+
+**AS RECORDED:** §12.13: "Scholars applying the same *eleph*-as-unit method to the same text disagree with each other by an order of magnitude, landing anywhere from about 5,550 to 72,000." And: "Don't contest the *eleph* philology — it's a real semantic question, just not a solution."
+
+**STATUS: Holds** — the spread is real and the census totals are not historical. The advice not to contest the philology concedes too much: there is a published grammatical case against the reading, and the census itself adds up only if *eleph* means 1,000.
+
+**AUDIT**
+
+- **The low end (5,550)** is W. M. Flinders Petrie [EGYPTOLOGIST], *Researches in Sinai* (London: John Murray, 1906), pp. 211–213 ([archive.org, University of Toronto copy](https://archive.org/details/researchesinsina00petruoft)). Petrie reads *alaf* as "families" or tents and the hundreds as "the total inhabitants of those tents." He reaches totals of "5,550 and 5,730 in the two census lists." Petrie's 5,550 is a whole population, not a count of fighting men.
+- **The upper figures** (Mendenhall and Humphreys about 20,000; Wenham about 72,000) come from the introduction of Colin J. Humphreys [PHYSICIST, conservative-sympathetic], "The Number of People in the Exodus from Egypt," *Vetus Testamentum* 48.2 (1998): 196–213 ([doi:10.1163/1568533982721550](https://doi.org/10.1163/1568533982721550)). That introduction was seen here only as a search excerpt. Humphreys' own estimate of about 20,000 is confirmed by Adair (below). Wenham's 72,000 has not been read in Wenham or in Humphreys' full text.
+- **The text's own arithmetic.** Numbers 1:21–43 gives twelve tribal totals ([JPS via Sefaria](https://www.sefaria.org/Numbers.1.20-46)). Read as *eleph* plus hundreds, they come to 598 *eleph* and 5,550 men. Numbers 1:46 gives the grand total as 603,550, that is 603 *eleph* and 550. The two agree only if 5 *eleph* = 5,000, so the writer of Numbers 1 counted *eleph* as 1,000. Aaron Adair [PHYSICS, statistical analysis], "Counting on the Census Numbers: Mathematical Approaches to the *elep* in Numbers," *HIPHIL Novum* 10.1 (2025) ([open access](https://tidsskrift.dk/hiphilnovum/article/download/152021/199081/345499)), sets out this equation ("603elep + 550 = 598elep + 5550"). He concludes that the census data "are not likely to be historical or based on a pre-CBH relic, and instead they appear to be artificially generated, especially by P."
+- **Grammar.** Adair notes that the unit reading must explain away the conjunction *waw* ("46 *eleph* and 500") and the singular *eleph*. He cites Denise Flanders, "A Thousand Times No, אלף Does not Mean 'Contingent' in the Deuteronomistic History," *Biblica* 99.4 (2018): 484–506. Flanders was not read here.
+- **Strongest case for the reading.** Petrie argued that the hundreds digits are too unevenly distributed to be invented, and that the hundreds agree closely between the two lists (pp. 212–213). Humphreys built a mathematical model on that basis. Gary Rendsburg called Humphreys' mathematics "most convincing" (as cited by Adair, n. 8; not read here). Adair's statistical tests reject the model; his paper is recent and has not yet drawn published responses.
+- **Not re-read:** James K. Hoffmeier [CONSERVATIVE-EVANGELICAL], *Ancient Israel in Sinai* (Oxford, 2005), 153–59. The page range is confirmed only through secondary citation (search excerpt). Eryl W. Davies, "A Mathematical Conundrum," *Vetus Testamentum* 45.4 (1995): 449–469, is cited by Adair but was not read here.
+
+**CORRECTED:** *Petrie's family reading gives a total of about 5,550 people. Later unit readings run to about 20,000 (Humphreys), and higher estimates (reported for Wenham as about 72,000) have not been checked here. The method does not converge. It also runs against Numbers 1 itself: the tribal totals (598* eleph *plus 5,550) equal the stated grand total of 603,550 only if* eleph *means 1,000. The philology is a legitimate question about other passages, but Numbers 1 shows its own writer meant "thousand." Treat the totals as literary, not demographic.*
+
+**WHY IT LOOKED RIGHT** ⟨INFERENCE⟩**:** Conceding the philology looked like fairness to the other side. Checking the arithmetic inside the chapter takes a few minutes and settles what the writer of Numbers 1 meant, but that check sits in a 2025 statistics paper rather than in the standard summaries, so the concession went untested.
+
+---
+
 ## 12.14 Is Hatred a Sin?
 
 **Commonly used for: **"The Bible says hatred is a sin" — a claimed universal moral rule against hating anyone.
