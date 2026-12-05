@@ -10822,5 +10822,110 @@
         }
       ]
     }
+  },
+  {
+    "claim_id": "SN-APOSYN-001",
+    "claim_text": "The Greek adjective aposynagogos ('put out of the synagogue') occurs in the New Testament only in John (9:22; 12:42; 16:2).",
+    "claim_type": "linguistic",
+    "status": "verified",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "SBL Greek New Testament (2010), BibleGateway word search",
+        "locator": "John 9:22 (ἀποσυνάγωγος); 12:42 (ἀποσυνάγωγοι); 16:2 (ἀποσυναγώγους)"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "The lexical fact is not disputed; what the expulsion passages reflect historically (Martyn's community reconstruction) is disputed and is handled in the existing §8 audit.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s8"
+      }
+    ],
+    "notes": "Study Notes N2. Holds; no text change. Searched three inflected forms; other case forms not searched separately.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Form searches across SBLGNT",
+      "limitations": "Search by three attested forms; a lemma search was not available.",
+      "competing_views": "Historical interpretation is separate.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Search results and verse text for each form"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SN-GAL328BIB-001",
+    "claim_text": "The Galatians 3:28 audit's cited works exist as described: Betz, Galatians (Hermeneia; Fortress, 1979); Meeks, 'The Image of the Androgyne', History of Religions 13.3 (1974): 165-208; MacDonald, There Is No Male and Female (Fortress, 1987).",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Wayne A. Meeks, \"The Image of the Androgyne,\" History of Religions 13.3 (1974): 165-208, doi:10.1086/462701",
+        "locator": "Crossref record",
+        "stance": "context"
+      },
+      {
+        "citation": "Hans Dieter Betz, Galatians (Hermeneia; Philadelphia: Fortress, 1979), archive.org galatianscomment0000betz",
+        "locator": "catalogue record",
+        "stance": "context"
+      },
+      {
+        "citation": "Dennis R. MacDonald, There Is No Male and Female (Philadelphia: Fortress, 1987), archive.org thereisnomalefem0000macd",
+        "locator": "catalogue record",
+        "stance": "context"
+      }
+    ],
+    "counterargument": "Bibliographic existence does not verify the positions attributed to these authors; their arguments were not read.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "master-notes.html",
+        "anchor": "#s9-5-4"
+      }
+    ],
+    "notes": "Study Notes N2. Merkle's Southeastern Theological Review article was not found in Crossref and remains unverified; Schemm's JBMW article has no exact locator in the text.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Bibliographic records only",
+      "limitations": "No content read.",
+      "competing_views": "Not assessed.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "catalogue",
+          "supports_claim": true,
+          "checked_scope": "Author, title, journal, volume, issue, pages, year"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "catalogue",
+          "supports_claim": true,
+          "checked_scope": "Title, publisher, year"
+        },
+        {
+          "kind": "secondary",
+          "index": 2,
+          "access": "catalogue",
+          "supports_claim": true,
+          "checked_scope": "Title, author, publisher, year"
+        }
+      ]
+    }
   }
 ]
