@@ -207,6 +207,11 @@ Remaining work (not yet corrected or certified):
   - the Sinaiticus John 7–8 leaf;
   - passage-level checks of the remaining cited pages;
   - ~~adding a raw-markup check~~ added as `tests/leaked-citation-markup.test.mjs` (S2a).
+  - S2b (PR #324): passage-level support checked for the reachable Sources citations. **Open:**
+    - a modern Merneptah edition (line count and the Israel reading);
+    - the British Museum catalogue for the prism fragments;
+    - Tel Dan (thejewishmuseum.org), Schmidt 2025 and Mason 2026;
+    - modern Ibn Ishaq recension scholarship. Note that the islam.museum page is an unreviewed AI draft, so any other project citations of islam.museum need review.
   - Other Side §2.2 open leads: the Augustine/Gregory faith-hope-love association; the Klepper/Bonaventure attribution (the chapter summary does not mention Bonaventure).
 - [ ] **Batch 08 checkpoint (4 Dec 2026):** #266 partial passes from reachable primary texts on PR #313 (`docs/research/accuracy-source-gates-batch08-20261204.md`). Covered: parallels (Justin, Tertullian, Euripides, *Vishnu Purana*), the conflict narrative (Draper, White), Urban II versions, Douglass and gender mediation (Jerome *Ep.* 108, Perpetua). Six registry entries (292 candidate). Gates stay open: specialist literature on Mithraic chronology and the dating of the Puranas, historiographical full texts, crusade-motivation scholarship, Perpetua authorship, Schmidt appendix, Ibn Ishaq, Errington.
 - [ ] **Batch 07 checkpoint (4 Dec 2026):** #266 Serapeum/library (Ammianus 22.16.12–13, Socrates HE 5.16, Vestrheim abstract), Christmas (Chronography of 354 entries) and Fourth Crusade (Villehardouin; Innocent III letter) checked at passage level in `docs/research/accuracy-source-gates-batch07-20261204.md` on PR #313; three registry entries (283 candidate). Still open in #266: Mithras/Dionysus/Krishna parallels, gender evidence, science–religion historiography full text.

@@ -5757,13 +5757,18 @@
     "primary_sources": [],
     "secondary_sources": [
       {
-        "citation": "Islam Museum, The Sira of Ibn Ishaq in Ibn Hisham's recension",
+        "citation": "Islam Museum, The Sira of Ibn Ishaq in Ibn Hisham's recension (page self-labelled as an AI-assisted draft not yet read by a human editor)",
         "locator": "https://www.islam.museum/en/work/sira-ibn-ishaq-ibn-hisham/; transmission overview",
+        "stance": "supports"
+      },
+      {
+        "citation": "William Muir, The Life of Mahomet, vol. 1 (London, 1858), introduction",
+        "locator": "https://archive.org/details/india.history.resource.110632; pp. xc–xciii",
         "stance": "supports"
       }
     ],
-    "last_verified": "2026-12-04",
-    "reviewer": "AI-assisted bounded source check 2026-12-04",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
     "public_locations": [
       {
         "file": "Historical_Framework.md",
@@ -5782,8 +5787,31 @@
         "anchor": "#s5"
       }
     ],
-    "notes": "Museum summary rechecked; no independent comparison of recension and quotation witnesses.",
-    "counterargument": "The original independent work is not extant as a whole; later preservation does not establish the date or reliability of every individual tradition."
+    "notes": "Museum page rechecked 2026-12-05 and found to be self-labelled as an unreviewed AI-assisted draft; Muir 1858 (written at the urging of the Christian apologist C. G. Pfander, per his preface) added as an independent nineteenth-century source for the transmission outline. Modern specialist scholarship on the recensions not reached; no independent comparison of recension and quotation witnesses.",
+    "counterargument": "The original independent work is not extant as a whole; later preservation does not establish the date or reliability of every individual tradition.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Transmission outline of Ibn Ishaq's Sira through Ibn Hisham and al-Tabari",
+      "limitations": "One unreviewed AI-assisted museum draft and one 1858 secondary work (archive.org OCR); no modern specialist study read.",
+      "competing_views": "Muir records contemporary and later critics' differing judgments of Ibn Ishaq's reliability; reliability of individual traditions is a separate question.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Work page summary; draft label"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Introduction, Ibn Ishaq and Ibn Hisham entries; note on Tabari quoting Ibn Ishaq"
+        }
+      ]
+    }
   },
   {
     "claim_id": "HF-ORIGEN-001",
@@ -10219,11 +10247,15 @@
   },
   {
     "claim_id": "SRC-SENNACHERIB-002",
-    "claim_text": "Three nearly identical complete prisms of Sennacherib's annals are held in the British Museum (Taylor, 691 BCE), the Israel Museum (Jerusalem, 691 BCE) and the Institute for the Study of Ancient Cultures (Chicago, 689 BCE), with at least eight fragmentary prisms in the British Museum.",
+    "claim_text": "The Taylor Prism is dated 691 BCE and the Oriental Institute (Chicago) Prism 689 BCE (Luckenbill 1924); the Israel Museum dates its Jerusalem Prism to 691 BCE; Wikipedia additionally describes the three as nearly identical, with at least eight fragmentary prisms in the British Museum.",
     "claim_type": "direct_textual",
     "status": "verified_with_qualification",
     "confidence": "medium",
     "primary_sources": [
+      {
+        "source": "D. D. Luckenbill, The Annals of Sennacherib (Oriental Institute Publications 2, Chicago, 1924), ch. III 'The Sources'",
+        "locator": "https://archive.org/details/oip2_20220624; pp. 20–21"
+      },
       {
         "source": "Israel Museum, special display: the Assyrian campaign to Judah told by the Sennacherib Prism",
         "locator": "https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism"
@@ -10236,7 +10268,7 @@
         "stance": "supports"
       }
     ],
-    "counterargument": "Holdings and dates rest on an encyclopedia summary; the British Museum and ISAC catalogue records were not reachable or not checked.",
+    "counterargument": "The near-identity of the texts and the fragment count rest on an encyclopedia summary; British Museum catalogue records were not checked.",
     "last_verified": "2026-12-05",
     "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
     "public_locations": [
@@ -10245,27 +10277,34 @@
         "anchor": "#s1-4"
       }
     ],
-    "notes": "Tertiary summary plus one museum page; catalogue verification pending.",
+    "notes": "Dates replaced from Wikipedia with the 1924 Oriental Institute edition and the Israel Museum object label; Wikipedia retained only for near-identity and fragment count.",
     "evidence_review": {
       "attribution": "source_report",
-      "scope": "Prism holdings and dates",
-      "limitations": "Encyclopedia source for counts and dates.",
+      "scope": "Prism dates and holdings",
+      "limitations": "1924 OCR edition; Wikipedia used for two points.",
       "competing_views": "None identified; catalogue records may refine dates.",
       "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
       "sources": [
-        {
-          "kind": "secondary",
-          "index": 0,
-          "access": "passage",
-          "supports_claim": true,
-          "checked_scope": "Annals article, description section"
-        },
         {
           "kind": "primary",
           "index": 0,
           "access": "passage",
           "supports_claim": true,
-          "checked_scope": "Display page: inscription and biblical parallels"
+          "checked_scope": "The Sources: Taylor Prism (691) and Oriental Institute Prism (689)"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Object label: Neo-Assyrian Period, 691 BCE, IMJ 71.72.249"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Description section: near-identity and fragments"
         }
       ]
     }
@@ -10386,6 +10425,97 @@
           "access": "passage",
           "supports_claim": true,
           "checked_scope": "II.B.3 The Fuller Sense; preface"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SRC-MESHA-002",
+    "claim_text": "The Louvre's collection record for the Mesha Stele (AO 5066), a basalt stele from Dhiban, dates it to 830–805 BCE (ninth century BCE).",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Musée du Louvre, collection record, Stèle de Mesha, AO 5066",
+        "locator": "https://collections.louvre.fr/ark:/53355/cl010120339"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "A museum date range is an institutional estimate; other scholarly datings (e.g., c. 840 BCE) exist and were not adjudicated.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "sources.html",
+        "anchor": "#s1-2"
+      }
+    ],
+    "notes": "Section heading changed from 'c. 840 BCE' to 'ninth century BCE' to match the record; original heading preserved in the S2b memo.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Museum record: date, material, findspot",
+      "limitations": "Catalogue record only.",
+      "competing_views": "Alternative scholarly datings not reviewed.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Record header: date, findspot, inventory, material"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "SRC-SENNACHERIB-003",
+    "claim_text": "In Luckenbill's 1924 translation, Sennacherib's prism says he shut Hezekiah up 'like a caged bird' in Jerusalem and threw up earthworks against him, without claiming the city's capture; the Israel Museum describes the prism as mentioning no explicit siege of Jerusalem.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "D. D. Luckenbill, The Annals of Sennacherib (OIP 2, 1924), introduction and Oriental Institute Prism translation",
+        "locator": "https://archive.org/details/oip2_20220624; pp. 11–12"
+      },
+      {
+        "source": "Israel Museum, special display page",
+        "locator": "https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism"
+      }
+    ],
+    "secondary_sources": [],
+    "counterargument": "Luckenbill calls the episode a siege; the Israel Museum says no explicit siege is mentioned. The difference is one of terminology for a blockade with earthworks; Akkadian wording not collated.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "sources.html",
+        "anchor": "#s1-4"
+      }
+    ],
+    "notes": "1924 translation (OCR); modern translations (e.g., Cogan) not compared.",
+    "evidence_review": {
+      "attribution": "textual_observation",
+      "scope": "What the prism says about Jerusalem",
+      "limitations": "1924 translation; Akkadian not collated.",
+      "competing_views": "Siege versus blockade wording (Luckenbill vs Israel Museum).",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Introduction pp. 11–12 with quoted translation"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Display text on siege"
         }
       ]
     }
