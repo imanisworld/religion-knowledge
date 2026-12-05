@@ -11567,5 +11567,70 @@
         }
       ]
     }
+  },
+  {
+    "claim_id": "FG-COR14-001",
+    "claim_text": "1 Corinthians is an undisputed Pauline letter, but the authenticity of 1 Cor 14:34-35 is disputed: some ancient witnesses place the verses after 14:40 (NRSVue note), Payne argues for interpolation, and Niccum notes that no manuscript omits them. 1 Cor 11:11-12 qualifies the hierarchy of 11:7-9.",
+    "claim_type": "manuscript_textual_critical",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [
+      {
+        "source": "1 Corinthians 11:5, 11:7-12, 14:33-40, NRSVue with textual note (BibleGateway)",
+        "locator": "note to 14:35"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "Philip B. Payne, 'Fuldensis, Sigla for Variants in Vaticanus, and 1 Cor 14.34-5', New Testament Studies 41 (1995): 240-262",
+        "locator": "abstract",
+        "stance": "supports"
+      },
+      {
+        "citation": "Curt Niccum, 'The Voice of the Manuscripts on the Silence of Women: The External Evidence for 1 Cor 14.34-5', New Testament Studies 43 (1997): 242-255",
+        "locator": "opening paragraph",
+        "stance": "opposes"
+      }
+    ],
+    "counterargument": "Niccum: external evidence recognizes no omission; readings that keep the verses limit the silence to particular speech.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "field-guide.html",
+        "anchor": "#s15-3"
+      }
+    ],
+    "notes": "Observations O6. Audit block '1 Corinthians 14:34-35: Undisputed Letter, Disputed Verses' (Overstated). Fee cited via Niccum, not read. Niccum's conclusion not read.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "NRSVue text and note; two NTS articles at abstract/opening level",
+      "limitations": "No critical apparatus (NA28) consulted directly; Fee and full Niccum/Payne articles not read.",
+      "competing_views": "Interpolation (Payne, Fee) vs authenticity (Niccum) both recorded.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Verses and textual note"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "abstract",
+          "supports_claim": true,
+          "checked_scope": "Abstract"
+        },
+        {
+          "kind": "secondary",
+          "index": 1,
+          "access": "abstract",
+          "supports_claim": true,
+          "checked_scope": "Opening paragraph shown as abstract"
+        }
+      ]
+    }
   }
 ]

@@ -2106,6 +2106,30 @@ This is already documented in the Study Notes but belongs here for completeness.
 
 •  1 Timothy 2:15 — "she will be saved through childbearing — if they continue in faith and love and holiness, with self-control" (σωθήσεται διὰ τῆς τεκνογονίας). Sits directly after the teaching prohibition and the Eve-was-deceived grounding (2:11-14) — salvation language tied to a domestic role. Four real readings exist, none settled: (1) a literal/works-adjacent reading — theologically awkward against Pauline grace theology elsewhere, part of why critical scholarship reads the Pastorals as post-Pauline in the first place; (2) a Genesis 3:16 curse-reversal reading — childbirth pain as curse, endurance through it as redemptive participation (Philip Towner's New International Commentary on the New Testament entry takes this line) [CONSERVATIVE-EVANGELICAL]; (3) a definite-article reading — "the childbearing" pointing to a specific birth, Christ's — grammatically weak, a minority position; (4) a social-control reading — restricting women to a domestic sphere as a corrective against women's visible leadership in earlier, undisputed Pauline communities (Romans 16 names women deacons and an apostle, Junia) [CRITICAL — Elisabeth Schüssler Fiorenza, James D.G. Dunn].
 
+#### ⚑ AUDIT — 1 Corinthians 14:34–35: Undisputed Letter, Disputed Verses
+
+`CHECKED 5 DEC 2026`
+
+**AS RECORDED:** §15.3: 1 Corinthians 14:34–35, "Women should remain silent in the churches… This is undisputed Paul — not deutero-Pauline." 1 Corinthians 11:7–9: "Not disputed. Undisputed Paul."
+
+**STATUS: Overstated** — 1 Corinthians is one of the undisputed letters, but whether verses 14:34–35 belong to it is a live text-critical dispute. The entry also quotes 1 Corinthians 11:7–9 without 11:11–12, which qualifies it in the same passage.
+
+**AUDIT**
+
+- **The manuscript evidence.** The NRSVue footnote to 14:35 reads: "Other ancient authorities put 14.34–35 after 14.40" ([BibleGateway](https://www.biblegateway.com/passage/?search=1+Corinthians+14%3A33-40&version=NRSVUE)). A passage that moves around in the manuscripts is a standard sign of a possible later insertion.
+- **The interpolation case.** Philip B. Payne [EGALITARIAN, text-critical], "Fuldensis, Sigla for Variants in Vaticanus, and 1 Cor 14.34–5," *New Testament Studies* 41 (1995): 240–262 ([doi:10.1017/S0028688500021263](https://doi.org/10.1017/S0028688500021263); abstract read).
+  - Payne cites Codex Fuldensis, a marginal siglum in Vaticanus, and ms. 88* and Vulgate ms. Reginensis, which have the verses "transposed after v. 40." He calls this "an already strong case for interpolation."
+  - Per Niccum's article opening, Gordon Fee [EVANGELICAL, text critic] also holds that vv. 34–35 are an interpolation. Fee was not read here.
+- **The case against.** Curt Niccum, "The Voice of the Manuscripts on the Silence of Women: The External Evidence for 1 Cor 14.34–5," *New Testament Studies* 43 (1997): 242–255 ([doi:10.1017/S0028688500023249](https://doi.org/10.1017/S0028688500023249); opening paragraph read, conclusion not read). He notes that "the external evidence … recognizes no omission": every known manuscript contains the verses somewhere. His full argument was not read.
+- **The internal tension** behind both readings: 1 Corinthians 11:5 assumes women pray and prophesy in worship ("any woman who prays or prophesies with her head unveiled shames her head"). That sits uneasily with a blanket command to be "silent in the churches." Interpreters who keep the verses read the silence as limited to particular speech, such as questioning or judging prophecies. Interpreters who remove them read the tension as evidence of a later insertion.
+- **1 Corinthians 11:7–12** (NRSVue). The entry quotes vv. 7–9 ("woman for the sake of man") but stops before v. 11: "Nevertheless, in the Lord woman is not independent of man or man independent of woman. For just as woman came from man, so man comes through woman." The hierarchy in vv. 7–9 stands, and Paul qualifies it in the same paragraph.
+
+**CORRECTED:** *1 Corinthians is undisputed Paul, but 1 Corinthians 14:34–35 is disputed. Some ancient witnesses place the verses after 14:40, and scholars such as Payne and Fee argue they are a later insertion. Niccum and others answer that no manuscript omits them. If authentic, they stand in tension with 11:5, where women pray and prophesy in worship. 1 Corinthians 11:7–9 grounds a hierarchy in creation, and 11:11–12 immediately qualifies it with mutual dependence "in the Lord."*
+
+**WHY IT LOOKED RIGHT** ⟨INFERENCE⟩**:** The undisputed/deutero-Pauline split is made letter by letter, so a verse inside an undisputed letter looked settled. Interpolation is a separate, verse-level question, and the dating framework does not answer it.
+
+---
+
 ## 15.4 The Theological Tension
 
 **The standard response: **"These were cultural norms of the time — God was working within the culture."
