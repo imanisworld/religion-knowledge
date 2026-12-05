@@ -225,10 +225,18 @@ Remaining work (not yet corrected or certified):
   - O6 (PR #324): §15.3 1 Cor 14:34–35 audited (Overstated; interpolation dispute recorded). **Open:** NA28 apparatus, Fee, full Payne/Niccum. **BLOCKER:** field-guide chunk headroom is about 29 KB. Field Guide audits are paused until `records.field-guide.js` is split (owner/#281).
   - N4 (PR #324): the N2 "Merkle STR 13.1" item is closed. The author is Daniel Wayne Roberts (Merkle is the editor); a note was added in §9.5.4. **Open:** Roberts' camp label. Schemm lead, seen in a search excerpt only (Galaxie index, not opened): Peter R. Schemm Jr., "Galatians 3:28 — Prooftext or Context?", *JBMW* 8.1 (Spring 2003). Confirm against the journal before adding it to §9.5.4.
   - **Handoff (5 Dec 2026, end of session):**
-    - Branch `claude/research-queue-20261205`, draft PR #324 to dev, stacked on frozen #313 (e847309).
+    - Branch `claude/research-queue-20261205`, draft PR #324 to dev, stacked on frozen #313 (e847309). Last research commit 741bd72. CI on it: Claim Registry Validation and integration-contract passed; `validate` was still running at handoff.
     - Batches done: S2a, S2b, S3, T1, N1, N2, N3, O1, O2, O3, O4, O5, O6, N4. Registry 276→319. Memos are in `docs/research/*-20261205.md`.
     - Next: Observations §15.2, §15.4–17 (blocked until the field-guide chunk is split); other documents are not chunk-limited; about 57 sections still have no audit block.
     - Field-guide record chunk headroom is about 29 KB (Field Guide audits paused); split the chunk before many more audits.
+    - **Owner decision pending (asked 5 Dec 2026):**
+      - Option 1: split `records.field-guide.js` on this branch. That needs `generate-records.mjs`, `app/index.html` and `validate-app-data.mjs` changes, plus app/browser tests.
+      - Option 2: leave the split to #281 and move to documents that are not chunk-limited.
+      - Until the owner answers, add no Field Guide audits. At 2,071,256 bytes, one more audit (16–19 KB each) could exceed the 2.1 MB cap.
+    - Lessons from this queue ⟨INFERENCE⟩:
+      - Check an author's own statement before summarizing their method; the minimal-facts list in circulation was longer than Habermas's own.
+      - Check bylines on the article page, not on file names or search titles; the Merkle/Roberts error came from an issue PDF named after the editor.
+      - Re-read verse numbers rather than recalling them (Lev 12: 33/66 versus 7+33 and 14+66).
     - PR-body governance race: one stale red Claim Registry run per push is expected (see PR comments); the latest `edited` run is the authoritative one.
     - Environment hosts added this session: Study Notes and #282 sources, plus repository.lsu.edu, which still blocks automated access. Later: tidsskrift.dk, brill.com (CloudFront 403 to automated requests), www.garyhabermas.com and www.sebts.edu.
     - Checked and still inaccessible: O'Neill, *HTR* 81.4 (1988), which shows only a first-page image on Cambridge, so T1 stays at bibliographic-record level.
