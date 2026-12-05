@@ -367,6 +367,27 @@ Reference for Bible reading and thoughtful conversation. Each entry identifies a
 
 •  Whitford, David M. *The Curse of Ham in the Early Modern Era: The Bible and the Justifications for Slavery*. Ashgate, 2009.
 
+#### ⚑ AUDIT — Curse of Ham: Checking the Primary Texts
+
+`CHECKED 5 DEC 2026`
+
+**AS RECORDED:** §3.3: "The earliest source that ties the punishment to blackness is *Genesis Rabbah* 36:7 … R. Hiya's tradition has Ham 'come forth black-skinned.' … Ibn Khaldun [dissenting, 14th c., *Muqaddimah*] rejected the racialized reading outright as 'the legends of the story-tellers,' pointing out that the Torah itself says nothing about blackness — only servitude."
+
+**STATUS: Holds** — the primary texts say what the entry reports. Two details depend on the translation, and one rests on a study not re-read here.
+
+**AUDIT**
+
+- **Genesis 9:25** ([KJV](https://www.biblegateway.com/passage/?search=Genesis+9%3A25&version=KJV)): "Cursed be Canaan; a servant of servants shall he be unto his brethren." There is no reference to skin colour.
+- ***Genesis Rabbah* 36:7** ([Sefaria, *The Sefaria Midrash Rabbah*, 2022](https://www.sefaria.org/Bereshit_Rabbah.36.7)). Rabbi Ḥiyya bar Abba says that "Ḥam emerged darkened." A second tradition, Rav Huna in the name of Rav Yosef, has Noah say that Canaan "will be ugly and darkened." The entry's "black-skinned" is another translator's rendering of the same passage. The second tradition, which applies darkening to Canaan, was not mentioned in the original entry.
+- **Ibn Khaldun, *Muqaddimah*** (de Slane's French translation, *Les prolégomènes d'Ibn Khaldoun*, part 1, 1863, p. 173, [archive.org](https://archive.org/details/bub_gb_JTs8AAAAMAAJ)). He says that some writers held that black people descend from Ham and became black through Noah's curse. He answers that the Pentateuch records the curse "without any mention of black colour" ("il n'y est fait aucune mention de la couleur noire"), only that Ham's descendants will be slaves. He attributes skin colour to climate. The English phrase "the legends of the story-tellers" comes from a different translation and was not checked.
+- **Not re-read:** David M. Goldenberg [JUDAIC STUDIES], *The Curse of Ham* (Princeton, 2003). The claims that *Genesis Rabbah* is the *earliest* source, its 4th–5th century date, and the roles of al-Tabari and al-Ya'qubi depend on his study. The strongest traditional reading ⟨INFERENCE⟩ agrees with the entry's core point: read plainly, the curse falls on Canaan, not on any race.
+
+**CORRECTED:** *Genesis 9:25 curses Canaan with servitude and says nothing about skin colour. Genesis Rabbah 36:7 contains two traditions linking the episode to darkness. In the 2022 Sefaria translation, Ḥam "emerged darkened" (R. Ḥiyya bar Abba), and Canaan "will be ugly and darkened" (Rav Huna in the name of Rav Yosef); other translations render this "black-skinned." Ibn Khaldun rejected the idea that Noah's curse explains black skin, noting that the Pentateuch mentions only servitude, and attributed skin colour to climate. The claim that Genesis Rabbah is the earliest such source, and the roles of al-Tabari and al-Ya'qubi, rest on Goldenberg's study.*
+
+**WHY IT LOOKED RIGHT** ⟨INFERENCE⟩**:** Secondary literature quotes these sources in one familiar English translation, so a single rendering ("black-skinned," "legends of the story-tellers") comes to look like the original wording.
+
+---
+
 # 4. FEAR, BELIEF, AND HUMAN PSYCHOLOGY
 
 ## 4.1 Learned Religious Fear
@@ -446,6 +467,29 @@ Reference for Bible reading and thoughtful conversation. Each entry identifies a
 •  Epley, Nicholas et al. "Believers' estimates of God's beliefs are more egocentric than estimates of other people's beliefs." PNAS 106(51), 2009.
 
 •  Barrett, Justin. Why Would Anyone Believe in God? (2004) — cognitive science of religion, from a believing scholar.
+
+#### ⚑ AUDIT — What the Epley Study Shows
+
+`CHECKED 5 DEC 2026`
+
+**AS RECORDED:** §4.2: "Believers' estimates of God's beliefs track their own preferences via unconscious egocentric projection — not scripture, tradition, or community consensus. When their own views changed, their perception of God's views changed correspondingly." Also: "Cannot be corrected through appeals to honesty. The mechanism is unconscious," and "'God told me X is wrong' is empirically indistinguishable from 'I think X is wrong and experience that as divine.'"
+
+**STATUS: Overstated** — the study supports a narrower finding than the entry states.
+
+**AUDIT**
+
+Source: Nicholas Epley, Benjamin A. Converse, Alexa Delbosc, George A. Monteleone and John T. Cacioppo [SOCIAL PSYCHOLOGY / NEUROSCIENCE], "Believers' estimates of God's beliefs are more egocentric than estimates of other people's beliefs," *PNAS* 106.51 (2009): 21533–21538, [doi:10.1073/pnas.0908374106](https://doi.org/10.1073/pnas.0908374106). Only the published abstract was read; the full paper was not reachable from this environment.
+
+- **What the abstract reports.** In Studies 1–4, people's own views on social and ethical issues correlated more strongly with their estimates of God's views than with their estimates of other people's views. In Studies 5–6, changing people's own views changed their estimates of God's views, but changed their estimates of other people's views less consistently. In Study 7, a brain-imaging study, reasoning about God's beliefs resembled reasoning about one's own beliefs more than reasoning about another person's. The authors conclude that the "compass appears especially dependent on one's own existing beliefs."
+- **What it does not report.** The abstract does not test scripture, tradition or community as rival sources of belief, so "not scripture, tradition, or community consensus" goes beyond it. It does not describe the process as unconscious. It does not show that every "God told me" claim is indistinguishable from personal preference.
+- **Strongest religious reading** ⟨INFERENCE⟩**.** A believer's views and their picture of God's views may share a cause, such as long religious formation, so the correlations alone do not show which comes first. Studies 5–6 weaken that reply, because they changed people's views experimentally; they show a short-term effect, not the origin of lifelong belief.
+- **Not checked.** No published response or replication was read. Justin Barrett's *Why Would Anyone Believe in God?* (2004), also cited in §4.2, was not checked.
+
+**CORRECTED:** *Epley and colleagues (2009) found that people's own views on social and ethical issues correlated more strongly with what they thought God believes than with what they thought other people believe, and that changing people's own views shifted their estimates of God's views. A brain-imaging study found that reasoning about God's beliefs resembled reasoning about one's own. This supports the conclusion that estimates of God's beliefs are especially anchored in a person's own views. It does not show that scripture, tradition or community play no role, does not establish that the process is unconscious, and does not make every "God told me" claim indistinguishable from personal preference.*
+
+**WHY IT LOOKED RIGHT** ⟨INFERENCE⟩**:** The paper's own closing line, that the moral compass is "especially dependent on one's own existing beliefs," is easy to round up to "dependent only on one's own beliefs," and the brain-imaging result makes the stronger version feel physically proven.
+
+---
 
 # 5. JESUS — MOTIVE AND CONSISTENCY ACROSS GOSPELS
 

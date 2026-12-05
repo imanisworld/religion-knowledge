@@ -1,25 +1,25 @@
 {
   "parser_version": "1.2.0",
   "canonical_files": 8,
-  "records": 2114,
+  "records": 2129,
   "warnings": 0,
   "review_required": 101,
   "provenance_counts": {
     "REVIEW_REQUIRED": 101,
     "PRE_CONVENTION": 749,
-    "SOURCE": 670,
-    "CLAUDE": 563,
+    "SOURCE": 681,
+    "CLAUDE": 567,
     "MY_WORDS": 27,
     "MY_QUESTION": 1,
     "CHATGPT": 3
   },
   "record_type_counts": {
     "OBSERVATION": 1395,
-    "AUDIT_NOTE": 409,
-    "CLAIM": 51,
-    "AUDIT_STATUS": 51,
-    "CORRECTION": 49,
-    "AUDIT_REASONING": 32,
+    "AUDIT_NOTE": 416,
+    "CLAIM": 53,
+    "AUDIT_STATUS": 53,
+    "CORRECTION": 51,
+    "AUDIT_REASONING": 34,
     "AUDIT_SURVIVAL": 1,
     "QUESTION": 20,
     "DEFINITION": 106
@@ -34,8 +34,8 @@
     {
       "source_file": "Field_Guide_Conversation_Reference.md",
       "file": "records.field-guide.js",
-      "records": 1168,
-      "size_bytes": 1955842
+      "records": 1183,
+      "size_bytes": 1986381
     },
     {
       "source_file": "Glossary.md",

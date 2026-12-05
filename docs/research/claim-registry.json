@@ -11127,5 +11127,121 @@
         }
       ]
     }
+  },
+  {
+    "claim_id": "FG-HAM-001",
+    "claim_text": "Genesis 9:25 curses Canaan with servitude without mentioning skin colour; Genesis Rabbah 36:7 contains traditions in which Ham 'emerged darkened' and Canaan will be 'ugly and darkened'; Ibn Khaldun rejected the curse as an explanation of black skin, noting the Pentateuch mentions only servitude.",
+    "claim_type": "direct_textual",
+    "status": "verified_with_qualification",
+    "confidence": "high",
+    "primary_sources": [
+      {
+        "source": "Genesis 9:25, KJV (BibleGateway)",
+        "locator": "v. 25"
+      },
+      {
+        "source": "Genesis Rabbah 36:7, The Sefaria Midrash Rabbah (2022)",
+        "locator": "https://www.sefaria.org/Bereshit_Rabbah.36.7 (R. Hiyya bar Abba; Rav Huna in the name of Rav Yosef)"
+      },
+      {
+        "source": "Ibn Khaldun, Muqaddimah, trans. W. M. de Slane, Les prolegomenes d'Ibn Khaldoun, part 1 (1863), archive.org bub_gb_JTs8AAAAMAAJ",
+        "locator": "p. 173"
+      }
+    ],
+    "secondary_sources": [
+      {
+        "citation": "David M. Goldenberg, The Curse of Ham (Princeton University Press, 2003)",
+        "locator": "not read",
+        "stance": "context"
+      }
+    ],
+    "counterargument": "How early and how strongly colour-coding enters the tradition is debated (already flagged in §3.3); the 'earliest source' claim rests on Goldenberg.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "field-guide.html",
+        "anchor": "#s3-3"
+      }
+    ],
+    "notes": "Observations O1. Audit block 'Curse of Ham: Checking the Primary Texts' (Holds).",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Three primary texts at passage level",
+      "limitations": "Translations only; Goldenberg not re-read; Ibn Khaldun via 1863 French translation.",
+      "competing_views": "Degree/timing of colour-coding noted.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "primary",
+          "index": 0,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Gen 9:25 KJV"
+        },
+        {
+          "kind": "primary",
+          "index": 1,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "GenR 36:7 English text"
+        },
+        {
+          "kind": "primary",
+          "index": 2,
+          "access": "passage",
+          "supports_claim": true,
+          "checked_scope": "Passage on Ham and black colour, p. 173"
+        },
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "not_accessed",
+          "supports_claim": false,
+          "checked_scope": "Not read"
+        }
+      ]
+    }
+  },
+  {
+    "claim_id": "FG-EPLEY-001",
+    "claim_text": "Epley et al. (PNAS 2009) found that people's own views correlated more strongly with estimates of God's views than of other people's, that manipulating own views shifted estimates of God's views, and that reasoning about God's beliefs resembled self-referential reasoning; the study does not show that scripture, tradition or community play no role or that the process is unconscious.",
+    "claim_type": "scholarly_consensus",
+    "status": "verified_with_qualification",
+    "confidence": "medium",
+    "primary_sources": [],
+    "secondary_sources": [
+      {
+        "citation": "Nicholas Epley, Benjamin A. Converse, Alexa Delbosc, George A. Monteleone and John T. Cacioppo, \"Believers' estimates of God's beliefs are more egocentric than estimates of other people's beliefs,\" PNAS 106.51 (2009): 21533-21538, doi:10.1073/pnas.0908374106",
+        "locator": "abstract (Crossref)",
+        "stance": "supports"
+      }
+    ],
+    "counterargument": "Shared-cause explanation (religious formation shapes both own views and God-image) is weakened but not eliminated by the manipulation studies; no replications or responses reviewed.",
+    "last_verified": "2026-12-05",
+    "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+    "public_locations": [
+      {
+        "file": "field-guide.html",
+        "anchor": "#s4-2"
+      }
+    ],
+    "notes": "Observations O1. Audit block 'What the Epley Study Shows' (Overstated). Original wording preserved under AS RECORDED.",
+    "evidence_review": {
+      "attribution": "source_report",
+      "scope": "Abstract",
+      "limitations": "Full paper not read (pnas.org not reachable).",
+      "competing_views": "Shared-cause reading stated as inference.",
+      "reviewer": "AI-assisted bounded source check 2026-12-05; not independent specialist review",
+      "sources": [
+        {
+          "kind": "secondary",
+          "index": 0,
+          "access": "abstract",
+          "supports_claim": true,
+          "checked_scope": "Full abstract"
+        }
+      ]
+    }
   }
 ]
