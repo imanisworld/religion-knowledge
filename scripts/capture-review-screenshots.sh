@@ -28,7 +28,7 @@ pages=sorted(p.stem for p in root.glob("*.html")) if mode=="--full" else ["index
 # The baseline matrix captures entry views, avoiding the headless initial
 # fragment-scroll compositor issue. Browser smoke tests retain direct-link checks.
 routes={"search":"?q=Akan","religion-law":"#doc=federal"}
-target_pages={"illness-explanations-comparison":("illness-explanations","#illness-2",'[data-rk-evidence-comparison="illness-2"]'),"patterns-synthesis-comparison":("patterns-synthesis","#pattern-comparison","#pattern-comparison")}
+target_pages={"illness-explanations-comparison":("illness-explanations","#illness-2",'[data-rk-evidence-comparison="illness-2"]'),"patterns-synthesis-comparison":("patterns-synthesis","#pattern-comparison","#pattern-comparison + p + .rk-table")}
 if mode=="--full":
     pages.extend(target_pages)
 samples=[]

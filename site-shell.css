@@ -523,7 +523,7 @@ body.rk-with-sitebar{
     border-radius:0;
     background:transparent;
   }
-  .rk-with-sitebar .rk-table.stack caption{padding:0 0 .7rem;border:0}
+  .rk-with-sitebar .rk-table.stack caption{display:block;box-sizing:border-box;width:100%;min-width:0;max-width:100%;padding:0 0 .7rem;border:0;white-space:normal;overflow-wrap:normal;word-break:normal}
   /* The sideways-scroll hint does not apply once the table stacks. */
   .rk-with-sitebar .table-hint{display:none}
   .rk-with-sitebar .rk-table.stack thead{
